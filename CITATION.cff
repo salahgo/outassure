@@ -19,4 +19,5 @@ keywords:
   - Lean 4
   - R
   - CRAN
-# Add after reservation:  doi: 10.5281/zenodo.XXXXXXX   and   repository-code: "https://github.com/OWNER/outassure"
+doi: 10.5281/zenodo.25579605
+repository-code: "https://github.com/salahgo/outassure"

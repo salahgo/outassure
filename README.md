@@ -58,4 +58,4 @@ make verify
 - Linux only. Run as an ordinary user: `root` ignores permission bits, which disables placeholders.
 
 ## Citation and licence
-See [CITATION.cff](CITATION.cff). The code, proofs and records are released under the [MIT licence](LICENSE). Third-party software is not included; see [THIRD_PARTY.md](THIRD_PARTY.md) for its licences and for excerpts of its output in the records.
+See [CITATION.cff](CITATION.cff). Archive: https://doi.org/10.5281/zenodo.25579605. The code, proofs and records are released under the [MIT licence](LICENSE). Third-party software is not included; see [THIRD_PARTY.md](THIRD_PARTY.md) for its licences and for excerpts of its output in the records.
