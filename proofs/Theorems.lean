@@ -21,3 +21,8 @@ import OutputAssurance
 #print axioms OutputAssurance.Model.prefix_always
 #print axioms OutputAssurance.Model.universal_frame
 #print axioms OutputAssurance.Model.analysis_sound
+#print axioms OutputAssurance.Model.optimal_transcript
+#print axioms OutputAssurance.Model.claim_limit
+#print axioms OutputAssurance.Model.adaptive
+#print axioms OutputAssurance.Model.absorbing
+#print axioms OutputAssurance.Model.recovery

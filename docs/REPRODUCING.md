@@ -14,11 +14,12 @@ Other versions of matplotlib, fonttools or pillow than those in `requirements.tx
 | Article | Lean |
 |---|---|
 | Theorem 1 | `Model.flagged_iff`, `Model.run_eq_of_agree`, `Model.faithful_or_flagged` |
-| Theorem 2 | `Model.certified_prefix`, `Model.certified_all` (file `Prefix.lean`) |
-| Theorem 3, Corollary 1 | `Model.prefix_optimal`, `Model.clearing_needs_all` (`Prefix.lean`) |
+| Theorem 2 | `Model.certified_prefix`, `Model.certified_all` (`Prefix.lean`) |
+| Theorem 3, Corollary 1 | `Model.optimal_transcript`, `Model.claim_limit`, `Model.adaptive` (`Transcript.lean`); `Model.prefix_optimal`, `Model.clearing_needs_all` are weaker earlier forms |
 | Theorem 4 | `Model.islands` (`Dependence.lean`), `Model.analysis_sound` (`Hierarchy.lean`) |
-| Theorem 5 | `Model.mono`, `Model.prefix_always`, `Model.universal_frame` (`Hierarchy.lean`) |
-| Supplement: Lemma 1, Theorems S1 to S4 | `Model.edit_shadow`, `metadata_necessary`, `flag_unavoidable`, `complete_sound`, `complete_total`, `inheritance_sound` |
+| Theorem 5 | `Model.mono`, `Model.prefix_always` (`Hierarchy.lean`), `Model.absorbing` (`Transcript.lean`); the recovery example is `Model.recovery` |
+| Theorem 6, Theorem 7 | `Model.metadata_necessary`; `Model.firstRefused_eq`, `Model.complete_sound`, `Model.complete_total` |
+| not in the article | `Model.universal_frame`, `Model.edit_shadow`, `Model.flag_unavoidable`, `Model.inheritance_sound` |
 
 ## 3. Method on generated programs
 `make images` (once), then `make sample-check`. The article uses 500 programs: `python experiments/generated.py 500 140002 out.jsonl`.
@@ -48,7 +49,11 @@ The packages come from a dated snapshot of CRAN (15 October 2024), so the versio
 
 R projects (Journal of Statistical Software): `frame.py`, `enrol.py 20`, `run.py`, `analyse.py`, `salvage.py` in `experiments/jss/`, in this order. The journal's site limits request rates, so enrolment takes many hours.
 
-## 6. What cannot be repeated from this package
+## 6. Retrospective analyses of version 1.1.0
+`results/audit149/` holds their records. They need the runs of all four samples in the work directory: `cran/unscreened.py` (default runs of scripts that had not been selected), `islands/prefix149.py`, `jss/prefix149.py` (prefixes without echo), `islands/audit149.py` (correct and false lines, alternative rules, frozen versions of tests 1 and 2), `islands/audit150.py` (kinds of altered output, unfiltered comparison, overlap), `islands/witness.py`
+(causes of failures). `islands/boundary.py` (controlled scripts) needs only the R image.
+
+## 7. What cannot be repeated from this package
 The runs of the Python projects (`run.py`, `restricted.py`, `fine_inherit.py`, `overhead.py`, `hazards.py`, `listing_order.py`, `reprozip_check.py`) need the projects at up to 40 versions each, their data and interpreters, and for some a graphics processor. They are not included, because several projects have no licence
 that permits redistribution. The package contains the sources and commits (`experiments/projects/*/case.yaml`), the adapters, the scripts and the records of every run. These scripts are provided for inspection.
 

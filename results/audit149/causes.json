@@ -1,0 +1,106 @@
+[
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "get_pkg_archive_path",
+  "step": 6,
+  "missed": "read",
+  "witness": "the step accesses the temporary directory; the frozen version did not count this access, although writable files were tainted after step 5"
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "add_github_url_to_desc",
+  "step": 6,
+  "missed": "read",
+  "witness": "the step accesses the temporary directory; the frozen version did not count this access, although writable files were tainted after step 5"
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "provide_gitlab_url",
+  "step": 10,
+  "missed": "read",
+  "witness": "the step accesses the temporary directory; the frozen version did not count this access, although writable files were tainted after step 6"
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "set_package_info",
+  "step": 7,
+  "missed": "read",
+  "witness": "the step accesses the temporary directory; the frozen version did not count this access, although writable files were tainted after step 5"
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "sort_deps_in_desc",
+  "step": 6,
+  "missed": "read",
+  "witness": "the step accesses the temporary directory; the frozen version did not count this access, although writable files were tainted after step 5"
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "set_desc_url",
+  "step": 8,
+  "missed": "read",
+  "witness": "the step accesses the temporary directory; the frozen version did not count this access, although writable files were tainted after step 6"
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "create",
+  "step": 6,
+  "missed": "read",
+  "witness": "the step accesses the temporary directory; the frozen version did not count this access, although writable files were tainted after step 5"
+ },
+ {
+  "sample": "B",
+  "package": "terra",
+  "topic": "writeCDF",
+  "step": 18,
+  "missed": "read",
+  "witness": "the step accesses the temporary directory; the frozen version did not count this access, although writable files were tainted after step 7"
+ },
+ {
+  "sample": "C",
+  "package": "crossmap",
+  "topic": "tidy_glance",
+  "step": 5,
+  "missed": "read",
+  "witness": "calls the generic tidy inside crossmap; its methods are registered by missing ['broom'], the step does not name the generic"
+ },
+ {
+  "sample": "C",
+  "package": "crossmap",
+  "topic": "cross_fit_glm",
+  "step": 4,
+  "missed": "read",
+  "witness": "calls the generic tidy inside crossmap; its methods are registered by missing ['broom'], the step does not name the generic"
+ },
+ {
+  "sample": "C",
+  "package": "crossmap",
+  "topic": "cross_fit",
+  "step": 4,
+  "missed": "read",
+  "witness": "calls the generic tidy inside crossmap; its methods are registered by missing ['broom'], the step does not name the generic"
+ },
+ {
+  "sample": "C",
+  "package": "wcde",
+  "topic": "edu_group_sum",
+  "step": 5,
+  "missed": "change",
+  "witness": "filter would have been provided by dplyr, attached by the start-up code of tidyverse; it was not in the frame"
+ },
+ {
+  "sample": "D",
+  "package": "pkgcache",
+  "topic": "ppm_snapshots",
+  "step": 4,
+  "missed": "read",
+  "witness": "prints an object of class tbl, whose method is registered by missing ['pillar']; the class was not observed"
+ }
+]

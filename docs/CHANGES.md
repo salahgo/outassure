@@ -1,6 +1,6 @@
 # Changes after protocols had been fixed
 
-The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Identifiers (D140 to D146) are those used in the supplement of the article. *A1, A2, ...* are amendments.
+The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Identifiers (D140 to D146) are those used in the appendix of the article. *A1, A2, ...* are amendments.
 Terms of these notes: *shadow* = placeholder; *flag* = missing-dependency event; *guarded* = monitored incomplete environment; *island* = step certified by the dependency-aware level only; *round* = stage of the study.
 The dates come from the development repository, whose history is not part of this package.
 
@@ -131,3 +131,16 @@ The dates come from the development repository, whose history is not part of thi
 ## D146 (2026-12-23) Release
 - Work directory from one variable; containers run as the calling user; new `cran/check.py`, which repeats six recorded packages from the download on. In records, names of images, modules and local directories were replaced by the public ones; nothing else was changed.
 - `verify.py` compares every figure file and fails on a difference; an earlier version compared some figures only and did not fail. Dependencies are pinned completely.
+
+## D149 (2026-12-23) Re-analysis for version 1.1.0 (retrospective; no earlier record changed)
+- **Causes corrected.** The frozen analyses were repeated on the recorded runs. In 12 of 13 scripts with a false certificate the frame contained the changed location and the analysis missed a read; only `wcde` lacked a change in the frame. The earlier explanation, that all failures violated the frame assumption, was wrong.
+- **Prefixes.** `example()` echoes source code. Of 880 nonempty certified prefixes only 156 contain other output. 50 of the 926 step scripts contain code that `example()` skips.
+- **Selection.** The default installation was run for the 12,347 eligible scripts that had not been selected: no error, three differences, none due to a missing package.
+- **Yield.** Correct and false lines are reported separately; an unchanged step is a benchmark for correct coverage, not a limit for a method that errs.
+- **Proofs.** `Transcript.lean`: optimality for whole transcripts, any environments without the true answer, and adaptive choice; permanent abstention.
+- **Behaviour documented.** The analysis abstains for good after an unbounded effect; overwriting does not restore a tainted variable; the runner evaluates delayed values. 18 controlled scripts record this, including two known false certificates.
+
+## D150 (2026-12-23) Second pass (retrospective; no earlier record changed)
+- Five more controlled scripts. Two of them receive a false certificate, as expected from reading the code: a mutable object that is changed under one name and read under another, and a step that ends the interpreter in the reference execution only. The implementation detects neither; such scripts are outside its supported use.
+- Kinds of altered output (`islands/audit150.py`): 139 scripts print a part of the reference output, 3 differ in numbers only, 33 in other text, 1 in a running time. A first rule had taken the unit "secs" that `move2` loses for a running time; it was corrected.
+- Results without the exclusion of unstable lines, overlap of dependencies between samples, accounting of all monitored runs.

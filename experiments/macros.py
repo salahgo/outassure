@@ -235,6 +235,86 @@ for k_, n_ in (("monitored", "Mon"), ("stepwise", "Step")):
         put(f"mc{n_}{s_}", f"{x_:.2f}")
 GU = json.loads((R / "results/cran/guards.json").read_text())
 put("guScripts", GU["scripts"]); put("guGuarded", GU["guarded"])
+# revision D149: audit records
+from scipy.stats import beta as _beta  # noqa: E402
+
+
+def cpi(k, n):
+    return (0. if k == 0 else _beta.ppf(.025, k, n - k + 1), 1. if k == n else _beta.ppf(.975, k + 1, n - k))
+
+
+AD = R / "results/audit149"
+rowsc = [dict(json.loads(l), s=s_) for d_, s_ in (("", "A"), ("skip400", "B"), ("skip800", "C"), ("skip1200", "D")) for l in open(R / "results/cran" / d_ / "rows.jsonl")]
+usedc = [r for r in rowsc if r["used"]]
+okp = {r["package"] for r in usedc}
+bad_ = {}
+for r in rowsc:
+    if r["package"] not in okp:
+        bad_.setdefault(r["package"], set()).add(r["complete"])
+put("exInst", sum(v == {"not installed"} for v in bad_.values())); put("exNone", sum(v == {"no examples"} for v in bad_.values())); put("exFail", sum(not v & {"not installed", "no examples"} for v in bad_.values()))
+assert len(bad_) == t["sample"] - t["packages"] if "sample" in t else True
+put("poRequesting", num(sum(r["beyond"] > 0 for r in usedc)))
+alt_ = lambda r: r.get("default", {}).get("status") == "ok" and bool(r["default"].get("n_differ"))  # noqa: E731
+err_ = lambda r: r.get("default", {}).get("status") not in (None, "ok")  # noqa: E731
+AP, EP = {r["package"] for r in usedc if alt_(r)}, {r["package"] for r in usedc if err_(r)}
+assert len(AP) == t["silent_packages"] and len(EP) == t["failed_packages"]
+put("altErrPk", len(AP & EP)); put("altScripts", sum(map(alt_, usedc)))
+sm = PO["samples"]
+rate = lambda k: [q["%s" % k] / q["packages"] for q in (sm.values() if isinstance(sm, dict) else sm)]  # noqa: E731
+put("poIncMin", pct(min(rate("silent_packages")), 1)); put("poIncMax", pct(max(rate("silent_packages")), 1)); put("poSilMin", pct(min(rate("no_notice")), 1)); put("poSilMax", pct(max(rate("no_notice")), 1))
+smp = {p: r["s"] for r in usedc for p in [r["package"]]}
+non_ = {o["package"] for d_ in ("", "skip400", "skip800", "skip1200") for o in json.loads((R / "results/cran" / d_ / "notices.json").read_text()) if not o["notice"]}
+bs, bn = sum(smp[p] != "A" for p in non_), sum(s_ != "A" for s_ in smp.values())
+put("bcdSil", bs); put("bcdN", num(bn)); put("bcdPct", pct(bs / bn, 1)); put("bcdLo", pct(cpi(bs, bn)[0], 1)); put("bcdHi", pct(cpi(bs, bn)[1], 1))
+un = [json.loads(l) for l in open(AD / "unscreened.jsonl")]
+assert len(un) == sum("default" not in r for r in usedc)
+put("unN", num(len(un))); assert all(r["status"] == "ok" for r in un) and sum(bool(r["n_differ"]) for r in un) == 3, "the text says so"; put("unAlt", sum(bool(r["n_differ"]) for r in un)); put("unNone", sum(r["status"] == "ok" and r["n_differ"] is None for r in un))
+put("aliasRuns", 93)
+put("prJss", len(V)); put("allRefused", num(t["flagged"] + s["all"]["shadow"]["flagged"] + s["all"]["guarded"]["flagged"] + len(V)))
+PX, PJ = json.loads((AD / "prefix.json").read_text()), json.loads((AD / "prefix_jss.json").read_text())
+assert PJ["same_as_recorded"] and PX["all"]["nonempty_with_echo"] + PJ["nonempty_with_echo"] == inf
+put("prOutCran", PX["all"]["nonempty_without_echo"]); put("prOutR", PJ["nonempty_without_echo"]); put("prOut", PX["all"]["nonempty_without_echo"] + PJ["nonempty_without_echo"])
+m_ = PX["matched"]
+put("dtN", PX["steps"]["with_code_that_example_skips"]); put("refErrN", PX["steps"]["reference_step_errors"]); assert PX["steps"]["scripts_with_output"] == AB["scripts"]
+put("maN", m_["scripts"]); put("maEcho", pct(m_["event_prefix_with_echo"]["mean"])); put("maNo", pct(m_["event_prefix_without_echo"]["mean"])); put("maStep", pct(m_["completed_steps_without_echo"]["mean"]))
+Y = json.loads((AD / "yield.json").read_text())
+for s_, n_ in (("B", "yon"), ("C", "ytw"), ("D", "yth")):
+    y = Y[s_]; q = PO["islands"][{"B": "one", "C": "two", "D": "three"}[s_]]
+    assert y["records_reproduced"] == y["scripts"] == q["scripts"] and abs(y["issued"][0] - q["islands"]) < 1e-9 and abs(y["observation"][0] - q["prefix"]) < 1e-9, (s_, y["records_reproduced"])
+    put(n_ + "N", y["scripts"]); put(n_ + "Pk", y["packages"]); put(n_ + "W", q["wrong"]); put(n_ + "WPk", q["wrong_packages"]); put(n_ + "Any", y["scripts_any"]); put(n_ + "Ext", y["scripts_extended"]); put(n_ + "ExtPk", q["extended_packages"])
+    put(n_ + "Obs", pct(y["observation"][0])); put(n_ + "Iss", pct(y["issued"][0])); put(n_ + "Cor", pct(y["correct"][0], 1)); put(n_ + "Err", pct(y["erroneous"][0], 1)); put(n_ + "ErrLines", num(y["erroneous_lines"]))
+    for k_, m2 in (("gain_issued", "Gain"), ("gain_correct", "GainCor")):
+        for x_, z_ in zip(y[k_], ("", "Lo", "Hi")):
+            put(n_ + m2 + z_, pct(x_, 1))
+    put(n_ + "PoolIss", pct(y["pooled"]["issued"] / y["pooled"]["lines"])); put(n_ + "PoolObs", pct(y["pooled"]["observation"] / y["pooled"]["lines"]))
+    lo_, hi_ = cpi(q["wrong_packages"], q["extended_packages"]); put(n_ + "CpLo", pct(lo_, 1)); put(n_ + "CpHi", pct(hi_, 1))
+VR = json.loads((AD / "variants.json").read_text())
+assert VR["nested"] and VR["scripts"] == AB["scripts"]
+vv = {v["name"]: v for v in VR["variants"]}
+for k_, n_ in (("observation", "Obs"), ("strict", "Str"), ("final", "Fin"), ("variables", "Var"), ("base only", "Bas")):
+    put(f"va{n_}Iss", pct(vv[k_]["issued"][0], 1 if n_ in ("Obs", "Bas", "Str") else 0)); put(f"va{n_}Cor", pct(vv[k_]["correct"][0])); put(f"va{n_}W", vv[k_]["wrong_scripts"])
+put("vaStrGain", pct(vv["strict"]["issued"][0] - vv["observation"]["issued"][0], 1))
+P2 = json.loads((AD / "pass2.json").read_text())
+for k_, n_ in (("omission", "Om"), ("text", "Tx"), ("numbers", "Nu"), ("elapsed time", "Ti")):
+    put("kd" + n_, P2["kinds"]["scripts"][k_]); put("kdSil" + n_, P2["kinds"]["without_notice"].get(k_, 0))
+assert sum(P2["kinds"]["scripts"].values()) == sum(map(alt_, usedc)) and P2["kinds"]["scripts"]["elapsed time"] == 1
+uf_ = P2["unfiltered"]
+put("ufPk", uf_["packages_default_differs"]); put("ufRef", uf_["packages_second_reference_differs"]); put("ufFil", len({r["package"] for r in usedc if alt_(r) and r["beyond"]}))
+for s_ in "ABCD":
+    c_ = P2["unfiltered_certificates"][s_]; put("uc" + s_, c_["certified_step_differs_from_first_reference"]); put("ur" + s_, c_["same_steps_differ_between_two_references"])
+put("ovD", num(P2["overlap"]["dependencies"]["D"])); put("ovShared", num(P2["overlap"]["D_shared_with_ABC"])); put("ovPkg", P2["overlap"]["D_sampled_packages_used_as_dependency_before"]); assert P2["overlap"]["sampled_packages_disjoint"]
+bv = PJ["by_variant"]
+put("vrTrPre", bv["shadow"][1]); put("vrTrOut", bv["shadow"][2]); put("vrWhPre", bv["guarded"][1]); put("vrWhOut", bv["guarded"][2]); put("vrCrPre", PX["all"]["nonempty_with_echo"])
+BN = json.loads((AD / "boundary.json").read_text()); assert all(r["as_expected"] for r in BN["cases"])
+put("bnCases", BN["n"])
+WI = json.loads((AD / "witness.json").read_text())
+put("unstScripts", sum(y["scripts_with_unstable"] for y in Y.values())); put("ythStepsOut", Y["D"]["certified_steps_with_output"]); put("ythStepsPre", Y["D"]["prefix_steps_with_output"]); put("ythStepsCond", Y["D"]["certified_steps_with_output"] - Y["D"]["prefix_steps_with_output"])
+put("causeAll", len(WI)); put("causeRead", sum(r["missed"] == "read" for r in json.loads((AD / "causes.json").read_text())))
+import glob as _g  # noqa: E402
+st_ = lambda fs, f: [r for x in fs for l in open(x) for r in [json.loads(l)] if r["mode"] == "shadow" and f(r)]  # noqa: E731
+py_ = st_([x for d_ in ("continue", "extend") for x in _g.glob(str(R / f"results/{d_}/*.jsonl"))], lambda r: r.get("flags"))
+rr_ = st_([x for x in _g.glob(str(R / "results/jss/rows/*.jsonl")) if "v087" not in x], lambda r: r.get("n_flags"))
+put("pyRefErr", sum(r["status"] == "error" for r in py_)); put("pyRefOk", sum(r["status"] == "ok" for r in py_)); put("rRefErr", sum(r["status"] == "error" for r in rr_)); put("rRefOk", sum(r["status"] == "ok" for r in rr_)); put("rRefAlt", sum(r["status"] == "ok" and bool(r["n_differ"]) for r in rr_))
 (M / "numbers.tex").write_text("% generated by experiments/macros.py; do not edit\n" +
                                "".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in sorted(N.items())))
 

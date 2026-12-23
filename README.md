@@ -2,19 +2,19 @@
 
 Research software is often taken over without some of the packages, files or data of its original environment. It may still run, end normally and print different results. `outassure` answers one question about such a run: **which of its outputs can be certified to equal those of the complete environment?**
 
-This package accompanies the article *Output Assurance for Research Software in Incomplete Execution Environments* (S. Gontara). It contains the implementation, machine-checked proofs, protocols, the records of all runs, and scripts that recompute every number, table and figure.
+This package accompanies the article *Certifying Research Software Outputs with Missing Dependencies* (S. Gontara). It contains the implementation, machine-checked proofs, protocols, the records of all runs, and scripts that recompute every number, table and figure.
 
 ## How it works
 1. Every missing file is represented by a *placeholder* with the original name, size and time that refuses to be read. A system-call trace records each refused read.
 2. **Observational level.** Everything printed before the first refused read is certified. No method that only observes executions can soundly certify more.
-3. **Dependency-aware level** (R scripts). Later steps that the missing content cannot have influenced are certified as well. This is sound if the effects of the affected steps are bounded correctly.
+3. **Dependency-aware level** (R scripts). Later steps that the missing content cannot have influenced are certified as well. This is sound if the reads and writes of the steps are bounded correctly.
 
 ## Main results
 | | |
 |---|---|
 | CRAN packages with usable examples whose output changed although the script ended normally, when optional packages were absent | 67 of 1,478 (4.5 %) |
 | the same without any notice | 36 of 1,478 (2.4 %) |
-| incorrect observational certificates | 0 in 880 informative runs |
+| false certificates for output before the first refusal | 0 in 880 runs with such output; only 156 of these contain program output other than echoed source code |
 | certified share of printed lines in the final test, observational / dependency-aware, **mean over packages** | 11 % / 27 % |
 | the same, **pooled over all lines** (a few scripts with very long output dominate) | 2 % / 8 % |
 | scripts with an incorrect dependency-aware certificate in the final test | 1 of 240; 1 of the 70 that gained certificates |
@@ -52,10 +52,11 @@ make verify
 | `docker/`, `tests/` | container images; unit tests |
 
 ## Limitations
-- The dependency-aware level can be wrong: its assumption about the effects of affected steps failed in each of three tests. Use the observational level where a guarantee is needed.
+- The dependency-aware level can be wrong: its premises failed for some scripts in each of three tests, mostly because a read was missed. Use the observational level where a guarantee is needed.
 - Certificates presuppose a deterministic program that does not inspect attributes of missing files other than name, kind, size and time. Permission bits are not reproduced.
+- Known cases in which the dependency-aware level issues a false certificate without noticing: an object of a class that the script never shows, a mutable object that is changed under one name and read under another, and a step that ends the interpreter in the complete environment only. Scripts with these patterns are outside the supported use (`results/audit149/boundary.json`).
 - The proofs cover the definitions, not this code.
 - Linux only. Run as an ordinary user: `root` ignores permission bits, which disables placeholders.
 
 ## Citation and licence
-See [CITATION.cff](CITATION.cff). Archive: https://doi.org/10.5281/zenodo.25579605. The code, proofs and records are released under the [MIT licence](LICENSE). Third-party software is not included; see [THIRD_PARTY.md](THIRD_PARTY.md) for its licences and for excerpts of its output in the records.
+See [CITATION.cff](CITATION.cff). Archive: https://doi.org/10.5281/zenodo.25579604. The code, proofs and records are released under the [MIT licence](LICENSE). Third-party software is not included; see [THIRD_PARTY.md](THIRD_PARTY.md) for its licences and for excerpts of its output in the records.

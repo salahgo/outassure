@@ -1,0 +1,63 @@
+{
+ "kinds": {
+  "scripts": {
+   "omission": 139,
+   "text": 33,
+   "numbers": 3,
+   "elapsed time": 1
+  },
+  "without_notice": {
+   "omission": 92,
+   "text": 16,
+   "numbers": 1,
+   "elapsed time": 1
+  },
+  "packages": {
+   "text": 17,
+   "numbers": 2,
+   "omission": 49,
+   "elapsed time": 1
+  }
+ },
+ "unfiltered": {
+  "requesting_scripts_normal_exit": 1086,
+  "scripts_default_differs": 191,
+  "packages_default_differs": 72,
+  "scripts_second_reference_differs": 27,
+  "packages_second_reference_differs": 17,
+  "packages_default_differs_reference_repeats": 59
+ },
+ "unfiltered_certificates": {
+  "A": {
+   "scripts": 293,
+   "certified_step_differs_from_first_reference": 5,
+   "same_steps_differ_between_two_references": 5
+  },
+  "B": {
+   "scripts": 181,
+   "certified_step_differs_from_first_reference": 9,
+   "same_steps_differ_between_two_references": 3
+  },
+  "C": {
+   "scripts": 212,
+   "certified_step_differs_from_first_reference": 4,
+   "same_steps_differ_between_two_references": 0
+  },
+  "D": {
+   "scripts": 240,
+   "certified_step_differs_from_first_reference": 6,
+   "same_steps_differ_between_two_references": 5
+  }
+ },
+ "overlap": {
+  "dependencies": {
+   "A": 1217,
+   "B": 1308,
+   "C": 1251,
+   "D": 1295
+  },
+  "D_shared_with_ABC": 966,
+  "D_sampled_packages_used_as_dependency_before": 58,
+  "sampled_packages_disjoint": true
+ }
+}

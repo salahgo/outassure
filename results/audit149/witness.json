@@ -1,0 +1,571 @@
+[
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "get_pkg_archive_path",
+  "wrong": [
+   {
+    "step": 6,
+    "monitored": [],
+    "reference": [
+     "[1] \"/tmp/RtmptkIbsT/anRpackage/anRpackage_0.0.0.9000.tar.gz\""
+    ],
+    "monitored_error": "path[1]=\"/tmp/RtmpnF7AkU/anRpackage\": No such file or directory",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 7,
+    "monitored": [],
+    "reference": [
+     "[1] FALSE"
+    ],
+    "monitored_error": "object 'tarball' not found",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   }
+  ]
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "add_github_url_to_desc",
+  "wrong": [
+   {
+    "step": 6,
+    "monitored": [],
+    "reference": [],
+    "monitored_error": "is_existing_file(file) is not TRUE",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 7,
+    "monitored": [],
+    "reference": [
+     "character(0)"
+    ],
+    "monitored_error": "cannot open the connection",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   }
+  ]
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "provide_gitlab_url",
+  "wrong": [
+   {
+    "step": 10,
+    "monitored": [],
+    "reference": [],
+    "monitored_error": "Could not find R package in `/tmp/Rtmpu0EVb8/myPackage` or its parent directories.",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 11,
+    "monitored": [
+     "[1] \"https://gitlab.com/foobar/myPackage\""
+    ],
+    "reference": [
+     "[1] \"https://gitlab.com/foobar/bar\""
+    ],
+    "monitored_error": null,
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   }
+  ]
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "set_package_info",
+  "wrong": [
+   {
+    "step": 7,
+    "monitored": [],
+    "reference": [],
+    "monitored_error": "Assertion on 'path' failed: Directory '/tmp/RtmpRnHTkC/myPackage' does not exist.",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 10,
+    "monitored": [],
+    "reference": [
+     " [1] \"Package: myPackage\"                                                            ",
+     " [2] \"Title: What Now?\"                                                              ",
+     " [3] \"Version: 0.0.0.9000\"                                                           ",
+     " [4] \"Authors@R:\"                                                                    ",
+     " [5] \"    person(c(\\\"Your\\\", \\\"some@whe.re\\\"), \\\"Name\\\", role = c(\\\"aut\\\", \\\"cre\\\"))\"",
+     " [6] \"Description: This package does nothing.\"                                       "
+    ],
+    "monitored_error": "cannot open the connection",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 11,
+    "monitored": [],
+    "reference": [
+     " [1] \"#' What Now?\"                                                                   ",
+     " [2] \"#'\"                                                                             ",
+     " [3] \"#' This package does nothing.\"                                                  ",
+     " [4] \"#'\"                                                                             ",
+     " [5] \"#' You will find the details in\\\\cr\"                                            ",
+     " [6] \"#' \\\\code{vignette(\\\"An_Introduction_to_myPackage\\\", package = \\\"myPackage\\\")}.\""
+    ],
+    "monitored_error": "cannot open the connection",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   }
+  ]
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "sort_deps_in_desc",
+  "wrong": [
+   {
+    "step": 6,
+    "monitored": [],
+    "reference": [],
+    "monitored_error": "cannot change working directory",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 7,
+    "monitored": [],
+    "reference": [],
+    "monitored_error": "cannot change working directory",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 8,
+    "monitored": [],
+    "reference": [
+     "     type package version",
+     "1 Imports  cleanr       *",
+     "2 Imports   withr       *"
+    ],
+    "monitored_error": "is_existing_file(file) is not TRUE",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 9,
+    "monitored": [],
+    "reference": [
+     "NULL"
+    ],
+    "monitored_error": "is_existing_file(file) is not TRUE",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 11,
+    "monitored": [],
+    "reference": [
+     "     type package version",
+     "1 Imports  cleanr       *",
+     "2 Imports   withr       *"
+    ],
+    "monitored_error": "is_existing_file(file) is not TRUE",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   }
+  ]
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "set_desc_url",
+  "wrong": [
+   {
+    "step": 8,
+    "monitored": [
+     "[1] file   status staged",
+     "<0 rows> (or 0-length row.names)"
+    ],
+    "reference": [
+     "# A tibble: 2 \u00d7 3",
+     "  file        status staged",
+     "  <chr>       <chr>  <lgl> ",
+     "1 DESCRIPTION new    TRUE  ",
+     "2 NAMESPACE   new    TRUE  "
+    ],
+    "monitored_error": null,
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 10,
+    "monitored": [],
+    "reference": [
+     "[1] \"168b65bf30e5f5036ada947204aa3d4865b54878\""
+    ],
+    "monitored_error": "No staged files to commit. Run git_add() to select files.",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 12,
+    "monitored": [],
+    "reference": [],
+    "monitored_error": "Could not find R package in `/tmp/RtmpowCN9e/myPackage` or its parent directories.",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 13,
+    "monitored": [],
+    "reference": [
+     "[1] \"URL: https://gitlab.com/foobar/myPackage\""
+    ],
+    "monitored_error": "cannot open the connection",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   },
+   {
+    "step": 14,
+    "monitored": [],
+    "reference": [
+     "[1] \"- make sure https://gitlab.com/foobar/myPackage exists!\""
+    ],
+    "monitored_error": "cannot open the connection",
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   }
+  ]
+ },
+ {
+  "sample": "B",
+  "package": "packager",
+  "topic": "create",
+  "wrong": [
+   {
+    "step": 6,
+    "monitored": [
+     "[1] \"DESCRIPTION\"                \"Makefile\"                  ",
+     "[3] \"NAMESPACE\"                  \"R/myFirstPackage-package.R\""
+    ],
+    "reference": [
+     " [1] \"DESCRIPTION\"                                    ",
+     " [2] \"devel.R\"                                        ",
+     " [3] \"devel/devel_test.R\"                             ",
+     " [4] \"inst/runit_tests/runit-throw.R\"                 ",
+     " [5] \"inst/tinytest/test_myFirstPackage.R\"            ",
+     " [6] \"inst/tinytest/test_throw.R\"                     "
+    ],
+    "monitored_error": null,
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   }
+  ]
+ },
+ {
+  "sample": "B",
+  "package": "terra",
+  "topic": "writeCDF",
+  "wrong": [
+   {
+    "step": 18,
+    "monitored": [
+     "[1] FALSE"
+    ],
+    "reference": [
+     "[1] TRUE"
+    ],
+    "monitored_error": null,
+    "reference_error": null,
+    "files_accessed_final_analysis": true
+   }
+  ]
+ },
+ {
+  "sample": "C",
+  "package": "crossmap",
+  "topic": "tidy_glance",
+  "wrong": [
+   {
+    "step": 5,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 3 \u00d7 17",
+     "  term       estimate std.error statistic  p.value r.squared adj.r.squared sigma",
+     "  <chr>         <dbl>     <dbl>     <dbl>    <dbl>     <dbl>         <dbl> <dbl>",
+     "1 (Intercep\u2026   19.7       5.25       3.76 7.65e- 4     0.826         0.814  2.60",
+     "2 wt           -5.05      0.484    -10.4  2.52e-11     0.826         0.814  2.60",
+     "3 qsec          0.929     0.265      3.51 1.50e- 3     0.826         0.814  2.60"
+    ],
+    "monitored_error": "no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 6,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 3 \u00d7 19",
+     "  term        estimate std.error statistic  p.value conf.low conf.high r.squared",
+     "  <chr>          <dbl>     <dbl>     <dbl>    <dbl>    <dbl>     <dbl>     <dbl>",
+     "1 (Intercept)   19.7       5.25       3.76 7.65e- 4    9.00      30.5      0.826",
+     "2 wt            -5.05      0.484    -10.4  2.52e-11   -6.04      -4.06     0.826",
+     "3 qsec           0.929     0.265      3.51 1.50e- 3    0.387      1.47     0.826"
+    ],
+    "monitored_error": "no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 7,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 3 \u00d7 19",
+     "  term        estimate std.error statistic  p.value conf.low conf.high r.squared",
+     "  <chr>          <dbl>     <dbl>     <dbl>    <dbl>    <dbl>     <dbl>     <dbl>",
+     "1 (Intercept)   19.7       5.25       3.76 7.65e- 4    9.00      30.5      0.826",
+     "2 wt            -5.05      0.484    -10.4  2.52e-11   -6.04      -4.06     0.826",
+     "3 qsec           0.929     0.265      3.51 1.50e- 3    0.387      1.47     0.826"
+    ],
+    "monitored_error": "no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   }
+  ]
+ },
+ {
+  "sample": "C",
+  "package": "crossmap",
+  "topic": "cross_fit_glm",
+  "wrong": [
+   {
+    "step": 4,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 16 \u00d7 17",
+     "   model     family   link        vs term   estimate std.error statistic p.value",
+     "   <chr>     <chr>    <chr>    <dbl> <chr>     <dbl>     <dbl>     <dbl>   <dbl>",
+     " 1 am ~ gear gaussian identity     0 (Inte\u2026   -1.57    1.69e-1 -9.28     7.73e-8",
+     " 2 am ~ gear gaussian identity     0 gear      0.536   4.64e-2 11.5      3.59e-9",
+     " 3 am ~ gear gaussian identity     1 (Inte\u2026   -1.58    9.07e-1 -1.74     1.08e-1"
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"c('glm', 'lm')\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   }
+  ]
+ },
+ {
+  "sample": "C",
+  "package": "crossmap",
+  "topic": "cross_fit",
+  "wrong": [
+   {
+    "step": 4,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 6 \u00d7 19",
+     "  model   cyl term  estimate std.error statistic p.value r.squared adj.r.squared",
+     "  <chr> <dbl> <chr>    <dbl>     <dbl>     <dbl>   <dbl>     <dbl>         <dbl>",
+     "1 mpg \u2026     4 (Int\u2026    39.6      4.35       9.10 7.77e-6     0.509         0.454",
+     "2 mpg \u2026     4 wt       -5.65     1.85      -3.05 1.37e-2     0.509         0.454",
+     "3 mpg \u2026     6 (Int\u2026    28.4      4.18       6.79 1.05e-3     0.465         0.357"
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 5,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 12 \u00d7 19",
+     "   model      cyl term        estimate std.error statistic    p.value r.squared",
+     "   <chr>    <dbl> <chr>          <dbl>     <dbl>     <dbl>      <dbl>     <dbl>",
+     " 1 mpg ~ wt     4 (Intercept) 39.6        4.35       9.10  0.00000777    0.509 ",
+     " 2 mpg ~ wt     4 wt          -5.65       1.85      -3.05  0.0137        0.509 ",
+     " 3 mpg ~ wt     6 (Intercept) 28.4        4.18       6.79  0.00105       0.465 "
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 6,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 12 \u00d7 19",
+     "   model   cyl term        estimate std.error statistic    p.value r.squared",
+     "   <chr> <dbl> <chr>          <dbl>     <dbl>     <dbl>      <dbl>     <dbl>",
+     " 1 wt        4 (Intercept) 39.6        4.35       9.10  0.00000777    0.509 ",
+     " 2 wt        4 wt          -5.65       1.85      -3.05  0.0137        0.509 ",
+     " 3 wt        6 (Intercept) 28.4        4.18       6.79  0.00105       0.465 "
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 7,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 20 \u00d7 20",
+     "   model     cyl    vs term  estimate  std.error  statistic    p.value r.squared",
+     "   <chr>   <dbl> <dbl> <chr>    <dbl>      <dbl>      <dbl>      <dbl>     <dbl>",
+     " 1 mpg ~ \u2026     4     0 (Int\u2026  26      NaN        NaN        NaN           0     ",
+     " 2 mpg ~ \u2026     4     0 wt     NA       NA         NA         NA           0     ",
+     " 3 mpg ~ \u2026     4     1 (Int\u2026  39.9      4.61e+ 0   8.66e+ 0   2.47e- 5    0.520 "
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 8,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 36 \u00d7 20",
+     "   model      cyl  carb term    estimate std.error statistic   p.value r.squared",
+     "   <chr>    <dbl> <dbl> <chr>      <dbl>     <dbl>     <dbl>     <dbl>     <dbl>",
+     " 1 mpg ~ wt     4     1 (Inter\u2026    62.0      17.2       3.60   3.67e-2     0.574",
+     " 2 mpg ~ wt     4     1 wt        -16.0       7.95     -2.01   1.38e-1     0.574",
+     " 3 mpg ~ wt     4     2 (Inter\u2026    36.8       2.83     13.0    2.01e-4     0.802"
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 9,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 6 \u00d7 20",
+     "  model weights   cyl term        estimate std.error statistic p.value r.squared",
+     "  <chr> <chr>   <dbl> <chr>          <dbl>     <dbl>     <dbl>   <dbl>     <dbl>",
+     "1 hp    wt          4 (Intercept) 36.2        5.14       7.03  6.10e-5    0.316 ",
+     "2 hp    wt          4 hp          -0.123      0.0601    -2.04  7.17e-2    0.316 ",
+     "3 hp    wt          6 (Intercept) 20.4        3.49       5.85  2.07e-3    0.0107"
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 10,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 12 \u00d7 20",
+     "   model weights   cyl term       estimate std.error statistic p.value r.squared",
+     "   <chr> <chr>   <dbl> <chr>         <dbl>     <dbl>     <dbl>   <dbl>     <dbl>",
+     " 1 hp    NA          4 (Intercep\u2026 36.0        5.20       6.92  6.93e-5    0.274 ",
+     " 2 hp    NA          4 hp         -0.113      0.0612    -1.84  9.84e-2    0.274 ",
+     " 3 hp    NA          6 (Intercep\u2026 20.7        3.30       6.26  1.53e-3    0.0161"
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 11,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 8 \u00d7 15",
+     "  model      am term  estimate std.error statistic p.value null.deviance df.null",
+     "  <chr>   <dbl> <chr>    <dbl>     <dbl>     <dbl>   <dbl>         <dbl>   <int>",
+     "1 vs ~ c\u2026     0 (Int\u2026 172.       2.52e+5  0.000682   0.999          25.0      18",
+     "2 vs ~ c\u2026     0 cyl   -24.6      3.57e+4 -0.000689   0.999          25.0      18",
+     "3 vs ~ c\u2026     1 (Int\u2026  44.3      1.04e+4  0.00424    0.997          17.9      12"
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"c('glm', 'lm')\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 12,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 8 \u00d7 15",
+     "  model      am term  estimate std.error statistic p.value null.deviance df.null",
+     "  <chr>   <dbl> <chr>    <dbl>     <dbl>     <dbl>   <dbl>         <dbl>   <int>",
+     "1 vs ~ c\u2026     0 (Int\u2026 172.       2.52e+5  0.000682   0.999          25.0      18",
+     "2 vs ~ c\u2026     0 cyl   -24.6      3.57e+4 -0.000689   0.999          25.0      18",
+     "3 vs ~ c\u2026     1 (Int\u2026  44.3      1.04e+4  0.00424    0.997          17.9      12"
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"c('glm', 'lm')\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   },
+   {
+    "step": 14,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 12 \u00d7 21",
+     "   model      cyl term   estimate std.error statistic p.value conf.low conf.high",
+     "   <chr>    <dbl> <chr>     <dbl>     <dbl>     <dbl>   <dbl>    <dbl>     <dbl>",
+     " 1 mpg ~ wt     4 (Inte\u2026 39.6        4.35       9.10  7.77e-6  29.7      49.4   ",
+     " 2 mpg ~ wt     4 wt     -5.65       1.85      -3.05  1.37e-2  -9.83     -1.46  ",
+     " 3 mpg ~ wt     6 (Inte\u2026 28.4        4.18       6.79  1.05e-3  17.7      39.2   "
+    ],
+    "monitored_error": "\u2139 In argument: `tidy(...)`. \u2139 In row 1. Caused by error in `UseMethod()`: ! no applicable method for 'tidy' applied to an object of class \"lm\"",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   }
+  ]
+ },
+ {
+  "sample": "C",
+  "package": "wcde",
+  "topic": "edu_group_sum",
+  "wrong": [
+   {
+    "step": 5,
+    "monitored": [],
+    "reference": [
+     "# A tibble: 42,210 \u00d7 7",
+     "   name     country_code  year age   sex    education       epop",
+     "   <fct>           <dbl> <dbl> <fct> <fct>  <fct>          <dbl>",
+     " 1 Bulgaria          100  2020 0--4  Male   Under 15        161.",
+     " 2 Bulgaria          100  2020 0--4  Male   No Education      0 ",
+     " 3 Bulgaria          100  2020 0--4  Male   Primary           0 "
+    ],
+    "monitored_error": "object 'year' not found",
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   }
+  ]
+ },
+ {
+  "sample": "D",
+  "package": "pkgcache",
+  "topic": "ppm_snapshots",
+  "wrong": [
+   {
+    "step": 4,
+    "monitored": [
+     "> ppm_snapshots()",
+     "           date         id",
+     "1    2017-10-10 2017-10-10",
+     "2    2017-10-11 2017-10-11",
+     "3    2017-10-12 2017-10-12",
+     "4    2017-10-13 2017-10-13"
+    ],
+    "reference": [
+     "> ppm_snapshots()",
+     "# A data frame: 3,361 \u00d7 2",
+     "   date       id        ",
+     "   <date>     <chr>     ",
+     " 1 2017-10-10 2017-10-10",
+     " 2 2017-10-11 2017-10-11"
+    ],
+    "monitored_error": null,
+    "reference_error": null,
+    "files_accessed_final_analysis": false
+   }
+  ]
+ }
+]

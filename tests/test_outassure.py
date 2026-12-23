@@ -202,3 +202,40 @@ def test_boundary_permission_bits_differ_without_a_refusal(tmp_path):
     assert os.access(f, os.R_OK) and not os.access(s, os.R_OK)  # asking for access is refused
     tr = parse([f'1 newfstatat(AT_FDCWD</w>, "{s}", {{st_mode=S_IFREG|000, st_size=1, ...}}, 0) = 0\n'], "/w")
     assert not tr.denied  # and only the latter leaves a refusal in the trace
+
+
+def _infos(*specs):
+    from outassure.islands import StepInfo
+    return [StepInfo(i + 1, **s) for i, s in enumerate(specs)]
+
+
+def test_after_an_unbounded_effect_the_implementation_abstains_for_good():
+    """D149: the taint recurrence of the paper can certify again after the taint was the whole store (Lean: `recovery`); the implementation cannot (Lean: `absorbing`)."""
+    from outassure.islands import certify
+    s = _infos({"names": {"assign"}, "wide": {"assign"}, "refused": True}, {"names": {"print"}, "clean": set(), "out": ["[1] 1"]}, {"names": {"y"}, "clean": {"y"}}, {"names": {"y"}})
+    assert certify(s, set(), {}, set()) == [False] * 4
+
+    def recurrence(r, R, A, W):  # Definition 2, literally
+        T, ok = set(), []
+        for i in range(len(r)):
+            affected = r[i] or bool(R[i] & T)
+            ok.append(not affected)
+            T = T | W[i] if affected else T - A[i]
+        return ok
+    V = {"x", "y"}
+    assert recurrence([1, 0, 0], [set(), set(), {"x"}], [set(), {"x"}, set()], [V] * 3) == [False, True, True]
+    star = {"*"}
+    assert recurrence([1, 0, 0], [star, star, {"x"} | star], [set(), {"x"}, set()], [V | star] * 3) == [False] * 3
+
+
+def test_output_before_a_refusal_inside_one_step_counts_for_the_event_prefix_only():
+    from outassure.islands import certify
+    tr = parse(['1 write(1<pipe:[7]>, "token\\n", 6) = 6\n', '1 openat(AT_FDCWD</w>, "/tk/sh/P/R/P.rdb", O_RDONLY) = -1 EACCES (Permission denied)\n', '1 write(1<pipe:[7]>, "late\\n", 5) = 5\n'], "/w")
+    assert tr.certified == 6  # the token precedes the refusal
+    assert certify(_infos({"refused": True, "out": ["token", "late"]}), {"P"}, {"P": {"exports": set(), "methods": set(), "attaches": set(), "needs": set()}}, set()) == [False]
+
+
+def test_an_affected_variable_is_not_recovered_by_overwriting_it():
+    from outassure.islands import certify
+    s = _infos({"names": {"x"}, "assigned": {"x"}, "refused": True}, {"names": {"<-", "x"}, "assigned": {"x"}, "clean": {"x"}}, {"names": {"print", "x"}})
+    assert certify(s, set(), {}, set()) == [False] * 3

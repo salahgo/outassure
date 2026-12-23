@@ -1,0 +1,246 @@
+{
+ "A": {
+  "scripts": 293,
+  "packages": 61,
+  "records_reproduced": 293,
+  "observation": [
+   0.15040116932942696,
+   0.08978530880539456,
+   0.21910802533078366
+  ],
+  "issued": [
+   0.2679828112033188,
+   0.18151417806813785,
+   0.35826250290003137
+  ],
+  "correct": [
+   0.2679828112033188,
+   0.18151417806813785,
+   0.35826250290003137
+  ],
+  "erroneous": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gain_issued": [
+   0.11758164187389172,
+   0.052933512974124235,
+   0.19045432634734288
+  ],
+  "gain_correct": [
+   0.11758164187389172,
+   0.052933512974124235,
+   0.19045432634734288
+  ],
+  "unchanged": [
+   0.5107194702204219,
+   0.4041592693442362,
+   0.613558458221588
+  ],
+  "base_only": [
+   0.1606169098730364,
+   0.09979420586196287,
+   0.22934145702556705
+  ],
+  "base_only_wrong_scripts": 0,
+  "pooled": {
+   "observation": 4706,
+   "issued": 5806,
+   "erroneous": 0,
+   "lines": 33763
+  },
+  "certified_steps": 1508,
+  "certified_steps_with_output": 291,
+  "prefix_steps_with_output": 147,
+  "scripts_any": 86,
+  "scripts_prefix": 29,
+  "scripts_extended": 60,
+  "erroneous_lines": 0,
+  "unstable_lines": 1656,
+  "scripts_with_unstable": 23
+ },
+ "B": {
+  "scripts": 181,
+  "packages": 48,
+  "records_reproduced": 181,
+  "observation": [
+   0.10694176848370927,
+   0.035138392857142854,
+   0.19297056932696321
+  ],
+  "issued": [
+   0.2666939014886341,
+   0.1541750599182918,
+   0.38557036511786885
+  ],
+  "correct": [
+   0.23907983594282514,
+   0.1317361111111111,
+   0.35633264708392287
+  ],
+  "erroneous": [
+   0.027614065545808964,
+   0.0,
+   0.07606146442495126
+  ],
+  "gain_issued": [
+   0.15975213300492483,
+   0.06943774694629536,
+   0.2598930518752845
+  ],
+  "gain_correct": [
+   0.13213806745911585,
+   0.04842125853492708,
+   0.22839522151178607
+  ],
+  "unchanged": [
+   0.3738876778414822,
+   0.2494357479213118,
+   0.5044497962786006
+  ],
+  "base_only": [
+   0.11110843515037594,
+   0.03890029761904761,
+   0.19697362873329155
+  ],
+  "base_only_wrong_scripts": 1,
+  "pooled": {
+   "observation": 223,
+   "issued": 2515,
+   "erroneous": 77,
+   "lines": 5414
+  },
+  "certified_steps": 1221,
+  "certified_steps_with_output": 214,
+  "prefix_steps_with_output": 24,
+  "scripts_any": 63,
+  "scripts_prefix": 11,
+  "scripts_extended": 53,
+  "erroneous_lines": 77,
+  "unstable_lines": 47,
+  "scripts_with_unstable": 10
+ },
+ "C": {
+  "scripts": 212,
+  "packages": 63,
+  "records_reproduced": 212,
+  "observation": [
+   0.1782873614969644,
+   0.10232412722714798,
+   0.2632220256103954
+  ],
+  "issued": [
+   0.37951275209139074,
+   0.27614940768538454,
+   0.4832423344884884
+  ],
+  "correct": [
+   0.3604551290421711,
+   0.25935256059451506,
+   0.4629878058606804
+  ],
+  "erroneous": [
+   0.019057623049219687,
+   0.0,
+   0.053988261971455245
+  ],
+  "gain_issued": [
+   0.20122539059442637,
+   0.11733882293501205,
+   0.2916277140757005
+  ],
+  "gain_correct": [
+   0.18216776754520664,
+   0.10178997696065245,
+   0.2682200532506089
+  ],
+  "unchanged": [
+   0.533268443939116,
+   0.42196252151717323,
+   0.6455613045620544
+  ],
+  "base_only": [
+   0.18225561546521835,
+   0.10550633563209418,
+   0.2669719812243383
+  ],
+  "base_only_wrong_scripts": 1,
+  "pooled": {
+   "observation": 857,
+   "issued": 3994,
+   "erroneous": 227,
+   "lines": 11622
+  },
+  "certified_steps": 1556,
+  "certified_steps_with_output": 357,
+  "prefix_steps_with_output": 80,
+  "scripts_any": 121,
+  "scripts_prefix": 23,
+  "scripts_extended": 100,
+  "erroneous_lines": 227,
+  "unstable_lines": 175,
+  "scripts_with_unstable": 10
+ },
+ "D": {
+  "scripts": 240,
+  "packages": 69,
+  "records_reproduced": 240,
+  "observation": [
+   0.11323162844714676,
+   0.05842439891005401,
+   0.1761242077544557
+  ],
+  "issued": [
+   0.26578028624867267,
+   0.18026645290357854,
+   0.3537256623504977
+  ],
+  "correct": [
+   0.2641699802905406,
+   0.17919705398801,
+   0.3516345292463489
+  ],
+  "erroneous": [
+   0.001610305958132045,
+   0.0,
+   0.004830917874396135
+  ],
+  "gain_issued": [
+   0.15254865780152593,
+   0.0809379998603679,
+   0.23034956567952114
+  ],
+  "gain_correct": [
+   0.15093835184339388,
+   0.08004836227439771,
+   0.22859971423707864
+  ],
+  "unchanged": [
+   0.4778788309270364,
+   0.37617757224988546,
+   0.5792950425382968
+  ],
+  "base_only": [
+   0.11323162844714676,
+   0.05842439891005401,
+   0.1761242077544557
+  ],
+  "base_only_wrong_scripts": 0,
+  "pooled": {
+   "observation": 398,
+   "issued": 1408,
+   "erroneous": 15,
+   "lines": 17867
+  },
+  "certified_steps": 1162,
+  "certified_steps_with_output": 176,
+  "prefix_steps_with_output": 51,
+  "scripts_any": 87,
+  "scripts_prefix": 22,
+  "scripts_extended": 70,
+  "erroneous_lines": 15,
+  "unstable_lines": 1266,
+  "scripts_with_unstable": 18
+ }
+}

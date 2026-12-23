@@ -1,0 +1,20 @@
+{
+ "runs": 308,
+ "same_as_recorded": true,
+ "nonempty_with_echo": 163,
+ "nonempty_without_echo": 65,
+ "wrong": 0,
+ "by_variant": {
+  "shadow": [
+   184,
+   54,
+   15
+  ],
+  "guarded": [
+   124,
+   109,
+   50
+  ]
+ },
+ "projects_without_echo": 12
+}
