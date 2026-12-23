@@ -1,0 +1,5 @@
+{"case": "evalsub", "task": "exp1", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 420, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "evalsub", "task": "sys_cascade", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 6, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "evalsub", "task": "sys_e2e_base", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 6, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "evalsub", "task": "sys_e2e_pt", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 6, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "evalsub", "task": "sys_nmt", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 6, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}

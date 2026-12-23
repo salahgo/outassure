@@ -1,0 +1,5 @@
+{"case": "vader", "task": "amazon", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 23, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "vader", "task": "examples", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 1, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "vader", "task": "movies", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 23, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "vader", "task": "nyt", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 23, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "vader", "task": "tweets", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 23, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}

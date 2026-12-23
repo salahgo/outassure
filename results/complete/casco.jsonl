@@ -1,0 +1,11 @@
+{"case": "casco", "stage": "leave-one-out", "task": "avg10", "package_tasks": ["s0", "s1", "s2", "s3", "s4", "s42", "s5", "s6", "s7", "s8"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "casco", "stage": "one-to-one", "task": "avg10", "package_tasks": ["s0"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "casco", "stage": "one-to-one", "task": "avg10", "package_tasks": ["s1"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "casco", "stage": "one-to-one", "task": "avg10", "package_tasks": ["s2"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "casco", "stage": "one-to-one", "task": "avg10", "package_tasks": ["s3"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "casco", "stage": "one-to-one", "task": "avg10", "package_tasks": ["s4"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "casco", "stage": "one-to-one", "task": "avg10", "package_tasks": ["s42"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "casco", "stage": "one-to-one", "task": "avg10", "package_tasks": ["s5"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "casco", "stage": "one-to-one", "task": "avg10", "package_tasks": ["s6"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "casco", "stage": "one-to-one", "task": "avg10", "package_tasks": ["s7"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "casco", "stage": "one-to-one", "task": "avg10", "package_tasks": ["s8"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}

@@ -1,0 +1,31 @@
+case: petcu
+domain: online algorithms / algorithmic fairness
+title: '[Re] Replication Study of "Fairness and Bias in Online Selection"'
+paper_doi: 10.5281/zenodo.6574689
+source_of_claims: ReScience C 8.2 #32 (replicating authors), Table 1 (synthetic columns) and Table 2
+repository: https://github.com/pimpraat/FACT-Ai
+upstream_dir: pimpraat_FACT-Ai
+reference_commit: a66be75
+license: no licence file; executed, not redistributed (as for casco)
+sampling: independent corpus (E1') - ReScience C frame, screening order 58 (D111)
+environment: work/envs/petcu (Python 3.9.25; numpy 1.21.6, scipy 1.7.3, pandas 1.3.5, tqdm 4.62.3; configs/env-petcu.txt)
+changes:
+  history_paths:
+  - python implementation/secretary
+  - python implementation/prophet
+  mutate_paths:
+  - python implementation/secretary/secretary.py
+  - python implementation/secretary/data.py
+  - python implementation/secretary/secretary_experiments.py
+  - python implementation/prophet/prophet.py
+sesoi:
+  sec_equal.picked_ratio: 0.0005
+  sec_equal.max_ratio: 0.0005
+  sec_general.picked_ratio: 0.0005
+  sec_general.max_ratio: 0.0005
+  prophet_uniform.FairPA: 0.0005
+  prophet_uniform.FairIID: 0.0005
+  prophet_uniform.SC: 0.0005
+  prophet_uniform.EHKS: 0.0005
+  prophet_uniform.CFHOV: 0.0005
+  prophet_uniform.DP: 0.0005

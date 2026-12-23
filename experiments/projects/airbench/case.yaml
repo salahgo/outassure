@@ -1,0 +1,19 @@
+case: airbench
+domain: machine learning (CIFAR-10 training)
+title: "94% on CIFAR-10 in 3.29 Seconds on a Single GPU"
+paper_doi: arXiv:2404.00498 (preprint; not peer reviewed at time of study)
+repository: https://github.com/KellerJordan/cifar10-airbench
+upstream_dir: KellerJordan_cifar10-airbench
+reference_commit: 31ce2de        # 2024-03-28, last change to airbench94.py before arXiv v1 (2024-03-30)
+license: MIT
+data:
+  - {name: cifar10, path: data/raw/cifar10}
+dataset: "CIFAR-10 (Krizhevsky 2009), downloaded via torchvision from the original host; cached as train.pt/test.pt"
+changes:
+  history_paths: ["airbench94.py", "legacy/airbench94.py"]
+  mutate_paths: ["airbench94.py"]
+  config:
+    - {id: c-tta1, desc: "TTA level 2 -> 1 (mirror only)", semantic: true, spec_edits: [{file: spec.yaml, old: 'fn: "airbench_adapter:train", device: gpu', new: 'fn: "airbench_adapter:train", config: {tta_level: 1}, device: gpu'}]}
+sesoi:
+  train.acc_tta: 0.001
+  train.acc_notta: 0.001

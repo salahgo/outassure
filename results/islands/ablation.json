@@ -1,0 +1,87 @@
+{
+ "scripts": 926,
+ "packages": 241,
+ "variants": [
+  {
+   "name": "prefix",
+   "coverage": 0.1383932047862032,
+   "lo": 0.10380695887814713,
+   "hi": 0.17507944663630715,
+   "wrong_scripts": 0,
+   "wrong_packages": 0,
+   "certified_scripts": 85
+  },
+  {
+   "name": "+ any printing after an absent method (strict)",
+   "coverage": 0.16124226010875856,
+   "lo": 0.12413093497798507,
+   "hi": 0.20108710746375283,
+   "wrong_scripts": 0,
+   "wrong_packages": 0,
+   "certified_scripts": 117
+  },
+  {
+   "name": "+ callers of such methods (final)",
+   "coverage": 0.25476552496030097,
+   "lo": 0.20916436575937866,
+   "hi": 0.3029981084802215,
+   "wrong_scripts": 1,
+   "wrong_packages": 1,
+   "certified_scripts": 272
+  },
+  {
+   "name": "+ methods of absent packages",
+   "coverage": 0.33832015435455237,
+   "lo": 0.28875314909169475,
+   "hi": 0.38882610171683374,
+   "wrong_scripts": 4,
+   "wrong_packages": 2,
+   "certified_scripts": 447
+  },
+  {
+   "name": "+ exports of absent packages",
+   "coverage": 0.3385539221062911,
+   "lo": 0.2890626064644763,
+   "hi": 0.38905986946857235,
+   "wrong_scripts": 4,
+   "wrong_packages": 2,
+   "certified_scripts": 447
+  },
+  {
+   "name": "+ files",
+   "coverage": 0.43325395866145383,
+   "lo": 0.37868219418166627,
+   "hi": 0.48865912907596687,
+   "wrong_scripts": 69,
+   "wrong_packages": 37,
+   "certified_scripts": 495
+  },
+  {
+   "name": "+ shared objects, random and graphics state",
+   "coverage": 0.4630901848705194,
+   "lo": 0.40725597926748597,
+   "hi": 0.5191188211675211,
+   "wrong_scripts": 80,
+   "wrong_packages": 40,
+   "certified_scripts": 556
+  },
+  {
+   "name": "variables",
+   "coverage": 0.5047546097642348,
+   "lo": 0.4477173316631121,
+   "hi": 0.561611385811386,
+   "wrong_scripts": 93,
+   "wrong_packages": 48,
+   "certified_scripts": 594
+  },
+  {
+   "name": "unchanged",
+   "coverage": 0.47995870341065017,
+   "lo": 0.4236015328835623,
+   "hi": 0.5356175230221631,
+   "wrong_scripts": 0,
+   "wrong_packages": 0,
+   "certified_scripts": 593
+  }
+ ]
+}

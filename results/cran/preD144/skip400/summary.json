@@ -1,0 +1,672 @@
+{
+ "sample": 400,
+ "status": {
+  "not installed": 18,
+  "no examples": 9,
+  "ok": 3576,
+  "error": 131
+ },
+ "packages": 363,
+ "examples": 3576,
+ "reads_beyond": 307,
+ "packages_beyond": 71,
+ "compared": 447,
+ "controls": 140,
+ "controls_differ": 1,
+ "silent_examples": 44,
+ "silent_packages": 17,
+ "silent_packages_ci": [
+  0.027514632337003346,
+  0.07392531725344366
+ ],
+ "silent_share": [
+  0.010155644904448731,
+  0.003473215547079184,
+  0.018946696910213657
+ ],
+ "failed_examples": 115,
+ "failed_packages": 41,
+ "failed_share": [
+  0.03160278155576623,
+  0.019426595283545556,
+  0.04585741692899056
+ ],
+ "unjudged": 0,
+ "guarded_exact": 447,
+ "guarded_n": 447,
+ "inexact": [],
+ "guarded_unflagged_differ": [],
+ "n_unflagged_differ": 0,
+ "silent_flagged": 43,
+ "flagged": 307,
+ "prefix_judged": 307,
+ "prefix_wrong": 0,
+ "prefix_share": [
+  0.4166161776122852,
+  0.344576803082986,
+  0.49158850518388236
+ ],
+ "examples_list": [
+  [
+   "formatBibtex",
+   "format_bibtex_entry",
+   [
+    "backports",
+    "bibtex"
+   ],
+   1,
+   [
+    "length 106 -> 54"
+   ],
+   "/tk/lib/bibtex/R/bibtex"
+  ],
+  [
+   "mstherm",
+   "write.sqlite",
+   [
+    "DBI",
+    "RSQLite",
+    "bit",
+    "bit64"
+   ],
+   1,
+   [
+    "length 18 -> 19"
+   ],
+   "/tk/lib/DBI/R/DBI"
+  ],
+  [
+   "overlap",
+   "sunTime",
+   [
+    "sp"
+   ],
+   1,
+   [
+    "length 27 -> 24"
+   ],
+   "/tk/lib/sp/R/sp"
+  ],
+  [
+   "wsyn",
+   "clust_methods",
+   [
+    "mvtnorm"
+   ],
+   3,
+   [
+    "b'final_modularity: 0.04914882' -> b'final_modularity: 0.006329114'",
+    "b'adj has 90 of 90 off-diagonal entries differing from 0; values range f' -> b'adj has 90 of 90 off-diagonal entries differing from 0; values range f'"
+   ],
+   "/tk/lib/mvtnorm/R/mvtnorm"
+  ],
+  [
+   "workflowsets",
+   "workflow_set",
+   [
+    "igraph",
+    "kknn",
+    "modeldata"
+   ],
+   1,
+   [
+    "length 205 -> 76"
+   ],
+   "/tk/lib/igraph/R/igraph"
+  ],
+  [
+   "datamods",
+   "list_pkg_data",
+   [
+    "colorspace",
+    "ggplot2",
+    "gtable",
+    "munsell"
+   ],
+   1,
+   [
+    "length 8 -> 4"
+   ],
+   "/tk/lib/gtable/R/gtable"
+  ],
+  [
+   "cli",
+   "ansi_html",
+   [
+    "digest",
+    "fastmap",
+    "htmltools",
+    "rlang"
+   ],
+   1,
+   [
+    "length 37 -> 26"
+   ],
+   "/tk/lib/digest/R/digest"
+  ],
+  [
+   "gamclass",
+   "gamRF",
+   [
+    "sp"
+   ],
+   1,
+   [
+    "length 91 -> 89"
+   ],
+   "/tk/sh/sp/data/meuse.rda"
+  ],
+  [
+   "gamclass",
+   "CVcluster",
+   [
+    "mlbench"
+   ],
+   1,
+   [
+    "length 9 -> 8"
+   ],
+   "/tk/lib/mlbench/R/mlbench"
+  ],
+  [
+   "gamclass",
+   "CVgam",
+   [
+    "sp"
+   ],
+   1,
+   [
+    "length 12 -> 10"
+   ],
+   "/tk/lib/sp/R/sp"
+  ],
+  [
+   "fixest",
+   "emmeans_support",
+   [
+    "AER",
+    "abind",
+    "car",
+    "carData"
+   ],
+   1,
+   [
+    "length 19 -> 11"
+   ],
+   "/tk/lib/estimability/R/estimability"
+  ],
+  [
+   "vetiver",
+   "vetiver_api",
+   [
+    "Rcpp",
+    "later",
+    "plumber",
+    "promises"
+   ],
+   1,
+   [
+    "length 51 -> 21"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "vetiver",
+   "vetiver_deploy_rsconnect",
+   [
+    "rsconnect"
+   ],
+   1,
+   [
+    "length 53 -> 33"
+   ],
+   "/tk/lib/rsconnect/R/rsconnect"
+  ],
+  [
+   "vetiver",
+   "vetiver_plot_metrics",
+   [
+    "DiceDesign",
+    "GPfit",
+    "Rcpp",
+    "arrow"
+   ],
+   1,
+   [
+    "length 78 -> 40"
+   ],
+   "/tk/lib/dplyr/R/dplyr"
+  ],
+  [
+   "vetiver",
+   "vetiver_write_plumber",
+   [
+    "Rcpp",
+    "later",
+    "plumber",
+    "promises"
+   ],
+   1,
+   [
+    "length 27 -> 20"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "vetiver",
+   "vetiver_compute_metrics",
+   [
+    "DiceDesign",
+    "GPfit",
+    "Rcpp",
+    "colorspace"
+   ],
+   1,
+   [
+    "length 47 -> 31"
+   ],
+   "/tk/lib/dplyr/R/dplyr"
+  ],
+  [
+   "semhelpinghands",
+   "vector_from_lavaan",
+   [
+    "semTools"
+   ],
+   1,
+   [
+    "length 126 -> 124"
+   ],
+   "/tk/lib/semTools/R/semTools"
+  ],
+  [
+   "stars",
+   "dplyr",
+   [
+    "R6",
+    "cli",
+    "dplyr",
+    "fansi"
+   ],
+   1,
+   [
+    "length 19 -> 10"
+   ],
+   "/tk/lib/cli/R/cli"
+  ],
+  [
+   "stars",
+   "read_ncdf",
+   [
+    "CFtime",
+    "R6",
+    "RNetCDF",
+    "cli"
+   ],
+   1,
+   [
+    "length 43 -> 30"
+   ],
+   "/tk/lib/cli/R/cli"
+  ],
+  [
+   "butcher",
+   "axe-train",
+   [
+    "ModelMetrics",
+    "R6",
+    "Rcpp",
+    "caret"
+   ],
+   1,
+   [
+    "length 36 -> 26"
+   ],
+   "/tk/lib/iterators/R/iterators"
+  ],
+  [
+   "butcher",
+   "axe-rpart",
+   [
+    "R6",
+    "colorspace",
+    "digest",
+    "dplyr"
+   ],
+   1,
+   [
+    "length 68 -> 43"
+   ],
+   "/tk/lib/R6/R/R6"
+  ],
+  [
+   "butcher",
+   "axe-survreg.penal",
+   [
+    "R6",
+    "colorspace",
+    "dplyr",
+    "generics"
+   ],
+   1,
+   [
+    "length 55 -> 36"
+   ],
+   "/tk/lib/R6/R/R6"
+  ],
+  [
+   "butcher",
+   "axe-kproto",
+   [
+    "R6",
+    "RColorBrewer",
+    "clustMixType",
+    "combinat"
+   ],
+   1,
+   [
+    "length 42 -> 22"
+   ],
+   "/tk/lib/RColorBrewer/R/RColorBrewer"
+  ],
+  [
+   "butcher",
+   "axe-model_fit",
+   [
+    "R6",
+    "colorspace",
+    "dplyr",
+    "generics"
+   ],
+   1,
+   [
+    "length 40 -> 28"
+   ],
+   "/tk/lib/R6/R/R6"
+  ],
+  [
+   "butcher",
+   "axe-multnet",
+   [
+    "R6",
+    "Rcpp",
+    "colorspace",
+    "dplyr"
+   ],
+   1,
+   [
+    "length 38 -> 27"
+   ],
+   "/tk/lib/iterators/R/iterators"
+  ],
+  [
+   "butcher",
+   "axe-randomForest",
+   [
+    "R6",
+    "colorspace",
+    "digest",
+    "dplyr"
+   ],
+   1,
+   [
+    "length 72 -> 45"
+   ],
+   "/tk/lib/R6/R/R6"
+  ],
+  [
+   "butcher",
+   "axe-recipe",
+   [
+    "R6",
+    "Rcpp",
+    "data.table",
+    "digest"
+   ],
+   1,
+   [
+    "length 71 -> 43"
+   ],
+   "/tk/lib/timeDate/R/timeDate"
+  ],
+  [
+   "butcher",
+   "axe-NaiveBayes",
+   [
+    "R6",
+    "Rcpp",
+    "combinat",
+    "digest"
+   ],
+   1,
+   [
+    "length 59 -> 28"
+   ],
+   "/tk/lib/combinat/R/combinat"
+  ],
+  [
+   "butcher",
+   "axe-ksvm",
+   [
+    "R6",
+    "colorspace",
+    "dplyr",
+    "generics"
+   ],
+   1,
+   [
+    "length 35 -> 25"
+   ],
+   "/tk/lib/R6/R/R6"
+  ],
+  [
+   "butcher",
+   "axe-function",
+   [
+    "ModelMetrics",
+    "R6",
+    "Rcpp",
+    "caret"
+   ],
+   1,
+   [
+    "length 40 -> 28"
+   ],
+   "/tk/lib/iterators/R/iterators"
+  ],
+  [
+   "butcher",
+   "axe-C5.0",
+   [
+    "C50",
+    "Cubist",
+    "Formula",
+    "R6"
+   ],
+   1,
+   [
+    "length 64 -> 41"
+   ],
+   "/tk/lib/R6/R/R6"
+  ],
+  [
+   "butcher",
+   "axe-KMeansCluster",
+   [
+    "ClusterR",
+    "R6",
+    "Rcpp",
+    "colorspace"
+   ],
+   1,
+   [
+    "length 22 -> 17"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "butcher",
+   "axe-mda",
+   [
+    "mda"
+   ],
+   1,
+   [
+    "length 56 -> 35"
+   ],
+   "/tk/lib/mda/R/mda"
+  ],
+  [
+   "butcher",
+   "axe-ranger",
+   [
+    "R6",
+    "Rcpp",
+    "colorspace",
+    "digest"
+   ],
+   1,
+   [
+    "length 66 -> 42"
+   ],
+   "/tk/lib/R6/R/R6"
+  ],
+  [
+   "butcher",
+   "axe-flexsurvreg",
+   [
+    "R6",
+    "Rcpp",
+    "colorspace",
+    "data.table"
+   ],
+   1,
+   [
+    "length 47 -> 32"
+   ],
+   "/tk/lib/gtable/R/gtable"
+  ],
+  [
+   "ggstats",
+   "ggsurvey",
+   [
+    "DBI",
+    "Rcpp",
+    "mitools",
+    "survey"
+   ],
+   1,
+   [
+    "length 41 -> 27"
+   ],
+   "/tk/lib/DBI/R/DBI"
+  ],
+  [
+   "ggstats",
+   "geom_stripped_rows",
+   [
+    "Rcpp",
+    "plyr",
+    "reshape"
+   ],
+   1,
+   [
+    "length 52 -> 42"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "repsd",
+   "plot_repsd",
+   [
+    "colorDF",
+    "magrittr",
+    "purrr"
+   ],
+   1,
+   [
+    "length 60 -> 59"
+   ],
+   "/tk/lib/magrittr/R/magrittr"
+  ],
+  [
+   "move2",
+   "mt_interpolate",
+   [
+    "lubridate",
+    "timechange"
+   ],
+   2,
+   [
+    "b'Containing 2 tracks lasting on average 3.5 secs in a' -> b'Containing 2 tracks lasting on average 3.5 in a'",
+    "b'Containing 2 tracks lasting on average 3.5 secs in a' -> b'Containing 2 tracks lasting on average 3.5 in a'"
+   ],
+   "/tk/lib/timechange/R/timechange"
+  ],
+  [
+   "move2",
+   "mt_as_track_attribute",
+   [
+    "lubridate",
+    "timechange"
+   ],
+   3,
+   [
+    "b'Containing 2 tracks lasting on average 9 secs in a' -> b'Containing 2 tracks lasting on average 9 in a'",
+    "b'Containing 2 tracks lasting on average 9 secs in a' -> b'Containing 2 tracks lasting on average 9 in a'"
+   ],
+   "/tk/lib/timechange/R/timechange"
+  ],
+  [
+   "move2",
+   "mt_stack",
+   [
+    "lubridate",
+    "timechange"
+   ],
+   2,
+   [
+    "b'Containing 4 tracks lasting on average 1 secs in a' -> b'Containing 4 tracks lasting on average 1 in a'",
+    "b'Containing 4 tracks lasting on average 1 secs in a' -> b'Containing 4 tracks lasting on average 1 in a'"
+   ],
+   "/tk/lib/timechange/R/timechange"
+  ],
+  [
+   "move2",
+   "mt_track_data",
+   [
+    "lubridate",
+    "timechange"
+   ],
+   1,
+   [
+    "b'Containing 4 tracks lasting on average 1 secs in a' -> b'Containing 4 tracks lasting on average 1 in a'"
+   ],
+   "/tk/lib/timechange/R/timechange"
+  ],
+  [
+   "move2",
+   "mt_as_move2",
+   [
+    "lubridate",
+    "timechange"
+   ],
+   3,
+   [
+    "b'Containing 1 track lasting 4 secs in a' -> b'Containing 1 track lasting 4 in a'",
+    "b'Containing 1 track lasting 7 secs in a' -> b'Containing 1 track lasting 7 in a'"
+   ],
+   "/tk/lib/timechange/R/timechange"
+  ],
+  [
+   "bmstdr",
+   "Bspatial",
+   [],
+   1,
+   [
+    "b'# Total time taken:: 0  - Sec.' -> b'# Total time taken:: 0.01  - Sec.'"
+   ],
+   null
+  ]
+ ]
+}

@@ -1,0 +1,3 @@
+{"case": "omeragic", "task": "t12", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 330, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "omeragic", "task": "t3", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 78, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "omeragic", "task": "t4", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 78, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}

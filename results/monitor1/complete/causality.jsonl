@@ -1,0 +1,5 @@
+{"case": "causality", "stage": "one-to-one", "task": "fig_corr_ul_transforms", "package_tasks": ["fig_ul_gaussian"], "rounds": 5, "asked": 10, "status": "ok", "flags": 0, "n_differ": 0, "needed": 5}
+{"case": "causality", "stage": "one-to-one", "task": "fig_corr_ul_transforms", "package_tasks": ["fig_ul_missing"], "rounds": 5, "asked": 10, "status": "ok", "flags": 0, "n_differ": 0, "needed": 5}
+{"case": "causality", "stage": "one-to-one", "task": "fig_corr_ul_transforms", "package_tasks": ["fig_ul_rounding"], "rounds": 5, "asked": 10, "status": "ok", "flags": 0, "n_differ": 0, "needed": 5}
+{"case": "causality", "stage": "one-to-one", "task": "fig_corr_ul_transforms", "package_tasks": ["fig_ul_scaling"], "rounds": 5, "asked": 10, "status": "ok", "flags": 0, "n_differ": 0, "needed": 5}
+{"case": "causality", "stage": "one-to-one", "task": "fig_corr_ul_transforms", "package_tasks": ["tab_ul_transforms"], "rounds": 5, "asked": 10, "status": "ok", "flags": 0, "n_differ": 0, "needed": 5}

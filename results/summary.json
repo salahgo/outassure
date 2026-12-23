@@ -1,0 +1,8454 @@
+{
+ "two_run_rule": {
+  "airbench/dist": 15,
+  "airbench/guarded": 11,
+  "airbench/shadow": 12,
+  "airbench/bare": 6
+ },
+ "nondeterministic": {
+  "louvain": {},
+  "vader": {},
+  "qian": {},
+  "airbench": {
+   "train": 2
+  },
+  "bardi": {
+   "k1": 8,
+   "k2": 8,
+   "k3": 8,
+   "k4": 8,
+   "k5": 8
+  },
+  "camara": {},
+  "casco": {},
+  "causality": {},
+  "evalsub": {},
+  "lima": {},
+  "omeragic": {},
+  "petcu": {},
+  "peters": {},
+  "verma": {}
+ },
+ "extend": {
+  "reproduce": {
+   "shadow": {
+    "distinct": 77,
+    "n": 77,
+    "served": 77,
+    "flagged": 0,
+    "failed": 0,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 14,
+    "per_case": {
+     "louvain": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "vader": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "qian": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 7
+     },
+     "airbench": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "bardi": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "camara": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "casco": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "causality": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "evalsub": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "omeragic": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "petcu": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "peters": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "verma": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     }
+    },
+    "served_mean": {
+     "mean": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 14
+    }
+   },
+   "bare": {
+    "distinct": 77,
+    "n": 77,
+    "served": 77,
+    "flagged": 0,
+    "failed": 0,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 14,
+    "per_case": {
+     "louvain": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "vader": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "qian": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 7
+     },
+     "airbench": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "bardi": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "camara": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "casco": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "causality": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "evalsub": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "omeragic": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "petcu": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "peters": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "verma": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     }
+    },
+    "served_mean": {
+     "mean": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 14
+    }
+   },
+   "dist": {
+    "distinct": 77,
+    "n": 77,
+    "served": 77,
+    "flagged": 0,
+    "failed": 0,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 14,
+    "per_case": {
+     "louvain": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "vader": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "qian": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 7
+     },
+     "airbench": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "bardi": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "camara": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "casco": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "causality": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "evalsub": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "omeragic": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "petcu": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "peters": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "verma": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     }
+    },
+    "served_mean": {
+     "mean": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 14
+    }
+   },
+   "guarded": {
+    "distinct": 77,
+    "n": 77,
+    "served": 77,
+    "flagged": 0,
+    "failed": 0,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 14,
+    "per_case": {
+     "louvain": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "vader": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "qian": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 7
+     },
+     "airbench": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "bardi": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "camara": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "casco": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "causality": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "evalsub": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "omeragic": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "petcu": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "peters": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "verma": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     }
+    },
+    "served_mean": {
+     "mean": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 14
+    }
+   }
+  },
+  "leave-one-out": {
+   "shadow": {
+    "distinct": 62,
+    "n": 62,
+    "served": 39,
+    "flagged": 23,
+    "failed": 0,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 13,
+    "per_case": {
+     "louvain": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "vader": {
+      "served": 0.2,
+      "flagged": 0.8,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "qian": {
+      "served": 0.8571428571428571,
+      "flagged": 0.14285714285714285,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 7
+     },
+     "bardi": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "camara": {
+      "served": 0.0,
+      "flagged": 1.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "casco": {
+      "served": 0.0,
+      "flagged": 1.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "causality": {
+      "served": 0.9166666666666666,
+      "flagged": 0.08333333333333333,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "evalsub": {
+      "served": 0.0,
+      "flagged": 1.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "omeragic": {
+      "served": 0.0,
+      "flagged": 1.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "petcu": {
+      "served": 0.6666666666666666,
+      "flagged": 0.3333333333333333,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "peters": {
+      "served": 0.0,
+      "flagged": 1.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "verma": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     }
+    },
+    "served_mean": {
+     "mean": 0.5108058608058608,
+     "lo": 0.2689880952380953,
+     "hi": 0.7551373626373624,
+     "n": 13
+    }
+   },
+   "bare": {
+    "distinct": 62,
+    "n": 62,
+    "served": 39,
+    "flagged": 0,
+    "failed": 23,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 13,
+    "per_case": {
+     "louvain": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "vader": {
+      "served": 0.2,
+      "flagged": 0.0,
+      "failed": 0.8,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "qian": {
+      "served": 0.8571428571428571,
+      "flagged": 0.0,
+      "failed": 0.14285714285714285,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 7
+     },
+     "bardi": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "camara": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "casco": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "causality": {
+      "served": 0.9166666666666666,
+      "flagged": 0.0,
+      "failed": 0.08333333333333333,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "evalsub": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "omeragic": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "petcu": {
+      "served": 0.6666666666666666,
+      "flagged": 0.0,
+      "failed": 0.3333333333333333,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "peters": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "verma": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     }
+    },
+    "served_mean": {
+     "mean": 0.5108058608058608,
+     "lo": 0.2689880952380953,
+     "hi": 0.7551373626373624,
+     "n": 13
+    }
+   },
+   "dist": {
+    "distinct": 62,
+    "n": 62,
+    "served": 59,
+    "flagged": 0,
+    "failed": 3,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 13,
+    "per_case": {
+     "louvain": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "vader": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "qian": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 7
+     },
+     "bardi": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "camara": {
+      "served": 0.25,
+      "flagged": 0.0,
+      "failed": 0.75,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "casco": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "causality": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "evalsub": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "omeragic": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "petcu": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "peters": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "verma": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     }
+    },
+    "served_mean": {
+     "mean": 0.9423076923076923,
+     "lo": 0.8269230769230769,
+     "hi": 1.0,
+     "n": 13
+    }
+   },
+   "guarded": {
+    "distinct": 62,
+    "n": 62,
+    "served": 59,
+    "flagged": 3,
+    "failed": 0,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 13,
+    "per_case": {
+     "louvain": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 11
+     },
+     "vader": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "qian": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 7
+     },
+     "bardi": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "camara": {
+      "served": 0.25,
+      "flagged": 0.75,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "casco": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 1
+     },
+     "causality": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "evalsub": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 5
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 4
+     },
+     "omeragic": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "petcu": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "peters": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     },
+     "verma": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 3
+     }
+    },
+    "served_mean": {
+     "mean": 0.9423076923076923,
+     "lo": 0.8269230769230769,
+     "hi": 1.0,
+     "n": 13
+    }
+   }
+  },
+  "one-to-one": {
+   "shadow": {
+    "distinct": 238,
+    "n": 376,
+    "served": 145,
+    "flagged": 231,
+    "failed": 0,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 12,
+    "per_case": {
+     "louvain": {
+      "served": 0.7037037037037037,
+      "flagged": 0.2962962962962963,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 108
+     },
+     "vader": {
+      "served": 0.2,
+      "flagged": 0.8,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 20
+     },
+     "qian": {
+      "served": 0.2857142857142857,
+      "flagged": 0.7142857142857143,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 42
+     },
+     "camara": {
+      "served": 0.0,
+      "flagged": 1.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "casco": {
+      "served": 0.0,
+      "flagged": 1.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 10
+     },
+     "causality": {
+      "served": 0.26515151515151514,
+      "flagged": 0.7348484848484849,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 132
+     },
+     "evalsub": {
+      "served": 0.0,
+      "flagged": 1.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 16
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "omeragic": {
+      "served": 0.0,
+      "flagged": 1.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "petcu": {
+      "served": 0.3333333333333333,
+      "flagged": 0.6666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "peters": {
+      "served": 0.0,
+      "flagged": 1.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "verma": {
+      "served": 0.6666666666666666,
+      "flagged": 0.3333333333333333,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     }
+    },
+    "served_mean": {
+     "mean": 0.2878807920474587,
+     "lo": 0.1198390652557319,
+     "hi": 0.47835698252364917,
+     "n": 12
+    }
+   },
+   "bare": {
+    "distinct": 238,
+    "n": 376,
+    "served": 164,
+    "flagged": 0,
+    "failed": 212,
+    "silent": 0,
+    "masked": 19,
+    "masked_cases": 2,
+    "cases": 12,
+    "per_case": {
+     "louvain": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "masked": 0.12962962962962962,
+      "n": 108
+     },
+     "vader": {
+      "served": 0.2,
+      "flagged": 0.0,
+      "failed": 0.8,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 20
+     },
+     "qian": {
+      "served": 0.2857142857142857,
+      "flagged": 0.0,
+      "failed": 0.7142857142857143,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 42
+     },
+     "camara": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "casco": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 10
+     },
+     "causality": {
+      "served": 0.30303030303030304,
+      "flagged": 0.0,
+      "failed": 0.696969696969697,
+      "silent": 0.0,
+      "masked": 0.03787878787878788,
+      "n": 132
+     },
+     "evalsub": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 16
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "omeragic": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "petcu": {
+      "served": 0.3333333333333333,
+      "flagged": 0.0,
+      "failed": 0.6666666666666666,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "peters": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "verma": {
+      "served": 0.6666666666666666,
+      "flagged": 0.0,
+      "failed": 0.3333333333333333,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     }
+    },
+    "served_mean": {
+     "mean": 0.30183982683982685,
+     "lo": 0.12525252525252525,
+     "hi": 0.49906204906204904,
+     "n": 12
+    }
+   },
+   "dist": {
+    "distinct": 119,
+    "n": 376,
+    "served": 365,
+    "flagged": 0,
+    "failed": 11,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 12,
+    "per_case": {
+     "louvain": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 108
+     },
+     "vader": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 20
+     },
+     "qian": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 42
+     },
+     "camara": {
+      "served": 0.25,
+      "flagged": 0.0,
+      "failed": 0.75,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "casco": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 10
+     },
+     "causality": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 132
+     },
+     "evalsub": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 16
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "omeragic": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "petcu": {
+      "served": 0.6666666666666666,
+      "flagged": 0.0,
+      "failed": 0.3333333333333333,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "peters": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "verma": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     }
+    },
+    "served_mean": {
+     "mean": 0.9097222222222222,
+     "lo": 0.7569444444444443,
+     "hi": 1.0,
+     "n": 12
+    }
+   },
+   "guarded": {
+    "distinct": 81,
+    "n": 376,
+    "served": 351,
+    "flagged": 25,
+    "failed": 0,
+    "silent": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 12,
+    "per_case": {
+     "louvain": {
+      "served": 0.8703703703703703,
+      "flagged": 0.12962962962962962,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 108
+     },
+     "vader": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 20
+     },
+     "qian": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 42
+     },
+     "camara": {
+      "served": 0.25,
+      "flagged": 0.75,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "casco": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 10
+     },
+     "causality": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 132
+     },
+     "evalsub": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 16
+     },
+     "lima": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 12
+     },
+     "omeragic": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "petcu": {
+      "served": 0.6666666666666666,
+      "flagged": 0.3333333333333333,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "peters": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     },
+     "verma": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "masked": 0.0,
+      "n": 6
+     }
+    },
+    "served_mean": {
+     "mean": 0.8989197530864197,
+     "lo": 0.7569444444444443,
+     "hi": 1.0,
+     "n": 12
+    }
+   }
+  }
+ },
+ "continue": {
+  "shadow": {
+   "distinct": 2162,
+   "n": 2304,
+   "served": 1780,
+   "flagged": 524,
+   "failed": 0,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 12,
+   "per_case": {
+    "louvain": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 846
+    },
+    "vader": {
+     "served": 0.6334056399132321,
+     "flagged": 0.3665943600867679,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 461
+    },
+    "qian": {
+     "served": 0.746606334841629,
+     "flagged": 0.25339366515837103,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 221
+    },
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 35
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 5
+    },
+    "camara": {
+     "served": 0.6333333333333333,
+     "flagged": 0.36666666666666664,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "evalsub": {
+     "served": 0.17391304347826086,
+     "flagged": 0.8260869565217391,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 253
+    },
+    "omeragic": {
+     "served": 0.7333333333333333,
+     "flagged": 0.26666666666666666,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    },
+    "petcu": {
+     "served": 0.7771739130434783,
+     "flagged": 0.22282608695652173,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 184
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 48
+    }
+   },
+   "served_mean": {
+    "mean": 0.8081471331619389,
+    "lo": 0.661019360794767,
+    "hi": 0.9286594071908371,
+    "n": 12
+   }
+  },
+  "bare": {
+   "distinct": 2162,
+   "n": 2304,
+   "served": 1780,
+   "flagged": 0,
+   "failed": 524,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 12,
+   "per_case": {
+    "louvain": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 846
+    },
+    "vader": {
+     "served": 0.6334056399132321,
+     "flagged": 0.0,
+     "failed": 0.3665943600867679,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 461
+    },
+    "qian": {
+     "served": 0.746606334841629,
+     "flagged": 0.0,
+     "failed": 0.25339366515837103,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 221
+    },
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 35
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 5
+    },
+    "camara": {
+     "served": 0.6333333333333333,
+     "flagged": 0.0,
+     "failed": 0.36666666666666664,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "evalsub": {
+     "served": 0.17391304347826086,
+     "flagged": 0.0,
+     "failed": 0.8260869565217391,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 253
+    },
+    "omeragic": {
+     "served": 0.7333333333333333,
+     "flagged": 0.0,
+     "failed": 0.26666666666666666,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    },
+    "petcu": {
+     "served": 0.7771739130434783,
+     "flagged": 0.0,
+     "failed": 0.22282608695652173,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 184
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 48
+    }
+   },
+   "served_mean": {
+    "mean": 0.8081471331619389,
+    "lo": 0.661019360794767,
+    "hi": 0.9286594071908371,
+    "n": 12
+   }
+  },
+  "dist": {
+   "distinct": 1147,
+   "n": 2304,
+   "served": 1937,
+   "flagged": 0,
+   "failed": 367,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 12,
+   "per_case": {
+    "louvain": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 846
+    },
+    "vader": {
+     "served": 0.7114967462039046,
+     "flagged": 0.0,
+     "failed": 0.2885032537960954,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 461
+    },
+    "qian": {
+     "served": 0.746606334841629,
+     "flagged": 0.0,
+     "failed": 0.25339366515837103,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 221
+    },
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 35
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 5
+    },
+    "camara": {
+     "served": 0.7333333333333333,
+     "flagged": 0.0,
+     "failed": 0.26666666666666666,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "evalsub": {
+     "served": 0.5533596837944664,
+     "flagged": 0.0,
+     "failed": 0.44664031620553357,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 253
+    },
+    "omeragic": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    },
+    "petcu": {
+     "served": 0.7771739130434783,
+     "flagged": 0.0,
+     "failed": 0.22282608695652173,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 184
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 48
+    }
+   },
+   "served_mean": {
+    "mean": 0.8768308342680676,
+    "lo": 0.7866653948495381,
+    "hi": 0.9592089371980675,
+    "n": 12
+   }
+  },
+  "guarded": {
+   "distinct": 1079,
+   "n": 2304,
+   "served": 1937,
+   "flagged": 367,
+   "failed": 0,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 12,
+   "per_case": {
+    "louvain": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 846
+    },
+    "vader": {
+     "served": 0.7114967462039046,
+     "flagged": 0.2885032537960954,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 461
+    },
+    "qian": {
+     "served": 0.746606334841629,
+     "flagged": 0.25339366515837103,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 221
+    },
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 35
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 5
+    },
+    "camara": {
+     "served": 0.7333333333333333,
+     "flagged": 0.26666666666666666,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "evalsub": {
+     "served": 0.5533596837944664,
+     "flagged": 0.44664031620553357,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 253
+    },
+    "omeragic": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    },
+    "petcu": {
+     "served": 0.7771739130434783,
+     "flagged": 0.22282608695652173,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 184
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 48
+    }
+   },
+   "served_mean": {
+    "mean": 0.8768308342680676,
+    "lo": 0.7866653948495381,
+    "hi": 0.9592089371980675,
+    "n": 12
+   }
+  }
+ },
+ "continue_held": {
+  "shadow": {
+   "distinct": 719,
+   "n": 776,
+   "served": 477,
+   "flagged": 299,
+   "failed": 0,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 9,
+   "per_case": {
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 35
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 5
+    },
+    "camara": {
+     "served": 0.6333333333333333,
+     "flagged": 0.36666666666666664,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "evalsub": {
+     "served": 0.17391304347826086,
+     "flagged": 0.8260869565217391,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 253
+    },
+    "omeragic": {
+     "served": 0.7333333333333333,
+     "flagged": 0.26666666666666666,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    },
+    "petcu": {
+     "served": 0.7771739130434783,
+     "flagged": 0.22282608695652173,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 184
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 48
+    }
+   },
+   "served_mean": {
+    "mean": 0.8130837359098229,
+    "lo": 0.6237691223832528,
+    "hi": 0.9592592592592593,
+    "n": 9
+   }
+  },
+  "bare": {
+   "distinct": 719,
+   "n": 776,
+   "served": 477,
+   "flagged": 0,
+   "failed": 299,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 9,
+   "per_case": {
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 35
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 5
+    },
+    "camara": {
+     "served": 0.6333333333333333,
+     "flagged": 0.0,
+     "failed": 0.36666666666666664,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "evalsub": {
+     "served": 0.17391304347826086,
+     "flagged": 0.0,
+     "failed": 0.8260869565217391,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 253
+    },
+    "omeragic": {
+     "served": 0.7333333333333333,
+     "flagged": 0.0,
+     "failed": 0.26666666666666666,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    },
+    "petcu": {
+     "served": 0.7771739130434783,
+     "flagged": 0.0,
+     "failed": 0.22282608695652173,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 184
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 48
+    }
+   },
+   "served_mean": {
+    "mean": 0.8130837359098229,
+    "lo": 0.6237691223832528,
+    "hi": 0.9592592592592593,
+    "n": 9
+   }
+  },
+  "dist": {
+   "distinct": 453,
+   "n": 776,
+   "served": 598,
+   "flagged": 0,
+   "failed": 178,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 9,
+   "per_case": {
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 35
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 5
+    },
+    "camara": {
+     "served": 0.7333333333333333,
+     "flagged": 0.0,
+     "failed": 0.26666666666666666,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "evalsub": {
+     "served": 0.5533596837944664,
+     "flagged": 0.0,
+     "failed": 0.44664031620553357,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 253
+    },
+    "omeragic": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    },
+    "petcu": {
+     "served": 0.7771739130434783,
+     "flagged": 0.0,
+     "failed": 0.22282608695652173,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 184
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 48
+    }
+   },
+   "served_mean": {
+    "mean": 0.8959852144634753,
+    "lo": 0.7870992534036012,
+    "hi": 1.0,
+    "n": 9
+   }
+  },
+  "guarded": {
+   "distinct": 385,
+   "n": 776,
+   "served": 598,
+   "flagged": 178,
+   "failed": 0,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 9,
+   "per_case": {
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 35
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 5
+    },
+    "camara": {
+     "served": 0.7333333333333333,
+     "flagged": 0.26666666666666666,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 90
+    },
+    "evalsub": {
+     "served": 0.5533596837944664,
+     "flagged": 0.44664031620553357,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 253
+    },
+    "omeragic": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    },
+    "petcu": {
+     "served": 0.7771739130434783,
+     "flagged": 0.22282608695652173,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 184
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 48
+    }
+   },
+   "served_mean": {
+    "mean": 0.8959852144634753,
+    "lo": 0.7870992534036012,
+    "hi": 1.0,
+    "n": 9
+   }
+  }
+ },
+ "all_held": {
+  "shadow": {
+   "distinct": 945,
+   "n": 1075,
+   "served": 605,
+   "flagged": 470,
+   "failed": 0,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 11,
+   "per_case": {
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 36
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "camara": {
+     "served": 0.5545454545454546,
+     "flagged": 0.44545454545454544,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 110
+    },
+    "casco": {
+     "served": 0.6666666666666666,
+     "flagged": 0.3333333333333333,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 33
+    },
+    "causality": {
+     "served": 0.6016260162601627,
+     "flagged": 0.3983739837398374,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 246
+    },
+    "evalsub": {
+     "served": 0.17562724014336917,
+     "flagged": 0.8243727598566308,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 279
+    },
+    "lima": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 20
+    },
+    "omeragic": {
+     "served": 0.6527777777777778,
+     "flagged": 0.3472222222222222,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 72
+    },
+    "petcu": {
+     "served": 0.7653061224489796,
+     "flagged": 0.23469387755102042,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 196
+    },
+    "peters": {
+     "served": 0.25,
+     "flagged": 0.75,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 12
+    },
+    "verma": {
+     "served": 0.9666666666666667,
+     "flagged": 0.03333333333333333,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    }
+   },
+   "served_mean": {
+    "mean": 0.6939287222280979,
+    "lo": 0.522679515529078,
+    "hi": 0.8527829313543599,
+    "n": 11
+   }
+  },
+  "bare": {
+   "distinct": 945,
+   "n": 1075,
+   "served": 610,
+   "flagged": 0,
+   "failed": 465,
+   "silent": 0,
+   "masked": 5,
+   "masked_cases": 1,
+   "cases": 11,
+   "per_case": {
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 36
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "camara": {
+     "served": 0.5545454545454546,
+     "flagged": 0.0,
+     "failed": 0.44545454545454544,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 110
+    },
+    "casco": {
+     "served": 0.6666666666666666,
+     "flagged": 0.0,
+     "failed": 0.3333333333333333,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 33
+    },
+    "causality": {
+     "served": 0.6219512195121951,
+     "flagged": 0.0,
+     "failed": 0.3780487804878049,
+     "silent": 0.0,
+     "masked": 0.02032520325203252,
+     "n": 246
+    },
+    "evalsub": {
+     "served": 0.17562724014336917,
+     "flagged": 0.0,
+     "failed": 0.8243727598566308,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 279
+    },
+    "lima": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 20
+    },
+    "omeragic": {
+     "served": 0.6527777777777778,
+     "flagged": 0.0,
+     "failed": 0.3472222222222222,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 72
+    },
+    "petcu": {
+     "served": 0.7653061224489796,
+     "flagged": 0.0,
+     "failed": 0.23469387755102042,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 196
+    },
+    "peters": {
+     "served": 0.25,
+     "flagged": 0.0,
+     "failed": 0.75,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 12
+    },
+    "verma": {
+     "served": 0.9666666666666667,
+     "flagged": 0.0,
+     "failed": 0.03333333333333333,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    }
+   },
+   "served_mean": {
+    "mean": 0.6957764679782827,
+    "lo": 0.5250410312296788,
+    "hi": 0.8543253145141421,
+    "n": 11
+   }
+  },
+  "dist": {
+   "distinct": 555,
+   "n": 1075,
+   "served": 883,
+   "flagged": 0,
+   "failed": 192,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 11,
+   "per_case": {
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 36
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "camara": {
+     "served": 0.6727272727272727,
+     "flagged": 0.0,
+     "failed": 0.32727272727272727,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 110
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 33
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 246
+    },
+    "evalsub": {
+     "served": 0.5949820788530465,
+     "flagged": 0.0,
+     "failed": 0.4050179211469534,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 279
+    },
+    "lima": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 20
+    },
+    "omeragic": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 72
+    },
+    "petcu": {
+     "served": 0.7806122448979592,
+     "flagged": 0.0,
+     "failed": 0.2193877551020408,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 196
+    },
+    "peters": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 12
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    }
+   },
+   "served_mean": {
+    "mean": 0.9134837814980252,
+    "lo": 0.8198998180983937,
+    "hi": 1.0,
+    "n": 11
+   }
+  },
+  "guarded": {
+   "distinct": 458,
+   "n": 1075,
+   "served": 883,
+   "flagged": 192,
+   "failed": 0,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 11,
+   "per_case": {
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 36
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "camara": {
+     "served": 0.6727272727272727,
+     "flagged": 0.32727272727272727,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 110
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 33
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 246
+    },
+    "evalsub": {
+     "served": 0.5949820788530465,
+     "flagged": 0.4050179211469534,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 279
+    },
+    "lima": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 20
+    },
+    "omeragic": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 72
+    },
+    "petcu": {
+     "served": 0.7806122448979592,
+     "flagged": 0.2193877551020408,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 196
+    },
+    "peters": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 12
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    }
+   },
+   "served_mean": {
+    "mean": 0.9134837814980252,
+    "lo": 0.8198998180983937,
+    "hi": 1.0,
+    "n": 11
+   }
+  }
+ },
+ "all": {
+  "shadow": {
+   "distinct": 2490,
+   "n": 2819,
+   "served": 2041,
+   "flagged": 778,
+   "failed": 0,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 14,
+   "per_case": {
+    "louvain": {
+     "served": 0.9672131147540983,
+     "flagged": 0.03278688524590164,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 976
+    },
+    "vader": {
+     "served": 0.615071283095723,
+     "flagged": 0.384928716904277,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 491
+    },
+    "qian": {
+     "served": 0.6859205776173285,
+     "flagged": 0.3140794223826715,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 277
+    },
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 36
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "camara": {
+     "served": 0.5545454545454546,
+     "flagged": 0.44545454545454544,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 110
+    },
+    "casco": {
+     "served": 0.6666666666666666,
+     "flagged": 0.3333333333333333,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 33
+    },
+    "causality": {
+     "served": 0.6016260162601627,
+     "flagged": 0.3983739837398374,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 246
+    },
+    "evalsub": {
+     "served": 0.17562724014336917,
+     "flagged": 0.8243727598566308,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 279
+    },
+    "lima": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 20
+    },
+    "omeragic": {
+     "served": 0.6527777777777778,
+     "flagged": 0.3472222222222222,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 72
+    },
+    "petcu": {
+     "served": 0.7653061224489796,
+     "flagged": 0.23469387755102042,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 196
+    },
+    "peters": {
+     "served": 0.25,
+     "flagged": 0.75,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 12
+    },
+    "verma": {
+     "served": 0.9666666666666667,
+     "flagged": 0.03333333333333333,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    }
+   },
+   "served_mean": {
+    "mean": 0.7072443514268734,
+    "lo": 0.5669637124368707,
+    "hi": 0.8343065143848938,
+    "n": 14
+   }
+  },
+  "bare": {
+   "distinct": 2490,
+   "n": 2819,
+   "served": 2060,
+   "flagged": 0,
+   "failed": 759,
+   "silent": 0,
+   "masked": 19,
+   "masked_cases": 2,
+   "cases": 14,
+   "per_case": {
+    "louvain": {
+     "served": 0.9815573770491803,
+     "flagged": 0.0,
+     "failed": 0.018442622950819672,
+     "silent": 0.0,
+     "masked": 0.014344262295081968,
+     "n": 976
+    },
+    "vader": {
+     "served": 0.615071283095723,
+     "flagged": 0.0,
+     "failed": 0.384928716904277,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 491
+    },
+    "qian": {
+     "served": 0.6859205776173285,
+     "flagged": 0.0,
+     "failed": 0.3140794223826715,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 277
+    },
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 36
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "camara": {
+     "served": 0.5545454545454546,
+     "flagged": 0.0,
+     "failed": 0.44545454545454544,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 110
+    },
+    "casco": {
+     "served": 0.6666666666666666,
+     "flagged": 0.0,
+     "failed": 0.3333333333333333,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 33
+    },
+    "causality": {
+     "served": 0.6219512195121951,
+     "flagged": 0.0,
+     "failed": 0.3780487804878049,
+     "silent": 0.0,
+     "masked": 0.02032520325203252,
+     "n": 246
+    },
+    "evalsub": {
+     "served": 0.17562724014336917,
+     "flagged": 0.0,
+     "failed": 0.8243727598566308,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 279
+    },
+    "lima": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 20
+    },
+    "omeragic": {
+     "served": 0.6527777777777778,
+     "flagged": 0.0,
+     "failed": 0.3472222222222222,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 72
+    },
+    "petcu": {
+     "served": 0.7653061224489796,
+     "flagged": 0.0,
+     "failed": 0.23469387755102042,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 196
+    },
+    "peters": {
+     "served": 0.25,
+     "flagged": 0.0,
+     "failed": 0.75,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 12
+    },
+    "verma": {
+     "served": 0.9666666666666667,
+     "flagged": 0.0,
+     "failed": 0.03333333333333333,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    }
+   },
+   "served_mean": {
+    "mean": 0.7097207418230956,
+    "lo": 0.5693086133902509,
+    "hi": 0.8372449738504075,
+    "n": 14
+   }
+  },
+  "dist": {
+   "distinct": 1294,
+   "n": 2819,
+   "served": 2438,
+   "flagged": 0,
+   "failed": 381,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 14,
+   "per_case": {
+    "louvain": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 976
+    },
+    "vader": {
+     "served": 0.7291242362525459,
+     "flagged": 0.0,
+     "failed": 0.2708757637474542,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 491
+    },
+    "qian": {
+     "served": 0.7978339350180506,
+     "flagged": 0.0,
+     "failed": 0.20216606498194944,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 277
+    },
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 36
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "camara": {
+     "served": 0.6727272727272727,
+     "flagged": 0.0,
+     "failed": 0.32727272727272727,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 110
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 33
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 246
+    },
+    "evalsub": {
+     "served": 0.5949820788530465,
+     "flagged": 0.0,
+     "failed": 0.4050179211469534,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 279
+    },
+    "lima": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 20
+    },
+    "omeragic": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 72
+    },
+    "petcu": {
+     "served": 0.7806122448979592,
+     "flagged": 0.0,
+     "failed": 0.2193877551020408,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 196
+    },
+    "peters": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 12
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    }
+   },
+   "served_mean": {
+    "mean": 0.8982342691249195,
+    "lo": 0.8176433352350687,
+    "hi": 0.9698890128511436,
+    "n": 14
+   }
+  },
+  "guarded": {
+   "distinct": 1186,
+   "n": 2819,
+   "served": 2424,
+   "flagged": 395,
+   "failed": 0,
+   "silent": 0,
+   "masked": 0,
+   "masked_cases": 0,
+   "cases": 14,
+   "per_case": {
+    "louvain": {
+     "served": 0.985655737704918,
+     "flagged": 0.014344262295081968,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 976
+    },
+    "vader": {
+     "served": 0.7291242362525459,
+     "flagged": 0.2708757637474542,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 491
+    },
+    "qian": {
+     "served": 0.7978339350180506,
+     "flagged": 0.20216606498194944,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 277
+    },
+    "airbench": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 36
+    },
+    "bardi": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 11
+    },
+    "camara": {
+     "served": 0.6727272727272727,
+     "flagged": 0.32727272727272727,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 110
+    },
+    "casco": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 33
+    },
+    "causality": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 246
+    },
+    "evalsub": {
+     "served": 0.5949820788530465,
+     "flagged": 0.4050179211469534,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 279
+    },
+    "lima": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 20
+    },
+    "omeragic": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 72
+    },
+    "petcu": {
+     "served": 0.7806122448979592,
+     "flagged": 0.2193877551020408,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 196
+    },
+    "peters": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 12
+    },
+    "verma": {
+     "served": 1.0,
+     "flagged": 0.0,
+     "failed": 0.0,
+     "silent": 0.0,
+     "masked": 0.0,
+     "n": 60
+    }
+   },
+   "served_mean": {
+    "mean": 0.8972096789609852,
+    "lo": 0.8169972287767555,
+    "hi": 0.9688644226872091,
+    "n": 14
+   }
+  }
+ },
+ "exactness": {
+  "agree": 5638,
+  "disagree": 0,
+  "list": []
+ },
+ "predicted_continue": {
+  "n": 2433,
+  "mean": {
+   "mean": 0.8144914457909415,
+   "lo": 0.6812995157130568,
+   "hi": 0.9277247016712563,
+   "n": 12
+  },
+  "per_case": {
+   "louvain": 1.0,
+   "vader": 0.6334056399132321,
+   "qian": 0.746606334841629,
+   "airbench": 1.0,
+   "bardi": 1.0,
+   "camara": 0.6333333333333333,
+   "casco": 1.0,
+   "causality": 1.0,
+   "evalsub": 0.26126126126126126,
+   "omeragic": 0.7333333333333333,
+   "petcu": 0.7659574468085106,
+   "verma": 1.0
+  }
+ },
+ "transfer": {
+  "louvain": [
+   {
+    "case": "louvain",
+    "task": "dendro",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 4,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "louvain",
+    "task": "florentine",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "louvain",
+    "task": "gen_mu01",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "louvain",
+    "task": "gen_mu04",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "louvain",
+    "task": "karate",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "louvain",
+    "task": "karate_w",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "louvain",
+    "task": "known_q",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "louvain",
+    "task": "lesmis",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "louvain",
+    "task": "lesmis_res05",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "louvain",
+    "task": "lfr_mu01",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 4,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "louvain",
+    "task": "lfr_mu04",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 4,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "vader": [
+   {
+    "case": "vader",
+    "task": "amazon",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 23,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "vader",
+    "task": "examples",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "vader",
+    "task": "movies",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 23,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "vader",
+    "task": "nyt",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 23,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "vader",
+    "task": "tweets",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 23,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "qian": [
+   {
+    "case": "qian",
+    "task": "fig1b",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "qian",
+    "task": "fig1d_3d",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 4,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "qian",
+    "task": "fig1d_5d",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 4,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "qian",
+    "task": "fig2a",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 2,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "qian",
+    "task": "fig6_ampa",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 2,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "qian",
+    "task": "fig6_iapp",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 2,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "qian",
+    "task": "fig6_nmda",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 2,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "airbench": [
+   {
+    "case": "airbench",
+    "task": "train",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 2,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "bardi": [
+   {
+    "case": "bardi",
+    "task": "k1",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 24,
+    "unstable": 8,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "bardi",
+    "task": "k2",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 24,
+    "unstable": 8,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "bardi",
+    "task": "k3",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 24,
+    "unstable": 8,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "bardi",
+    "task": "k4",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 24,
+    "unstable": 8,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "bardi",
+    "task": "k5",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 24,
+    "unstable": 8,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "camara": [
+   {
+    "case": "camara",
+    "task": "analysis",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 354,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "camara",
+    "task": "corr_ablation",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 4,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "camara",
+    "task": "corr_orig",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 4,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "camara",
+    "task": "iaa",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 24,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "casco": [
+   {
+    "case": "casco",
+    "task": "avg10",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 199,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 41,
+    "archive_list": [
+     "maae_DKF_GP_avg",
+     "maae_DKF_GP_t5",
+     "maae_DKF_GP_t9",
+     "maae_DKF_LSTM_avg",
+     "maae_DKF_LSTM_t2",
+     "maae_DKF_NN_t5",
+     "maae_DKF_NN_t6",
+     "maae_DKF_NW_t3",
+     "maae_DKF_NW_t4",
+     "maae_DKF_NW_t6"
+    ],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "casco",
+    "task": "s0",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 222,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "casco",
+    "task": "s1",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 222,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "casco",
+    "task": "s2",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 222,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "casco",
+    "task": "s3",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 222,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "casco",
+    "task": "s4",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 222,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "casco",
+    "task": "s42",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 222,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "casco",
+    "task": "s5",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 222,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "casco",
+    "task": "s6",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 222,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "casco",
+    "task": "s7",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 222,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "casco",
+    "task": "s8",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 222,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "causality": [
+   {
+    "case": "causality",
+    "task": "fig_corr_all",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "fig_corr_ul_transforms",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "fig_hb",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 2,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "fig_hu",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "fig_lp",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "fig_ul",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "fig_ul_gaussian",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "fig_ul_missing",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "fig_ul_rounding",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "fig_ul_scaling",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 1,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "tab_comp_times",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 128,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "causality",
+    "task": "tab_ul_transforms",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 260,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "evalsub": [
+   {
+    "case": "evalsub",
+    "task": "exp1",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 420,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "evalsub",
+    "task": "sys_cascade",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 6,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "evalsub",
+    "task": "sys_e2e_base",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 6,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "evalsub",
+    "task": "sys_e2e_pt",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 6,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "evalsub",
+    "task": "sys_nmt",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 6,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "lima": [
+   {
+    "case": "lima",
+    "task": "strong_async",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 5,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "lima",
+    "task": "strong_sync",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 5,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "lima",
+    "task": "weak_async",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 5,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "lima",
+    "task": "weak_sync",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 5,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "omeragic": [
+   {
+    "case": "omeragic",
+    "task": "t12",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 330,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "omeragic",
+    "task": "t3",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 78,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "omeragic",
+    "task": "t4",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 78,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "petcu": [
+   {
+    "case": "petcu",
+    "task": "prophet_binomial",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 6,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "petcu",
+    "task": "sec_equal",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "petcu",
+    "task": "sec_general",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 3,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "peters": [
+   {
+    "case": "peters",
+    "task": "adult",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 4,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "peters",
+    "task": "celeba",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 4,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "peters",
+    "task": "civil",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 4,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ],
+  "verma": [
+   {
+    "case": "verma",
+    "task": "mod_scaling",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 22,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "verma",
+    "task": "mod_tgt",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 18,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   },
+   {
+    "case": "verma",
+    "task": "synth",
+    "status": "ok",
+    "n_flags": 0,
+    "flags": [],
+    "n_outputs": 18,
+    "unstable": 0,
+    "n_differ": 0,
+    "differ": [],
+    "archive_differ": 0,
+    "archive_list": [],
+    "max_rel": null,
+    "error": null
+   }
+  ]
+ },
+ "complete": {
+  "louvain": [
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "dendro",
+    "package_tasks": [
+     "gen_mu01"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "dendro",
+    "package_tasks": [
+     "gen_mu04"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "florentine",
+    "package_tasks": [
+     "gen_mu01"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "florentine",
+    "package_tasks": [
+     "gen_mu04"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu01",
+    "package_tasks": [
+     "dendro"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu01",
+    "package_tasks": [
+     "florentine"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu01",
+    "package_tasks": [
+     "karate"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu01",
+    "package_tasks": [
+     "karate_w"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu01",
+    "package_tasks": [
+     "known_q"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu01",
+    "package_tasks": [
+     "lesmis"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu01",
+    "package_tasks": [
+     "lesmis_res05"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu04",
+    "package_tasks": [
+     "dendro"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu04",
+    "package_tasks": [
+     "florentine"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu04",
+    "package_tasks": [
+     "karate"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu04",
+    "package_tasks": [
+     "karate_w"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu04",
+    "package_tasks": [
+     "known_q"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu04",
+    "package_tasks": [
+     "lesmis"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "gen_mu04",
+    "package_tasks": [
+     "lesmis_res05"
+    ],
+    "rounds": 14,
+    "asked": 26,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 14
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "karate",
+    "package_tasks": [
+     "gen_mu01"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "karate",
+    "package_tasks": [
+     "gen_mu04"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "karate_w",
+    "package_tasks": [
+     "gen_mu01"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "karate_w",
+    "package_tasks": [
+     "gen_mu04"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "known_q",
+    "package_tasks": [
+     "gen_mu01"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "known_q",
+    "package_tasks": [
+     "gen_mu04"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "lesmis",
+    "package_tasks": [
+     "gen_mu01"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "lesmis",
+    "package_tasks": [
+     "gen_mu04"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "lesmis_res05",
+    "package_tasks": [
+     "gen_mu01"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "lesmis_res05",
+    "package_tasks": [
+     "gen_mu04"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "lfr_mu01",
+    "package_tasks": [
+     "gen_mu01"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "lfr_mu01",
+    "package_tasks": [
+     "gen_mu04"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "lfr_mu04",
+    "package_tasks": [
+     "gen_mu01"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "louvain",
+    "stage": "one-to-one",
+    "task": "lfr_mu04",
+    "package_tasks": [
+     "gen_mu04"
+    ],
+    "rounds": 3,
+    "asked": 3,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   }
+  ],
+  "vader": [
+   {
+    "case": "vader",
+    "stage": "leave-one-out",
+    "task": "amazon",
+    "package_tasks": [
+     "examples",
+     "movies",
+     "nyt",
+     "tweets"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "amazon",
+    "package_tasks": [
+     "examples"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "amazon",
+    "package_tasks": [
+     "movies"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "amazon",
+    "package_tasks": [
+     "nyt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "amazon",
+    "package_tasks": [
+     "tweets"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "leave-one-out",
+    "task": "movies",
+    "package_tasks": [
+     "amazon",
+     "examples",
+     "nyt",
+     "tweets"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "movies",
+    "package_tasks": [
+     "amazon"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "movies",
+    "package_tasks": [
+     "examples"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "movies",
+    "package_tasks": [
+     "nyt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "movies",
+    "package_tasks": [
+     "tweets"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "leave-one-out",
+    "task": "nyt",
+    "package_tasks": [
+     "amazon",
+     "examples",
+     "movies",
+     "tweets"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "nyt",
+    "package_tasks": [
+     "amazon"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "nyt",
+    "package_tasks": [
+     "examples"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "nyt",
+    "package_tasks": [
+     "movies"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "nyt",
+    "package_tasks": [
+     "tweets"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "leave-one-out",
+    "task": "tweets",
+    "package_tasks": [
+     "amazon",
+     "examples",
+     "movies",
+     "nyt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "tweets",
+    "package_tasks": [
+     "amazon"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "tweets",
+    "package_tasks": [
+     "examples"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "tweets",
+    "package_tasks": [
+     "movies"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "vader",
+    "stage": "one-to-one",
+    "task": "tweets",
+    "package_tasks": [
+     "nyt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   }
+  ],
+  "qian": [
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1b",
+    "package_tasks": [
+     "fig2a"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1b",
+    "package_tasks": [
+     "fig6_ampa"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1b",
+    "package_tasks": [
+     "fig6_iapp"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1b",
+    "package_tasks": [
+     "fig6_nmda"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1d_3d",
+    "package_tasks": [
+     "fig2a"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1d_3d",
+    "package_tasks": [
+     "fig6_ampa"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1d_3d",
+    "package_tasks": [
+     "fig6_iapp"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1d_3d",
+    "package_tasks": [
+     "fig6_nmda"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1d_5d",
+    "package_tasks": [
+     "fig2a"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1d_5d",
+    "package_tasks": [
+     "fig6_ampa"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1d_5d",
+    "package_tasks": [
+     "fig6_iapp"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig1d_5d",
+    "package_tasks": [
+     "fig6_nmda"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "leave-one-out",
+    "task": "fig2a",
+    "package_tasks": [
+     "fig1b",
+     "fig1d_3d",
+     "fig1d_5d",
+     "fig6_ampa",
+     "fig6_iapp",
+     "fig6_nmda"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig2a",
+    "package_tasks": [
+     "fig1b"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig2a",
+    "package_tasks": [
+     "fig1d_3d"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig2a",
+    "package_tasks": [
+     "fig1d_5d"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig2a",
+    "package_tasks": [
+     "fig6_ampa"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig2a",
+    "package_tasks": [
+     "fig6_iapp"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig2a",
+    "package_tasks": [
+     "fig6_nmda"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_ampa",
+    "package_tasks": [
+     "fig1b"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_ampa",
+    "package_tasks": [
+     "fig1d_3d"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_ampa",
+    "package_tasks": [
+     "fig1d_5d"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_ampa",
+    "package_tasks": [
+     "fig2a"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_iapp",
+    "package_tasks": [
+     "fig1b"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_iapp",
+    "package_tasks": [
+     "fig1d_3d"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_iapp",
+    "package_tasks": [
+     "fig1d_5d"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_iapp",
+    "package_tasks": [
+     "fig2a"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_nmda",
+    "package_tasks": [
+     "fig1b"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_nmda",
+    "package_tasks": [
+     "fig1d_3d"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_nmda",
+    "package_tasks": [
+     "fig1d_5d"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "qian",
+    "stage": "one-to-one",
+    "task": "fig6_nmda",
+    "package_tasks": [
+     "fig2a"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   }
+  ],
+  "airbench": [],
+  "bardi": [],
+  "camara": [
+   {
+    "case": "camara",
+    "stage": "leave-one-out",
+    "task": "corr_ablation",
+    "package_tasks": [
+     "analysis",
+     "corr_orig",
+     "iaa"
+    ],
+    "rounds": 59,
+    "asked": 118,
+    "status": "error",
+    "flags": 2,
+    "n_differ": null,
+    "needed": 20
+   },
+   {
+    "case": "camara",
+    "stage": "one-to-one",
+    "task": "corr_ablation",
+    "package_tasks": [
+     "analysis"
+    ],
+    "rounds": 59,
+    "asked": 116,
+    "status": "error",
+    "flags": 2,
+    "n_differ": null,
+    "needed": 20
+   },
+   {
+    "case": "camara",
+    "stage": "one-to-one",
+    "task": "corr_ablation",
+    "package_tasks": [
+     "corr_orig"
+    ],
+    "rounds": 59,
+    "asked": 118,
+    "status": "error",
+    "flags": 2,
+    "n_differ": null,
+    "needed": 20
+   },
+   {
+    "case": "camara",
+    "stage": "one-to-one",
+    "task": "corr_ablation",
+    "package_tasks": [
+     "iaa"
+    ],
+    "rounds": 59,
+    "asked": 118,
+    "status": "error",
+    "flags": 2,
+    "n_differ": null,
+    "needed": 20
+   },
+   {
+    "case": "camara",
+    "stage": "leave-one-out",
+    "task": "corr_orig",
+    "package_tasks": [
+     "analysis",
+     "corr_ablation",
+     "iaa"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "camara",
+    "stage": "one-to-one",
+    "task": "corr_orig",
+    "package_tasks": [
+     "analysis"
+    ],
+    "rounds": 4,
+    "asked": 4,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "camara",
+    "stage": "one-to-one",
+    "task": "corr_orig",
+    "package_tasks": [
+     "corr_ablation"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "camara",
+    "stage": "one-to-one",
+    "task": "corr_orig",
+    "package_tasks": [
+     "iaa"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "camara",
+    "stage": "leave-one-out",
+    "task": "iaa",
+    "package_tasks": [
+     "analysis",
+     "corr_ablation",
+     "corr_orig"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "camara",
+    "stage": "one-to-one",
+    "task": "iaa",
+    "package_tasks": [
+     "analysis"
+    ],
+    "rounds": 4,
+    "asked": 4,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "camara",
+    "stage": "one-to-one",
+    "task": "iaa",
+    "package_tasks": [
+     "corr_ablation"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "camara",
+    "stage": "one-to-one",
+    "task": "iaa",
+    "package_tasks": [
+     "corr_orig"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   }
+  ],
+  "casco": [
+   {
+    "case": "casco",
+    "stage": "leave-one-out",
+    "task": "avg10",
+    "package_tasks": [
+     "s0",
+     "s1",
+     "s2",
+     "s3",
+     "s4",
+     "s42",
+     "s5",
+     "s6",
+     "s7",
+     "s8"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "casco",
+    "stage": "one-to-one",
+    "task": "avg10",
+    "package_tasks": [
+     "s0"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "casco",
+    "stage": "one-to-one",
+    "task": "avg10",
+    "package_tasks": [
+     "s1"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "casco",
+    "stage": "one-to-one",
+    "task": "avg10",
+    "package_tasks": [
+     "s2"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "casco",
+    "stage": "one-to-one",
+    "task": "avg10",
+    "package_tasks": [
+     "s3"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "casco",
+    "stage": "one-to-one",
+    "task": "avg10",
+    "package_tasks": [
+     "s4"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "casco",
+    "stage": "one-to-one",
+    "task": "avg10",
+    "package_tasks": [
+     "s42"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "casco",
+    "stage": "one-to-one",
+    "task": "avg10",
+    "package_tasks": [
+     "s5"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "casco",
+    "stage": "one-to-one",
+    "task": "avg10",
+    "package_tasks": [
+     "s6"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "casco",
+    "stage": "one-to-one",
+    "task": "avg10",
+    "package_tasks": [
+     "s7"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "casco",
+    "stage": "one-to-one",
+    "task": "avg10",
+    "package_tasks": [
+     "s8"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   }
+  ],
+  "causality": [
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "fig_corr_ul_transforms"
+    ],
+    "rounds": 3,
+    "asked": 4,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 3,
+    "asked": 4,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 3
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 8,
+    "asked": 14,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 8
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 8,
+    "asked": 13,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 8
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 8,
+    "asked": 14,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 8
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "fig_ul_gaussian"
+    ],
+    "rounds": 8,
+    "asked": 14,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 8
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "fig_ul_missing"
+    ],
+    "rounds": 8,
+    "asked": 14,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 8
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "fig_ul_rounding"
+    ],
+    "rounds": 8,
+    "asked": 14,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 8
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "fig_ul_scaling"
+    ],
+    "rounds": 8,
+    "asked": 14,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 8
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 9,
+    "asked": 15,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 9
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_all",
+    "package_tasks": [
+     "tab_ul_transforms"
+    ],
+    "rounds": 8,
+    "asked": 14,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 8
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "fig_corr_all"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 7,
+    "asked": 12,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 7
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 7,
+    "asked": 12,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 7
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 6,
+    "asked": 11,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "fig_ul_gaussian"
+    ],
+    "rounds": 5,
+    "asked": 10,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 5
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "fig_ul_missing"
+    ],
+    "rounds": 5,
+    "asked": 10,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 5
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "fig_ul_rounding"
+    ],
+    "rounds": 5,
+    "asked": 10,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 5
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "fig_ul_scaling"
+    ],
+    "rounds": 5,
+    "asked": 10,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 5
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 7,
+    "asked": 12,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 7
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_corr_ul_transforms",
+    "package_tasks": [
+     "tab_ul_transforms"
+    ],
+    "rounds": 5,
+    "asked": 10,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 5
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hb",
+    "package_tasks": [
+     "fig_corr_ul_transforms"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hb",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 6,
+    "asked": 11,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hb",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 6,
+    "asked": 11,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hb",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 6,
+    "asked": 11,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hb",
+    "package_tasks": [
+     "fig_ul_gaussian"
+    ],
+    "rounds": 6,
+    "asked": 11,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hb",
+    "package_tasks": [
+     "fig_ul_missing"
+    ],
+    "rounds": 6,
+    "asked": 11,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hb",
+    "package_tasks": [
+     "fig_ul_rounding"
+    ],
+    "rounds": 6,
+    "asked": 11,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hb",
+    "package_tasks": [
+     "fig_ul_scaling"
+    ],
+    "rounds": 6,
+    "asked": 11,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hb",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 6,
+    "asked": 11,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hb",
+    "package_tasks": [
+     "tab_ul_transforms"
+    ],
+    "rounds": 6,
+    "asked": 11,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hu",
+    "package_tasks": [
+     "fig_corr_ul_transforms"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hu",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hu",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hu",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hu",
+    "package_tasks": [
+     "fig_ul_gaussian"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hu",
+    "package_tasks": [
+     "fig_ul_missing"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hu",
+    "package_tasks": [
+     "fig_ul_rounding"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hu",
+    "package_tasks": [
+     "fig_ul_scaling"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hu",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_hu",
+    "package_tasks": [
+     "tab_ul_transforms"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_lp",
+    "package_tasks": [
+     "fig_corr_ul_transforms"
+    ],
+    "rounds": 1,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_lp",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 1,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_lp",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 1,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_lp",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 1,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_lp",
+    "package_tasks": [
+     "fig_ul_gaussian"
+    ],
+    "rounds": 1,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_lp",
+    "package_tasks": [
+     "fig_ul_missing"
+    ],
+    "rounds": 1,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_lp",
+    "package_tasks": [
+     "fig_ul_rounding"
+    ],
+    "rounds": 1,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_lp",
+    "package_tasks": [
+     "fig_ul_scaling"
+    ],
+    "rounds": 1,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_lp",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 1,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_lp",
+    "package_tasks": [
+     "tab_ul_transforms"
+    ],
+    "rounds": 1,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_gaussian",
+    "package_tasks": [
+     "fig_corr_all"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_gaussian",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_gaussian",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_gaussian",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_gaussian",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_gaussian",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_missing",
+    "package_tasks": [
+     "fig_corr_all"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_missing",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_missing",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_missing",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_missing",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_missing",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_rounding",
+    "package_tasks": [
+     "fig_corr_all"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_rounding",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_rounding",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_rounding",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_rounding",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_rounding",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_scaling",
+    "package_tasks": [
+     "fig_corr_all"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_scaling",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_scaling",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_scaling",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_scaling",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "fig_ul_scaling",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "leave-one-out",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_corr_all",
+     "fig_corr_ul_transforms",
+     "fig_hb",
+     "fig_hu",
+     "fig_lp",
+     "fig_ul",
+     "fig_ul_gaussian",
+     "fig_ul_missing",
+     "fig_ul_rounding",
+     "fig_ul_scaling",
+     "tab_ul_transforms"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_corr_all"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_corr_ul_transforms"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_ul_gaussian"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_ul_missing"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_ul_rounding"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "fig_ul_scaling"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_comp_times",
+    "package_tasks": [
+     "tab_ul_transforms"
+    ],
+    "rounds": 4,
+    "asked": 5,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 4
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_ul_transforms",
+    "package_tasks": [
+     "fig_corr_all"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_ul_transforms",
+    "package_tasks": [
+     "fig_hb"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_ul_transforms",
+    "package_tasks": [
+     "fig_hu"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_ul_transforms",
+    "package_tasks": [
+     "fig_lp"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_ul_transforms",
+    "package_tasks": [
+     "fig_ul"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "causality",
+    "stage": "one-to-one",
+    "task": "tab_ul_transforms",
+    "package_tasks": [
+     "tab_comp_times"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   }
+  ],
+  "evalsub": [
+   {
+    "case": "evalsub",
+    "stage": "leave-one-out",
+    "task": "sys_cascade",
+    "package_tasks": [
+     "exp1",
+     "sys_e2e_base",
+     "sys_e2e_pt",
+     "sys_nmt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_cascade",
+    "package_tasks": [
+     "exp1"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_cascade",
+    "package_tasks": [
+     "sys_e2e_base"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_cascade",
+    "package_tasks": [
+     "sys_e2e_pt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_cascade",
+    "package_tasks": [
+     "sys_nmt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "leave-one-out",
+    "task": "sys_e2e_base",
+    "package_tasks": [
+     "exp1",
+     "sys_cascade",
+     "sys_e2e_pt",
+     "sys_nmt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_e2e_base",
+    "package_tasks": [
+     "exp1"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_e2e_base",
+    "package_tasks": [
+     "sys_cascade"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_e2e_base",
+    "package_tasks": [
+     "sys_e2e_pt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_e2e_base",
+    "package_tasks": [
+     "sys_nmt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "leave-one-out",
+    "task": "sys_e2e_pt",
+    "package_tasks": [
+     "exp1",
+     "sys_cascade",
+     "sys_e2e_base",
+     "sys_nmt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_e2e_pt",
+    "package_tasks": [
+     "exp1"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_e2e_pt",
+    "package_tasks": [
+     "sys_cascade"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_e2e_pt",
+    "package_tasks": [
+     "sys_e2e_base"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_e2e_pt",
+    "package_tasks": [
+     "sys_nmt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "leave-one-out",
+    "task": "sys_nmt",
+    "package_tasks": [
+     "exp1",
+     "sys_cascade",
+     "sys_e2e_base",
+     "sys_e2e_pt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_nmt",
+    "package_tasks": [
+     "exp1"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_nmt",
+    "package_tasks": [
+     "sys_cascade"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_nmt",
+    "package_tasks": [
+     "sys_e2e_base"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   },
+   {
+    "case": "evalsub",
+    "stage": "one-to-one",
+    "task": "sys_nmt",
+    "package_tasks": [
+     "sys_e2e_pt"
+    ],
+    "rounds": 1,
+    "asked": 1,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 1
+   }
+  ],
+  "lima": [],
+  "omeragic": [
+   {
+    "case": "omeragic",
+    "stage": "leave-one-out",
+    "task": "t12",
+    "package_tasks": [
+     "t3",
+     "t4"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "omeragic",
+    "stage": "one-to-one",
+    "task": "t12",
+    "package_tasks": [
+     "t3"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "omeragic",
+    "stage": "one-to-one",
+    "task": "t12",
+    "package_tasks": [
+     "t4"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "omeragic",
+    "stage": "leave-one-out",
+    "task": "t3",
+    "package_tasks": [
+     "t12",
+     "t4"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "omeragic",
+    "stage": "one-to-one",
+    "task": "t3",
+    "package_tasks": [
+     "t12"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "omeragic",
+    "stage": "one-to-one",
+    "task": "t3",
+    "package_tasks": [
+     "t4"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "omeragic",
+    "stage": "leave-one-out",
+    "task": "t4",
+    "package_tasks": [
+     "t12",
+     "t3"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "omeragic",
+    "stage": "one-to-one",
+    "task": "t4",
+    "package_tasks": [
+     "t12"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "omeragic",
+    "stage": "one-to-one",
+    "task": "t4",
+    "package_tasks": [
+     "t3"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   }
+  ],
+  "petcu": [
+   {
+    "case": "petcu",
+    "stage": "leave-one-out",
+    "task": "prophet_binomial",
+    "package_tasks": [
+     "sec_equal",
+     "sec_general"
+    ],
+    "rounds": 6,
+    "asked": 6,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "petcu",
+    "stage": "one-to-one",
+    "task": "prophet_binomial",
+    "package_tasks": [
+     "sec_equal"
+    ],
+    "rounds": 6,
+    "asked": 6,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   },
+   {
+    "case": "petcu",
+    "stage": "one-to-one",
+    "task": "prophet_binomial",
+    "package_tasks": [
+     "sec_general"
+    ],
+    "rounds": 6,
+    "asked": 6,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 6
+   }
+  ],
+  "peters": [
+   {
+    "case": "peters",
+    "stage": "leave-one-out",
+    "task": "adult",
+    "package_tasks": [
+     "celeba",
+     "civil"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "peters",
+    "stage": "one-to-one",
+    "task": "adult",
+    "package_tasks": [
+     "celeba"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "peters",
+    "stage": "one-to-one",
+    "task": "adult",
+    "package_tasks": [
+     "civil"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "peters",
+    "stage": "leave-one-out",
+    "task": "celeba",
+    "package_tasks": [
+     "adult",
+     "civil"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "peters",
+    "stage": "one-to-one",
+    "task": "celeba",
+    "package_tasks": [
+     "adult"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "peters",
+    "stage": "one-to-one",
+    "task": "celeba",
+    "package_tasks": [
+     "civil"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "peters",
+    "stage": "leave-one-out",
+    "task": "civil",
+    "package_tasks": [
+     "adult",
+     "celeba"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "peters",
+    "stage": "one-to-one",
+    "task": "civil",
+    "package_tasks": [
+     "adult"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   },
+   {
+    "case": "peters",
+    "stage": "one-to-one",
+    "task": "civil",
+    "package_tasks": [
+     "celeba"
+    ],
+    "rounds": 2,
+    "asked": 2,
+    "status": "ok",
+    "flags": 0,
+    "n_differ": 0,
+    "needed": 2
+   }
+  ],
+  "verma": []
+ },
+ "generated": {
+  "n": 500,
+  "oracle_agrees": 500,
+  "exact": 500,
+  "shadow_wrong": 0,
+  "shadow_silent": 0,
+  "shadow_flagged": 202,
+  "shadow_flagged_equal": 10,
+  "bare_wrong": 382,
+  "bare_silent": 362,
+  "bare_flagged": 0,
+  "bare_flagged_equal": 0
+ },
+ "inherit": {
+  "louvain": {
+   "tasks": 846,
+   "inherited": 24,
+   "inherited_unstable_only": 0,
+   "new": 373,
+   "rerun_unflagged": 822,
+   "changed": 449,
+   "changed_equal": 347,
+   "saved_s": 38.231,
+   "total_s": 987.3039999999991,
+   "wrong": []
+  },
+  "vader": {
+   "tasks": 461,
+   "changed": 319,
+   "changed_equal": 54,
+   "rerun_unflagged": 292,
+   "new": 142,
+   "rerun_flagged": 169,
+   "saved_s": 0.0,
+   "total_s": 453.9229999999997,
+   "wrong": []
+  },
+  "qian": {
+   "tasks": 221,
+   "new": 81,
+   "rerun_unflagged": 158,
+   "changed": 133,
+   "changed_equal": 99,
+   "rerun_flagged": 56,
+   "inherited": 7,
+   "inherited_unstable_only": 0,
+   "saved_s": 35.487,
+   "total_s": 1154.221,
+   "wrong": []
+  },
+  "airbench": {
+   "tasks": 35,
+   "changed": 35,
+   "changed_equal": 35,
+   "rerun_unflagged": 35,
+   "saved_s": 0.0,
+   "total_s": 461.1589999999999,
+   "wrong": []
+  },
+  "bardi": {
+   "tasks": 50,
+   "changed": 50,
+   "changed_equal": 50,
+   "rerun_unflagged": 50,
+   "saved_s": 0.0,
+   "total_s": 30250.782000000003,
+   "wrong": []
+  },
+  "camara": {
+   "tasks": 90,
+   "changed": 43,
+   "changed_equal": 43,
+   "rerun_unflagged": 43,
+   "new": 33,
+   "rerun_flagged": 33,
+   "inherited": 14,
+   "inherited_unstable_only": 0,
+   "saved_s": 78.667,
+   "total_s": 627.4620000000004,
+   "wrong": []
+  },
+  "casco": {
+   "tasks": 11,
+   "changed": 11,
+   "changed_equal": 11,
+   "rerun_unflagged": 11,
+   "saved_s": 0.0,
+   "total_s": 1930.839,
+   "wrong": []
+  },
+  "causality": {
+   "tasks": 90,
+   "changed": 78,
+   "changed_equal": 18,
+   "rerun_unflagged": 90,
+   "new": 12,
+   "saved_s": 0.0,
+   "total_s": 880.9770000000008,
+   "wrong": []
+  },
+  "evalsub": {
+   "tasks": 333,
+   "inherited": 1,
+   "inherited_unstable_only": 0,
+   "changed": 163,
+   "changed_equal": 52,
+   "rerun_unflagged": 86,
+   "new": 169,
+   "rerun_flagged": 246,
+   "saved_s": 223.008,
+   "total_s": 22485.388000000003,
+   "wrong": []
+  },
+  "omeragic": {
+   "tasks": 60,
+   "changed": 26,
+   "changed_equal": 8,
+   "rerun_unflagged": 26,
+   "new": 16,
+   "rerun_flagged": 16,
+   "inherited": 18,
+   "inherited_unstable_only": 0,
+   "saved_s": 40.047999999999995,
+   "total_s": 131.28300000000004,
+   "wrong": []
+  },
+  "petcu": {
+   "tasks": 188,
+   "inherited": 64,
+   "inherited_unstable_only": 0,
+   "new": 44,
+   "rerun_flagged": 44,
+   "changed": 80,
+   "changed_equal": 80,
+   "rerun_unflagged": 80,
+   "saved_s": 2510.183000000001,
+   "total_s": 13417.395000000002,
+   "wrong": []
+  },
+  "verma": {
+   "tasks": 48,
+   "inherited": 9,
+   "inherited_unstable_only": 0,
+   "changed": 39,
+   "changed_equal": 39,
+   "rerun_unflagged": 39,
+   "saved_s": 229.45999999999998,
+   "total_s": 1197.346,
+   "wrong": []
+  }
+ },
+ "sizes": {
+  "louvain": {
+   "tasks": 11,
+   "files_full": 10745,
+   "files_shipped": 5743,
+   "bytes_full": 388910387,
+   "bytes_shipped": 269601715,
+   "bytes_pinned": 220411231,
+   "manifest_bytes": 1553534,
+   "editable": 3,
+   "plan_ratio_mean": 0.9975437174055068,
+   "plan_ratio_min": 0.9975437174055068,
+   "state_files": 26,
+   "state_shipped": 4
+  },
+  "vader": {
+   "tasks": 5,
+   "files_full": 10749,
+   "files_shipped": 5148,
+   "bytes_full": 398545901,
+   "bytes_shipped": 263892112,
+   "bytes_pinned": 75133999,
+   "manifest_bytes": 1554126,
+   "editable": 4,
+   "plan_ratio_mean": 1.0,
+   "plan_ratio_min": 1.0,
+   "state_files": 17,
+   "state_shipped": 5
+  },
+  "qian": {
+   "tasks": 7,
+   "files_full": 10829,
+   "files_shipped": 6178,
+   "bytes_full": 397967690,
+   "bytes_shipped": 299561009,
+   "bytes_pinned": 345916730,
+   "manifest_bytes": 1564087,
+   "editable": 12,
+   "plan_ratio_mean": 0.9999835898758996,
+   "plan_ratio_min": 0.9999389306369976,
+   "state_files": 110,
+   "state_shipped": 13
+  },
+  "airbench": {
+   "tasks": 1,
+   "files_full": 29619,
+   "files_shipped": 14832,
+   "bytes_full": 6401528860,
+   "bytes_shipped": 5348655540,
+   "bytes_pinned": 6119550891,
+   "manifest_bytes": 4423190,
+   "editable": 1,
+   "plan_ratio_mean": 1.0,
+   "plan_ratio_min": 1.0,
+   "state_files": 16,
+   "state_shipped": 2
+  },
+  "bardi": {
+   "tasks": 5,
+   "files_full": 34683,
+   "files_shipped": 9770,
+   "bytes_full": 1109760797,
+   "bytes_shipped": 746915547,
+   "bytes_pinned": 1093190527,
+   "manifest_bytes": 5393598,
+   "editable": 14,
+   "plan_ratio_mean": 1.0,
+   "plan_ratio_min": 1.0,
+   "state_files": 144,
+   "state_shipped": 15
+  },
+  "camara": {
+   "tasks": 4,
+   "files_full": 26207,
+   "files_shipped": 11961,
+   "bytes_full": 1233727038,
+   "bytes_shipped": 904241526,
+   "bytes_pinned": 1233727038,
+   "manifest_bytes": 3913380,
+   "editable": 55,
+   "plan_ratio_mean": 0.8893034001183441,
+   "plan_ratio_min": 0.33395607735006855,
+   "state_files": 718,
+   "state_shipped": 56
+  },
+  "casco": {
+   "tasks": 11,
+   "files_full": 31460,
+   "files_shipped": 12840,
+   "bytes_full": 1266216062,
+   "bytes_shipped": 934875297,
+   "bytes_pinned": 1248097887,
+   "manifest_bytes": 4811895,
+   "editable": 11,
+   "plan_ratio_mean": 0.9470354042504792,
+   "plan_ratio_min": 0.41738944675527134,
+   "state_files": 21,
+   "state_shipped": 12
+  },
+  "causality": {
+   "tasks": 12,
+   "files_full": 15573,
+   "files_shipped": 9746,
+   "bytes_full": 591486215,
+   "bytes_shipped": 414100827,
+   "bytes_pinned": 331769458,
+   "manifest_bytes": 2365468,
+   "editable": 10,
+   "plan_ratio_mean": 0.9775964398158519,
+   "plan_ratio_min": 0.9715175091886499,
+   "state_files": 84,
+   "state_shipped": 11
+  },
+  "evalsub": {
+   "tasks": 5,
+   "files_full": 9132,
+   "files_shipped": 5792,
+   "bytes_full": 289972188,
+   "bytes_shipped": 203676323,
+   "bytes_pinned": 175046975,
+   "manifest_bytes": 1359156,
+   "editable": 21,
+   "plan_ratio_mean": 0.9993253516032794,
+   "plan_ratio_min": 0.9979495996694716,
+   "state_files": 44,
+   "state_shipped": 22
+  },
+  "lima": {
+   "tasks": 4,
+   "files_full": 6135,
+   "files_shipped": 4533,
+   "bytes_full": 381391809,
+   "bytes_shipped": 308337931,
+   "bytes_pinned": 381391809,
+   "manifest_bytes": 880286,
+   "editable": 5,
+   "plan_ratio_mean": 1.0,
+   "plan_ratio_min": 1.0,
+   "state_files": 115,
+   "state_shipped": 6
+  },
+  "omeragic": {
+   "tasks": 3,
+   "files_full": 8516,
+   "files_shipped": 4624,
+   "bytes_full": 269415885,
+   "bytes_shipped": 189491742,
+   "bytes_pinned": 252844067,
+   "manifest_bytes": 1260307,
+   "editable": 6,
+   "plan_ratio_mean": 0.9978931957889753,
+   "plan_ratio_min": 0.997052045677009,
+   "state_files": 63,
+   "state_shipped": 7
+  },
+  "petcu": {
+   "tasks": 3,
+   "files_full": 5635,
+   "files_shipped": 4259,
+   "bytes_full": 246265792,
+   "bytes_shipped": 234862024,
+   "bytes_pinned": 127592834,
+   "manifest_bytes": 797517,
+   "editable": 9,
+   "plan_ratio_mean": 0.9927646852491288,
+   "plan_ratio_min": 0.9795591985531045,
+   "state_files": 88,
+   "state_shipped": 10
+  },
+  "peters": {
+   "tasks": 3,
+   "files_full": 9102,
+   "files_shipped": 5718,
+   "bytes_full": 444191093,
+   "bytes_shipped": 370210428,
+   "bytes_pinned": 427620307,
+   "manifest_bytes": 1355844,
+   "editable": 7,
+   "plan_ratio_mean": 0.9188409277948733,
+   "plan_ratio_min": 0.8724236611725048,
+   "state_files": 30,
+   "state_shipped": 8
+  },
+  "verma": {
+   "tasks": 3,
+   "files_full": 33517,
+   "files_shipped": 12638,
+   "bytes_full": 1765664729,
+   "bytes_shipped": 916583016,
+   "bytes_pinned": 1745335905,
+   "manifest_bytes": 5130075,
+   "editable": 21,
+   "plan_ratio_mean": 1.0,
+   "plan_ratio_min": 1.0,
+   "state_files": 724,
+   "state_shipped": 22
+  }
+ },
+ "versions": {
+  "louvain": 40,
+  "vader": 39,
+  "qian": 14,
+  "airbench": 15,
+  "bardi": 5,
+  "camara": 11,
+  "casco": 2,
+  "causality": 5,
+  "evalsub": 35,
+  "lima": 1,
+  "omeragic": 9,
+  "petcu": 28,
+  "peters": 1,
+  "verma": 8,
+  "wagner": 2
+ },
+ "archive_order": [
+  3.552713678800501e-15,
+  3.552713678800501e-15,
+  3.552713678800501e-15,
+  1.7763568394002505e-15,
+  3.552713678800501e-15,
+  3.552713678800501e-15,
+  1.7763568394002505e-15,
+  7.105427357601002e-15,
+  3.552713678800501e-15,
+  7.105427357601002e-15,
+  3.552713678800501e-15,
+  7.105427357601002e-15,
+  3.552713678800501e-15,
+  3.552713678800501e-15,
+  3.552713678800501e-15,
+  7.105427357601002e-15,
+  1.7763568394002505e-15,
+  3.552713678800501e-15,
+  1.7763568394002505e-15,
+  3.552713678800501e-15,
+  1.7763568394002505e-15,
+  1.5543122344752192e-15,
+  7.105427357601002e-15,
+  7.105427357601002e-15,
+  3.552713678800501e-15,
+  3.552713678800501e-15,
+  3.552713678800501e-15,
+  5.329070518200751e-15,
+  7.105427357601002e-15,
+  3.552713678800501e-15,
+  7.105427357601002e-15,
+  1.7763568394002505e-15,
+  7.105427357601002e-15,
+  7.105427357601002e-15,
+  3.552713678800501e-15,
+  3.552713678800501e-15,
+  3.552713678800501e-15,
+  0.3533676495129327,
+  1.7763568394002505e-15,
+  0.044170956189116595,
+  2.6645352591003757e-15
+ ],
+ "absent": [
+  40,
+  1410
+ ]
+}

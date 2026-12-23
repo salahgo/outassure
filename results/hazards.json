@@ -1,0 +1,109 @@
+{
+ "louvain": {
+  "files": 6,
+  "unparsed": 0,
+  "found": {}
+ },
+ "vader": {
+  "files": 5,
+  "unparsed": 0,
+  "found": {}
+ },
+ "qian": {
+  "files": 17,
+  "unparsed": 0,
+  "found": {
+   "listing": 1,
+   "import fallback": 1
+  }
+ },
+ "airbench": {
+  "files": 11,
+  "unparsed": 0,
+  "found": {
+   "existence test": 5
+  }
+ },
+ "bardi": {
+  "files": 22,
+  "unparsed": 0,
+  "found": {
+   "existence test": 2,
+   "import fallback": 1
+  }
+ },
+ "camara": {
+  "files": 82,
+  "unparsed": 2,
+  "found": {
+   "existence test": 14,
+   "listing": 9,
+   "import fallback": 8
+  }
+ },
+ "casco": {
+  "files": 11,
+  "unparsed": 0,
+  "found": {
+   "listing": 1
+  }
+ },
+ "causality": {
+  "files": 5,
+  "unparsed": 0,
+  "found": {
+   "import fallback": 1
+  }
+ },
+ "evalsub": {
+  "files": 24,
+  "unparsed": 0,
+  "found": {
+   "existence test": 2,
+   "import fallback": 1,
+   "listing": 1
+  }
+ },
+ "lima": {
+  "files": 10,
+  "unparsed": 0,
+  "found": {
+   "import fallback": 1
+  }
+ },
+ "omeragic": {
+  "files": 24,
+  "unparsed": 0,
+  "found": {
+   "existence test": 10
+  }
+ },
+ "petcu": {
+  "files": 20,
+  "unparsed": 0,
+  "found": {
+   "existence test": 4
+  }
+ },
+ "peters": {
+  "files": 7,
+  "unparsed": 0,
+  "found": {
+   "existence test": 2,
+   "listing": 1
+  }
+ },
+ "verma": {
+  "files": 91,
+  "unparsed": 0,
+  "found": {}
+ },
+ "wagner": {
+  "files": 25,
+  "unparsed": 0,
+  "found": {
+   "listing": 1,
+   "import fallback": 1
+  }
+ }
+}

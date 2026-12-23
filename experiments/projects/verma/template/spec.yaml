@@ -1,0 +1,434 @@
+# Claims encoded from the ReScience article text only (Tables 2-3), before any run of the harness on the
+# reference state; margin = half a unit of the printed precision (protocol), point references (D37 rule).
+# declared_inputs: what a Snakemake/DVC user would declare (used only by the dvc/make baselines, D33).
+project: verma
+title: '[Re] Explaining Groups of Points in Low-Dimensional Representations (ReScience C 7.2 #24), synthetic-data experiments'
+domain: machine learning / explainability
+roots:
+  src: upstream
+harness: harness
+config: {}
+tasks:
+- id: synth
+  fn: verma_adapter:synth
+  replicates:
+    min: 5
+    max: 20
+  timeout: 1800
+  declared_inputs:
+  - src:experiments/Synthetic
+  - src:Models/best.pt
+  - src:configs/tgt.json
+- id: mod_tgt
+  fn: verma_adapter:mod_tgt
+  replicates:
+    min: 5
+    max: 20
+  timeout: 1800
+  declared_inputs:
+  - src:experiments/Synthetic
+  - src:Models/best.pt
+  - src:configs/tgt.json
+- id: mod_scaling
+  fn: verma_adapter:mod_scaling
+  replicates:
+    min: 5
+    max: 20
+  timeout: 1800
+  declared_inputs:
+  - src:experiments/Synthetic
+  - src:Models/best.pt
+  - src:configs/tgt.json
+claims:
+- id: T2-d01
+  statement: 'Table 2 row 1: delta x1 = -1.01'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_0_1
+  reference:
+    value: -1.01
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d02
+  statement: 'Table 2 row 1: delta x2 = -0.02'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_0_2
+  reference:
+    value: -0.02
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d03
+  statement: 'Table 2 row 1: delta x3 = 0.00'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_0_3
+  reference:
+    value: 0.0
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d04
+  statement: 'Table 2 row 1: delta x4 = -0.88'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_0_4
+  reference:
+    value: -0.88
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d11
+  statement: 'Table 2 row 2: delta x1 = -1.05'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_1_1
+  reference:
+    value: -1.05
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d12
+  statement: 'Table 2 row 2: delta x2 = 0.99'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_1_2
+  reference:
+    value: 0.99
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d13
+  statement: 'Table 2 row 2: delta x3 = 0.00'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_1_3
+  reference:
+    value: 0.0
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d14
+  statement: 'Table 2 row 2: delta x4 = -0.88'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_1_4
+  reference:
+    value: -0.88
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d21
+  statement: 'Table 2 row 3: delta x1 = 0.00'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_2_1
+  reference:
+    value: 0.0
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d22
+  statement: 'Table 2 row 3: delta x2 = 0.89'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_2_2
+  reference:
+    value: 0.89
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d23
+  statement: 'Table 2 row 3: delta x3 = 0.00'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_2_3
+  reference:
+    value: 0.0
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T2-d24
+  statement: 'Table 2 row 3: delta x4 = 0.00'
+  kind: reproduce
+  metric:
+    task: synth
+    key: delta_2_4
+  reference:
+    value: 0.0
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 2 (row order; the article labels rows 1 and 2 both '0->1')
+- id: T3-TGT-cr01
+  statement: 'Table 3 TGT: correctness 0 to 1 = 1'
+  kind: reproduce
+  metric:
+    task: mod_tgt
+    key: cr_0_1
+    range: [0.0, 1.0]
+  reference:
+    value: 1.0
+    precision: 0
+  margin: 0.5
+  importance: 2
+  source: Table 3
+- id: T3-TGT-cv01
+  statement: 'Table 3 TGT: coverage 0 to 1 = 0.529'
+  kind: reproduce
+  metric:
+    task: mod_tgt
+    key: cv_0_1
+    range: [0.0, 1.0]
+  reference:
+    value: 0.529
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 3
+- id: T3-TGT-cr10
+  statement: 'Table 3 TGT: correctness 1 to 0 = 0.333'
+  kind: reproduce
+  metric:
+    task: mod_tgt
+    key: cr_1_0
+    range: [0.0, 1.0]
+  reference:
+    value: 0.333
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 3
+- id: T3-TGT-cv10
+  statement: 'Table 3 TGT: coverage 1 to 0 = 1.0'
+  kind: reproduce
+  metric:
+    task: mod_tgt
+    key: cv_1_0
+    range: [0.0, 1.0]
+  reference:
+    value: 1.0
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 3
+- id: T3-TGT-d1
+  statement: 'Table 3 TGT: delta 1 = 2.581'
+  kind: reproduce
+  metric:
+    task: mod_tgt
+    key: delta_0_1
+  reference:
+    value: 2.581
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-TGT-d2
+  statement: 'Table 3 TGT: delta 2 = 0.014'
+  kind: reproduce
+  metric:
+    task: mod_tgt
+    key: delta_0_2
+  reference:
+    value: 0.014
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-TGT-d3
+  statement: 'Table 3 TGT: delta 3 = 0.001'
+  kind: reproduce
+  metric:
+    task: mod_tgt
+    key: delta_0_3
+  reference:
+    value: 0.001
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-TGT-d4
+  statement: 'Table 3 TGT: delta 4 = 0.842'
+  kind: reproduce
+  metric:
+    task: mod_tgt
+    key: delta_0_4
+  reference:
+    value: 0.842
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-Scaling-cr01
+  statement: 'Table 3 Scaling: correctness 0 to 1 = 1'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: cr_0_1
+    range: [0.0, 1.0]
+  reference:
+    value: 1.0
+    precision: 0
+  margin: 0.5
+  importance: 2
+  source: Table 3
+- id: T3-Scaling-cv01
+  statement: 'Table 3 Scaling: coverage 0 to 1 = 0.529'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: cv_0_1
+    range: [0.0, 1.0]
+  reference:
+    value: 0.529
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 3
+- id: T3-Scaling-cr10
+  statement: 'Table 3 Scaling: correctness 1 to 0 = 0.52'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: cr_1_0
+    range: [0.0, 1.0]
+  reference:
+    value: 0.52
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 3
+- id: T3-Scaling-cv10
+  statement: 'Table 3 Scaling: coverage 1 to 0 = 1.0'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: cv_1_0
+    range: [0.0, 1.0]
+  reference:
+    value: 1.0
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 3
+- id: T3-Scaling-d1
+  statement: 'Table 3 Scaling: delta 1 = 2.608'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: delta_0_1
+  reference:
+    value: 2.608
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-Scaling-d2
+  statement: 'Table 3 Scaling: delta 2 = 0.023'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: delta_0_2
+  reference:
+    value: 0.023
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-Scaling-d3
+  statement: 'Table 3 Scaling: delta 3 = -0.001'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: delta_0_3
+  reference:
+    value: -0.001
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-Scaling-d4
+  statement: 'Table 3 Scaling: delta 4 = 0.927'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: delta_0_4
+  reference:
+    value: 0.927
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-Scaling-g1
+  statement: 'Table 3 Scaling: gamma 1 = 0.879'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: gamma_0_1
+  reference:
+    value: 0.879
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-Scaling-g2
+  statement: 'Table 3 Scaling: gamma 2 = 0.009'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: gamma_0_2
+  reference:
+    value: 0.009
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-Scaling-g3
+  statement: 'Table 3 Scaling: gamma 3 = 0.002'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: gamma_0_3
+  reference:
+    value: 0.002
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3
+- id: T3-Scaling-g4
+  statement: 'Table 3 Scaling: gamma 4 = 0.007'
+  kind: reproduce
+  metric:
+    task: mod_scaling
+    key: gamma_0_4
+  reference:
+    value: 0.007
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 3

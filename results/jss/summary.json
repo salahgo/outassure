@@ -1,0 +1,3405 @@
+{
+ "frame": 301,
+ "screened": 111,
+ "enrolled": 20,
+ "analysed": 20,
+ "excluded": {
+  "3": 42,
+  "5": 21,
+  "4": 11,
+  "1": 11,
+  "2": 6
+ },
+ "reasons": [
+  [
+   "v093i07",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v100i16",
+   "5 no script completes: error  \u2514\u2500bayesplot:::suggested_package(\"gridExtra\")\n 11.           \u2514\u2500rlang::abort(paste(\"Please install the\", pkg, \"package to use this f"
+  ],
+  [
+   "v092i06",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v090i13",
+   "4 published version does not install"
+  ],
+  [
+   "v088i03",
+   "4 published version does not install"
+  ],
+  [
+   "v111i05",
+   "1 no R script"
+  ],
+  [
+   "v111i02",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v101i08",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v097i08",
+   "4 published version does not install"
+  ],
+  [
+   "v102i06",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v099i02",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v103i14",
+   "1 no R script"
+  ],
+  [
+   "v098i04",
+   "5 no script completes: error ning message:\nIn file(filename, \"r\", encoding = encoding) :\n  cannot open file 'Scripts_and_Data/FRK_Common_code.R': No such file o"
+  ],
+  [
+   "v106i10",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v094i10",
+   "5 no script completes: error ow(s) of zeros\n3: In .qr.rank.def.warn(r) :\n  matrix is structurally rank deficient; using augmented matrix with additional 55 row("
+  ],
+  [
+   "v100i01",
+   "1 no replication material"
+  ],
+  [
+   "v111i09",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v094i07",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v091i03",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v104i07",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v088i05",
+   "4 published version does not install"
+  ],
+  [
+   "v093i01",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v090i14",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v107i04",
+   "2 package not on CRAN"
+  ],
+  [
+   "v109i09",
+   "5 no script completes: error or using {fHMM} version 1.3.1!\nSee https://loelschlaeger.de/fHMM for help.\nError: 'check_date' is not an exported object from 'name"
+  ],
+  [
+   "v097i05",
+   "5 no script completes: error \n\n    components\n\nError in library(\"normtest\") : there is no package called \u2018normtest\u2019\nCalls: source -> withVisible -> eval -> eval"
+  ],
+  [
+   "v097i03",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v094i04",
+   "4 published version does not install"
+  ],
+  [
+   "v110i03",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v108i02",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v095i11",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v089i03",
+   "4 published version does not install"
+  ],
+  [
+   "v090i06",
+   "5 no script completes: error arts discarded in coercion\n3: In system(\"id -un\", intern = TRUE) :\n  running command 'id -un' had status 1\nExecution halted\nsh: 1: "
+  ],
+  [
+   "v098i02",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v106i07",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v103i15",
+   "1 no R script"
+  ],
+  [
+   "v089i11",
+   "5 no script completes: timeout "
+  ],
+  [
+   "v106i12",
+   "5 no script completes: error '\nCalls: source ... eval -> read.csv -> read.table -> open -> open.connection\nIn addition: There were 11 warnings (use warnings() t"
+  ],
+  [
+   "v110i08",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v108i08",
+   "1 no R script"
+  ],
+  [
+   "v093i09",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v104i11",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v107i02",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v112i04",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v108i03",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v101i03",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v105i09",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v110i02",
+   "1 no R script"
+  ],
+  [
+   "v105i03",
+   "5 no script completes: over 10 minutes"
+  ],
+  [
+   "v105i04",
+   "1 no R script"
+  ],
+  [
+   "v108i06",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v107i05",
+   "2 package not on CRAN"
+  ],
+  [
+   "v100i04",
+   "4 published version does not install"
+  ],
+  [
+   "v090i01",
+   "5 no script completes: error ind function \"lengths.psp\"\nCalls: source ... withVisible -> eval -> eval -> get_table1 -> system.time -> Knet\nTiming stopped at: 0."
+  ],
+  [
+   "v100i05",
+   "5 no script completes: error atrix(re$form[[i]], data) : \n  is.atomic(cols2remove) is not TRUE\nCalls: source ... colnames -> is.data.frame -> get_model_matrix -"
+  ],
+  [
+   "v102i08",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v101i07",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v110i01",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v091i06",
+   "1 no R script"
+  ],
+  [
+   "v102i07",
+   "5 no script completes: error hetics have length 1, but the data has 3 rows.\n\u2139 Please consider using `annotate()` or provide this layer with data\n  containing a "
+  ],
+  [
+   "v098i11",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v091i11",
+   "4 published version does not install"
+  ],
+  [
+   "v096i03",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v111i07",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v103i01",
+   "5 no script completes: error ning message:\nIn library(package, lib.loc = lib.loc, character.only = TRUE, logical.return = TRUE,  :\n  there is no package called "
+  ],
+  [
+   "v095i07",
+   "2 no package identified"
+  ],
+  [
+   "v088i06",
+   "4 published version does not install"
+  ],
+  [
+   "v109i03",
+   "2 package not on CRAN"
+  ],
+  [
+   "v098i07",
+   "1 no R script"
+  ],
+  [
+   "v091i04",
+   "4 published version does not install"
+  ],
+  [
+   "v109i04",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v090i12",
+   "5 no script completes: error nput(input) : Parameter 'sd' contains non-positive values.\nCalls: source ... withVisible -> eval -> eval -> crps -> crps.numeric ->"
+  ],
+  [
+   "v111i06",
+   "2 package not on CRAN"
+  ],
+  [
+   "v095i08",
+   "5 no script completes: timeout "
+  ],
+  [
+   "v100i03",
+   "5 no script completes: error eratedFilter2, buildLiuWestFilter\n\nError in eval(ei, envir) : object 'seed' not found\nCalls: source -> withVisible -> eval -> eval "
+  ],
+  [
+   "v106i05",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v099i08",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v106i06",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v093i13",
+   "5 no script completes: error url, handle = handle) : \n  Could not resolve host: webetox.uba.de\nCalls: source ... request_fetch -> request_fetch.write_memory -> "
+  ],
+  [
+   "v095i02",
+   "2 package not on CRAN"
+  ],
+  [
+   "v099i13",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v095i04",
+   "4 published version does not install"
+  ],
+  [
+   "v090i07",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v093i04",
+   "5 no script completes: over 10 minutes"
+  ],
+  [
+   "v103i04",
+   "1 no R script"
+  ],
+  [
+   "v111i01",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v102i01",
+   "1 no R script"
+  ],
+  [
+   "v092i09",
+   "5 no script completes: timeout "
+  ],
+  [
+   "v095i09",
+   "3 fewer than two later versions"
+  ],
+  [
+   "v105i05",
+   "5 no script completes: error , units\n\nError in get(method[[1]]) : object 'last.bumpup' not found\nCalls: source ... drawDetails -> drawDetails.dlgrob -> apply.me"
+  ],
+  [
+   "v099i11",
+   "5 no script completes: error FALSE.\n5: In (function (model = \"vmsin\", data, ncomp, cov.restrict = \"NONE\",  :\n  tcltk could not be loaded. 'show.progress' was se"
+  ]
+ ],
+ "packages": {
+  "v092i03": "PAFit",
+  "v089i05": "cgam",
+  "v102i05": "sensobol",
+  "v095i05": "queuecomputer",
+  "v099i06": "ordinalNet",
+  "v091i08": "nprobust",
+  "v094i13": "BOIN",
+  "v101i02": "lpdensity",
+  "v106i08": "bayesTFR",
+  "v099i05": "dosearch",
+  "v094i02": "OBsMD",
+  "v101i11": "BSL",
+  "v100i19": "RBesT",
+  "v091i09": "fuzzyforest",
+  "v105i10": "logitr",
+  "v100i12": "stochvol",
+  "v092i12": "pre",
+  "v100i14": "BVAR",
+  "v103i02": "stringi",
+  "v088i01": "cdfquantreg"
+ },
+ "versions": 84,
+ "scripts": 23,
+ "runs": 2292,
+ "with_native": 19,
+ "table": {
+  "reproduce": {
+   "shadow": {
+    "n": 23,
+    "served": 23,
+    "flagged": 0,
+    "failed": 0,
+    "silent": 0,
+    "unjudged": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v089i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v102i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v095i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v099i06": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v091i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v094i13": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v106i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v099i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i11": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i19": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v091i09": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v105i10": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v092i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i14": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v103i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v088i01": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     }
+    }
+   },
+   "bare": {
+    "n": 23,
+    "served": 23,
+    "flagged": 0,
+    "failed": 0,
+    "silent": 0,
+    "unjudged": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v089i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v102i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v095i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v099i06": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v091i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v094i13": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v106i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v099i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i11": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i19": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v091i09": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v105i10": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v092i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i14": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v103i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v088i01": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     }
+    }
+   },
+   "dist": {
+    "n": 23,
+    "served": 22,
+    "flagged": 0,
+    "failed": 1,
+    "silent": 0,
+    "unjudged": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 0.95,
+     "lo": 0.85,
+     "hi": 1.0,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v089i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v102i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v095i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v099i06": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v091i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v094i13": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v106i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v099i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i11": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i19": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v091i09": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v105i10": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v092i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i14": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v103i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v088i01": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     }
+    }
+   },
+   "guarded": {
+    "n": 23,
+    "served": 23,
+    "flagged": 0,
+    "failed": 0,
+    "silent": 0,
+    "unjudged": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v089i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v102i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v095i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v099i06": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v091i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v094i13": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v106i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v099i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i11": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i19": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v091i09": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v105i10": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v092i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v100i14": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v103i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v088i01": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     }
+    }
+   }
+  },
+  "continue": {
+   "shadow": {
+    "n": 72,
+    "served": 70,
+    "flagged": 1,
+    "failed": 0,
+    "silent": 0,
+    "unjudged": 1,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 0.9875,
+     "lo": 0.9625,
+     "hi": 1.0,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 0.75,
+      "flagged": 0.25,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v089i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 10
+     },
+     "v102i05": {
+      "served": 0.75,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.25,
+      "n": 4
+     },
+     "v095i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v099i06": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v091i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v094i13": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v101i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v106i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v099i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i11": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v100i19": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     },
+     "v091i09": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v105i10": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v100i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v092i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     },
+     "v100i14": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v103i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v088i01": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     }
+    }
+   },
+   "bare": {
+    "n": 72,
+    "served": 70,
+    "flagged": 0,
+    "failed": 1,
+    "silent": 0,
+    "unjudged": 1,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 0.9875,
+     "lo": 0.9625,
+     "hi": 1.0,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 0.75,
+      "flagged": 0.0,
+      "failed": 0.25,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v089i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 10
+     },
+     "v102i05": {
+      "served": 0.75,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.25,
+      "n": 4
+     },
+     "v095i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v099i06": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v091i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v094i13": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v101i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v106i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v099i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i11": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v100i19": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     },
+     "v091i09": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v105i10": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v100i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v092i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     },
+     "v100i14": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v103i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v088i01": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     }
+    }
+   },
+   "dist": {
+    "n": 72,
+    "served": 68,
+    "flagged": 0,
+    "failed": 3,
+    "silent": 0,
+    "unjudged": 1,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 0.9375,
+     "lo": 0.825,
+     "hi": 1.0,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 0.75,
+      "flagged": 0.0,
+      "failed": 0.25,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v089i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 10
+     },
+     "v102i05": {
+      "served": 0.75,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.25,
+      "n": 4
+     },
+     "v095i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v099i06": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v091i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v094i13": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v101i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v106i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v099i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i11": {
+      "served": 0.0,
+      "flagged": 0.0,
+      "failed": 1.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v100i19": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     },
+     "v091i09": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v105i10": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v100i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v092i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     },
+     "v100i14": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v103i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v088i01": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     }
+    }
+   },
+   "guarded": {
+    "n": 72,
+    "served": 70,
+    "flagged": 1,
+    "failed": 0,
+    "silent": 0,
+    "unjudged": 1,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 0.9875,
+     "lo": 0.9625,
+     "hi": 1.0,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 0.75,
+      "flagged": 0.25,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v089i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 10
+     },
+     "v102i05": {
+      "served": 0.75,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.25,
+      "n": 4
+     },
+     "v095i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v099i06": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v091i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v094i13": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v101i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v106i08": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v099i05": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 1
+     },
+     "v101i11": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 2
+     },
+     "v100i19": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     },
+     "v091i09": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v105i10": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 4
+     },
+     "v100i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v092i12": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     },
+     "v100i14": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v103i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 3
+     },
+     "v088i01": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 5
+     }
+    }
+   }
+  },
+  "extend": {
+   "shadow": {
+    "n": 615,
+    "served": 432,
+    "flagged": 183,
+    "failed": 0,
+    "silent": 0,
+    "unjudged": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 0.7073809523809524,
+     "lo": 0.6492857142857142,
+     "hi": 0.7640535714285714,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v089i05": {
+      "served": 0.45714285714285713,
+      "flagged": 0.5428571428571428,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v102i05": {
+      "served": 0.4666666666666667,
+      "flagged": 0.5333333333333333,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v095i05": {
+      "served": 0.4857142857142857,
+      "flagged": 0.5142857142857142,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v099i06": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v091i08": {
+      "served": 0.7,
+      "flagged": 0.3,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v094i13": {
+      "served": 0.7,
+      "flagged": 0.3,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v101i02": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v106i08": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v099i05": {
+      "served": 0.7,
+      "flagged": 0.3,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v094i02": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v101i11": {
+      "served": 0.6666666666666666,
+      "flagged": 0.3333333333333333,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i19": {
+      "served": 0.6,
+      "flagged": 0.4,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v091i09": {
+      "served": 0.5714285714285714,
+      "flagged": 0.42857142857142855,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v105i10": {
+      "served": 0.6333333333333333,
+      "flagged": 0.36666666666666664,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i12": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v092i12": {
+      "served": 0.6666666666666666,
+      "flagged": 0.3333333333333333,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i14": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v103i02": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v088i01": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     }
+    }
+   },
+   "bare": {
+    "n": 615,
+    "served": 432,
+    "flagged": 0,
+    "failed": 179,
+    "silent": 4,
+    "unjudged": 0,
+    "masked": 4,
+    "masked_cases": 1,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 0.7073809523809524,
+     "lo": 0.6492857142857142,
+     "hi": 0.7640535714285714,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v089i05": {
+      "served": 0.45714285714285713,
+      "flagged": 0.0,
+      "failed": 0.5428571428571428,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v102i05": {
+      "served": 0.4666666666666667,
+      "flagged": 0.0,
+      "failed": 0.5333333333333333,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v095i05": {
+      "served": 0.4857142857142857,
+      "flagged": 0.0,
+      "failed": 0.5142857142857142,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v099i06": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v091i08": {
+      "served": 0.7,
+      "flagged": 0.0,
+      "failed": 0.3,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v094i13": {
+      "served": 0.7,
+      "flagged": 0.0,
+      "failed": 0.3,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v101i02": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v106i08": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v099i05": {
+      "served": 0.7,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.13333333333333333,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v094i02": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v101i11": {
+      "served": 0.6666666666666666,
+      "flagged": 0.0,
+      "failed": 0.3333333333333333,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i19": {
+      "served": 0.6,
+      "flagged": 0.0,
+      "failed": 0.4,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v091i09": {
+      "served": 0.5714285714285714,
+      "flagged": 0.0,
+      "failed": 0.42857142857142855,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v105i10": {
+      "served": 0.6333333333333333,
+      "flagged": 0.0,
+      "failed": 0.36666666666666664,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i12": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v092i12": {
+      "served": 0.6666666666666666,
+      "flagged": 0.0,
+      "failed": 0.3333333333333333,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i14": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v103i02": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v088i01": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     }
+    }
+   },
+   "dist": {
+    "n": 615,
+    "served": 476,
+    "flagged": 0,
+    "failed": 135,
+    "silent": 4,
+    "unjudged": 0,
+    "masked": 8,
+    "masked_cases": 2,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 0.7730952380952383,
+     "lo": 0.6859523809523809,
+     "hi": 0.8421428571428571,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v089i05": {
+      "served": 0.8571428571428571,
+      "flagged": 0.0,
+      "failed": 0.14285714285714285,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v102i05": {
+      "served": 0.4666666666666667,
+      "flagged": 0.0,
+      "failed": 0.5333333333333333,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v095i05": {
+      "served": 0.8571428571428571,
+      "flagged": 0.0,
+      "failed": 0.14285714285714285,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v099i06": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v091i08": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v094i13": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v101i02": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v106i08": {
+      "served": 0.16666666666666666,
+      "flagged": 0.0,
+      "failed": 0.8333333333333334,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v099i05": {
+      "served": 0.7,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.13333333333333333,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v101i11": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i19": {
+      "served": 0.7333333333333333,
+      "flagged": 0.0,
+      "failed": 0.26666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v091i09": {
+      "served": 0.7142857142857143,
+      "flagged": 0.0,
+      "failed": 0.2857142857142857,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v105i10": {
+      "served": 0.6333333333333333,
+      "flagged": 0.0,
+      "failed": 0.36666666666666664,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i12": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v092i12": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i14": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v103i02": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v088i01": {
+      "served": 0.8333333333333334,
+      "flagged": 0.0,
+      "failed": 0.16666666666666666,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     }
+    }
+   },
+   "guarded": {
+    "n": 615,
+    "served": 492,
+    "flagged": 123,
+    "failed": 0,
+    "silent": 0,
+    "unjudged": 0,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": null,
+    "served_mean": {
+     "mean": 0.8007142857142858,
+     "lo": 0.7495178571428571,
+     "hi": 0.8485714285714285,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v089i05": {
+      "served": 0.8571428571428571,
+      "flagged": 0.14285714285714285,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v102i05": {
+      "served": 0.4666666666666667,
+      "flagged": 0.5333333333333333,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v095i05": {
+      "served": 0.7428571428571429,
+      "flagged": 0.2571428571428571,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v099i06": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v091i08": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v094i13": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v101i02": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v106i08": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v099i05": {
+      "served": 0.7,
+      "flagged": 0.3,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v101i11": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i19": {
+      "served": 0.7333333333333333,
+      "flagged": 0.26666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v091i09": {
+      "served": 0.7142857142857143,
+      "flagged": 0.2857142857142857,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v105i10": {
+      "served": 0.6333333333333333,
+      "flagged": 0.36666666666666664,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i12": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v092i12": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v100i14": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v103i02": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     },
+     "v088i01": {
+      "served": 0.8333333333333334,
+      "flagged": 0.16666666666666666,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 30
+     }
+    }
+   }
+  },
+  "all": {
+   "shadow": {
+    "n": 710,
+    "served": 525,
+    "flagged": 184,
+    "failed": 0,
+    "silent": 0,
+    "unjudged": 1,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": 0,
+    "served_mean": {
+     "mean": 0.7470752420949981,
+     "lo": 0.7012917420149032,
+     "hi": 0.7924560898038078,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 0.8285714285714286,
+      "flagged": 0.17142857142857143,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v089i05": {
+      "served": 0.5957446808510638,
+      "flagged": 0.40425531914893614,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 47
+     },
+     "v102i05": {
+      "served": 0.5142857142857142,
+      "flagged": 0.45714285714285713,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.02857142857142857,
+      "n": 35
+     },
+     "v095i05": {
+      "served": 0.5609756097560976,
+      "flagged": 0.43902439024390244,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 41
+     },
+     "v099i06": {
+      "served": 0.8484848484848485,
+      "flagged": 0.15151515151515152,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v091i08": {
+      "served": 0.7272727272727273,
+      "flagged": 0.2727272727272727,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v094i13": {
+      "served": 0.7352941176470589,
+      "flagged": 0.2647058823529412,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v101i02": {
+      "served": 0.8571428571428571,
+      "flagged": 0.14285714285714285,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v106i08": {
+      "served": 0.8484848484848485,
+      "flagged": 0.15151515151515152,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v099i05": {
+      "served": 0.7272727272727273,
+      "flagged": 0.2727272727272727,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v094i02": {
+      "served": 0.84375,
+      "flagged": 0.15625,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 32
+     },
+     "v101i11": {
+      "served": 0.696969696969697,
+      "flagged": 0.30303030303030304,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v100i19": {
+      "served": 0.6666666666666666,
+      "flagged": 0.3333333333333333,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     },
+     "v091i09": {
+      "served": 0.6341463414634146,
+      "flagged": 0.36585365853658536,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 41
+     },
+     "v105i10": {
+      "served": 0.6857142857142857,
+      "flagged": 0.3142857142857143,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v100i12": {
+      "served": 0.8529411764705882,
+      "flagged": 0.14705882352941177,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v092i12": {
+      "served": 0.7222222222222222,
+      "flagged": 0.2777777777777778,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     },
+     "v100i14": {
+      "served": 0.8529411764705882,
+      "flagged": 0.14705882352941177,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v103i02": {
+      "served": 0.8529411764705882,
+      "flagged": 0.14705882352941177,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v088i01": {
+      "served": 0.8611111111111112,
+      "flagged": 0.1388888888888889,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     }
+    }
+   },
+   "bare": {
+    "n": 710,
+    "served": 525,
+    "flagged": 0,
+    "failed": 180,
+    "silent": 4,
+    "unjudged": 1,
+    "masked": 4,
+    "masked_cases": 1,
+    "cases": 20,
+    "silent_cases": 1,
+    "served_mean": {
+     "mean": 0.7470752420949981,
+     "lo": 0.7012917420149032,
+     "hi": 0.7924560898038078,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 0.8285714285714286,
+      "flagged": 0.0,
+      "failed": 0.17142857142857143,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v089i05": {
+      "served": 0.5957446808510638,
+      "flagged": 0.0,
+      "failed": 0.40425531914893614,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 47
+     },
+     "v102i05": {
+      "served": 0.5142857142857142,
+      "flagged": 0.0,
+      "failed": 0.45714285714285713,
+      "silent": 0.0,
+      "unjudged": 0.02857142857142857,
+      "n": 35
+     },
+     "v095i05": {
+      "served": 0.5609756097560976,
+      "flagged": 0.0,
+      "failed": 0.43902439024390244,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 41
+     },
+     "v099i06": {
+      "served": 0.8484848484848485,
+      "flagged": 0.0,
+      "failed": 0.15151515151515152,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v091i08": {
+      "served": 0.7272727272727273,
+      "flagged": 0.0,
+      "failed": 0.2727272727272727,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v094i13": {
+      "served": 0.7352941176470589,
+      "flagged": 0.0,
+      "failed": 0.2647058823529412,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v101i02": {
+      "served": 0.8571428571428571,
+      "flagged": 0.0,
+      "failed": 0.14285714285714285,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v106i08": {
+      "served": 0.8484848484848485,
+      "flagged": 0.0,
+      "failed": 0.15151515151515152,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v099i05": {
+      "served": 0.7272727272727273,
+      "flagged": 0.0,
+      "failed": 0.15151515151515152,
+      "silent": 0.12121212121212122,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v094i02": {
+      "served": 0.84375,
+      "flagged": 0.0,
+      "failed": 0.15625,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 32
+     },
+     "v101i11": {
+      "served": 0.696969696969697,
+      "flagged": 0.0,
+      "failed": 0.30303030303030304,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v100i19": {
+      "served": 0.6666666666666666,
+      "flagged": 0.0,
+      "failed": 0.3333333333333333,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     },
+     "v091i09": {
+      "served": 0.6341463414634146,
+      "flagged": 0.0,
+      "failed": 0.36585365853658536,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 41
+     },
+     "v105i10": {
+      "served": 0.6857142857142857,
+      "flagged": 0.0,
+      "failed": 0.3142857142857143,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v100i12": {
+      "served": 0.8529411764705882,
+      "flagged": 0.0,
+      "failed": 0.14705882352941177,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v092i12": {
+      "served": 0.7222222222222222,
+      "flagged": 0.0,
+      "failed": 0.2777777777777778,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     },
+     "v100i14": {
+      "served": 0.8529411764705882,
+      "flagged": 0.0,
+      "failed": 0.14705882352941177,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v103i02": {
+      "served": 0.8529411764705882,
+      "flagged": 0.0,
+      "failed": 0.14705882352941177,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v088i01": {
+      "served": 0.8611111111111112,
+      "flagged": 0.0,
+      "failed": 0.1388888888888889,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     }
+    }
+   },
+   "dist": {
+    "n": 710,
+    "served": 566,
+    "flagged": 0,
+    "failed": 139,
+    "silent": 4,
+    "unjudged": 1,
+    "masked": 8,
+    "masked_cases": 2,
+    "cases": 20,
+    "silent_cases": 1,
+    "served_mean": {
+     "mean": 0.7960456675003822,
+     "lo": 0.717864630981971,
+     "hi": 0.8568509717508426,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 0.9714285714285714,
+      "flagged": 0.0,
+      "failed": 0.02857142857142857,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v089i05": {
+      "served": 0.8936170212765957,
+      "flagged": 0.0,
+      "failed": 0.10638297872340426,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 47
+     },
+     "v102i05": {
+      "served": 0.5142857142857142,
+      "flagged": 0.0,
+      "failed": 0.45714285714285713,
+      "silent": 0.0,
+      "unjudged": 0.02857142857142857,
+      "n": 35
+     },
+     "v095i05": {
+      "served": 0.8780487804878049,
+      "flagged": 0.0,
+      "failed": 0.12195121951219512,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 41
+     },
+     "v099i06": {
+      "served": 0.8484848484848485,
+      "flagged": 0.0,
+      "failed": 0.15151515151515152,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v091i08": {
+      "served": 0.8484848484848485,
+      "flagged": 0.0,
+      "failed": 0.15151515151515152,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v094i13": {
+      "served": 0.8529411764705882,
+      "flagged": 0.0,
+      "failed": 0.14705882352941177,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v101i02": {
+      "served": 0.8571428571428571,
+      "flagged": 0.0,
+      "failed": 0.14285714285714285,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v106i08": {
+      "served": 0.24242424242424243,
+      "flagged": 0.0,
+      "failed": 0.7575757575757576,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v099i05": {
+      "served": 0.7272727272727273,
+      "flagged": 0.0,
+      "failed": 0.15151515151515152,
+      "silent": 0.12121212121212122,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 32
+     },
+     "v101i11": {
+      "served": 0.7575757575757576,
+      "flagged": 0.0,
+      "failed": 0.24242424242424243,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v100i19": {
+      "served": 0.7777777777777778,
+      "flagged": 0.0,
+      "failed": 0.2222222222222222,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     },
+     "v091i09": {
+      "served": 0.7560975609756098,
+      "flagged": 0.0,
+      "failed": 0.24390243902439024,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 41
+     },
+     "v105i10": {
+      "served": 0.6857142857142857,
+      "flagged": 0.0,
+      "failed": 0.3142857142857143,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v100i12": {
+      "served": 0.8529411764705882,
+      "flagged": 0.0,
+      "failed": 0.14705882352941177,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v092i12": {
+      "served": 0.8611111111111112,
+      "flagged": 0.0,
+      "failed": 0.1388888888888889,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     },
+     "v100i14": {
+      "served": 0.8529411764705882,
+      "flagged": 0.0,
+      "failed": 0.14705882352941177,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v103i02": {
+      "served": 0.8529411764705882,
+      "flagged": 0.0,
+      "failed": 0.14705882352941177,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v088i01": {
+      "served": 0.8611111111111112,
+      "flagged": 0.0,
+      "failed": 0.1388888888888889,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     }
+    }
+   },
+   "guarded": {
+    "n": 710,
+    "served": 585,
+    "flagged": 124,
+    "failed": 0,
+    "silent": 0,
+    "unjudged": 1,
+    "masked": 0,
+    "masked_cases": 0,
+    "cases": 20,
+    "silent_cases": 0,
+    "served_mean": {
+     "mean": 0.8260161035683794,
+     "lo": 0.7828138474481331,
+     "hi": 0.8662252547623914,
+     "n": 20
+    },
+    "per_case": {
+     "v092i03": {
+      "served": 0.9714285714285714,
+      "flagged": 0.02857142857142857,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v089i05": {
+      "served": 0.8936170212765957,
+      "flagged": 0.10638297872340426,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 47
+     },
+     "v102i05": {
+      "served": 0.5142857142857142,
+      "flagged": 0.45714285714285713,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.02857142857142857,
+      "n": 35
+     },
+     "v095i05": {
+      "served": 0.7804878048780488,
+      "flagged": 0.21951219512195122,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 41
+     },
+     "v099i06": {
+      "served": 0.8484848484848485,
+      "flagged": 0.15151515151515152,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v091i08": {
+      "served": 0.8484848484848485,
+      "flagged": 0.15151515151515152,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v094i13": {
+      "served": 0.8529411764705882,
+      "flagged": 0.14705882352941177,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v101i02": {
+      "served": 0.8571428571428571,
+      "flagged": 0.14285714285714285,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v106i08": {
+      "served": 0.8484848484848485,
+      "flagged": 0.15151515151515152,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v099i05": {
+      "served": 0.7272727272727273,
+      "flagged": 0.2727272727272727,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v094i02": {
+      "served": 1.0,
+      "flagged": 0.0,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 32
+     },
+     "v101i11": {
+      "served": 0.8484848484848485,
+      "flagged": 0.15151515151515152,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 33
+     },
+     "v100i19": {
+      "served": 0.7777777777777778,
+      "flagged": 0.2222222222222222,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     },
+     "v091i09": {
+      "served": 0.7560975609756098,
+      "flagged": 0.24390243902439024,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 41
+     },
+     "v105i10": {
+      "served": 0.6857142857142857,
+      "flagged": 0.3142857142857143,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 35
+     },
+     "v100i12": {
+      "served": 0.8529411764705882,
+      "flagged": 0.14705882352941177,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v092i12": {
+      "served": 0.8611111111111112,
+      "flagged": 0.1388888888888889,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     },
+     "v100i14": {
+      "served": 0.8529411764705882,
+      "flagged": 0.14705882352941177,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v103i02": {
+      "served": 0.8529411764705882,
+      "flagged": 0.14705882352941177,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 34
+     },
+     "v088i01": {
+      "served": 0.8611111111111112,
+      "flagged": 0.1388888888888889,
+      "failed": 0.0,
+      "silent": 0.0,
+      "unjudged": 0.0,
+      "n": 36
+     }
+    }
+   }
+  }
+ },
+ "exact": {
+  "agree": 1420,
+  "disagree": []
+ },
+ "silent": [
+  {
+   "case": "v099i05",
+   "package": "dosearch",
+   "stage": "extend",
+   "source": "example:get_benchmark",
+   "version": "1.0.8",
+   "exp": "example:dosearch",
+   "mode": "bare",
+   "differ": [
+    "length 191 -> 189"
+   ],
+   "n_differ": 1
+  },
+  {
+   "case": "v099i05",
+   "package": "dosearch",
+   "stage": "extend",
+   "source": "example:get_derivation",
+   "version": "1.0.8",
+   "exp": "example:dosearch",
+   "mode": "bare",
+   "differ": [
+    "length 191 -> 189"
+   ],
+   "n_differ": 1
+  },
+  {
+   "case": "v099i05",
+   "package": "dosearch",
+   "stage": "extend",
+   "source": "example:get_formula",
+   "version": "1.0.8",
+   "exp": "example:dosearch",
+   "mode": "bare",
+   "differ": [
+    "length 191 -> 189"
+   ],
+   "n_differ": 1
+  },
+  {
+   "case": "v099i05",
+   "package": "dosearch",
+   "stage": "extend",
+   "source": "example:is_identifiable",
+   "version": "1.0.8",
+   "exp": "example:dosearch",
+   "mode": "bare",
+   "differ": [
+    "length 191 -> 189"
+   ],
+   "n_differ": 1
+  },
+  {
+   "case": "v099i05",
+   "package": "dosearch",
+   "stage": "extend",
+   "source": "example:get_benchmark",
+   "version": "1.0.8",
+   "exp": "example:dosearch",
+   "mode": "dist",
+   "differ": [
+    "length 191 -> 189"
+   ],
+   "n_differ": 1
+  },
+  {
+   "case": "v099i05",
+   "package": "dosearch",
+   "stage": "extend",
+   "source": "example:get_derivation",
+   "version": "1.0.8",
+   "exp": "example:dosearch",
+   "mode": "dist",
+   "differ": [
+    "length 191 -> 189"
+   ],
+   "n_differ": 1
+  },
+  {
+   "case": "v099i05",
+   "package": "dosearch",
+   "stage": "extend",
+   "source": "example:get_formula",
+   "version": "1.0.8",
+   "exp": "example:dosearch",
+   "mode": "dist",
+   "differ": [
+    "length 191 -> 189"
+   ],
+   "n_differ": 1
+  },
+  {
+   "case": "v099i05",
+   "package": "dosearch",
+   "stage": "extend",
+   "source": "example:is_identifiable",
+   "version": "1.0.8",
+   "exp": "example:dosearch",
+   "mode": "dist",
+   "differ": [
+    "length 191 -> 189"
+   ],
+   "n_differ": 1
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+{"case": "verma", "task": "mod_scaling", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 22, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "verma", "task": "mod_tgt", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 18, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "verma", "task": "synth", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 18, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}

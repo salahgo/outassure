@@ -1,0 +1,20 @@
+{"case": "evalsub", "stage": "leave-one-out", "task": "sys_cascade", "package_tasks": ["exp1", "sys_e2e_base", "sys_e2e_pt", "sys_nmt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_cascade", "package_tasks": ["exp1"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_cascade", "package_tasks": ["sys_e2e_base"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_cascade", "package_tasks": ["sys_e2e_pt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_cascade", "package_tasks": ["sys_nmt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "leave-one-out", "task": "sys_e2e_base", "package_tasks": ["exp1", "sys_cascade", "sys_e2e_pt", "sys_nmt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_e2e_base", "package_tasks": ["exp1"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_e2e_base", "package_tasks": ["sys_cascade"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_e2e_base", "package_tasks": ["sys_e2e_pt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_e2e_base", "package_tasks": ["sys_nmt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "leave-one-out", "task": "sys_e2e_pt", "package_tasks": ["exp1", "sys_cascade", "sys_e2e_base", "sys_nmt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_e2e_pt", "package_tasks": ["exp1"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_e2e_pt", "package_tasks": ["sys_cascade"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_e2e_pt", "package_tasks": ["sys_e2e_base"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_e2e_pt", "package_tasks": ["sys_nmt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "leave-one-out", "task": "sys_nmt", "package_tasks": ["exp1", "sys_cascade", "sys_e2e_base", "sys_e2e_pt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_nmt", "package_tasks": ["exp1"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_nmt", "package_tasks": ["sys_cascade"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_nmt", "package_tasks": ["sys_e2e_base"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "evalsub", "stage": "one-to-one", "task": "sys_nmt", "package_tasks": ["sys_e2e_pt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}

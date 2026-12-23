@@ -1,0 +1,100 @@
+{
+ "louvain": {
+  "tasks": 846,
+  "fine": 233,
+  "file_dyn": 192,
+  "new": 373,
+  "saved_s": 351.4900000000001,
+  "total_s": 987.3039999999991,
+  "wrong": []
+ },
+ "vader": {
+  "tasks": 461,
+  "new": 142,
+  "fine": 5,
+  "saved_s": 6.228999999999999,
+  "total_s": 453.9229999999997,
+  "wrong": []
+ },
+ "qian": {
+  "tasks": 221,
+  "new": 81,
+  "fine": 20,
+  "file_dyn": 7,
+  "saved_s": 99.71000000000001,
+  "total_s": 1154.221,
+  "wrong": []
+ },
+ "airbench": {
+  "tasks": 35,
+  "saved_s": 0.0,
+  "total_s": 461.1589999999999,
+  "wrong": []
+ },
+ "bardi": {
+  "tasks": 50,
+  "fine": 5,
+  "saved_s": 2703.426,
+  "total_s": 30250.782000000003,
+  "wrong": []
+ },
+ "camara": {
+  "tasks": 90,
+  "fine": 57,
+  "file_dyn": 57,
+  "new": 33,
+  "saved_s": 166.204,
+  "total_s": 627.4620000000004,
+  "wrong": []
+ },
+ "casco": {
+  "tasks": 11,
+  "saved_s": 0.0,
+  "total_s": 1930.839,
+  "wrong": []
+ },
+ "causality": {
+  "tasks": 90,
+  "fine": 18,
+  "file_dyn": 18,
+  "new": 12,
+  "saved_s": 102.54500000000002,
+  "total_s": 880.9770000000008,
+  "wrong": []
+ },
+ "evalsub": {
+  "tasks": 333,
+  "fine": 2,
+  "file_dyn": 1,
+  "new": 169,
+  "saved_s": 490.851,
+  "total_s": 22485.388000000003,
+  "wrong": []
+ },
+ "omeragic": {
+  "tasks": 60,
+  "fine": 20,
+  "file_dyn": 20,
+  "new": 16,
+  "saved_s": 44.98,
+  "total_s": 131.28300000000004,
+  "wrong": []
+ },
+ "petcu": {
+  "tasks": 188,
+  "fine": 112,
+  "file_dyn": 88,
+  "new": 44,
+  "saved_s": 5096.0790000000015,
+  "total_s": 13417.395000000002,
+  "wrong": []
+ },
+ "verma": {
+  "tasks": 48,
+  "fine": 15,
+  "file_dyn": 9,
+  "saved_s": 368.467,
+  "total_s": 1197.346,
+  "wrong": []
+ }
+}

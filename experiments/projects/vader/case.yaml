@@ -1,0 +1,31 @@
+case: vader
+domain: computational social science / text analysis
+title: "VADER: A Parsimonious Rule-Based Model for Sentiment Analysis of Social Media Text"
+paper_doi: 10.1609/icwsm.v8i1.14550
+paper_venue: ICWSM 2014 (peer reviewed)
+repository: https://github.com/cjhutto/vaderSentiment
+upstream_dir: cjhutto_vaderSentiment
+reference_commit: 44fc044      # current HEAD at time of study (2026-03-02)
+published_artifact: "additional_resources/hutto_ICWSM_2014.tar.gz (original 2014 code, lexicon, ground truth, paper)"
+license: MIT (code and data, LICENSE.txt)
+data:
+  - {name: data, path: data/raw/vader/hutto_ICWSM_2014}
+claims_source: "Table 4 (image; transcribed manually from the PDF shipped in the artifact), Section 4 text"
+changes:
+  history_paths: ["vaderSentiment/vaderSentiment.py", "vaderSentiment/vader_lexicon.txt", "vaderSentiment.py", "vader_sentiment_lexicon.txt"]
+  mutate_paths: ["vaderSentiment/"]
+  config:
+    - {id: c-thr, desc: "classification thresholds +-0.05 -> +-0.10", semantic: true, spec_edits: [{file: spec.yaml, old: "thresholds: {pos: 0.05, neg: -0.05}", new: "thresholds: {pos: 0.1, neg: -0.1}"}]}
+    - {id: c-scale, desc: "ground-truth scale 4 -> 3.5", semantic: true, spec_edits: [{file: spec.yaml, old: "gt_scale: 4.0", new: "gt_scale: 3.5"}]}
+  data:
+    - {id: d-drop-tweets, desc: "drop every 50th tweet from ground truth", semantic: true, data_edits: [{file: data/tweets_GroundTruth.txt, op: drop_lines, every: 50}]}
+    - {id: d-shuffle-amazon, desc: "reorder lines of the Amazon ground truth (order-invariant metrics)", semantic: false, data_edits: [{file: data/amazonReviewSnippets_GroundTruth.txt, op: shuffle, seed: 0}]}
+sesoi:
+  tweets.r: 0.0005
+  movies.r: 0.0005
+  amazon.r: 0.0005
+  nyt.r: 0.0005
+  tweets.f1: 0.005
+  movies.f1: 0.005
+  amazon.f1: 0.005
+  nyt.f1: 0.005

@@ -1,0 +1,190 @@
+{
+ "rows": [
+  {
+   "package": "oddnet",
+   "topic": "anomalous_networks",
+   "plain": 1.7604726640274748,
+   "monitored": 1.9247732899384573,
+   "stepwise": 1.8848995480220765
+  },
+  {
+   "package": "ElliptCopulas",
+   "topic": "KTMatrixEst",
+   "plain": 0.2216776410350576,
+   "monitored": 0.291770193958655,
+   "stepwise": 0.3118562779854983
+  },
+  {
+   "package": "optimx",
+   "topic": "optimx",
+   "plain": 0.5197402319172397,
+   "monitored": 0.6075429200427607,
+   "stepwise": 0.6273657499114051
+  },
+  {
+   "package": "OnAge",
+   "topic": "onset.test",
+   "plain": 1.0474118660204113,
+   "monitored": 1.1548963469685987,
+   "stepwise": 1.1306448690593243
+  },
+  {
+   "package": "bcpa",
+   "topic": "GetVT",
+   "plain": 0.2504847989184782,
+   "monitored": 0.3328445730730891,
+   "stepwise": 0.3617084351135418
+  },
+  {
+   "package": "metR",
+   "topic": "guide_colourstrip",
+   "plain": 0.6954103698953986,
+   "monitored": 0.7332012109691277,
+   "stepwise": 0.7752195569919422
+  },
+  {
+   "package": "PolicyPortfolios",
+   "topic": "pp_complete",
+   "plain": 0.8157916640629992,
+   "monitored": 0.9195139610674232,
+   "stepwise": 0.9564255940495059
+  },
+  {
+   "package": "tidybayes",
+   "topic": "unspread_draws",
+   "plain": 1.0781696640187874,
+   "monitored": 1.1411550849443302,
+   "stepwise": 1.1497033030027524
+  },
+  {
+   "package": "mlr3resampling",
+   "topic": "ResamplingSameOtherSizesCV",
+   "plain": 0.2954707460012287,
+   "monitored": 0.36779013089835644,
+   "stepwise": 0.36715149600058794
+  },
+  {
+   "package": "posologyr",
+   "topic": "poso_estim_map",
+   "plain": 1.3061392540112138,
+   "monitored": 1.4894930940354243,
+   "stepwise": 1.6211667829193175
+  },
+  {
+   "package": "showtextdb",
+   "topic": "google_fonts",
+   "plain": 0.19041062705218792,
+   "monitored": 0.23044458404183388,
+   "stepwise": 0.27778576605487615
+  },
+  {
+   "package": "curl",
+   "topic": "curl_echo",
+   "plain": 0.27799214608967304,
+   "monitored": 0.35540197894442827,
+   "stepwise": 0.3538320760708302
+  },
+  {
+   "package": "pcutils",
+   "topic": "gghist",
+   "plain": 0.6057797999819741,
+   "monitored": 0.6512483389815316,
+   "stepwise": 0.6770747860427946
+  },
+  {
+   "package": "WorldMapR",
+   "topic": "worldplotCat",
+   "plain": 2.0300262439996004,
+   "monitored": 2.1139439289690927,
+   "stepwise": 2.1239743439946324
+  },
+  {
+   "package": "crosstalk",
+   "topic": "ClientValue",
+   "plain": 0.27860731398686767,
+   "monitored": 0.3561781150056049,
+   "stepwise": 0.3487636490026489
+  },
+  {
+   "package": "mlrintermbo",
+   "topic": "makeMlr3Surrogate",
+   "plain": 0.516397865023464,
+   "monitored": 0.6103868199279532,
+   "stepwise": 0.6472055610502139
+  },
+  {
+   "package": "webshot2",
+   "topic": "shrink",
+   "plain": 0.27295057906303555,
+   "monitored": 0.33578251698054373,
+   "stepwise": 0.35767779406160116
+  },
+  {
+   "package": "thematic",
+   "topic": "thematic_save_plot",
+   "plain": 0.48585329996421933,
+   "monitored": 0.6045700330287218,
+   "stepwise": 0.6630257669603452
+  },
+  {
+   "package": "ReDaMoR",
+   "topic": "df_to_model",
+   "plain": 1.0814909909386188,
+   "monitored": 1.2210833630524576,
+   "stepwise": 1.2217634220141917
+  },
+  {
+   "package": "tibbletime",
+   "topic": "parse_period",
+   "plain": 0.41045737895183265,
+   "monitored": 0.4832175209885463,
+   "stepwise": 0.5085121949668974
+  },
+  {
+   "package": "pracma",
+   "topic": "fmincon",
+   "plain": 0.21360886306501925,
+   "monitored": 0.2411588509567082,
+   "stepwise": 0.2587762160692364
+  },
+  {
+   "package": "d3r",
+   "topic": "d3_nest",
+   "plain": 0.5231616119854152,
+   "monitored": 0.583411751082167,
+   "stepwise": 0.5898993290029466
+  },
+  {
+   "package": "tmle",
+   "topic": "tmle",
+   "plain": 0.6790522410301492,
+   "monitored": 0.7568016240838915,
+   "stepwise": 0.801847692928277
+  },
+  {
+   "package": "ecolRxC",
+   "topic": "plot.ecolRxC",
+   "plain": 0.5089823009911925,
+   "monitored": 0.5707947789924219,
+   "stepwise": 0.5946577290305868
+  },
+  {
+   "package": "HH",
+   "topic": "npar.arma",
+   "plain": 1.0684598280349746,
+   "monitored": 1.1989867179654539,
+   "stepwise": 1.2317739840364084
+  }
+ ],
+ "monitored": [
+  1.1290740036518359,
+  1.0413382266448712,
+  1.3288014861988309
+ ],
+ "stepwise": [
+  1.2070755954318793,
+  1.0462792539124683,
+  1.4588774290351996
+ ],
+ "plain_s": 0.5197402319172397
+}

@@ -1,0 +1,28 @@
+case: peters
+domain: machine learning / fair selective classification
+title: "[Re-] Reproducing 'Fair Selective Classification via Sufficiency'"
+paper_doi: 10.5281/zenodo.6574691 (ReScience C, 2022)
+source_of_claims: ReScience C article (replicating authors), Table 1, reproduced rows
+repository: https://github.com/MLRC2022FSCS/FSCS
+upstream_dir: MLRC2022FSCS_FSCS
+reference_commit: 24ddffa
+license: Apache-2.0 (repository LICENSE); executed, not redistributed
+sampling: independent corpus (E1') - ReScience C frame, screening order 53 (amendment 2, from deposited evaluation results)
+environment: work/envs/peters (Python 3.12, numpy 1.26.4, scikit-learn 1.5.2, matplotlib 3.8.4; configs/env-peters.txt);
+  matplotlib's font cache was built before the reference run (D45/D46). The deposited Results/*.pkl were checked to
+  contain no pickle globals before loading.
+changes:
+  history_paths:
+  - plot.ipynb
+  - Results/
+  - eval.py
+  - main.py
+  - utils.py
+  mutate_paths:
+  - eval.py
+  - utils.py
+  - main.py
+  - model.py
+  - dataloader.py
+  - train.py
+sesoi: {}

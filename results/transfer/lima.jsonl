@@ -1,0 +1,4 @@
+{"case": "lima", "task": "strong_async", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 5, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "lima", "task": "strong_sync", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 5, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "lima", "task": "weak_async", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 5, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "lima", "task": "weak_sync", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 5, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}

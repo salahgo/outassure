@@ -1,0 +1,1488 @@
+# Claims encoded by encode_claims.py from the article's Table 2 before any run; margin = half a unit of the
+# printed precision; point references (precision: 0, as in the other corpus cases, D37).
+project: bardi
+title: '[Re] Learning Neural PDE Solvers with Convergence Guarantees (ReScience C 5.2 #3), Table 2'
+domain: scientific machine learning / numerical PDE solvers
+roots:
+  src: upstream
+harness: harness
+config: {}
+tasks:
+- id: k1
+  fn: bardi_adapter:layer
+  device: cpu
+  config:
+    nb_layers: 1
+  timeout: 7200
+  declared_inputs: &id001
+  - src:nnpde/main.ipynb
+  - src:nnpde/nnpde
+- id: k2
+  fn: bardi_adapter:layer
+  device: cpu
+  config:
+    nb_layers: 2
+  timeout: 7200
+  declared_inputs: *id001
+- id: k3
+  fn: bardi_adapter:layer
+  device: cpu
+  config:
+    nb_layers: 3
+  timeout: 7200
+  declared_inputs: *id001
+- id: k4
+  fn: bardi_adapter:layer
+  device: cpu
+  config:
+    nb_layers: 4
+  timeout: 7200
+  declared_inputs: *id001
+- id: k5
+  fn: bardi_adapter:layer
+  device: cpu
+  config:
+    nb_layers: 5
+  timeout: 7200
+  declared_inputs: *id001
+claims:
+- id: T2-K1-g32-l_shape-flops-mean
+  statement: 'Table 2: K=1, grid 32, l_shape: FLOPS ratio mean = 0.688'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_l_shape_flops_mean
+  reference:
+    value: 0.688
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-l_shape-flops-std
+  statement: 'Table 2: K=1, grid 32, l_shape: FLOPS ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_l_shape_flops_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-l_shape-cpu-mean
+  statement: 'Table 2: K=1, grid 32, l_shape: CPU time ratio mean = 0.308'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_l_shape_cpu_mean
+  reference:
+    value: 0.308
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-l_shape-cpu-std
+  statement: 'Table 2: K=1, grid 32, l_shape: CPU time ratio std = 0.064'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_l_shape_cpu_std
+  reference:
+    value: 0.064
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-l_shape-iters-mean
+  statement: 'Table 2: K=1, grid 32, l_shape: #iterations ratio mean = 0.212'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_l_shape_iters_mean
+  reference:
+    value: 0.212
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-l_shape-iters-std
+  statement: 'Table 2: K=1, grid 32, l_shape: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_l_shape_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-square-flops-mean
+  statement: 'Table 2: K=1, grid 32, square: FLOPS ratio mean = 0.688'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_square_flops_mean
+  reference:
+    value: 0.688
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-square-flops-std
+  statement: 'Table 2: K=1, grid 32, square: FLOPS ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_square_flops_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-square-cpu-mean
+  statement: 'Table 2: K=1, grid 32, square: CPU time ratio mean = 0.332'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_square_cpu_mean
+  reference:
+    value: 0.332
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-square-cpu-std
+  statement: 'Table 2: K=1, grid 32, square: CPU time ratio std = 0.097'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_square_cpu_std
+  reference:
+    value: 0.097
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-square-iters-mean
+  statement: 'Table 2: K=1, grid 32, square: #iterations ratio mean = 0.212'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_square_iters_mean
+  reference:
+    value: 0.212
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g32-square-iters-std
+  statement: 'Table 2: K=1, grid 32, square: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g32_square_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-l_shape-flops-mean
+  statement: 'Table 2: K=1, grid 64, l_shape: FLOPS ratio mean = 0.689'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_l_shape_flops_mean
+  reference:
+    value: 0.689
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-l_shape-flops-std
+  statement: 'Table 2: K=1, grid 64, l_shape: FLOPS ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_l_shape_flops_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-l_shape-cpu-mean
+  statement: 'Table 2: K=1, grid 64, l_shape: CPU time ratio mean = 0.351'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_l_shape_cpu_mean
+  reference:
+    value: 0.351
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-l_shape-cpu-std
+  statement: 'Table 2: K=1, grid 64, l_shape: CPU time ratio std = 0.053'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_l_shape_cpu_std
+  reference:
+    value: 0.053
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-l_shape-iters-mean
+  statement: 'Table 2: K=1, grid 64, l_shape: #iterations ratio mean = 0.212'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_l_shape_iters_mean
+  reference:
+    value: 0.212
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-l_shape-iters-std
+  statement: 'Table 2: K=1, grid 64, l_shape: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_l_shape_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-square-flops-mean
+  statement: 'Table 2: K=1, grid 64, square: FLOPS ratio mean = 0.686'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_square_flops_mean
+  reference:
+    value: 0.686
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-square-flops-std
+  statement: 'Table 2: K=1, grid 64, square: FLOPS ratio std = 0.011'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_square_flops_std
+  reference:
+    value: 0.011
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-square-cpu-mean
+  statement: 'Table 2: K=1, grid 64, square: CPU time ratio mean = 0.327'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_square_cpu_mean
+  reference:
+    value: 0.327
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-square-cpu-std
+  statement: 'Table 2: K=1, grid 64, square: CPU time ratio std = 0.025'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_square_cpu_std
+  reference:
+    value: 0.025
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-square-iters-mean
+  statement: 'Table 2: K=1, grid 64, square: #iterations ratio mean = 0.211'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_square_iters_mean
+  reference:
+    value: 0.211
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K1-g64-square-iters-std
+  statement: 'Table 2: K=1, grid 64, square: #iterations ratio std = 0.003'
+  kind: tolerance
+  metric:
+    task: k1
+    key: g64_square_iters_std
+  reference:
+    value: 0.003
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-l_shape-flops-mean
+  statement: 'Table 2: K=2, grid 32, l_shape: FLOPS ratio mean = 0.518'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_l_shape_flops_mean
+  reference:
+    value: 0.518
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-l_shape-flops-std
+  statement: 'Table 2: K=2, grid 32, l_shape: FLOPS ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_l_shape_flops_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-l_shape-cpu-mean
+  statement: 'Table 2: K=2, grid 32, l_shape: CPU time ratio mean = 0.161'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_l_shape_cpu_mean
+  reference:
+    value: 0.161
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-l_shape-cpu-std
+  statement: 'Table 2: K=2, grid 32, l_shape: CPU time ratio std = 0.032'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_l_shape_cpu_std
+  reference:
+    value: 0.032
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-l_shape-iters-mean
+  statement: 'Table 2: K=2, grid 32, l_shape: #iterations ratio mean = 0.094'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_l_shape_iters_mean
+  reference:
+    value: 0.094
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-l_shape-iters-std
+  statement: 'Table 2: K=2, grid 32, l_shape: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_l_shape_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-square-flops-mean
+  statement: 'Table 2: K=2, grid 32, square: FLOPS ratio mean = 0.518'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_square_flops_mean
+  reference:
+    value: 0.518
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-square-flops-std
+  statement: 'Table 2: K=2, grid 32, square: FLOPS ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_square_flops_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-square-cpu-mean
+  statement: 'Table 2: K=2, grid 32, square: CPU time ratio mean = 0.171'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_square_cpu_mean
+  reference:
+    value: 0.171
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-square-cpu-std
+  statement: 'Table 2: K=2, grid 32, square: CPU time ratio std = 0.051'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_square_cpu_std
+  reference:
+    value: 0.051
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-square-iters-mean
+  statement: 'Table 2: K=2, grid 32, square: #iterations ratio mean = 0.094'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_square_iters_mean
+  reference:
+    value: 0.094
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g32-square-iters-std
+  statement: 'Table 2: K=2, grid 32, square: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g32_square_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-l_shape-flops-mean
+  statement: 'Table 2: K=2, grid 64, l_shape: FLOPS ratio mean = 0.521'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_l_shape_flops_mean
+  reference:
+    value: 0.521
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-l_shape-flops-std
+  statement: 'Table 2: K=2, grid 64, l_shape: FLOPS ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_l_shape_flops_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-l_shape-cpu-mean
+  statement: 'Table 2: K=2, grid 64, l_shape: CPU time ratio mean = 0.165'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_l_shape_cpu_mean
+  reference:
+    value: 0.165
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-l_shape-cpu-std
+  statement: 'Table 2: K=2, grid 64, l_shape: CPU time ratio std = 0.026'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_l_shape_cpu_std
+  reference:
+    value: 0.026
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-l_shape-iters-mean
+  statement: 'Table 2: K=2, grid 64, l_shape: #iterations ratio mean = 0.095'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_l_shape_iters_mean
+  reference:
+    value: 0.095
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-l_shape-iters-std
+  statement: 'Table 2: K=2, grid 64, l_shape: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_l_shape_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-square-flops-mean
+  statement: 'Table 2: K=2, grid 64, square: FLOPS ratio mean = 0.519'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_square_flops_mean
+  reference:
+    value: 0.519
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-square-flops-std
+  statement: 'Table 2: K=2, grid 64, square: FLOPS ratio std = 0.008'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_square_flops_std
+  reference:
+    value: 0.008
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-square-cpu-mean
+  statement: 'Table 2: K=2, grid 64, square: CPU time ratio mean = 0.183'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_square_cpu_mean
+  reference:
+    value: 0.183
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-square-cpu-std
+  statement: 'Table 2: K=2, grid 64, square: CPU time ratio std = 0.031'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_square_cpu_std
+  reference:
+    value: 0.031
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-square-iters-mean
+  statement: 'Table 2: K=2, grid 64, square: #iterations ratio mean = 0.094'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_square_iters_mean
+  reference:
+    value: 0.094
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K2-g64-square-iters-std
+  statement: 'Table 2: K=2, grid 64, square: #iterations ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k2
+    key: g64_square_iters_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-l_shape-flops-mean
+  statement: 'Table 2: K=3, grid 32, l_shape: FLOPS ratio mean = 0.421'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_l_shape_flops_mean
+  reference:
+    value: 0.421
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-l_shape-flops-std
+  statement: 'Table 2: K=3, grid 32, l_shape: FLOPS ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_l_shape_flops_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-l_shape-cpu-mean
+  statement: 'Table 2: K=3, grid 32, l_shape: CPU time ratio mean = 0.106'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_l_shape_cpu_mean
+  reference:
+    value: 0.106
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-l_shape-cpu-std
+  statement: 'Table 2: K=3, grid 32, l_shape: CPU time ratio std = 0.012'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_l_shape_cpu_std
+  reference:
+    value: 0.012
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-l_shape-iters-mean
+  statement: 'Table 2: K=3, grid 32, l_shape: #iterations ratio mean = 0.054'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_l_shape_iters_mean
+  reference:
+    value: 0.054
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-l_shape-iters-std
+  statement: 'Table 2: K=3, grid 32, l_shape: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_l_shape_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-square-flops-mean
+  statement: 'Table 2: K=3, grid 32, square: FLOPS ratio mean = 0.421'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_square_flops_mean
+  reference:
+    value: 0.421
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-square-flops-std
+  statement: 'Table 2: K=3, grid 32, square: FLOPS ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_square_flops_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-square-cpu-mean
+  statement: 'Table 2: K=3, grid 32, square: CPU time ratio mean = 0.101'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_square_cpu_mean
+  reference:
+    value: 0.101
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-square-cpu-std
+  statement: 'Table 2: K=3, grid 32, square: CPU time ratio std = 0.013'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_square_cpu_std
+  reference:
+    value: 0.013
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-square-iters-mean
+  statement: 'Table 2: K=3, grid 32, square: #iterations ratio mean = 0.054'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_square_iters_mean
+  reference:
+    value: 0.054
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g32-square-iters-std
+  statement: 'Table 2: K=3, grid 32, square: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g32_square_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-l_shape-flops-mean
+  statement: 'Table 2: K=3, grid 64, l_shape: FLOPS ratio mean = 0.426'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_l_shape_flops_mean
+  reference:
+    value: 0.426
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-l_shape-flops-std
+  statement: 'Table 2: K=3, grid 64, l_shape: FLOPS ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_l_shape_flops_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-l_shape-cpu-mean
+  statement: 'Table 2: K=3, grid 64, l_shape: CPU time ratio mean = 0.115'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_l_shape_cpu_mean
+  reference:
+    value: 0.115
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-l_shape-cpu-std
+  statement: 'Table 2: K=3, grid 64, l_shape: CPU time ratio std = 0.017'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_l_shape_cpu_std
+  reference:
+    value: 0.017
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-l_shape-iters-mean
+  statement: 'Table 2: K=3, grid 64, l_shape: #iterations ratio mean = 0.055'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_l_shape_iters_mean
+  reference:
+    value: 0.055
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-l_shape-iters-std
+  statement: 'Table 2: K=3, grid 64, l_shape: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_l_shape_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-square-flops-mean
+  statement: 'Table 2: K=3, grid 64, square: FLOPS ratio mean = 0.425'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_square_flops_mean
+  reference:
+    value: 0.425
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-square-flops-std
+  statement: 'Table 2: K=3, grid 64, square: FLOPS ratio std = 0.007'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_square_flops_std
+  reference:
+    value: 0.007
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-square-cpu-mean
+  statement: 'Table 2: K=3, grid 64, square: CPU time ratio mean = 0.116'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_square_cpu_mean
+  reference:
+    value: 0.116
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-square-cpu-std
+  statement: 'Table 2: K=3, grid 64, square: CPU time ratio std = 0.019'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_square_cpu_std
+  reference:
+    value: 0.019
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-square-iters-mean
+  statement: 'Table 2: K=3, grid 64, square: #iterations ratio mean = 0.055'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_square_iters_mean
+  reference:
+    value: 0.055
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K3-g64-square-iters-std
+  statement: 'Table 2: K=3, grid 64, square: #iterations ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k3
+    key: g64_square_iters_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-l_shape-flops-mean
+  statement: 'Table 2: K=4, grid 32, l_shape: FLOPS ratio mean = 0.401'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_l_shape_flops_mean
+  reference:
+    value: 0.401
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-l_shape-flops-std
+  statement: 'Table 2: K=4, grid 32, l_shape: FLOPS ratio std = 0.002'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_l_shape_flops_std
+  reference:
+    value: 0.002
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-l_shape-cpu-mean
+  statement: 'Table 2: K=4, grid 32, l_shape: CPU time ratio mean = 0.109'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_l_shape_cpu_mean
+  reference:
+    value: 0.109
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-l_shape-cpu-std
+  statement: 'Table 2: K=4, grid 32, l_shape: CPU time ratio std = 0.028'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_l_shape_cpu_std
+  reference:
+    value: 0.028
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-l_shape-iters-mean
+  statement: 'Table 2: K=4, grid 32, l_shape: #iterations ratio mean = 0.040'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_l_shape_iters_mean
+  reference:
+    value: 0.04
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-l_shape-iters-std
+  statement: 'Table 2: K=4, grid 32, l_shape: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_l_shape_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-square-flops-mean
+  statement: 'Table 2: K=4, grid 32, square: FLOPS ratio mean = 0.401'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_square_flops_mean
+  reference:
+    value: 0.401
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-square-flops-std
+  statement: 'Table 2: K=4, grid 32, square: FLOPS ratio std = 0.002'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_square_flops_std
+  reference:
+    value: 0.002
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-square-cpu-mean
+  statement: 'Table 2: K=4, grid 32, square: CPU time ratio mean = 0.095'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_square_cpu_mean
+  reference:
+    value: 0.095
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-square-cpu-std
+  statement: 'Table 2: K=4, grid 32, square: CPU time ratio std = 0.022'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_square_cpu_std
+  reference:
+    value: 0.022
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-square-iters-mean
+  statement: 'Table 2: K=4, grid 32, square: #iterations ratio mean = 0.040'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_square_iters_mean
+  reference:
+    value: 0.04
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g32-square-iters-std
+  statement: 'Table 2: K=4, grid 32, square: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g32_square_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-l_shape-flops-mean
+  statement: 'Table 2: K=4, grid 64, l_shape: FLOPS ratio mean = 0.408'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_l_shape_flops_mean
+  reference:
+    value: 0.408
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-l_shape-flops-std
+  statement: 'Table 2: K=4, grid 64, l_shape: FLOPS ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_l_shape_flops_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-l_shape-cpu-mean
+  statement: 'Table 2: K=4, grid 64, l_shape: CPU time ratio mean = 0.097'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_l_shape_cpu_mean
+  reference:
+    value: 0.097
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-l_shape-cpu-std
+  statement: 'Table 2: K=4, grid 64, l_shape: CPU time ratio std = 0.013'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_l_shape_cpu_std
+  reference:
+    value: 0.013
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-l_shape-iters-mean
+  statement: 'Table 2: K=4, grid 64, l_shape: #iterations ratio mean = 0.041'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_l_shape_iters_mean
+  reference:
+    value: 0.041
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-l_shape-iters-std
+  statement: 'Table 2: K=4, grid 64, l_shape: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_l_shape_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-square-flops-mean
+  statement: 'Table 2: K=4, grid 64, square: FLOPS ratio mean = 0.407'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_square_flops_mean
+  reference:
+    value: 0.407
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-square-flops-std
+  statement: 'Table 2: K=4, grid 64, square: FLOPS ratio std = 0.007'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_square_flops_std
+  reference:
+    value: 0.007
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-square-cpu-mean
+  statement: 'Table 2: K=4, grid 64, square: CPU time ratio mean = 0.098'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_square_cpu_mean
+  reference:
+    value: 0.098
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-square-cpu-std
+  statement: 'Table 2: K=4, grid 64, square: CPU time ratio std = 0.016'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_square_cpu_std
+  reference:
+    value: 0.016
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-square-iters-mean
+  statement: 'Table 2: K=4, grid 64, square: #iterations ratio mean = 0.041'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_square_iters_mean
+  reference:
+    value: 0.041
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K4-g64-square-iters-std
+  statement: 'Table 2: K=4, grid 64, square: #iterations ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k4
+    key: g64_square_iters_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-l_shape-flops-mean
+  statement: 'Table 2: K=5, grid 32, l_shape: FLOPS ratio mean = 0.402'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_l_shape_flops_mean
+  reference:
+    value: 0.402
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-l_shape-flops-std
+  statement: 'Table 2: K=5, grid 32, l_shape: FLOPS ratio std = 0.002'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_l_shape_flops_std
+  reference:
+    value: 0.002
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-l_shape-cpu-mean
+  statement: 'Table 2: K=5, grid 32, l_shape: CPU time ratio mean = 0.078'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_l_shape_cpu_mean
+  reference:
+    value: 0.078
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-l_shape-cpu-std
+  statement: 'Table 2: K=5, grid 32, l_shape: CPU time ratio std = 0.016'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_l_shape_cpu_std
+  reference:
+    value: 0.016
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-l_shape-iters-mean
+  statement: 'Table 2: K=5, grid 32, l_shape: #iterations ratio mean = 0.033'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_l_shape_iters_mean
+  reference:
+    value: 0.033
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-l_shape-iters-std
+  statement: 'Table 2: K=5, grid 32, l_shape: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_l_shape_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-square-flops-mean
+  statement: 'Table 2: K=5, grid 32, square: FLOPS ratio mean = 0.402'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_square_flops_mean
+  reference:
+    value: 0.402
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-square-flops-std
+  statement: 'Table 2: K=5, grid 32, square: FLOPS ratio std = 0.002'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_square_flops_std
+  reference:
+    value: 0.002
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-square-cpu-mean
+  statement: 'Table 2: K=5, grid 32, square: CPU time ratio mean = 0.083'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_square_cpu_mean
+  reference:
+    value: 0.083
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-square-cpu-std
+  statement: 'Table 2: K=5, grid 32, square: CPU time ratio std = 0.016'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_square_cpu_std
+  reference:
+    value: 0.016
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-square-iters-mean
+  statement: 'Table 2: K=5, grid 32, square: #iterations ratio mean = 0.033'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_square_iters_mean
+  reference:
+    value: 0.033
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g32-square-iters-std
+  statement: 'Table 2: K=5, grid 32, square: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g32_square_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-l_shape-flops-mean
+  statement: 'Table 2: K=5, grid 64, l_shape: FLOPS ratio mean = 0.412'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_l_shape_flops_mean
+  reference:
+    value: 0.412
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-l_shape-flops-std
+  statement: 'Table 2: K=5, grid 64, l_shape: FLOPS ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_l_shape_flops_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-l_shape-cpu-mean
+  statement: 'Table 2: K=5, grid 64, l_shape: CPU time ratio mean = 0.088'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_l_shape_cpu_mean
+  reference:
+    value: 0.088
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-l_shape-cpu-std
+  statement: 'Table 2: K=5, grid 64, l_shape: CPU time ratio std = 0.012'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_l_shape_cpu_std
+  reference:
+    value: 0.012
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-l_shape-iters-mean
+  statement: 'Table 2: K=5, grid 64, l_shape: #iterations ratio mean = 0.034'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_l_shape_iters_mean
+  reference:
+    value: 0.034
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-l_shape-iters-std
+  statement: 'Table 2: K=5, grid 64, l_shape: #iterations ratio std = 0.000'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_l_shape_iters_std
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-square-flops-mean
+  statement: 'Table 2: K=5, grid 64, square: FLOPS ratio mean = 0.410'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_square_flops_mean
+  reference:
+    value: 0.41
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-square-flops-std
+  statement: 'Table 2: K=5, grid 64, square: FLOPS ratio std = 0.007'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_square_flops_std
+  reference:
+    value: 0.007
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-square-cpu-mean
+  statement: 'Table 2: K=5, grid 64, square: CPU time ratio mean = 0.091'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_square_cpu_mean
+  reference:
+    value: 0.091
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-square-cpu-std
+  statement: 'Table 2: K=5, grid 64, square: CPU time ratio std = 0.023'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_square_cpu_std
+  reference:
+    value: 0.023
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-square-iters-mean
+  statement: 'Table 2: K=5, grid 64, square: #iterations ratio mean = 0.033'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_square_iters_mean
+  reference:
+    value: 0.033
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (ReScience C 5.2 #3)'
+- id: T2-K5-g64-square-iters-std
+  statement: 'Table 2: K=5, grid 64, square: #iterations ratio std = 0.001'
+  kind: tolerance
+  metric:
+    task: k5
+    key: g64_square_iters_std
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (ReScience C 5.2 #3)'

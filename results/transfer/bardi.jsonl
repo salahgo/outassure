@@ -1,0 +1,5 @@
+{"case": "bardi", "task": "k1", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 24, "unstable": 8, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "bardi", "task": "k2", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 24, "unstable": 8, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "bardi", "task": "k3", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 24, "unstable": 8, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "bardi", "task": "k4", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 24, "unstable": 8, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "bardi", "task": "k5", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 24, "unstable": 8, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}

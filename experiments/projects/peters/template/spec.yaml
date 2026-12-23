@@ -1,0 +1,175 @@
+# Claims encoded by encode_claims.py from the article's Table 1 (reproduced rows) before any run; margin = half a
+# unit of the printed precision; point references.
+project: peters
+title: '[Re-] Reproducing ''Fair Selective Classification via Sufficiency'', Table 1'
+domain: machine learning / fair selective classification
+roots:
+  src: upstream
+harness: harness
+config: {}
+tasks:
+- id: adult
+  fn: peters_adapter:table1
+  config:
+    dataset: Adult
+  timeout: 600
+  declared_inputs: &id001
+  - src:plot.ipynb
+  - src:Results
+- id: celeba
+  fn: peters_adapter:table1
+  config:
+    dataset: CelebA
+  timeout: 600
+  declared_inputs: *id001
+- id: civil
+  fn: peters_adapter:table1
+  config:
+    dataset: Civil
+  timeout: 600
+  declared_inputs: *id001
+claims:
+- id: T1-Adult-base-auc_acc
+  statement: 'Table 1: Adult, Reproduced baseline: area under accuracy curve = 0.941'
+  kind: tolerance
+  metric:
+    task: adult
+    key: auc_acc_base
+  reference:
+    value: 0.941
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-Adult-base-abc_prec
+  statement: 'Table 1: Adult, Reproduced baseline: area between precision curves = 0.004'
+  kind: tolerance
+  metric:
+    task: adult
+    key: abc_prec_base
+  reference:
+    value: 0.004
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-Adult-suff-auc_acc
+  statement: 'Table 1: Adult, Reproduced sufficiency: area under accuracy curve = 0.942'
+  kind: tolerance
+  metric:
+    task: adult
+    key: auc_acc_suff
+  reference:
+    value: 0.942
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-Adult-suff-abc_prec
+  statement: 'Table 1: Adult, Reproduced sufficiency: area between precision curves = 0.005'
+  kind: tolerance
+  metric:
+    task: adult
+    key: abc_prec_suff
+  reference:
+    value: 0.005
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-CelebA-base-auc_acc
+  statement: 'Table 1: CelebA, Reproduced baseline: area under accuracy curve = 0.855'
+  kind: tolerance
+  metric:
+    task: celeba
+    key: auc_acc_base
+  reference:
+    value: 0.855
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-CelebA-base-abc_prec
+  statement: 'Table 1: CelebA, Reproduced baseline: area between precision curves = 0.141'
+  kind: tolerance
+  metric:
+    task: celeba
+    key: abc_prec_base
+  reference:
+    value: 0.141
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-CelebA-suff-auc_acc
+  statement: 'Table 1: CelebA, Reproduced sufficiency: area under accuracy curve = 0.863'
+  kind: tolerance
+  metric:
+    task: celeba
+    key: auc_acc_suff
+  reference:
+    value: 0.863
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-CelebA-suff-abc_prec
+  statement: 'Table 1: CelebA, Reproduced sufficiency: area between precision curves = 0.142'
+  kind: tolerance
+  metric:
+    task: celeba
+    key: abc_prec_suff
+  reference:
+    value: 0.142
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-Civil-base-auc_acc
+  statement: 'Table 1: Civil Comments, Reproduced baseline: area under accuracy curve = 0.973'
+  kind: tolerance
+  metric:
+    task: civil
+    key: auc_acc_base
+  reference:
+    value: 0.973
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-Civil-base-abc_prec
+  statement: 'Table 1: Civil Comments, Reproduced baseline: area between precision curves = 0.0012'
+  kind: tolerance
+  metric:
+    task: civil
+    key: abc_prec_base
+  reference:
+    value: 0.0012
+    precision: 0
+  abs_tol: 5.0e-05
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-Civil-suff-auc_acc
+  statement: 'Table 1: Civil Comments, Reproduced sufficiency: area under accuracy curve = 0.954'
+  kind: tolerance
+  metric:
+    task: civil
+    key: auc_acc_suff
+  reference:
+    value: 0.954
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)
+- id: T1-Civil-suff-abc_prec
+  statement: 'Table 1: Civil Comments, Reproduced sufficiency: area between precision curves = 0.0010'
+  kind: tolerance
+  metric:
+    task: civil
+    key: abc_prec_suff
+  reference:
+    value: 0.001
+    precision: 0
+  abs_tol: 5.0e-05
+  importance: 2
+  source: Table 1, reproduced rows (ReScience C, 10.5281/zenodo.6574691)

@@ -1,0 +1,20 @@
+{"case": "vader", "stage": "leave-one-out", "task": "amazon", "package_tasks": ["examples", "movies", "nyt", "tweets"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "amazon", "package_tasks": ["examples"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "amazon", "package_tasks": ["movies"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "amazon", "package_tasks": ["nyt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "amazon", "package_tasks": ["tweets"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "leave-one-out", "task": "movies", "package_tasks": ["amazon", "examples", "nyt", "tweets"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "movies", "package_tasks": ["amazon"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "movies", "package_tasks": ["examples"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "movies", "package_tasks": ["nyt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "movies", "package_tasks": ["tweets"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "leave-one-out", "task": "nyt", "package_tasks": ["amazon", "examples", "movies", "tweets"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "nyt", "package_tasks": ["amazon"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "nyt", "package_tasks": ["examples"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "nyt", "package_tasks": ["movies"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "nyt", "package_tasks": ["tweets"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "leave-one-out", "task": "tweets", "package_tasks": ["amazon", "examples", "movies", "nyt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "tweets", "package_tasks": ["amazon"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "tweets", "package_tasks": ["examples"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "tweets", "package_tasks": ["movies"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "vader", "stage": "one-to-one", "task": "tweets", "package_tasks": ["nyt"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}

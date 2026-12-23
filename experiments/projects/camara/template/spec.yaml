@@ -1,0 +1,4824 @@
+# Claims extracted from the article's Tables 1-4 before any claim run (D114; extract_claims.py, claims_source.json).
+project: camara
+title: '[Re] DialSummEval (ReScience C 9.2 #14), Tables 1-4'
+domain: NLP / evaluation of summarization metrics
+roots:
+  src: upstream
+harness: harness
+config: {}
+tasks:
+- id: analysis
+  fn: camara_adapter:analysis
+  timeout: 1800
+  declared_inputs:
+  - src:reproduce/analysis
+  - src:Annotations and Correlations/data
+- id: iaa
+  fn: camara_adapter:iaa
+  timeout: 1800
+  declared_inputs:
+  - src:Annotations and Correlations
+- id: corr_orig
+  fn: camara_adapter:corr_orig
+  timeout: 1800
+  declared_inputs:
+  - src:Annotations and Correlations
+- id: corr_ablation
+  fn: camara_adapter:corr_ablation
+  timeout: 1800
+  declared_inputs:
+  - src:Annotations and Correlations
+claims:
+- id: T1-sys-Coherence-rouge-1
+  statement: 'Table 1: system-level Pearson r of rouge-1 with human coherence = 0.67'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_rouge-1
+  reference:
+    value: 0.67
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-rouge-1
+  statement: 'Table 1: summary-level Pearson r of rouge-1 with human coherence = 0.49'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_rouge-1
+  reference:
+    value: 0.49
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-rouge-1
+  statement: 'Table 1: system-level Pearson r of rouge-1 with human consistency =
+    0.38'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_rouge-1
+  reference:
+    value: 0.38
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-rouge-1
+  statement: 'Table 1: summary-level Pearson r of rouge-1 with human consistency =
+    0.25'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_rouge-1
+  reference:
+    value: 0.25
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-rouge-1
+  statement: 'Table 1: system-level Pearson r of rouge-1 with human fluency = 0.66'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_rouge-1
+  reference:
+    value: 0.66
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-rouge-1
+  statement: 'Table 1: summary-level Pearson r of rouge-1 with human fluency = 0.46'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_rouge-1
+  reference:
+    value: 0.46
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-rouge-1
+  statement: 'Table 1: system-level Pearson r of rouge-1 with human relevance = 0.73'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_rouge-1
+  reference:
+    value: 0.73
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-rouge-1
+  statement: 'Table 1: summary-level Pearson r of rouge-1 with human relevance = 0.42'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_rouge-1
+  reference:
+    value: 0.42
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-rouge-2
+  statement: 'Table 1: system-level Pearson r of rouge-2 with human coherence = 0.52'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_rouge-2
+  reference:
+    value: 0.52
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-rouge-2
+  statement: 'Table 1: summary-level Pearson r of rouge-2 with human coherence = 0.4'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_rouge-2
+  reference:
+    value: 0.4
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-rouge-2
+  statement: 'Table 1: system-level Pearson r of rouge-2 with human consistency =
+    0.36'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_rouge-2
+  reference:
+    value: 0.36
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-rouge-2
+  statement: 'Table 1: summary-level Pearson r of rouge-2 with human consistency =
+    0.24'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_rouge-2
+  reference:
+    value: 0.24
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-rouge-2
+  statement: 'Table 1: system-level Pearson r of rouge-2 with human fluency = 0.49'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_rouge-2
+  reference:
+    value: 0.49
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-rouge-2
+  statement: 'Table 1: summary-level Pearson r of rouge-2 with human fluency = 0.36'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_rouge-2
+  reference:
+    value: 0.36
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-rouge-2
+  statement: 'Table 1: system-level Pearson r of rouge-2 with human relevance = 0.66'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_rouge-2
+  reference:
+    value: 0.66
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-rouge-2
+  statement: 'Table 1: summary-level Pearson r of rouge-2 with human relevance = 0.4'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_rouge-2
+  reference:
+    value: 0.4
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-rouge-3
+  statement: 'Table 1: system-level Pearson r of rouge-3 with human coherence = 0.41'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_rouge-3
+  reference:
+    value: 0.41
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-rouge-3
+  statement: 'Table 1: summary-level Pearson r of rouge-3 with human coherence = 0.32'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_rouge-3
+  reference:
+    value: 0.32
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-rouge-3
+  statement: 'Table 1: system-level Pearson r of rouge-3 with human consistency =
+    0.34'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_rouge-3
+  reference:
+    value: 0.34
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-rouge-3
+  statement: 'Table 1: summary-level Pearson r of rouge-3 with human consistency =
+    0.23'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_rouge-3
+  reference:
+    value: 0.23
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-rouge-3
+  statement: 'Table 1: system-level Pearson r of rouge-3 with human fluency = 0.38'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_rouge-3
+  reference:
+    value: 0.38
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-rouge-3
+  statement: 'Table 1: summary-level Pearson r of rouge-3 with human fluency = 0.28'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_rouge-3
+  reference:
+    value: 0.28
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-rouge-3
+  statement: 'Table 1: system-level Pearson r of rouge-3 with human relevance = 0.60'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_rouge-3
+  reference:
+    value: 0.6
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-rouge-3
+  statement: 'Table 1: summary-level Pearson r of rouge-3 with human relevance = 0.37'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_rouge-3
+  reference:
+    value: 0.37
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-rouge-4
+  statement: 'Table 1: system-level Pearson r of rouge-4 with human coherence = 0.35'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_rouge-4
+  reference:
+    value: 0.35
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-rouge-4
+  statement: 'Table 1: summary-level Pearson r of rouge-4 with human coherence = 0.28'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_rouge-4
+  reference:
+    value: 0.28
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-rouge-4
+  statement: 'Table 1: system-level Pearson r of rouge-4 with human consistency =
+    0.31'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_rouge-4
+  reference:
+    value: 0.31
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-rouge-4
+  statement: 'Table 1: summary-level Pearson r of rouge-4 with human consistency =
+    0.22'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_rouge-4
+  reference:
+    value: 0.22
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-rouge-4
+  statement: 'Table 1: system-level Pearson r of rouge-4 with human fluency = 0.31'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_rouge-4
+  reference:
+    value: 0.31
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-rouge-4
+  statement: 'Table 1: summary-level Pearson r of rouge-4 with human fluency = 0.23'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_rouge-4
+  reference:
+    value: 0.23
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-rouge-4
+  statement: 'Table 1: system-level Pearson r of rouge-4 with human relevance = 0.56'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_rouge-4
+  reference:
+    value: 0.56
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-rouge-4
+  statement: 'Table 1: summary-level Pearson r of rouge-4 with human relevance = 0.34'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_rouge-4
+  reference:
+    value: 0.34
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-rouge-l
+  statement: 'Table 1: system-level Pearson r of rouge-l with human coherence = 0.66'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_rouge-l
+  reference:
+    value: 0.66
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-rouge-l
+  statement: 'Table 1: summary-level Pearson r of rouge-l with human coherence = 0.49'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_rouge-l
+  reference:
+    value: 0.49
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-rouge-l
+  statement: 'Table 1: system-level Pearson r of rouge-l with human consistency =
+    0.35'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_rouge-l
+  reference:
+    value: 0.35
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-rouge-l
+  statement: 'Table 1: summary-level Pearson r of rouge-l with human consistency =
+    0.23'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_rouge-l
+  reference:
+    value: 0.23
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-rouge-l
+  statement: 'Table 1: system-level Pearson r of rouge-l with human fluency = 0.64'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_rouge-l
+  reference:
+    value: 0.64
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-rouge-l
+  statement: 'Table 1: summary-level Pearson r of rouge-l with human fluency = 0.45'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_rouge-l
+  reference:
+    value: 0.45
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-rouge-l
+  statement: 'Table 1: system-level Pearson r of rouge-l with human relevance = 0.70'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_rouge-l
+  reference:
+    value: 0.7
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-rouge-l
+  statement: 'Table 1: summary-level Pearson r of rouge-l with human relevance = 0.41'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_rouge-l
+  reference:
+    value: 0.41
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-bertscore_p
+  statement: 'Table 1: system-level Pearson r of bertscore_p with human coherence
+    = 0.84'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_bertscore_p
+  reference:
+    value: 0.84
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-bertscore_p
+  statement: 'Table 1: summary-level Pearson r of bertscore_p with human coherence
+    = 0.66'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_bertscore_p
+  reference:
+    value: 0.66
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-bertscore_p
+  statement: 'Table 1: system-level Pearson r of bertscore_p with human consistency
+    = 0.09'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_bertscore_p
+  reference:
+    value: 0.09
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-bertscore_p
+  statement: 'Table 1: summary-level Pearson r of bertscore_p with human consistency
+    = 0.07'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_bertscore_p
+  reference:
+    value: 0.07
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-bertscore_p
+  statement: 'Table 1: system-level Pearson r of bertscore_p with human fluency =
+    0.78'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_bertscore_p
+  reference:
+    value: 0.78
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-bertscore_p
+  statement: 'Table 1: summary-level Pearson r of bertscore_p with human fluency =
+    0.58'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_bertscore_p
+  reference:
+    value: 0.58
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-bertscore_p
+  statement: 'Table 1: system-level Pearson r of bertscore_p with human relevance
+    = 0.53'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_bertscore_p
+  reference:
+    value: 0.53
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-bertscore_p
+  statement: 'Table 1: summary-level Pearson r of bertscore_p with human relevance
+    = 0.32'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_bertscore_p
+  reference:
+    value: 0.32
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-bertscore_r
+  statement: 'Table 1: system-level Pearson r of bertscore_r with human coherence
+    = 0.45'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_bertscore_r
+  reference:
+    value: 0.45
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-bertscore_r
+  statement: 'Table 1: summary-level Pearson r of bertscore_r with human coherence
+    = 0.36'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_bertscore_r
+  reference:
+    value: 0.36
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-bertscore_r
+  statement: 'Table 1: system-level Pearson r of bertscore_r with human consistency
+    = 0.4'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_bertscore_r
+  reference:
+    value: 0.4
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-bertscore_r
+  statement: 'Table 1: summary-level Pearson r of bertscore_r with human consistency
+    = 0.28'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_bertscore_r
+  reference:
+    value: 0.28
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-bertscore_r
+  statement: 'Table 1: system-level Pearson r of bertscore_r with human fluency =
+    0.44'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_bertscore_r
+  reference:
+    value: 0.44
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-bertscore_r
+  statement: 'Table 1: summary-level Pearson r of bertscore_r with human fluency =
+    0.33'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_bertscore_r
+  reference:
+    value: 0.33
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-bertscore_r
+  statement: 'Table 1: system-level Pearson r of bertscore_r with human relevance
+    = 0.68'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_bertscore_r
+  reference:
+    value: 0.68
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-bertscore_r
+  statement: 'Table 1: summary-level Pearson r of bertscore_r with human relevance
+    = 0.43'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_bertscore_r
+  reference:
+    value: 0.43
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-bertscore_f1
+  statement: 'Table 1: system-level Pearson r of bertscore_f1 with human coherence
+    = 0.69'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_bertscore_f1
+  reference:
+    value: 0.69
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-bertscore_f1
+  statement: 'Table 1: summary-level Pearson r of bertscore_f1 with human coherence
+    = 0.55'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_bertscore_f1
+  reference:
+    value: 0.55
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-bertscore_f1
+  statement: 'Table 1: system-level Pearson r of bertscore_f1 with human consistency
+    = 0.24'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_bertscore_f1
+  reference:
+    value: 0.24
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-bertscore_f1
+  statement: 'Table 1: summary-level Pearson r of bertscore_f1 with human consistency
+    = 0.17'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_bertscore_f1
+  reference:
+    value: 0.17
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-bertscore_f1
+  statement: 'Table 1: system-level Pearson r of bertscore_f1 with human fluency =
+    0.65'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_bertscore_f1
+  reference:
+    value: 0.65
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-bertscore_f1
+  statement: 'Table 1: summary-level Pearson r of bertscore_f1 with human fluency
+    = 0.49'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_bertscore_f1
+  reference:
+    value: 0.49
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-bertscore_f1
+  statement: 'Table 1: system-level Pearson r of bertscore_f1 with human relevance
+    = 0.63'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_bertscore_f1
+  reference:
+    value: 0.63
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-bertscore_f1
+  statement: 'Table 1: summary-level Pearson r of bertscore_f1 with human relevance
+    = 0.39'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_bertscore_f1
+  reference:
+    value: 0.39
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-moverscore
+  statement: 'Table 1: system-level Pearson r of moverscore with human coherence =
+    0.57'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_moverscore
+  reference:
+    value: 0.57
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-moverscore
+  statement: 'Table 1: summary-level Pearson r of moverscore with human coherence
+    = 0.45'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_moverscore
+  reference:
+    value: 0.45
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-moverscore
+  statement: 'Table 1: system-level Pearson r of moverscore with human consistency
+    = 0.34'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_moverscore
+  reference:
+    value: 0.34
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-moverscore
+  statement: 'Table 1: summary-level Pearson r of moverscore with human consistency
+    = 0.24'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_moverscore
+  reference:
+    value: 0.24
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-moverscore
+  statement: 'Table 1: system-level Pearson r of moverscore with human fluency = 0.55'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_moverscore
+  reference:
+    value: 0.55
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-moverscore
+  statement: 'Table 1: summary-level Pearson r of moverscore with human fluency =
+    0.41'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_moverscore
+  reference:
+    value: 0.41
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-moverscore
+  statement: 'Table 1: system-level Pearson r of moverscore with human relevance =
+    0.67'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_moverscore
+  reference:
+    value: 0.67
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-moverscore
+  statement: 'Table 1: summary-level Pearson r of moverscore with human relevance
+    = 0.41'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_moverscore
+  reference:
+    value: 0.41
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-sms
+  statement: 'Table 1: system-level Pearson r of sms with human coherence = 0.33'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_sms
+  reference:
+    value: 0.33
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-sms
+  statement: 'Table 1: summary-level Pearson r of sms with human coherence = 0.24'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_sms
+  reference:
+    value: 0.24
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-sms
+  statement: 'Table 1: system-level Pearson r of sms with human consistency = 0.32'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_sms
+  reference:
+    value: 0.32
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-sms
+  statement: 'Table 1: summary-level Pearson r of sms with human consistency = 0.22'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_sms
+  reference:
+    value: 0.22
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-sms
+  statement: 'Table 1: system-level Pearson r of sms with human fluency = 0.30'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_sms
+  reference:
+    value: 0.3
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-sms
+  statement: 'Table 1: summary-level Pearson r of sms with human fluency = 0.21'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_sms
+  reference:
+    value: 0.21
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-sms
+  statement: 'Table 1: system-level Pearson r of sms with human relevance = 0.56'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_sms
+  reference:
+    value: 0.56
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-sms
+  statement: 'Table 1: summary-level Pearson r of sms with human relevance = 0.34'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_sms
+  reference:
+    value: 0.34
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-bartscore_s_h
+  statement: 'Table 1: system-level Pearson r of bartscore_s_h with human coherence
+    = -0.44'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_bartscore_s_h
+  reference:
+    value: -0.44
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-bartscore_s_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_s_h with human coherence
+    = -0.36'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_bartscore_s_h
+  reference:
+    value: -0.36
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-bartscore_s_h
+  statement: 'Table 1: system-level Pearson r of bartscore_s_h with human consistency
+    = 0.65'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_bartscore_s_h
+  reference:
+    value: 0.65
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-bartscore_s_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_s_h with human consistency
+    = 0.44'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_bartscore_s_h
+  reference:
+    value: 0.44
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-bartscore_s_h
+  statement: 'Table 1: system-level Pearson r of bartscore_s_h with human fluency
+    = -0.26'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_bartscore_s_h
+  reference:
+    value: -0.26
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-bartscore_s_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_s_h with human fluency
+    = -0.21'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_bartscore_s_h
+  reference:
+    value: -0.21
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-bartscore_s_h
+  statement: 'Table 1: system-level Pearson r of bartscore_s_h with human relevance
+    = 0.26'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_bartscore_s_h
+  reference:
+    value: 0.26
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-bartscore_s_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_s_h with human relevance
+    = 0.17'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_bartscore_s_h
+  reference:
+    value: 0.17
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-bartscore_h
+  statement: 'Table 1: system-level Pearson r of bartscore_h with human coherence
+    = 0.15'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_bartscore_h
+  reference:
+    value: 0.15
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-bartscore_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_h with human coherence
+    = 0.09'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_bartscore_h
+  reference:
+    value: 0.09
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-bartscore_h
+  statement: 'Table 1: system-level Pearson r of bartscore_h with human consistency
+    = -0.08'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_bartscore_h
+  reference:
+    value: -0.08
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-bartscore_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_h with human consistency
+    = -0.06'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_bartscore_h
+  reference:
+    value: -0.06
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-bartscore_h
+  statement: 'Table 1: system-level Pearson r of bartscore_h with human fluency =
+    0.23'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_bartscore_h
+  reference:
+    value: 0.23
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-bartscore_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_h with human fluency =
+    0.17'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_bartscore_h
+  reference:
+    value: 0.17
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-bartscore_h
+  statement: 'Table 1: system-level Pearson r of bartscore_h with human relevance
+    = -0.04'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_bartscore_h
+  reference:
+    value: -0.04
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-bartscore_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_h with human relevance
+    = -0.04'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_bartscore_h
+  reference:
+    value: -0.04
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-bartscore_h_r
+  statement: 'Table 1: system-level Pearson r of bartscore_h_r with human coherence
+    = 0.48'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_bartscore_h_r
+  reference:
+    value: 0.48
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-bartscore_h_r
+  statement: 'Table 1: summary-level Pearson r of bartscore_h_r with human coherence
+    = 0.36'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_bartscore_h_r
+  reference:
+    value: 0.36
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-bartscore_h_r
+  statement: 'Table 1: system-level Pearson r of bartscore_h_r with human consistency
+    = 0.5'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_bartscore_h_r
+  reference:
+    value: 0.5
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-bartscore_h_r
+  statement: 'Table 1: summary-level Pearson r of bartscore_h_r with human consistency
+    = 0.32'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_bartscore_h_r
+  reference:
+    value: 0.32
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-bartscore_h_r
+  statement: 'Table 1: system-level Pearson r of bartscore_h_r with human fluency
+    = 0.48'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_bartscore_h_r
+  reference:
+    value: 0.48
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-bartscore_h_r
+  statement: 'Table 1: summary-level Pearson r of bartscore_h_r with human fluency
+    = 0.34'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_bartscore_h_r
+  reference:
+    value: 0.34
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-bartscore_h_r
+  statement: 'Table 1: system-level Pearson r of bartscore_h_r with human relevance
+    = 0.76'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_bartscore_h_r
+  reference:
+    value: 0.76
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-bartscore_h_r
+  statement: 'Table 1: summary-level Pearson r of bartscore_h_r with human relevance
+    = 0.45'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_bartscore_h_r
+  reference:
+    value: 0.45
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-bartscore_r_h
+  statement: 'Table 1: system-level Pearson r of bartscore_r_h with human coherence
+    = 0.85'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_bartscore_r_h
+  reference:
+    value: 0.85
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-bartscore_r_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_r_h with human coherence
+    = 0.6'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_bartscore_r_h
+  reference:
+    value: 0.6
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-bartscore_r_h
+  statement: 'Table 1: system-level Pearson r of bartscore_r_h with human consistency
+    = 0.29'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_bartscore_r_h
+  reference:
+    value: 0.29
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-bartscore_r_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_r_h with human consistency
+    = 0.21'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_bartscore_r_h
+  reference:
+    value: 0.21
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-bartscore_r_h
+  statement: 'Table 1: system-level Pearson r of bartscore_r_h with human fluency
+    = 0.85'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_bartscore_r_h
+  reference:
+    value: 0.85
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-bartscore_r_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_r_h with human fluency
+    = 0.59'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_bartscore_r_h
+  reference:
+    value: 0.59
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-bartscore_r_h
+  statement: 'Table 1: system-level Pearson r of bartscore_r_h with human relevance
+    = 0.69'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_bartscore_r_h
+  reference:
+    value: 0.69
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-bartscore_r_h
+  statement: 'Table 1: summary-level Pearson r of bartscore_r_h with human relevance
+    = 0.38'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_bartscore_r_h
+  reference:
+    value: 0.38
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-blanc_help
+  statement: 'Table 1: system-level Pearson r of blanc_help with human coherence =
+    -0.79'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_blanc_help
+  reference:
+    value: -0.79
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-blanc_help
+  statement: 'Table 1: summary-level Pearson r of blanc_help with human coherence
+    = -0.56'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_blanc_help
+  reference:
+    value: -0.56
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-blanc_help
+  statement: 'Table 1: system-level Pearson r of blanc_help with human consistency
+    = 0.52'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_blanc_help
+  reference:
+    value: 0.52
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-blanc_help
+  statement: 'Table 1: summary-level Pearson r of blanc_help with human consistency
+    = 0.36'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_blanc_help
+  reference:
+    value: 0.36
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-blanc_help
+  statement: 'Table 1: system-level Pearson r of blanc_help with human fluency = -0.64'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_blanc_help
+  reference:
+    value: -0.64
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-blanc_help
+  statement: 'Table 1: summary-level Pearson r of blanc_help with human fluency =
+    -0.43'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_blanc_help
+  reference:
+    value: -0.43
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-blanc_help
+  statement: 'Table 1: system-level Pearson r of blanc_help with human relevance =
+    0.11'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_blanc_help
+  reference:
+    value: 0.11
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-blanc_help
+  statement: 'Table 1: summary-level Pearson r of blanc_help with human relevance
+    = 0.11'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_blanc_help
+  reference:
+    value: 0.11
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-blanc_tune
+  statement: 'Table 1: system-level Pearson r of blanc_tune with human coherence =
+    -0.82'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_blanc_tune
+  reference:
+    value: -0.82
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-blanc_tune
+  statement: 'Table 1: summary-level Pearson r of blanc_tune with human coherence
+    = -0.59'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_blanc_tune
+  reference:
+    value: -0.59
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-blanc_tune
+  statement: 'Table 1: system-level Pearson r of blanc_tune with human consistency
+    = 0.48'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_blanc_tune
+  reference:
+    value: 0.48
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-blanc_tune
+  statement: 'Table 1: summary-level Pearson r of blanc_tune with human consistency
+    = 0.3'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_blanc_tune
+  reference:
+    value: 0.3
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-blanc_tune
+  statement: 'Table 1: system-level Pearson r of blanc_tune with human fluency = -0.68'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_blanc_tune
+  reference:
+    value: -0.68
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-blanc_tune
+  statement: 'Table 1: summary-level Pearson r of blanc_tune with human fluency =
+    -0.46'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_blanc_tune
+  reference:
+    value: -0.46
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-blanc_tune
+  statement: 'Table 1: system-level Pearson r of blanc_tune with human relevance =
+    0.06'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_blanc_tune
+  reference:
+    value: 0.06
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-blanc_tune
+  statement: 'Table 1: summary-level Pearson r of blanc_tune with human relevance
+    = 0.07'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_blanc_tune
+  reference:
+    value: 0.07
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-feqa_score
+  statement: 'Table 1: system-level Pearson r of feqa_score with human coherence =
+    0.89'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_feqa_score
+  reference:
+    value: 0.89
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-feqa_score
+  statement: 'Table 1: summary-level Pearson r of feqa_score with human coherence
+    = 0.41'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_feqa_score
+  reference:
+    value: 0.41
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-feqa_score
+  statement: 'Table 1: system-level Pearson r of feqa_score with human consistency
+    = 0.37'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_feqa_score
+  reference:
+    value: 0.37
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-feqa_score
+  statement: 'Table 1: summary-level Pearson r of feqa_score with human consistency
+    = 0.15'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_feqa_score
+  reference:
+    value: 0.15
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-feqa_score
+  statement: 'Table 1: system-level Pearson r of feqa_score with human fluency = 0.92'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_feqa_score
+  reference:
+    value: 0.92
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-feqa_score
+  statement: 'Table 1: summary-level Pearson r of feqa_score with human fluency =
+    0.4'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_feqa_score
+  reference:
+    value: 0.4
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-feqa_score
+  statement: 'Table 1: system-level Pearson r of feqa_score with human relevance =
+    0.63'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_feqa_score
+  reference:
+    value: 0.63
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-feqa_score
+  statement: 'Table 1: summary-level Pearson r of feqa_score with human relevance
+    = 0.22'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_feqa_score
+  reference:
+    value: 0.22
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-questeval
+  statement: 'Table 1: system-level Pearson r of questeval with human coherence =
+    0.1'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_questeval
+  reference:
+    value: 0.1
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-questeval
+  statement: 'Table 1: summary-level Pearson r of questeval with human coherence =
+    0.04'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_questeval
+  reference:
+    value: 0.04
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-questeval
+  statement: 'Table 1: system-level Pearson r of questeval with human consistency
+    = 0.89'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_questeval
+  reference:
+    value: 0.89
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-questeval
+  statement: 'Table 1: summary-level Pearson r of questeval with human consistency
+    = 0.3'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_questeval
+  reference:
+    value: 0.3
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-questeval
+  statement: 'Table 1: system-level Pearson r of questeval with human fluency = 0.31'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_questeval
+  reference:
+    value: 0.31
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-questeval
+  statement: 'Table 1: summary-level Pearson r of questeval with human fluency = 0.08'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_questeval
+  reference:
+    value: 0.08
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-questeval
+  statement: 'Table 1: system-level Pearson r of questeval with human relevance =
+    0.72'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_questeval
+  reference:
+    value: 0.72
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-questeval
+  statement: 'Table 1: summary-level Pearson r of questeval with human relevance =
+    0.24'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_questeval
+  reference:
+    value: 0.24
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-summaqa_prob
+  statement: 'Table 1: system-level Pearson r of summaqa_prob with human coherence
+    = -0.66'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_summaqa_prob
+  reference:
+    value: -0.66
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-summaqa_prob
+  statement: 'Table 1: summary-level Pearson r of summaqa_prob with human coherence
+    = -0.34'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_summaqa_prob
+  reference:
+    value: -0.34
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-summaqa_prob
+  statement: 'Table 1: system-level Pearson r of summaqa_prob with human consistency
+    = 0.64'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_summaqa_prob
+  reference:
+    value: 0.64
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-summaqa_prob
+  statement: 'Table 1: summary-level Pearson r of summaqa_prob with human consistency
+    = 0.33'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_summaqa_prob
+  reference:
+    value: 0.33
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-summaqa_prob
+  statement: 'Table 1: system-level Pearson r of summaqa_prob with human fluency =
+    -0.52'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_summaqa_prob
+  reference:
+    value: -0.52
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-summaqa_prob
+  statement: 'Table 1: summary-level Pearson r of summaqa_prob with human fluency
+    = -0.26'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_summaqa_prob
+  reference:
+    value: -0.26
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-summaqa_prob
+  statement: 'Table 1: system-level Pearson r of summaqa_prob with human relevance
+    = 0.23'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_summaqa_prob
+  reference:
+    value: 0.23
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-summaqa_prob
+  statement: 'Table 1: summary-level Pearson r of summaqa_prob with human relevance
+    = 0.13'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_summaqa_prob
+  reference:
+    value: 0.13
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-summaqa_fscore
+  statement: 'Table 1: system-level Pearson r of summaqa_fscore with human coherence
+    = -0.74'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_summaqa_fscore
+  reference:
+    value: -0.74
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-summaqa_fscore
+  statement: 'Table 1: summary-level Pearson r of summaqa_fscore with human coherence
+    = -0.32'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_summaqa_fscore
+  reference:
+    value: -0.32
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-summaqa_fscore
+  statement: 'Table 1: system-level Pearson r of summaqa_fscore with human consistency
+    = 0.55'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_summaqa_fscore
+  reference:
+    value: 0.55
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-summaqa_fscore
+  statement: 'Table 1: summary-level Pearson r of summaqa_fscore with human consistency
+    = 0.24'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_summaqa_fscore
+  reference:
+    value: 0.24
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-summaqa_fscore
+  statement: 'Table 1: system-level Pearson r of summaqa_fscore with human fluency
+    = -0.59'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_summaqa_fscore
+  reference:
+    value: -0.59
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-summaqa_fscore
+  statement: 'Table 1: summary-level Pearson r of summaqa_fscore with human fluency
+    = -0.24'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_summaqa_fscore
+  reference:
+    value: -0.24
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-summaqa_fscore
+  statement: 'Table 1: system-level Pearson r of summaqa_fscore with human relevance
+    = 0.16'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_summaqa_fscore
+  reference:
+    value: 0.16
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-summaqa_fscore
+  statement: 'Table 1: summary-level Pearson r of summaqa_fscore with human relevance
+    = 0.07'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_summaqa_fscore
+  reference:
+    value: 0.07
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-ppl
+  statement: 'Table 1: system-level Pearson r of ppl with human coherence = 0.17'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_ppl
+  reference:
+    value: 0.17
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-ppl
+  statement: 'Table 1: summary-level Pearson r of ppl with human coherence = 0.06'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_ppl
+  reference:
+    value: 0.06
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-ppl
+  statement: 'Table 1: system-level Pearson r of ppl with human consistency = -0.48'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_ppl
+  reference:
+    value: -0.48
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-ppl
+  statement: 'Table 1: summary-level Pearson r of ppl with human consistency = -0.25'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_ppl
+  reference:
+    value: -0.25
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-ppl
+  statement: 'Table 1: system-level Pearson r of ppl with human fluency = -0.02'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_ppl
+  reference:
+    value: -0.02
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-ppl
+  statement: 'Table 1: summary-level Pearson r of ppl with human fluency = -0.08'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_ppl
+  reference:
+    value: -0.08
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-ppl
+  statement: 'Table 1: system-level Pearson r of ppl with human relevance = -0.35'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_ppl
+  reference:
+    value: -0.35
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-ppl
+  statement: 'Table 1: summary-level Pearson r of ppl with human relevance = -0.17'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_ppl
+  reference:
+    value: -0.17
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-chrf
+  statement: 'Table 1: system-level Pearson r of chrf with human coherence = 0.43'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_chrf
+  reference:
+    value: 0.43
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-chrf
+  statement: 'Table 1: summary-level Pearson r of chrf with human coherence = 0.34'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_chrf
+  reference:
+    value: 0.34
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-chrf
+  statement: 'Table 1: system-level Pearson r of chrf with human consistency = 0.41'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_chrf
+  reference:
+    value: 0.41
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-chrf
+  statement: 'Table 1: summary-level Pearson r of chrf with human consistency = 0.28'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_chrf
+  reference:
+    value: 0.28
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-chrf
+  statement: 'Table 1: system-level Pearson r of chrf with human fluency = 0.42'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_chrf
+  reference:
+    value: 0.42
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-chrf
+  statement: 'Table 1: summary-level Pearson r of chrf with human fluency = 0.32'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_chrf
+  reference:
+    value: 0.32
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-chrf
+  statement: 'Table 1: system-level Pearson r of chrf with human relevance = 0.68'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_chrf
+  reference:
+    value: 0.68
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-chrf
+  statement: 'Table 1: summary-level Pearson r of chrf with human relevance = 0.42'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_chrf
+  reference:
+    value: 0.42
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-Bleu_1
+  statement: 'Table 1: system-level Pearson r of Bleu_1 with human coherence = 0.41'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_Bleu_1
+  reference:
+    value: 0.41
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-Bleu_1
+  statement: 'Table 1: summary-level Pearson r of Bleu_1 with human coherence = 0.33'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_Bleu_1
+  reference:
+    value: 0.33
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-Bleu_1
+  statement: 'Table 1: system-level Pearson r of Bleu_1 with human consistency = 0.29'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_Bleu_1
+  reference:
+    value: 0.29
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-Bleu_1
+  statement: 'Table 1: summary-level Pearson r of Bleu_1 with human consistency =
+    0.2'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_Bleu_1
+  reference:
+    value: 0.2
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-Bleu_1
+  statement: 'Table 1: system-level Pearson r of Bleu_1 with human fluency = 0.37'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_Bleu_1
+  reference:
+    value: 0.37
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-Bleu_1
+  statement: 'Table 1: summary-level Pearson r of Bleu_1 with human fluency = 0.28'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_Bleu_1
+  reference:
+    value: 0.28
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-Bleu_1
+  statement: 'Table 1: system-level Pearson r of Bleu_1 with human relevance = 0.57'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_Bleu_1
+  reference:
+    value: 0.57
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-Bleu_1
+  statement: 'Table 1: summary-level Pearson r of Bleu_1 with human relevance = 0.35'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_Bleu_1
+  reference:
+    value: 0.35
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-Bleu_2
+  statement: 'Table 1: system-level Pearson r of Bleu_2 with human coherence = 0.34'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_Bleu_2
+  reference:
+    value: 0.34
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-Bleu_2
+  statement: 'Table 1: summary-level Pearson r of Bleu_2 with human coherence = 0.28'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_Bleu_2
+  reference:
+    value: 0.28
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-Bleu_2
+  statement: 'Table 1: system-level Pearson r of Bleu_2 with human consistency = 0.29'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_Bleu_2
+  reference:
+    value: 0.29
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-Bleu_2
+  statement: 'Table 1: summary-level Pearson r of Bleu_2 with human consistency =
+    0.21'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_Bleu_2
+  reference:
+    value: 0.21
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-Bleu_2
+  statement: 'Table 1: system-level Pearson r of Bleu_2 with human fluency = 0.29'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_Bleu_2
+  reference:
+    value: 0.29
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-Bleu_2
+  statement: 'Table 1: summary-level Pearson r of Bleu_2 with human fluency = 0.23'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_Bleu_2
+  reference:
+    value: 0.23
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-Bleu_2
+  statement: 'Table 1: system-level Pearson r of Bleu_2 with human relevance = 0.54'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_Bleu_2
+  reference:
+    value: 0.54
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-Bleu_2
+  statement: 'Table 1: summary-level Pearson r of Bleu_2 with human relevance = 0.35'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_Bleu_2
+  reference:
+    value: 0.35
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-Bleu_3
+  statement: 'Table 1: system-level Pearson r of Bleu_3 with human coherence = 0.3'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_Bleu_3
+  reference:
+    value: 0.3
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-Bleu_3
+  statement: 'Table 1: summary-level Pearson r of Bleu_3 with human coherence = 0.25'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_Bleu_3
+  reference:
+    value: 0.25
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-Bleu_3
+  statement: 'Table 1: system-level Pearson r of Bleu_3 with human consistency = 0.27'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_Bleu_3
+  reference:
+    value: 0.27
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-Bleu_3
+  statement: 'Table 1: summary-level Pearson r of Bleu_3 with human consistency =
+    0.2'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_Bleu_3
+  reference:
+    value: 0.2
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-Bleu_3
+  statement: 'Table 1: system-level Pearson r of Bleu_3 with human fluency = 0.25'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_Bleu_3
+  reference:
+    value: 0.25
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-Bleu_3
+  statement: 'Table 1: summary-level Pearson r of Bleu_3 with human fluency = 0.2'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_Bleu_3
+  reference:
+    value: 0.2
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-Bleu_3
+  statement: 'Table 1: system-level Pearson r of Bleu_3 with human relevance = 0.51'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_Bleu_3
+  reference:
+    value: 0.51
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-Bleu_3
+  statement: 'Table 1: summary-level Pearson r of Bleu_3 with human relevance = 0.33'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_Bleu_3
+  reference:
+    value: 0.33
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-Bleu_4
+  statement: 'Table 1: system-level Pearson r of Bleu_4 with human coherence = 0.25'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_Bleu_4
+  reference:
+    value: 0.25
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-Bleu_4
+  statement: 'Table 1: summary-level Pearson r of Bleu_4 with human coherence = 0.21'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_Bleu_4
+  reference:
+    value: 0.21
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-Bleu_4
+  statement: 'Table 1: system-level Pearson r of Bleu_4 with human consistency = 0.27'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_Bleu_4
+  reference:
+    value: 0.27
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-Bleu_4
+  statement: 'Table 1: summary-level Pearson r of Bleu_4 with human consistency =
+    0.19'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_Bleu_4
+  reference:
+    value: 0.19
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-Bleu_4
+  statement: 'Table 1: system-level Pearson r of Bleu_4 with human fluency = 0.2'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_Bleu_4
+  reference:
+    value: 0.2
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-Bleu_4
+  statement: 'Table 1: summary-level Pearson r of Bleu_4 with human fluency = 0.16'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_Bleu_4
+  reference:
+    value: 0.16
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-Bleu_4
+  statement: 'Table 1: system-level Pearson r of Bleu_4 with human relevance = 0.49'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_Bleu_4
+  reference:
+    value: 0.49
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-Bleu_4
+  statement: 'Table 1: summary-level Pearson r of Bleu_4 with human relevance = 0.32'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_Bleu_4
+  reference:
+    value: 0.32
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-METEOR
+  statement: 'Table 1: system-level Pearson r of METEOR with human coherence = 0.38'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_METEOR
+  reference:
+    value: 0.38
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-METEOR
+  statement: 'Table 1: summary-level Pearson r of METEOR with human coherence = 0.31'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_METEOR
+  reference:
+    value: 0.31
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-METEOR
+  statement: 'Table 1: system-level Pearson r of METEOR with human consistency = 0.36'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_METEOR
+  reference:
+    value: 0.36
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-METEOR
+  statement: 'Table 1: summary-level Pearson r of METEOR with human consistency =
+    0.26'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_METEOR
+  reference:
+    value: 0.26
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-METEOR
+  statement: 'Table 1: system-level Pearson r of METEOR with human fluency = 0.35'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_METEOR
+  reference:
+    value: 0.35
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-METEOR
+  statement: 'Table 1: summary-level Pearson r of METEOR with human fluency = 0.28'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_METEOR
+  reference:
+    value: 0.28
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-METEOR
+  statement: 'Table 1: system-level Pearson r of METEOR with human relevance = 0.62'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_METEOR
+  reference:
+    value: 0.62
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-METEOR
+  statement: 'Table 1: summary-level Pearson r of METEOR with human relevance = 0.4'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_METEOR
+  reference:
+    value: 0.4
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-EmbeddingAverageCosineSimilarity
+  statement: 'Table 1: system-level Pearson r of EmbeddingAverageCosineSimilarity
+    with human coherence = 0.78'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_EmbeddingAverageCosineSimilarity
+  reference:
+    value: 0.78
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-EmbeddingAverageCosineSimilarity
+  statement: 'Table 1: summary-level Pearson r of EmbeddingAverageCosineSimilarity
+    with human coherence = 0.53'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_EmbeddingAverageCosineSimilarity
+  reference:
+    value: 0.53
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-EmbeddingAverageCosineSimilarity
+  statement: 'Table 1: system-level Pearson r of EmbeddingAverageCosineSimilarity
+    with human consistency = 0.12'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_EmbeddingAverageCosineSimilarity
+  reference:
+    value: 0.12
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-EmbeddingAverageCosineSimilarity
+  statement: 'Table 1: summary-level Pearson r of EmbeddingAverageCosineSimilarity
+    with human consistency = 0.09'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_EmbeddingAverageCosineSimilarity
+  reference:
+    value: 0.09
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-EmbeddingAverageCosineSimilarity
+  statement: 'Table 1: system-level Pearson r of EmbeddingAverageCosineSimilarity
+    with human fluency = 0.77'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_EmbeddingAverageCosineSimilarity
+  reference:
+    value: 0.77
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-EmbeddingAverageCosineSimilarity
+  statement: 'Table 1: summary-level Pearson r of EmbeddingAverageCosineSimilarity
+    with human fluency = 0.51'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_EmbeddingAverageCosineSimilarity
+  reference:
+    value: 0.51
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-EmbeddingAverageCosineSimilarity
+  statement: 'Table 1: system-level Pearson r of EmbeddingAverageCosineSimilarity
+    with human relevance = 0.59'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_EmbeddingAverageCosineSimilarity
+  reference:
+    value: 0.59
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-EmbeddingAverageCosineSimilarity
+  statement: 'Table 1: summary-level Pearson r of EmbeddingAverageCosineSimilarity
+    with human relevance = 0.31'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_EmbeddingAverageCosineSimilarity
+  reference:
+    value: 0.31
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-VectorExtremaCosineSimilarity
+  statement: 'Table 1: system-level Pearson r of VectorExtremaCosineSimilarity with
+    human coherence = 0.56'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_VectorExtremaCosineSimilarity
+  reference:
+    value: 0.56
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-VectorExtremaCosineSimilarity
+  statement: 'Table 1: summary-level Pearson r of VectorExtremaCosineSimilarity with
+    human coherence = 0.43'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_VectorExtremaCosineSimilarity
+  reference:
+    value: 0.43
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-VectorExtremaCosineSimilarity
+  statement: 'Table 1: system-level Pearson r of VectorExtremaCosineSimilarity with
+    human consistency = 0.3'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_VectorExtremaCosineSimilarity
+  reference:
+    value: 0.3
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-VectorExtremaCosineSimilarity
+  statement: 'Table 1: summary-level Pearson r of VectorExtremaCosineSimilarity with
+    human consistency = 0.2'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_VectorExtremaCosineSimilarity
+  reference:
+    value: 0.2
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-VectorExtremaCosineSimilarity
+  statement: 'Table 1: system-level Pearson r of VectorExtremaCosineSimilarity with
+    human fluency = 0.53'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_VectorExtremaCosineSimilarity
+  reference:
+    value: 0.53
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-VectorExtremaCosineSimilarity
+  statement: 'Table 1: summary-level Pearson r of VectorExtremaCosineSimilarity with
+    human fluency = 0.39'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_VectorExtremaCosineSimilarity
+  reference:
+    value: 0.39
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-VectorExtremaCosineSimilarity
+  statement: 'Table 1: system-level Pearson r of VectorExtremaCosineSimilarity with
+    human relevance = 0.64'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_VectorExtremaCosineSimilarity
+  reference:
+    value: 0.64
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-VectorExtremaCosineSimilarity
+  statement: 'Table 1: summary-level Pearson r of VectorExtremaCosineSimilarity with
+    human relevance = 0.38'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_VectorExtremaCosineSimilarity
+  reference:
+    value: 0.38
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-GreedyMatchingScore
+  statement: 'Table 1: system-level Pearson r of GreedyMatchingScore with human coherence
+    = 0.56'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_GreedyMatchingScore
+  reference:
+    value: 0.56
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-GreedyMatchingScore
+  statement: 'Table 1: summary-level Pearson r of GreedyMatchingScore with human coherence
+    = 0.42'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_GreedyMatchingScore
+  reference:
+    value: 0.42
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-GreedyMatchingScore
+  statement: 'Table 1: system-level Pearson r of GreedyMatchingScore with human consistency
+    = 0.3'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_GreedyMatchingScore
+  reference:
+    value: 0.3
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-GreedyMatchingScore
+  statement: 'Table 1: summary-level Pearson r of GreedyMatchingScore with human consistency
+    = 0.2'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_GreedyMatchingScore
+  reference:
+    value: 0.2
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-GreedyMatchingScore
+  statement: 'Table 1: system-level Pearson r of GreedyMatchingScore with human fluency
+    = 0.54'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_GreedyMatchingScore
+  reference:
+    value: 0.54
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-GreedyMatchingScore
+  statement: 'Table 1: summary-level Pearson r of GreedyMatchingScore with human fluency
+    = 0.4'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_GreedyMatchingScore
+  reference:
+    value: 0.4
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-GreedyMatchingScore
+  statement: 'Table 1: system-level Pearson r of GreedyMatchingScore with human relevance
+    = 0.65'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_GreedyMatchingScore
+  reference:
+    value: 0.65
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-GreedyMatchingScore
+  statement: 'Table 1: summary-level Pearson r of GreedyMatchingScore with human relevance
+    = 0.37'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_GreedyMatchingScore
+  reference:
+    value: 0.37
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-factcc_cls
+  statement: 'Table 1: system-level Pearson r of factcc_cls with human coherence =
+    -0.83'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_factcc_cls
+  reference:
+    value: -0.83
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-factcc_cls
+  statement: 'Table 1: summary-level Pearson r of factcc_cls with human coherence
+    = -0.5'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_factcc_cls
+  reference:
+    value: -0.5
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-factcc_cls
+  statement: 'Table 1: system-level Pearson r of factcc_cls with human consistency
+    = 0.45'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_factcc_cls
+  reference:
+    value: 0.45
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-factcc_cls
+  statement: 'Table 1: summary-level Pearson r of factcc_cls with human consistency
+    = 0.21'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_factcc_cls
+  reference:
+    value: 0.21
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-factcc_cls
+  statement: 'Table 1: system-level Pearson r of factcc_cls with human fluency = -0.73'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_factcc_cls
+  reference:
+    value: -0.73
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-factcc_cls
+  statement: 'Table 1: summary-level Pearson r of factcc_cls with human fluency =
+    -0.41'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_factcc_cls
+  reference:
+    value: -0.41
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-factcc_cls
+  statement: 'Table 1: system-level Pearson r of factcc_cls with human relevance =
+    0'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_factcc_cls
+  reference:
+    value: 0.0
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-factcc_cls
+  statement: 'Table 1: summary-level Pearson r of factcc_cls with human relevance
+    = -0.04'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_factcc_cls
+  reference:
+    value: -0.04
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Coherence-dae
+  statement: 'Table 1: system-level Pearson r of dae with human coherence = -0.79'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Coherence_dae
+  reference:
+    value: -0.79
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Coherence-dae
+  statement: 'Table 1: summary-level Pearson r of dae with human coherence = -0.53'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Coherence_dae
+  reference:
+    value: -0.53
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Consistency-dae
+  statement: 'Table 1: system-level Pearson r of dae with human consistency = 0.51'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Consistency_dae
+  reference:
+    value: 0.51
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Consistency-dae
+  statement: 'Table 1: summary-level Pearson r of dae with human consistency = 0.27'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Consistency_dae
+  reference:
+    value: 0.27
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Fluency-dae
+  statement: 'Table 1: system-level Pearson r of dae with human fluency = -0.67'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Fluency_dae
+  reference:
+    value: -0.67
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Fluency-dae
+  statement: 'Table 1: summary-level Pearson r of dae with human fluency = -0.43'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Fluency_dae
+  reference:
+    value: -0.43
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sys-Relevance-dae
+  statement: 'Table 1: system-level Pearson r of dae with human relevance = 0.04'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sys_Relevance_dae
+  reference:
+    value: 0.04
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T1-sum-Relevance-dae
+  statement: 'Table 1: summary-level Pearson r of dae with human relevance = 0'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: sum_Relevance_dae
+  reference:
+    value: 0.0
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 1
+- id: T2-Coherence-GOLD
+  statement: 'Table 2: GOLD average human coherence rating = 4.76'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_GOLD
+  reference:
+    value: 4.76
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-GOLD
+  statement: 'Table 2: GOLD average human consistency rating = 4.917'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_GOLD
+  reference:
+    value: 4.917
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-GOLD
+  statement: 'Table 2: GOLD average human fluency rating = 4.88'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_GOLD
+  reference:
+    value: 4.88
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-GOLD
+  statement: 'Table 2: GOLD average human relevance rating = 4.287'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_GOLD
+  reference:
+    value: 4.287
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-GOLD
+  statement: 'Table 2: GOLD R-1 (ROUGE) = 1.000'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_GOLD
+  reference:
+    value: 1.0
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-GOLD
+  statement: 'Table 2: GOLD R-2 (ROUGE) = 1.000'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_GOLD
+  reference:
+    value: 1.0
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-GOLD
+  statement: 'Table 2: GOLD R-L (ROUGE) = 1.000'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_GOLD
+  reference:
+    value: 1.0
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-LONGEST_3
+  statement: 'Table 2: LONGEST_3 average human coherence rating = 1.423'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_LONGEST_3
+  reference:
+    value: 1.423
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-LONGEST_3
+  statement: 'Table 2: LONGEST_3 average human consistency rating = 4.967'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_LONGEST_3
+  reference:
+    value: 4.967
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-LONGEST_3
+  statement: 'Table 2: LONGEST_3 average human fluency rating = 2.98'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_LONGEST_3
+  reference:
+    value: 2.98
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-LONGEST_3
+  statement: 'Table 2: LONGEST_3 average human relevance rating = 3.117'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_LONGEST_3
+  reference:
+    value: 3.117
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-LONGEST_3
+  statement: 'Table 2: LONGEST_3 R-1 (ROUGE) = 0.304'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_LONGEST_3
+  reference:
+    value: 0.304
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-LONGEST_3
+  statement: 'Table 2: LONGEST_3 R-2 (ROUGE) = 0.092'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_LONGEST_3
+  reference:
+    value: 0.092
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-LONGEST_3
+  statement: 'Table 2: LONGEST_3 R-L (ROUGE) = 0.267'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_LONGEST_3
+  reference:
+    value: 0.267
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-LEAD_3
+  statement: 'Table 2: LEAD_3 average human coherence rating = 2.42'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_LEAD_3
+  reference:
+    value: 2.42
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-LEAD_3
+  statement: 'Table 2: LEAD_3 average human consistency rating = 4.937'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_LEAD_3
+  reference:
+    value: 4.937
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-LEAD_3
+  statement: 'Table 2: LEAD_3 average human fluency rating = 3.103'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_LEAD_3
+  reference:
+    value: 3.103
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-LEAD_3
+  statement: 'Table 2: LEAD_3 average human relevance rating = 2.82'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_LEAD_3
+  reference:
+    value: 2.82
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-LEAD_3
+  statement: 'Table 2: LEAD_3 R-1 (ROUGE) = 0.309'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_LEAD_3
+  reference:
+    value: 0.309
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-LEAD_3
+  statement: 'Table 2: LEAD_3 R-2 (ROUGE) = 0.092'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_LEAD_3
+  reference:
+    value: 0.092
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-LEAD_3
+  statement: 'Table 2: LEAD_3 R-L (ROUGE) = 0.296'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_LEAD_3
+  reference:
+    value: 0.296
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-PGN
+  statement: 'Table 2: PGN average human coherence rating = 3.487'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_PGN
+  reference:
+    value: 3.487
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-PGN
+  statement: 'Table 2: PGN average human consistency rating = 2.253'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_PGN
+  reference:
+    value: 2.253
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-PGN
+  statement: 'Table 2: PGN average human fluency rating = 3.523'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_PGN
+  reference:
+    value: 3.523
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-PGN
+  statement: 'Table 2: PGN average human relevance rating = 1.707'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_PGN
+  reference:
+    value: 1.707
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-PGN
+  statement: 'Table 2: PGN R-1 (ROUGE) = 0.356'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_PGN
+  reference:
+    value: 0.356
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-PGN
+  statement: 'Table 2: PGN R-2 (ROUGE) = 0.126'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_PGN
+  reference:
+    value: 0.126
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-PGN
+  statement: 'Table 2: PGN R-L (ROUGE) = 0.357'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_PGN
+  reference:
+    value: 0.357
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-Transformer
+  statement: 'Table 2: Transformer average human coherence rating = 3.28'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_Transformer
+  reference:
+    value: 3.28
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-Transformer
+  statement: 'Table 2: Transformer average human consistency rating = 1.423'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_Transformer
+  reference:
+    value: 1.423
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-Transformer
+  statement: 'Table 2: Transformer average human fluency rating = 3.667'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_Transformer
+  reference:
+    value: 3.667
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-Transformer
+  statement: 'Table 2: Transformer average human relevance rating = 1.447'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_Transformer
+  reference:
+    value: 1.447
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-Transformer
+  statement: 'Table 2: Transformer R-1 (ROUGE) = 0.329'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_Transformer
+  reference:
+    value: 0.329
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-Transformer
+  statement: 'Table 2: Transformer R-2 (ROUGE) = 0.098'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_Transformer
+  reference:
+    value: 0.098
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-Transformer
+  statement: 'Table 2: Transformer R-L (ROUGE) = 0.319'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_Transformer
+  reference:
+    value: 0.319
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-BART
+  statement: 'Table 2: BART average human coherence rating = 4.54'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_BART
+  reference:
+    value: 4.54
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-BART
+  statement: 'Table 2: BART average human consistency rating = 4.29'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_BART
+  reference:
+    value: 4.29
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-BART
+  statement: 'Table 2: BART average human fluency rating = 4.99'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_BART
+  reference:
+    value: 4.99
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-BART
+  statement: 'Table 2: BART average human relevance rating = 3.363'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_BART
+  reference:
+    value: 3.363
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-BART
+  statement: 'Table 2: BART R-1 (ROUGE) = 0.533'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_BART
+  reference:
+    value: 0.533
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-BART
+  statement: 'Table 2: BART R-2 (ROUGE) = 0.299'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_BART
+  reference:
+    value: 0.299
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-BART
+  statement: 'Table 2: BART R-L (ROUGE) = 0.521'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_BART
+  reference:
+    value: 0.521
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-PEGASUS
+  statement: 'Table 2: PEGASUS average human coherence rating = 4.53'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_PEGASUS
+  reference:
+    value: 4.53
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-PEGASUS
+  statement: 'Table 2: PEGASUS average human consistency rating = 4.427'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_PEGASUS
+  reference:
+    value: 4.427
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-PEGASUS
+  statement: 'Table 2: PEGASUS average human fluency rating = 4.95'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_PEGASUS
+  reference:
+    value: 4.95
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-PEGASUS
+  statement: 'Table 2: PEGASUS average human relevance rating = 3.203'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_PEGASUS
+  reference:
+    value: 3.203
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-PEGASUS
+  statement: 'Table 2: PEGASUS R-1 (ROUGE) = 0.508'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_PEGASUS
+  reference:
+    value: 0.508
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-PEGASUS
+  statement: 'Table 2: PEGASUS R-2 (ROUGE) = 0.254'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_PEGASUS
+  reference:
+    value: 0.254
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-PEGASUS
+  statement: 'Table 2: PEGASUS R-L (ROUGE) = 0.476'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_PEGASUS
+  reference:
+    value: 0.476
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-UniLM
+  statement: 'Table 2: UniLM average human coherence rating = 4.293'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_UniLM
+  reference:
+    value: 4.293
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-UniLM
+  statement: 'Table 2: UniLM average human consistency rating = 3.827'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_UniLM
+  reference:
+    value: 3.827
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-UniLM
+  statement: 'Table 2: UniLM average human fluency rating = 4.72'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_UniLM
+  reference:
+    value: 4.72
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-UniLM
+  statement: 'Table 2: UniLM average human relevance rating = 3.06'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_UniLM
+  reference:
+    value: 3.06
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-UniLM
+  statement: 'Table 2: UniLM R-1 (ROUGE) = 0.489'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_UniLM
+  reference:
+    value: 0.489
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-UniLM
+  statement: 'Table 2: UniLM R-2 (ROUGE) = 0.232'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_UniLM
+  reference:
+    value: 0.232
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-UniLM
+  statement: 'Table 2: UniLM R-L (ROUGE) = 0.470'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_UniLM
+  reference:
+    value: 0.47
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-CODS
+  statement: 'Table 2: CODS average human coherence rating = 4.37'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_CODS
+  reference:
+    value: 4.37
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-CODS
+  statement: 'Table 2: CODS average human consistency rating = 4.277'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_CODS
+  reference:
+    value: 4.277
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-CODS
+  statement: 'Table 2: CODS average human fluency rating = 4.91'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_CODS
+  reference:
+    value: 4.91
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-CODS
+  statement: 'Table 2: CODS average human relevance rating = 3.287'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_CODS
+  reference:
+    value: 3.287
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-CODS
+  statement: 'Table 2: CODS R-1 (ROUGE) = 0.523'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_CODS
+  reference:
+    value: 0.523
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-CODS
+  statement: 'Table 2: CODS R-2 (ROUGE) = 0.278'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_CODS
+  reference:
+    value: 0.278
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-CODS
+  statement: 'Table 2: CODS R-L (ROUGE) = 0.509'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_CODS
+  reference:
+    value: 0.509
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-ConvoSumm
+  statement: 'Table 2: ConvoSumm average human coherence rating = 4.623'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_ConvoSumm
+  reference:
+    value: 4.623
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-ConvoSumm
+  statement: 'Table 2: ConvoSumm average human consistency rating = 4.483'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_ConvoSumm
+  reference:
+    value: 4.483
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-ConvoSumm
+  statement: 'Table 2: ConvoSumm average human fluency rating = 4.98'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_ConvoSumm
+  reference:
+    value: 4.98
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-ConvoSumm
+  statement: 'Table 2: ConvoSumm average human relevance rating = 3.377'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_ConvoSumm
+  reference:
+    value: 3.377
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-ConvoSumm
+  statement: 'Table 2: ConvoSumm R-1 (ROUGE) = 0.532'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_ConvoSumm
+  reference:
+    value: 0.532
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-ConvoSumm
+  statement: 'Table 2: ConvoSumm R-2 (ROUGE) = 0.268'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_ConvoSumm
+  reference:
+    value: 0.268
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-ConvoSumm
+  statement: 'Table 2: ConvoSumm R-L (ROUGE) = 0.498'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_ConvoSumm
+  reference:
+    value: 0.498
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-MV_BART
+  statement: 'Table 2: MV_BART average human coherence rating = 4.747'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_MV_BART
+  reference:
+    value: 4.747
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-MV_BART
+  statement: 'Table 2: MV_BART average human consistency rating = 4.45'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_MV_BART
+  reference:
+    value: 4.45
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-MV_BART
+  statement: 'Table 2: MV_BART average human fluency rating = 4.99'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_MV_BART
+  reference:
+    value: 4.99
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-MV_BART
+  statement: 'Table 2: MV_BART average human relevance rating = 3.76'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_MV_BART
+  reference:
+    value: 3.76
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-MV_BART
+  statement: 'Table 2: MV_BART R-1 (ROUGE) = 0.539'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_MV_BART
+  reference:
+    value: 0.539
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-MV_BART
+  statement: 'Table 2: MV_BART R-2 (ROUGE) = 0.289'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_MV_BART
+  reference:
+    value: 0.289
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-MV_BART
+  statement: 'Table 2: MV_BART R-L (ROUGE) = 0.513'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_MV_BART
+  reference:
+    value: 0.513
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-PLM
+  statement: 'Table 2: PLM average human coherence rating = 4.627'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_PLM
+  reference:
+    value: 4.627
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-PLM
+  statement: 'Table 2: PLM average human consistency rating = 4.34'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_PLM
+  reference:
+    value: 4.34
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-PLM
+  statement: 'Table 2: PLM average human fluency rating = 4.93'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_PLM
+  reference:
+    value: 4.93
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-PLM
+  statement: 'Table 2: PLM average human relevance rating = 3.487'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_PLM
+  reference:
+    value: 3.487
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-PLM
+  statement: 'Table 2: PLM R-1 (ROUGE) = 0.533'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_PLM
+  reference:
+    value: 0.533
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-PLM
+  statement: 'Table 2: PLM R-2 (ROUGE) = 0.284'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_PLM
+  reference:
+    value: 0.284
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-PLM
+  statement: 'Table 2: PLM R-L (ROUGE) = 0.506'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_PLM
+  reference:
+    value: 0.506
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-PNEP
+  statement: 'Table 2: PNEP average human coherence rating = 4.73'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_PNEP
+  reference:
+    value: 4.73
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-PNEP
+  statement: 'Table 2: PNEP average human consistency rating = 4.4'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_PNEP
+  reference:
+    value: 4.4
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-PNEP
+  statement: 'Table 2: PNEP average human fluency rating = 4.96'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_PNEP
+  reference:
+    value: 4.96
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-PNEP
+  statement: 'Table 2: PNEP average human relevance rating = 3.663'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_PNEP
+  reference:
+    value: 3.663
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-PNEP
+  statement: 'Table 2: PNEP R-1 (ROUGE) = 0.564'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_PNEP
+  reference:
+    value: 0.564
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-PNEP
+  statement: 'Table 2: PNEP R-2 (ROUGE) = 0.312'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_PNEP
+  reference:
+    value: 0.312
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-PNEP
+  statement: 'Table 2: PNEP R-L (ROUGE) = 0.549'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_PNEP
+  reference:
+    value: 0.549
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Coherence-S_BART
+  statement: 'Table 2: S_BART average human coherence rating = 4.517'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Coherence_S_BART
+  reference:
+    value: 4.517
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Consistency-S_BART
+  statement: 'Table 2: S_BART average human consistency rating = 3.873'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Consistency_S_BART
+  reference:
+    value: 3.873
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Fluency-S_BART
+  statement: 'Table 2: S_BART average human fluency rating = 4.93'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Fluency_S_BART
+  reference:
+    value: 4.93
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-Relevance-S_BART
+  statement: 'Table 2: S_BART average human relevance rating = 3.213'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: rating_Relevance_S_BART
+  reference:
+    value: 3.213
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-1-S_BART
+  statement: 'Table 2: S_BART R-1 (ROUGE) = 0.497'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-1_S_BART
+  reference:
+    value: 0.497
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-2-S_BART
+  statement: 'Table 2: S_BART R-2 (ROUGE) = 0.244'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-2_S_BART
+  reference:
+    value: 0.244
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T2-R-L-S_BART
+  statement: 'Table 2: S_BART R-L (ROUGE) = 0.472'
+  kind: reproduce
+  metric:
+    task: analysis
+    key: R-L_S_BART
+  reference:
+    value: 0.472
+    precision: 0
+  margin: 0.0005
+  importance: 1
+  source: Table 2
+- id: T3-alpha_total-original-Coherence
+  statement: 'Table 3 (original annotations): alpha total for coherence = 0.38'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_total_original_Coherence
+  reference:
+    value: 0.38
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_total-ours-Coherence
+  statement: 'Table 3 (reproduction annotations): alpha total for coherence = 0.61'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_total_ours_Coherence
+  reference:
+    value: 0.61
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-cleaned-original-Coherence
+  statement: 'Table 3 (original annotations): cleaned for coherence = 3161'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: cleaned_original_Coherence
+  reference:
+    value: 3161.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 3
+- id: T3-cleaned-ours-Coherence
+  statement: 'Table 3 (reproduction annotations): cleaned for coherence = 3607'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: cleaned_ours_Coherence
+  reference:
+    value: 3607.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 3
+- id: T3-alpha_cleaned-original-Coherence
+  statement: 'Table 3 (original annotations): alpha cleaned for coherence = 0.76'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_cleaned_original_Coherence
+  reference:
+    value: 0.76
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_cleaned-ours-Coherence
+  statement: 'Table 3 (reproduction annotations): alpha cleaned for coherence = 0.78'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_cleaned_ours_Coherence
+  reference:
+    value: 0.78
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_total-original-Consistency
+  statement: 'Table 3 (original annotations): alpha total for consistency = 0.49'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_total_original_Consistency
+  reference:
+    value: 0.49
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_total-ours-Consistency
+  statement: 'Table 3 (reproduction annotations): alpha total for consistency = 0.79'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_total_ours_Consistency
+  reference:
+    value: 0.79
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-cleaned-original-Consistency
+  statement: 'Table 3 (original annotations): cleaned for consistency = 3360'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: cleaned_original_Consistency
+  reference:
+    value: 3360.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 3
+- id: T3-cleaned-ours-Consistency
+  statement: 'Table 3 (reproduction annotations): cleaned for consistency = 3754'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: cleaned_ours_Consistency
+  reference:
+    value: 3754.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 3
+- id: T3-alpha_cleaned-original-Consistency
+  statement: 'Table 3 (original annotations): alpha cleaned for consistency = 0.67'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_cleaned_original_Consistency
+  reference:
+    value: 0.67
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_cleaned-ours-Consistency
+  statement: 'Table 3 (reproduction annotations): alpha cleaned for consistency =
+    0.92'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_cleaned_ours_Consistency
+  reference:
+    value: 0.92
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_total-original-Fluency
+  statement: 'Table 3 (original annotations): alpha total for fluency = 0.13'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_total_original_Fluency
+  reference:
+    value: 0.13
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_total-ours-Fluency
+  statement: 'Table 3 (reproduction annotations): alpha total for fluency = 0.52'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_total_ours_Fluency
+  reference:
+    value: 0.52
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-cleaned-original-Fluency
+  statement: 'Table 3 (original annotations): cleaned for fluency = 3050'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: cleaned_original_Fluency
+  reference:
+    value: 3050.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 3
+- id: T3-cleaned-ours-Fluency
+  statement: 'Table 3 (reproduction annotations): cleaned for fluency = 3625'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: cleaned_ours_Fluency
+  reference:
+    value: 3625.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 3
+- id: T3-alpha_cleaned-original-Fluency
+  statement: 'Table 3 (original annotations): alpha cleaned for fluency = 0.68'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_cleaned_original_Fluency
+  reference:
+    value: 0.68
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_cleaned-ours-Fluency
+  statement: 'Table 3 (reproduction annotations): alpha cleaned for fluency = 0.78'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_cleaned_ours_Fluency
+  reference:
+    value: 0.78
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_total-original-Relevance
+  statement: 'Table 3 (original annotations): alpha total for relevance = 0.39'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_total_original_Relevance
+  reference:
+    value: 0.39
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_total-ours-Relevance
+  statement: 'Table 3 (reproduction annotations): alpha total for relevance = 0.52'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_total_ours_Relevance
+  reference:
+    value: 0.52
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-cleaned-original-Relevance
+  statement: 'Table 3 (original annotations): cleaned for relevance = 3439'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: cleaned_original_Relevance
+  reference:
+    value: 3439.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 3
+- id: T3-cleaned-ours-Relevance
+  statement: 'Table 3 (reproduction annotations): cleaned for relevance = 3394'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: cleaned_ours_Relevance
+  reference:
+    value: 3394.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 3
+- id: T3-alpha_cleaned-original-Relevance
+  statement: 'Table 3 (original annotations): alpha cleaned for relevance = 0.56'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_cleaned_original_Relevance
+  reference:
+    value: 0.56
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T3-alpha_cleaned-ours-Relevance
+  statement: 'Table 3 (reproduction annotations): alpha cleaned for relevance = 0.72'
+  kind: reproduce
+  metric:
+    task: iaa
+    key: alpha_cleaned_ours_Relevance
+  reference:
+    value: 0.72
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 3
+- id: T4-orig_vs_ours-Coherence
+  statement: 'Table 4: Pearson r between annotation sets (orig vs ours), coherence
+    = 0.42'
+  kind: reproduce
+  metric:
+    task: corr_orig
+    key: orig_vs_ours_Coherence
+  reference:
+    value: 0.42
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 4
+- id: T4-orig_vs_ours-Consistency
+  statement: 'Table 4: Pearson r between annotation sets (orig vs ours), consistency
+    = 0.77'
+  kind: reproduce
+  metric:
+    task: corr_orig
+    key: orig_vs_ours_Consistency
+  reference:
+    value: 0.77
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 4
+- id: T4-orig_vs_ours-Fluency
+  statement: 'Table 4: Pearson r between annotation sets (orig vs ours), fluency =
+    0.55'
+  kind: reproduce
+  metric:
+    task: corr_orig
+    key: orig_vs_ours_Fluency
+  reference:
+    value: 0.55
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 4
+- id: T4-orig_vs_ours-Relevance
+  statement: 'Table 4: Pearson r between annotation sets (orig vs ours), relevance
+    = 0.69'
+  kind: reproduce
+  metric:
+    task: corr_orig
+    key: orig_vs_ours_Relevance
+  reference:
+    value: 0.69
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 4
+- id: T4-ours_vs_ablation-Coherence
+  statement: 'Table 4: Pearson r between annotation sets (ours vs ablation), coherence
+    = 0.71'
+  kind: reproduce
+  metric:
+    task: corr_ablation
+    key: ours_vs_ablation_Coherence
+  reference:
+    value: 0.71
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 4
+- id: T4-ours_vs_ablation-Consistency
+  statement: 'Table 4: Pearson r between annotation sets (ours vs ablation), consistency
+    = 0.66'
+  kind: reproduce
+  metric:
+    task: corr_ablation
+    key: ours_vs_ablation_Consistency
+  reference:
+    value: 0.66
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 4
+- id: T4-ours_vs_ablation-Fluency
+  statement: 'Table 4: Pearson r between annotation sets (ours vs ablation), fluency
+    = 0.77'
+  kind: reproduce
+  metric:
+    task: corr_ablation
+    key: ours_vs_ablation_Fluency
+  reference:
+    value: 0.77
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 4
+- id: T4-ours_vs_ablation-Relevance
+  statement: 'Table 4: Pearson r between annotation sets (ours vs ablation), relevance
+    = 0.51'
+  kind: reproduce
+  metric:
+    task: corr_ablation
+    key: ours_vs_ablation_Relevance
+  reference:
+    value: 0.51
+    precision: 0
+  margin: 0.005
+  importance: 1
+  source: Table 4

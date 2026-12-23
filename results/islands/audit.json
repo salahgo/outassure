@@ -1,0 +1,14 @@
+{
+ "steps": 3690,
+ "certified": 1767,
+ "certified_output": 176,
+ "unjudged": 0,
+ "partly": 5,
+ "judged": 1767,
+ "wrong": 1,
+ "lines_unjudged": 0,
+ "agree": 387,
+ "scripts": 387,
+ "ms_median": 62.91952601168305,
+ "ms_p95": 93.03573099896312
+}

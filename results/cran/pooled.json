@@ -1,0 +1,211 @@
+{
+ "samples": [
+  {
+   "sample": 400,
+   "packages": 365,
+   "examples": 3467,
+   "packages_beyond": 82,
+   "reads_beyond": 456,
+   "failed_packages": 46,
+   "failed_examples": 112,
+   "silent_packages": 18,
+   "silent_examples": 67,
+   "silent_flagged": 67,
+   "guarded_n": 619,
+   "guarded_exact": 619,
+   "n_unflagged_differ": 0,
+   "controls": 163,
+   "controls_differ": 0,
+   "flagged": 456,
+   "prefix_judged": 456,
+   "prefix_wrong": 0,
+   "no_notice": 11
+  },
+  {
+   "sample": 400,
+   "packages": 363,
+   "examples": 3576,
+   "packages_beyond": 71,
+   "reads_beyond": 307,
+   "failed_packages": 41,
+   "failed_examples": 115,
+   "silent_packages": 17,
+   "silent_examples": 44,
+   "silent_flagged": 43,
+   "guarded_n": 447,
+   "guarded_exact": 447,
+   "n_unflagged_differ": 0,
+   "controls": 140,
+   "controls_differ": 1,
+   "flagged": 307,
+   "prefix_judged": 307,
+   "prefix_wrong": 0,
+   "no_notice": 12
+  },
+  {
+   "sample": 400,
+   "packages": 371,
+   "examples": 3501,
+   "packages_beyond": 81,
+   "reads_beyond": 353,
+   "failed_packages": 44,
+   "failed_examples": 95,
+   "silent_packages": 14,
+   "silent_examples": 29,
+   "silent_flagged": 29,
+   "guarded_n": 506,
+   "guarded_exact": 506,
+   "n_unflagged_differ": 0,
+   "controls": 153,
+   "controls_differ": 0,
+   "flagged": 353,
+   "prefix_judged": 353,
+   "prefix_wrong": 0,
+   "no_notice": 7
+  },
+  {
+   "sample": 400,
+   "packages": 379,
+   "examples": 3956,
+   "packages_beyond": 93,
+   "reads_beyond": 387,
+   "failed_packages": 53,
+   "failed_examples": 95,
+   "silent_packages": 18,
+   "silent_examples": 36,
+   "silent_flagged": 36,
+   "guarded_n": 581,
+   "guarded_exact": 581,
+   "n_unflagged_differ": 0,
+   "controls": 194,
+   "controls_differ": 0,
+   "flagged": 387,
+   "prefix_judged": 387,
+   "prefix_wrong": 0,
+   "no_notice": 6
+  }
+ ],
+ "total": {
+  "sample": 1600,
+  "packages": 1478,
+  "examples": 14500,
+  "packages_beyond": 327,
+  "reads_beyond": 1503,
+  "failed_packages": 184,
+  "failed_examples": 417,
+  "silent_packages": 67,
+  "silent_examples": 176,
+  "silent_flagged": 175,
+  "guarded_n": 2153,
+  "guarded_exact": 2153,
+  "n_unflagged_differ": 0,
+  "controls": 650,
+  "controls_differ": 1,
+  "flagged": 1503,
+  "prefix_judged": 1503,
+  "prefix_wrong": 0,
+  "no_notice": 36
+ },
+ "incomplete_ci": [
+  0.03530114755607284,
+  0.05721470409693761
+ ],
+ "no_notice_ci": [
+  0.017116475730231475,
+  0.033562386353303435
+ ],
+ "islands": {
+  "dev": {
+   "extended": 60,
+   "extended_packages": 13,
+   "extended_wrong": 0,
+   "extended_wrong_packages": 0,
+   "scripts": 293,
+   "packages": 61,
+   "wrong": 0,
+   "wrong_packages": 0,
+   "prefix": 0.15040116932942696,
+   "islands": 0.2679828112033188,
+   "same": 0.5107194702204219,
+   "gain": [
+    0.11758164187389174,
+    0.05293351297412419,
+    0.1904543263473428
+   ],
+   "ci": [
+    0.18151417806813788,
+    0.3582625029000314
+   ]
+  },
+  "one": {
+   "extended": 53,
+   "extended_packages": 11,
+   "extended_wrong": 8,
+   "extended_wrong_packages": 2,
+   "scripts": 181,
+   "packages": 48,
+   "wrong": 8,
+   "wrong_packages": 2,
+   "prefix": 0.10694176848370927,
+   "islands": 0.2666939014886341,
+   "same": 0.3738876778414822,
+   "gain": [
+    0.15975213300492483,
+    0.06943774694629534,
+    0.2598930518752845
+   ],
+   "ci": [
+    0.1541750599182918,
+    0.3855703651178688
+   ]
+  },
+  "two": {
+   "extended": 100,
+   "extended_packages": 18,
+   "extended_wrong": 4,
+   "extended_wrong_packages": 2,
+   "scripts": 212,
+   "packages": 63,
+   "wrong": 4,
+   "wrong_packages": 2,
+   "prefix": 0.1782873614969644,
+   "islands": 0.37951275209139074,
+   "same": 0.533268443939116,
+   "gain": [
+    0.20122539059442637,
+    0.11733882293501206,
+    0.2916277140757003
+   ],
+   "ci": [
+    0.27614940768538454,
+    0.48324233448848836
+   ]
+  },
+  "three": {
+   "extended": 70,
+   "extended_packages": 16,
+   "extended_wrong": 1,
+   "extended_wrong_packages": 1,
+   "scripts": 240,
+   "packages": 69,
+   "wrong": 1,
+   "wrong_packages": 1,
+   "prefix": 0.11323162844714676,
+   "islands": 0.26578028624867267,
+   "same": 0.4778788309270364,
+   "gain": [
+    0.15254865780152593,
+    0.08093799986036791,
+    0.23034956567952117
+   ],
+   "ci": [
+    0.18026645290357857,
+    0.3537256623504976
+   ]
+  },
+  "used": {
+   "scripts": 686,
+   "wrong": 0
+  }
+ }
+}

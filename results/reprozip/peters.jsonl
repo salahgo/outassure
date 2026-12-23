@@ -1,0 +1,12 @@
+{"kind": "files", "case": "peters", "package": "adult", "ours": 5714, "reprozip": 5714, "only_reprozip": [], "n_only_reprozip": 0, "n_only_ours": 0, "only_ours_not_bytecode": []}
+{"kind": "run", "case": "peters", "package": "adult", "task": "adult", "reprozip": "ok", "reprozip_differ": 0, "bare": "ok", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "peters", "package": "adult", "task": "celeba", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "peters", "package": "adult", "task": "civil", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "files", "case": "peters", "package": "celeba", "ours": 5714, "reprozip": 5714, "only_reprozip": [], "n_only_reprozip": 0, "n_only_ours": 0, "only_ours_not_bytecode": []}
+{"kind": "run", "case": "peters", "package": "celeba", "task": "adult", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "peters", "package": "celeba", "task": "celeba", "reprozip": "ok", "reprozip_differ": 0, "bare": "ok", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "peters", "package": "celeba", "task": "civil", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "files", "case": "peters", "package": "civil", "ours": 5714, "reprozip": 5714, "only_reprozip": [], "n_only_reprozip": 0, "n_only_ours": 0, "only_ours_not_bytecode": []}
+{"kind": "run", "case": "peters", "package": "civil", "task": "adult", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "peters", "package": "civil", "task": "celeba", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "peters", "package": "civil", "task": "civil", "reprozip": "ok", "reprozip_differ": 0, "bare": "ok", "bare_differ": 0, "error": null}

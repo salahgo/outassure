@@ -1,0 +1,133 @@
+# Changes after protocols had been fixed
+
+The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Identifiers (D140 to D146) are those used in the supplement of the article. *A1, A2, ...* are amendments.
+Terms of these notes: *shadow* = placeholder; *flag* = missing-dependency event; *guarded* = monitored incomplete environment; *island* = step certified by the dependency-aware level only; *round* = stage of the study.
+The dates come from the development repository, whose history is not part of this package.
+
+## D140 (2026-12-22) Refocus on research takeover; protocol before held-out runs
+
+- **What.** Takeover packages: partial copies that are faithful under edits or flag themselves
+  (`src/outassure/`, `proofs/OutputAssurance/Model.lean`). Protocol:
+  `docs/protocols/D140_takeover_protocol.md`.
+- **Development so far** (louvain partly, vader started, 40 generated programs with seed 1). One design change came from it: both trace
+  packages now ship every file opened *or probed* plus bytecode of shipped modules, so that they differ only in the shadows.
+
+## D140 A1 (2026-12-22) Hidden input found by isolation: wagner
+- The isolated complete run of `wagner` failed: its harness reads MNIST from an absolute path of this workspace that no
+  specification declared. The path is now declared as a data root for this case (`HIDDEN` in `experiments/kit.py`).
+- The failed records are kept in `results/failed/wagner_undeclared.jsonl`. TK1 reports the case as repaired, not
+  as reconstructed automatically.
+
+## D140 A2 (2026-12-22) Completion loop
+- Added after development, descriptive only: a flagged extension run asks the original for the named files and repeats until it is
+  served (`complete` stage). Not a hypothesis test.
+
+## D140 A3 (2026-12-22) Stability of outputs: two complete runs are not enough
+- **Observation (post hoc, outcome-dependent).** On `airbench` (GPU training) unflagged runs of all three package kinds differ
+  from the complete run in outputs that two complete runs agreed on: rows shadow 4, bare 6, pinned 7 of 35. By the wording of
+  H1 this is a counterexample. Complete runs of other versions with identical seeds disagree among themselves in the same
+  two outputs (6 of 16 versions agree, the others do not), so the outputs are not a function of the state.
+- **Test of the explanation.** Six more complete runs of each affected version (`h-74e145d`, `h-a017c41`, `h-1b8f794`).
+  If they always return the same value, the explanation is wrong and H1 is refuted.
+- **Changed rule, all cases and package kinds.** An output of an experiment is compared only if no two complete runs with
+  the same seed disagree in it at *any* version of the case (before: at the version in question).
+- **Reporting.** The paper gives the counts under the original rule next to the amended ones.
+
+## D140 A4 (2026-12-22) wagner dropped for compute, before any package result
+- One complete run of `wagner` took 82 minutes; the design needs at least 12. Only one complete run finished; no package of
+  this case was run. It is excluded from TK1-TK8 and reported as an exclusion for compute. Its hidden input (A1) is still reported.
+
+## D140 A5 (2026-12-22) Monitor defect found by a held-out case; all shadow runs repeated
+- **Finding.** In `causality` (held out), 93 extension runs of shadow packages failed without a flag although the complete run reads
+  dropped files. The harness reaches the data through a symbolic link that it creates in `/tmp`; the kernel refused the read, but
+  the monitor counted only refusals whose path string lies below the package. H2 was refuted as implemented. The
+  same gap could have hidden a swallowed refusal, which would violate H1; none was observed.
+- **Repair.** Every refused access is a flag unless its path lies in the read-only base image or a device directory.
+- **Tests.** Regression test; the generator gets an eleventh operation (read through a temporary link, error swallowed).
+- **Reruns.** All shadow runs of all cases (records of the first monitor stay in `runs/`, marked by the absence of
+  `"monitor": 2`); stage files of the first monitor are moved to `results/monitor1/`; the generated programs are repeated with a
+  new seed, 140002. Complete, bare and pinned runs do not use the monitor and are kept.
+- The paper reports the defect, how it was found, and both sets of numbers for generated programs.
+
+## D140 A6 (2026-12-22) Baseline defect: pinned packages pruned nothing
+- **Finding.** Package sizes showed pinned = complete. Libraries that read entry points open the metadata of *every* installed
+  distribution, so the rule "a distribution is in use if one of its files was read" kept all of them. The 100 % service of the
+  pinned baseline so far is therefore the complete project's, not the baseline's.
+- **Repair.** Reads of `*.dist-info`/`*.egg-info` do not count as use. The intended definition ("pin what is imported") is unchanged.
+- **Reruns.** All pinned runs of all cases. Earlier pinned records stay in `runs/`; stage files are regenerated. This favours
+  neither method knowingly: it can only lower the baseline's service, so both states are kept in the record.
+
+## D140 A7 (2026-12-22) Post hoc variant: shadows on the pinned file set
+- After seeing that pinned packages serve more edits than traced ones but give no guarantee, a fourth package `guarded` is added: the
+  pinned file set plus the metadata of all installed distributions, with shadows for everything else. By Theorem 1 it is
+  safe; its service is an empirical question. Exploratory: designed after held-out results, no hypothesis attached. Same stages and rules.
+
+## D140 A8 (2026-12-22) casco: archived and container results differ because of directory order
+- 41 of 199 outputs of `avg10` differ from the archive (39 by rounding, 2 materially). Test: same inputs and container, temporary directory on
+  tmpfs or ext4 (`experiments/listing_order.py`, `results/listing_order.json`). Each file system reproduces one result. The
+  published notebook averages in `os.listdir` order. Listing order is added to the metadata assumption of the paper.
+
+## D141 (2026-12-22) Second round: fresh R corpus, unshippable files, function-level inheritance, completion theorem
+- Protocol `docs/protocols/D141_second_corpus_protocol.md`, committed before the first held-out article.
+- Corrects a statement of round 1 ("ship everything" suffices in all 14 cases): four repositories have no licence.
+- Pilot (`v087i09`) exposed two harness faults: a copy of the package pulled in by a dependency, and a race in the dependency table. Both fixed; pilot rows regenerated.
+
+## D141 A1 (2026-12-22) Network failures are not exclusions
+- After about 90 articles the journal's site refused connections; 209 articles were logged with a connection error. They are not exclusions under the
+  protocol and are processed again, one request at a time (list: `results/jss/network_failures.json`). No article had been run beyond enrolment.
+
+## D141 A2 (2026-12-22) Naming files behind links
+- TK10, `camara/analysis`: the loop stopped after one of 46 files because a refused path below a temporary link was matched to a file by its name's ending, which was
+  ambiguous. The trace now records the symbolic links a program creates, and a flag names the file behind the link. Which runs are flagged does not change. TK10 is repeated for all cases.
+
+## D142 (2026-12-22) Third round: certified prefix, optimality, CRAN-wide study
+- Protocol `docs/protocols/D142_certified_prefix_and_cran_protocol.md`, committed before the CRAN sample is installed.
+- The pilot's first attempt ran on an empty library after an aborted installation; its rows were deleted and the pilot repeated.
+
+## D142 A1 (2026-12-22) Line-buffered output, before the CRAN sample is run
+- First TK13 run: 0 wrong lines in 308 flagged runs, but only 1 % of the lines certified. R buffers standard output in blocks when it writes to a pipe, so lines printed before a refusal
+  reach the system call after it. Runs now use `stdbuf -oL`. The first result is reported. The CRAN runs had not started.
+
+## D142 A2 (2026-12-22) Certified bytes: wrong stream measured
+- The explanation in A1 was wrong. The parser took the first pipe any process wrote to as standard output; for R that is a pipeline of its start-up script. Now the stream is the one the traced process
+  itself has as descriptor 1. Error direction: too few bytes certified, never too many. TK13 is repeated; the CRAN runs had not started. `stdbuf` is kept, since block buffering would also delay lines.
+
+## D142 A3 (2026-12-22) "Silent" needs a second condition
+- The pre-specified definition (normal exit, different stable output) counts 67 examples in 18 packages. Reading them shows that some print a notice that a package is missing. The primary
+  estimate is reported as specified under the name *incomplete without error*; a post hoc, mechanical count of those **without any notice** is added (`experiments/cran/notices.py`) and only that is called silent.
+
+## D143 (2026-12-22) Fourth round: certified islands
+- Protocol `docs/protocols/D143_certified_islands_protocol.md`; code frozen in this commit, before packages 401-800 are installed.
+
+## D143 A1 (2026-12-22) H10 refuted by the first test; repaired; new test sample
+- **Result of the frozen version** on packages 401-800: 8 of 181 scripts with output, in 2 of 48 packages (`packager` 7, `terra` 1), had a wrong certified step. H10 is refuted for that version
+  (`results/islands/test_v1.jsonl`). It certified 26.7 % of the lines (prefix 10.7 %).
+- **Cause.** Files written by an exposed step to the temporary directory; only reads in the working directory were tracked, and only opens.
+- **Repair.** Every access to files a script can write counts, with four named exceptions (see `islands.locate`). On both used samples: 0 wrong of 474 scripts, 21 % and 37 % certified.
+- **New test.** Packages 801-1200 of the same order, untouched; code frozen in this commit; same hypothesis H10 and measures. Both tests are reported.
+- Also noted: one control example of the second sample counts as different because of a printed run time (`bmstdr`); it stays in the count and is mentioned.
+
+## D143 A2 (2026-12-22) Second test also refutes H10; last repair and last test
+- **Result** of the version frozen in A1 on packages 801-1200: 4 of 212 scripts, in 2 of 63 packages (`crossmap` 3, `wcde` 1), had a wrong certified step (`test2_v2.jsonl`); certified 38.0 %, prefix 17.8 %.
+- **Causes.** (1) An absent package registers methods for a generic that a shipped package calls internally. (2) `library(tidyverse)` attaches packages by code, which its declared dependencies do not say.
+- **Repair.** Both are derived from shipped metadata: what shipped packages export is tainted if they can reach a generic for which an absent package has methods; attaching a package counts as attaching its imports.
+- **Final test.** Packages 1201-1600, untouched, code frozen in this commit. No further repair will be followed by another test in this study: the paper reports the three tests as they are.
+
+## D143 A3 (2026-12-22) Change before the final test has data
+- While packages 1201-1600 were being downloaded and before any of them was run, one rule was sharpened: the absent packages an exposed step tried to load are read off the trace (R opens their shipped
+  namespace metadata first) instead of assuming all absent packages. On the three used samples: 0 wrong of 686 scripts; 27 / 19 / 28 % certified (A2 rule: 23 / 13 / 20 %; prefix 15 / 11 / 18 %).
+- This commit is the frozen version for the final test. A2's statement stands: no further test follows.
+
+## D144 (2026-12-23) Audit, post hoc analyses
+- Of 1,811 runs with a refusal, 931 had an empty certified prefix; only the 880 informative runs count as evidence for the observational level.
+- Coverage is a mean over packages; the value pooled over lines is reported as well.
+- Post hoc analyses: frame variants (`islands/ablation.py`), steps of test 3 (`islands/audit.py`), cost (`islands/cost.py`), guards in scripts without a notice (`cran/guards.py`). The strict frame variant is not presented as a corrected method.
+- The bootstrap for `prefix_share` in `cran/analyse.py` iterated over a set, so its interval changed in the third digit from run to run. It is now sorted. Older files: `results/cran/preD144/`.
+
+## D145 (2026-12-23) Boundary of the guarantee; second denominator
+- Placeholders keep name, kind, size and modification time, not permission bits. A program that prints a permission bit of a missing file differs without a refusal. The article states this condition, and a test documents it.
+- Incorrect certificates are also reported relative to scripts and packages that received certificates beyond the prefix: 8 of 53 (2 of 11 packages), 4 of 100 (2 of 18), 1 of 70 (1 of 16). Post hoc, from unchanged records.
+
+## D146 (2026-12-23) Release
+- Work directory from one variable; containers run as the calling user; new `cran/check.py`, which repeats six recorded packages from the download on. In records, names of images, modules and local directories were replaced by the public ones; nothing else was changed.
+- `verify.py` compares every figure file and fails on a difference; an earlier version compared some figures only and did not fail. Dependencies are pinned completely.

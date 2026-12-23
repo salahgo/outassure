@@ -1,0 +1,27 @@
+case: lima
+domain: computational neuroscience / large-scale spiking network
+title: '[Re] Inter-areal Balanced Amplification Enhances Signal Propagation in a Large-Scale Circuit Model of the Primate Cortex'
+paper_doi: 10.5281/zenodo.10257800
+source_of_claims: ReScience C 9.1 #3 (replicating authors), Table 4
+repository: https://github.com/ViniciusLima94/ReScience-Joglekar
+upstream_dir: ViniciusLima94_ReScience-Joglekar
+reference_commit: 213b611
+license: GPL-3.0 (COPYING); executed, not redistributed
+sampling: independent corpus (E1') - ReScience C frame, screening order 64 (D113)
+environment: work/envs/lima (Python 3.12, nest-simulator 3.10.0 from PyPI, numpy 2.3.5, scipy, matplotlib; configs/env-lima.txt); the authors used NEST 3.4 on Python 3.11
+changes:
+  history_paths:
+  - code
+  mutate_paths:
+  - code/fig4_5_6.py
+  - code/setParams.py
+  - code/main.py
+sesoi:
+  weak_async.rate_E: 0.005
+  weak_async.rate_I: 0.005
+  strong_async.rate_E: 0.005
+  strong_async.rate_I: 0.005
+  weak_sync.rate_E: 0.005
+  weak_sync.rate_I: 0.005
+  strong_sync.rate_E: 0.005
+  strong_sync.rate_I: 0.005

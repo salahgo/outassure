@@ -1,0 +1,12 @@
+{"kind": "files", "case": "omeragic", "package": "t12", "ours": 4620, "reprozip": 4620, "only_reprozip": [], "n_only_reprozip": 0, "n_only_ours": 0, "only_ours_not_bytecode": []}
+{"kind": "run", "case": "omeragic", "package": "t12", "task": "t12", "reprozip": "ok", "reprozip_differ": 0, "bare": "ok", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "omeragic", "package": "t12", "task": "t3", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "omeragic", "package": "t12", "task": "t4", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "files", "case": "omeragic", "package": "t3", "ours": 4620, "reprozip": 4620, "only_reprozip": [], "n_only_reprozip": 0, "n_only_ours": 0, "only_ours_not_bytecode": []}
+{"kind": "run", "case": "omeragic", "package": "t3", "task": "t12", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "omeragic", "package": "t3", "task": "t3", "reprozip": "ok", "reprozip_differ": 0, "bare": "ok", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "omeragic", "package": "t3", "task": "t4", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "files", "case": "omeragic", "package": "t4", "ours": 4620, "reprozip": 4620, "only_reprozip": [], "n_only_reprozip": 0, "n_only_ours": 0, "only_ours_not_bytecode": []}
+{"kind": "run", "case": "omeragic", "package": "t4", "task": "t12", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "omeragic", "package": "t4", "task": "t3", "reprozip": "error", "reprozip_differ": 0, "bare": "error", "bare_differ": 0, "error": null}
+{"kind": "run", "case": "omeragic", "package": "t4", "task": "t4", "reprozip": "ok", "reprozip_differ": 0, "bare": "ok", "bare_differ": 0, "error": null}

@@ -1,0 +1,14 @@
+project: airbench
+title: airbench94 - 94% on CIFAR-10 (Jordan 2024)
+domain: machine learning
+roots: {src: upstream}
+data_roots: {cifar10: cifar10}
+harness: harness
+config: {}
+tasks:
+  - {id: train, fn: "airbench_adapter:train", device: gpu, replicates: {min: 10, max: 400}, declared_inputs: ["cifar10:"], timeout: 600}
+claims:
+  - {id: A-acc-94, statement: "airbench94 attains 94.01% mean test accuracy with TTA", kind: reproduce, metric: {task: train, key: acc_tta, range: [0.0, 1.0]}, reference: {value: 0.9401, sd: 0.00128, n: 10000, range: [0.0, 1.0]}, margin: 0.001, importance: 3, source: "Abstract; Table 4 (n=10,000)"}
+  - {id: A-acc-notta, statement: "without TTA airbench94 attains 93.25% mean accuracy", kind: reproduce, metric: {task: train, key: acc_notta, range: [0.0, 1.0]}, reference: {value: 0.9325, sd: 0.00157, n: 10000, range: [0.0, 1.0]}, margin: 0.001, importance: 2, source: "Table 4"}
+  - {id: A-ge-94, statement: "mean accuracy over repeated runs is at least 94%", kind: threshold, metric: {task: train, key: acc_tta, range: [0.0, 1.0]}, reference: {value: 0.94}, margin: 0.0, expect: holds, importance: 3, source: "Sec. 2 (benchmark criterion)"}
+  - {id: A-tta-helps, statement: "TTA improves accuracy over no TTA", kind: compare, metric: {task: train, key: acc_tta, range: [0.0, 1.0]}, reference: {task: train, key: acc_notta, range: [0.0, 1.0]}, expect: improved, margin: 0.0, importance: 2, source: "Table 4 (94.01% vs 93.25%)"}

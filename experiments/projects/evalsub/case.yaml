@@ -1,0 +1,23 @@
+case: evalsub
+domain: natural language processing / evaluation metrics
+title: "Evaluating Subtitle Segmentation for End-to-end Generation Systems"
+paper_doi: "ACL Anthology 2022.lrec-1.328"
+codecheck_certificate: 2025-002          # report https://doi.org/10.5281/zenodo.15173758
+source_of_claims: "paper text (Sec. 4.2, 4.3, Table 1); certificate: full reproduction"
+repository: https://github.com/codecheckers/EvalSubtitle   # fork of fyvo/EvalSubtitle
+upstream_dir: codecheckers_EvalSubtitle
+reference_commit: "5431972"
+license: "CC BY-NC-SA 4.0 (scripts) / repository LICENSE.md; executed, not redistributed"
+sampling: "independent corpus (E1') - pre-registered protocol benchmarks/corpus2/PROTOCOL.md, screening order 22"
+environment: "work/envs/evalsub (Python 3.12; configs/env-evalsub.txt). Adaptation: subtitle-edit-rate 0.2.0 installed without its pinned python-Levenshtein (no Python 3.12 build); python-Levenshtein 0.25.1 provides the same API. Experiment 2 calls random.sample on a set (removed in Python 3.11) and fails on 3.12; it runs in work/envs/evalsub-py39."
+changes:
+  history_paths: ["evalsub/", "evalsub_main.py", "lrec/"]
+  mutate_paths: ["evalsub/eval/", "evalsub/util/", "evalsub_main.py"]
+sesoi:
+  sys_nmt.Sigma: 0.05
+  sys_cascade.Sigma: 0.05
+  sys_e2e_base.Sigma: 0.05
+  sys_e2e_pt.Sigma: 0.05
+  sys_nmt.BLEU_br: 0.005
+  sys_cascade.TER_br: 0.005
+  exp1.amara.shift.1.20|F1: 0.0005

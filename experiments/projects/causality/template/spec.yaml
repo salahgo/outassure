@@ -1,0 +1,2955 @@
+project: causality
+title: 'Causality indices for bivariate time series: a comparative review (analysis stage)'
+domain: statistics / time-series methodology
+roots:
+  src: upstream
+harness: harness
+# declared_inputs: the analysis script and the deposited data a Snakemake/DVC user would declare; used only by the
+# dvc/make baselines (decision log D33)
+config: {}
+tasks:
+- id: tab_ul_transforms
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: none
+    tab: ul-transforms
+  timeout: 3600
+- id: tab_comp_times
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: none
+    tab: computational-times
+  timeout: 3600
+- id: fig_lp
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: lp
+    tab: none
+  timeout: 3600
+- id: fig_ul
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: ul
+    tab: none
+  timeout: 3600
+- id: fig_hu
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: hu
+    tab: none
+  timeout: 3600
+- id: fig_hb
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: hb
+    tab: none
+  timeout: 3600
+- id: fig_ul_scaling
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: ul-scaling
+    tab: none
+  timeout: 3600
+- id: fig_ul_rounding
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: ul-rounding
+    tab: none
+  timeout: 3600
+- id: fig_ul_missing
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: ul-missing
+    tab: none
+  timeout: 3600
+- id: fig_ul_gaussian
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: ul-gaussian
+    tab: none
+  timeout: 3600
+- id: fig_corr_all
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: corr-all
+    tab: none
+  timeout: 3600
+- id: fig_corr_ul_transforms
+  fn: causality_adapter:run
+  declared_inputs: ["src:causality-review-code/misc_ci.py", "src:simulation-data"]
+  config:
+    fig: corr-ul-transforms
+    tab: none
+  timeout: 3600
+claims:
+- id: T3-EGC-mu
+  statement: 'Table III: EGC <mu> = 0.840'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__mu
+  reference:
+    value: 0.84
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f1
+  statement: 'Table III: EGC f column 1 = -0.064'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f1
+  reference:
+    value: -0.064
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f2
+  statement: 'Table III: EGC f column 2 = 0.036'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f2
+  reference:
+    value: 0.036
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f3
+  statement: 'Table III: EGC f column 3 = 0.207'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f3
+  reference:
+    value: 0.207
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f4
+  statement: 'Table III: EGC f column 4 = -0.071'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f4
+  reference:
+    value: -0.071
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f5
+  statement: 'Table III: EGC f column 5 = 0.031'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f5
+  reference:
+    value: 0.031
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f6
+  statement: 'Table III: EGC f column 6 = 0.112'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f6
+  reference:
+    value: 0.112
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f7
+  statement: 'Table III: EGC f column 7 = 0.004'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f7
+  reference:
+    value: 0.004
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f8
+  statement: 'Table III: EGC f column 8 = -0.027'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f8
+  reference:
+    value: -0.027
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f9
+  statement: 'Table III: EGC f column 9 = -0.040'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f9
+  reference:
+    value: -0.04
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f10
+  statement: 'Table III: EGC f column 10 = 0.533'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f10
+  reference:
+    value: 0.533
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f11
+  statement: 'Table III: EGC f column 11 = 0.981'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f11
+  reference:
+    value: 0.981
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-f12
+  statement: 'Table III: EGC f column 12 = 0.950'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__f12
+  reference:
+    value: 0.95
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-sigma
+  statement: 'Table III: EGC <sigma> = 0.021'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__sigma
+  reference:
+    value: 0.021
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g1
+  statement: 'Table III: EGC g column 1 = 0.660'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g1
+  reference:
+    value: 0.66
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g2
+  statement: 'Table III: EGC g column 2 = 1.004'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g2
+  reference:
+    value: 1.004
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g3
+  statement: 'Table III: EGC g column 3 = 1.425'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g3
+  reference:
+    value: 1.425
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g4
+  statement: 'Table III: EGC g column 4 = 0.691'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g4
+  reference:
+    value: 0.691
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g5
+  statement: 'Table III: EGC g column 5 = 0.959'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g5
+  reference:
+    value: 0.959
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g6
+  statement: 'Table III: EGC g column 6 = 0.946'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g6
+  reference:
+    value: 0.946
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g7
+  statement: 'Table III: EGC g column 7 = 0.970'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g7
+  reference:
+    value: 0.97
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g8
+  statement: 'Table III: EGC g column 8 = 1.023'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g8
+  reference:
+    value: 1.023
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g9
+  statement: 'Table III: EGC g column 9 = 1.033'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g9
+  reference:
+    value: 1.033
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g10
+  statement: 'Table III: EGC g column 10 = 1.025'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g10
+  reference:
+    value: 1.025
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g11
+  statement: 'Table III: EGC g column 11 = 0.473'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g11
+  reference:
+    value: 0.473
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-EGC-g12
+  statement: 'Table III: EGC g column 12 = 0.598'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: EGC__g12
+  reference:
+    value: 0.598
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-mu
+  statement: 'Table III: NLGC <mu> = 0.610'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__mu
+  reference:
+    value: 0.61
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f1
+  statement: 'Table III: NLGC f column 1 = 0.013'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f1
+  reference:
+    value: 0.013
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f2
+  statement: 'Table III: NLGC f column 2 = 0.299'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f2
+  reference:
+    value: 0.299
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f3
+  statement: 'Table III: NLGC f column 3 = 2.905'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f3
+  reference:
+    value: 2.905
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f4
+  statement: 'Table III: NLGC f column 4 = -101.849'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f4
+  reference:
+    value: -101.849
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f5
+  statement: 'Table III: NLGC f column 5 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f5
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f6
+  statement: 'Table III: NLGC f column 6 = -0.003'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f6
+  reference:
+    value: -0.003
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f7
+  statement: 'Table III: NLGC f column 7 = 0.001'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f7
+  reference:
+    value: 0.001
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f8
+  statement: 'Table III: NLGC f column 8 = -0.008'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f8
+  reference:
+    value: -0.008
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f9
+  statement: 'Table III: NLGC f column 9 = -0.020'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f9
+  reference:
+    value: -0.02
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f10
+  statement: 'Table III: NLGC f column 10 = 0.031'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f10
+  reference:
+    value: 0.031
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f11
+  statement: 'Table III: NLGC f column 11 = 0.740'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f11
+  reference:
+    value: 0.74
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-f12
+  statement: 'Table III: NLGC f column 12 = -0.007'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__f12
+  reference:
+    value: -0.007
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-sigma
+  statement: 'Table III: NLGC <sigma> = 0.023'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__sigma
+  reference:
+    value: 0.023
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g1
+  statement: 'Table III: NLGC g column 1 = 0.089'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g1
+  reference:
+    value: 0.089
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g2
+  statement: 'Table III: NLGC g column 2 = 0.608'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g2
+  reference:
+    value: 0.608
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g3
+  statement: 'Table III: NLGC g column 3 = 64.469'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g3
+  reference:
+    value: 64.469
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g4
+  statement: 'Table III: NLGC g column 4 = 126.734'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g4
+  reference:
+    value: 126.734
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g5
+  statement: 'Table III: NLGC g column 5 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g5
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g6
+  statement: 'Table III: NLGC g column 6 = 0.954'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g6
+  reference:
+    value: 0.954
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g7
+  statement: 'Table III: NLGC g column 7 = 0.994'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g7
+  reference:
+    value: 0.994
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g8
+  statement: 'Table III: NLGC g column 8 = 1.353'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g8
+  reference:
+    value: 1.353
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g9
+  statement: 'Table III: NLGC g column 9 = 1.906'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g9
+  reference:
+    value: 1.906
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g10
+  statement: 'Table III: NLGC g column 10 = 1.023'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g10
+  reference:
+    value: 1.023
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g11
+  statement: 'Table III: NLGC g column 11 = 1.345'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g11
+  reference:
+    value: 1.345
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-NLGC-g12
+  statement: 'Table III: NLGC g column 12 = 2.325'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: NLGC__g12
+  reference:
+    value: 2.325
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-mu
+  statement: 'Table III: PI <mu> = 0.380'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__mu
+  reference:
+    value: 0.38
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f1
+  statement: 'Table III: PI f column 1 = 0.002'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f1
+  reference:
+    value: 0.002
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f2
+  statement: 'Table III: PI f column 2 = 0.293'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f2
+  reference:
+    value: 0.293
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f3
+  statement: 'Table III: PI f column 3 = 1.576'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f3
+  reference:
+    value: 1.576
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f4
+  statement: 'Table III: PI f column 4 = -98.727'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f4
+  reference:
+    value: -98.727
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f5
+  statement: 'Table III: PI f column 5 = 0.950'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f5
+  reference:
+    value: 0.95
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f6
+  statement: 'Table III: PI f column 6 = -0.951'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f6
+  reference:
+    value: -0.951
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f7
+  statement: 'Table III: PI f column 7 = -0.016'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f7
+  reference:
+    value: -0.016
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f8
+  statement: 'Table III: PI f column 8 = 0.001'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f8
+  reference:
+    value: 0.001
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f9
+  statement: 'Table III: PI f column 9 = 0.005'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f9
+  reference:
+    value: 0.005
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f10
+  statement: 'Table III: PI f column 10 = 0.011'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f10
+  reference:
+    value: 0.011
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f11
+  statement: 'Table III: PI f column 11 = 0.617'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f11
+  reference:
+    value: 0.617
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-f12
+  statement: 'Table III: PI f column 12 = 0.019'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__f12
+  reference:
+    value: 0.019
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-sigma
+  statement: 'Table III: PI <sigma> = 0.032'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__sigma
+  reference:
+    value: 0.032
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g1
+  statement: 'Table III: PI g column 1 = 0.094'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g1
+  reference:
+    value: 0.094
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g2
+  statement: 'Table III: PI g column 2 = 0.681'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g2
+  reference:
+    value: 0.681
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g3
+  statement: 'Table III: PI g column 3 = 69.340'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g3
+  reference:
+    value: 69.34
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g4
+  statement: 'Table III: PI g column 4 = 66.364'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g4
+  reference:
+    value: 66.364
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g5
+  statement: 'Table III: PI g column 5 = 0.918'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g5
+  reference:
+    value: 0.918
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g6
+  statement: 'Table III: PI g column 6 = 1.051'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g6
+  reference:
+    value: 1.051
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g7
+  statement: 'Table III: PI g column 7 = 1.001'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g7
+  reference:
+    value: 1.001
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g8
+  statement: 'Table III: PI g column 8 = 1.214'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g8
+  reference:
+    value: 1.214
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g9
+  statement: 'Table III: PI g column 9 = 1.511'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g9
+  reference:
+    value: 1.511
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g10
+  statement: 'Table III: PI g column 10 = 1.007'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g10
+  reference:
+    value: 1.007
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g11
+  statement: 'Table III: PI g column 11 = 2.041'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g11
+  reference:
+    value: 2.041
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-PI-g12
+  statement: 'Table III: PI g column 12 = 2.120'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: PI__g12
+  reference:
+    value: 2.12
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-mu
+  statement: 'Table III: TE_H <mu> = 0.675'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__mu
+  reference:
+    value: 0.675
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f1
+  statement: 'Table III: TE_H f column 1 = -0.158'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f1
+  reference:
+    value: -0.158
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f2
+  statement: 'Table III: TE_H f column 2 = -0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f2
+  reference:
+    value: -0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f3
+  statement: 'Table III: TE_H f column 3 = -0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f3
+  reference:
+    value: -0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f4
+  statement: 'Table III: TE_H f column 4 = -0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f4
+  reference:
+    value: -0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f5
+  statement: 'Table III: TE_H f column 5 = 0.011'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f5
+  reference:
+    value: 0.011
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f6
+  statement: 'Table III: TE_H f column 6 = 0.030'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f6
+  reference:
+    value: 0.03
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f7
+  statement: 'Table III: TE_H f column 7 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f7
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f8
+  statement: 'Table III: TE_H f column 8 = 0.071'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f8
+  reference:
+    value: 0.071
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f9
+  statement: 'Table III: TE_H f column 9 = 0.159'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f9
+  reference:
+    value: 0.159
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f10
+  statement: 'Table III: TE_H f column 10 = 0.026'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f10
+  reference:
+    value: 0.026
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f11
+  statement: 'Table III: TE_H f column 11 = 0.786'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f11
+  reference:
+    value: 0.786
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-f12
+  statement: 'Table III: TE_H f column 12 = 0.731'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__f12
+  reference:
+    value: 0.731
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-sigma
+  statement: 'Table III: TE_H <sigma> = 0.019'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__sigma
+  reference:
+    value: 0.019
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g1
+  statement: 'Table III: TE_H g column 1 = 0.085'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g1
+  reference:
+    value: 0.085
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g2
+  statement: 'Table III: TE_H g column 2 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g2
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g3
+  statement: 'Table III: TE_H g column 3 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g3
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g4
+  statement: 'Table III: TE_H g column 4 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g4
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g5
+  statement: 'Table III: TE_H g column 5 = 1.004'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g5
+  reference:
+    value: 1.004
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g6
+  statement: 'Table III: TE_H g column 6 = 0.994'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g6
+  reference:
+    value: 0.994
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g7
+  statement: 'Table III: TE_H g column 7 = 1.013'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g7
+  reference:
+    value: 1.013
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g8
+  statement: 'Table III: TE_H g column 8 = 1.313'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g8
+  reference:
+    value: 1.313
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g9
+  statement: 'Table III: TE_H g column 9 = 1.633'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g9
+  reference:
+    value: 1.633
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g10
+  statement: 'Table III: TE_H g column 10 = 1.112'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g10
+  reference:
+    value: 1.112
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g11
+  statement: 'Table III: TE_H g column 11 = 1.015'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g11
+  reference:
+    value: 1.015
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_H-g12
+  statement: 'Table III: TE_H g column 12 = 0.920'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_H__g12
+  reference:
+    value: 0.92
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-mu
+  statement: 'Table III: ETE_H <mu> = 0.674'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__mu
+  reference:
+    value: 0.674
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f1
+  statement: 'Table III: ETE_H f column 1 = -0.158'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f1
+  reference:
+    value: -0.158
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f2
+  statement: 'Table III: ETE_H f column 2 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f2
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f3
+  statement: 'Table III: ETE_H f column 3 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f3
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f4
+  statement: 'Table III: ETE_H f column 4 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f4
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f5
+  statement: 'Table III: ETE_H f column 5 = 0.014'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f5
+  reference:
+    value: 0.014
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f6
+  statement: 'Table III: ETE_H f column 6 = 0.026'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f6
+  reference:
+    value: 0.026
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f7
+  statement: 'Table III: ETE_H f column 7 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f7
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f8
+  statement: 'Table III: ETE_H f column 8 = 0.075'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f8
+  reference:
+    value: 0.075
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f9
+  statement: 'Table III: ETE_H f column 9 = 0.155'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f9
+  reference:
+    value: 0.155
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f10
+  statement: 'Table III: ETE_H f column 10 = 0.026'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f10
+  reference:
+    value: 0.026
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f11
+  statement: 'Table III: ETE_H f column 11 = 0.748'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f11
+  reference:
+    value: 0.748
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-f12
+  statement: 'Table III: ETE_H f column 12 = 0.774'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__f12
+  reference:
+    value: 0.774
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-sigma
+  statement: 'Table III: ETE_H <sigma> = 0.019'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__sigma
+  reference:
+    value: 0.019
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g1
+  statement: 'Table III: ETE_H g column 1 = 0.083'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g1
+  reference:
+    value: 0.083
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g2
+  statement: 'Table III: ETE_H g column 2 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g2
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g3
+  statement: 'Table III: ETE_H g column 3 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g3
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g4
+  statement: 'Table III: ETE_H g column 4 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g4
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g5
+  statement: 'Table III: ETE_H g column 5 = 0.992'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g5
+  reference:
+    value: 0.992
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g6
+  statement: 'Table III: ETE_H g column 6 = 0.994'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g6
+  reference:
+    value: 0.994
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g7
+  statement: 'Table III: ETE_H g column 7 = 1.009'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g7
+  reference:
+    value: 1.009
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g8
+  statement: 'Table III: ETE_H g column 8 = 1.296'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g8
+  reference:
+    value: 1.296
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g9
+  statement: 'Table III: ETE_H g column 9 = 1.634'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g9
+  reference:
+    value: 1.634
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g10
+  statement: 'Table III: ETE_H g column 10 = 1.109'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g10
+  reference:
+    value: 1.109
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g11
+  statement: 'Table III: ETE_H g column 11 = 0.947'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g11
+  reference:
+    value: 0.947
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-ETE_H-g12
+  statement: 'Table III: ETE_H g column 12 = 0.854'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: ETE_H__g12
+  reference:
+    value: 0.854
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-mu
+  statement: 'Table III: TE_KSG <mu> = 1.509'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__mu
+  reference:
+    value: 1.509
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f1
+  statement: 'Table III: TE_KSG f column 1 = -1.348'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f1
+  reference:
+    value: -1.348
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f2
+  statement: 'Table III: TE_KSG f column 2 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f2
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f3
+  statement: 'Table III: TE_KSG f column 3 = 0.269'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f3
+  reference:
+    value: 0.269
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f4
+  statement: 'Table III: TE_KSG f column 4 = 0.609'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f4
+  reference:
+    value: 0.609
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f5
+  statement: 'Table III: TE_KSG f column 5 = 0.095'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f5
+  reference:
+    value: 0.095
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f6
+  statement: 'Table III: TE_KSG f column 6 = -0.134'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f6
+  reference:
+    value: -0.134
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f7
+  statement: 'Table III: TE_KSG f column 7 = -0.029'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f7
+  reference:
+    value: -0.029
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f8
+  statement: 'Table III: TE_KSG f column 8 = 0.111'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f8
+  reference:
+    value: 0.111
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f9
+  statement: 'Table III: TE_KSG f column 9 = 0.216'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f9
+  reference:
+    value: 0.216
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f10
+  statement: 'Table III: TE_KSG f column 10 = 0.306'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f10
+  reference:
+    value: 0.306
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f11
+  statement: 'Table III: TE_KSG f column 11 = 0.841'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f11
+  reference:
+    value: 0.841
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-f12
+  statement: 'Table III: TE_KSG f column 12 = 0.863'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__f12
+  reference:
+    value: 0.863
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-sigma
+  statement: 'Table III: TE_KSG <sigma> = 0.025'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__sigma
+  reference:
+    value: 0.025
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g1
+  statement: 'Table III: TE_KSG g column 1 = 0.120'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g1
+  reference:
+    value: 0.12
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g2
+  statement: 'Table III: TE_KSG g column 2 = 1.071'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g2
+  reference:
+    value: 1.071
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g3
+  statement: 'Table III: TE_KSG g column 3 = 0.869'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g3
+  reference:
+    value: 0.869
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g4
+  statement: 'Table III: TE_KSG g column 4 = 1.026'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g4
+  reference:
+    value: 1.026
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g5
+  statement: 'Table III: TE_KSG g column 5 = 1.232'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g5
+  reference:
+    value: 1.232
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g6
+  statement: 'Table III: TE_KSG g column 6 = 1.320'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g6
+  reference:
+    value: 1.32
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g7
+  statement: 'Table III: TE_KSG g column 7 = 1.042'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g7
+  reference:
+    value: 1.042
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g8
+  statement: 'Table III: TE_KSG g column 8 = 1.197'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g8
+  reference:
+    value: 1.197
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g9
+  statement: 'Table III: TE_KSG g column 9 = 1.430'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g9
+  reference:
+    value: 1.43
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g10
+  statement: 'Table III: TE_KSG g column 10 = 1.028'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g10
+  reference:
+    value: 1.028
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g11
+  statement: 'Table III: TE_KSG g column 11 = 1.017'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g11
+  reference:
+    value: 1.017
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-TE_KSG-g12
+  statement: 'Table III: TE_KSG g column 12 = 0.962'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: TE_KSG__g12
+  reference:
+    value: 0.962
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-mu
+  statement: 'Table III: CTIR <mu> = 0.462'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__mu
+  reference:
+    value: 0.462
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f1
+  statement: 'Table III: CTIR f column 1 = -1.226'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f1
+  reference:
+    value: -1.226
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f2
+  statement: 'Table III: CTIR f column 2 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f2
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f3
+  statement: 'Table III: CTIR f column 3 = 0.128'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f3
+  reference:
+    value: 0.128
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f4
+  statement: 'Table III: CTIR f column 4 = 0.713'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f4
+  reference:
+    value: 0.713
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f5
+  statement: 'Table III: CTIR f column 5 = 0.299'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f5
+  reference:
+    value: 0.299
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f6
+  statement: 'Table III: CTIR f column 6 = -0.355'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f6
+  reference:
+    value: -0.355
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f7
+  statement: 'Table III: CTIR f column 7 = -0.026'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f7
+  reference:
+    value: -0.026
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f8
+  statement: 'Table III: CTIR f column 8 = 0.083'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f8
+  reference:
+    value: 0.083
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f9
+  statement: 'Table III: CTIR f column 9 = 0.161'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f9
+  reference:
+    value: 0.161
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f10
+  statement: 'Table III: CTIR f column 10 = 0.273'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f10
+  reference:
+    value: 0.273
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f11
+  statement: 'Table III: CTIR f column 11 = 0.826'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f11
+  reference:
+    value: 0.826
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-f12
+  statement: 'Table III: CTIR f column 12 = 0.848'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__f12
+  reference:
+    value: 0.848
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-sigma
+  statement: 'Table III: CTIR <sigma> = 0.014'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__sigma
+  reference:
+    value: 0.014
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g1
+  statement: 'Table III: CTIR g column 1 = 0.110'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g1
+  reference:
+    value: 0.11
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g2
+  statement: 'Table III: CTIR g column 2 = 1.016'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g2
+  reference:
+    value: 1.016
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g3
+  statement: 'Table III: CTIR g column 3 = 0.898'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g3
+  reference:
+    value: 0.898
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g4
+  statement: 'Table III: CTIR g column 4 = 0.920'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g4
+  reference:
+    value: 0.92
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g5
+  statement: 'Table III: CTIR g column 5 = 1.159'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g5
+  reference:
+    value: 1.159
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g6
+  statement: 'Table III: CTIR g column 6 = 1.209'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g6
+  reference:
+    value: 1.209
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g7
+  statement: 'Table III: CTIR g column 7 = 1.042'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g7
+  reference:
+    value: 1.042
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g8
+  statement: 'Table III: CTIR g column 8 = 1.076'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g8
+  reference:
+    value: 1.076
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g9
+  statement: 'Table III: CTIR g column 9 = 1.258'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g9
+  reference:
+    value: 1.258
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g10
+  statement: 'Table III: CTIR g column 10 = 0.958'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g10
+  reference:
+    value: 0.958
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g11
+  statement: 'Table III: CTIR g column 11 = 0.942'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g11
+  reference:
+    value: 0.942
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CTIR-g12
+  statement: 'Table III: CTIR g column 12 = 0.872'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CTIR__g12
+  reference:
+    value: 0.872
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-mu
+  statement: 'Table III: SI1 <mu> = 0.001'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__mu
+  reference:
+    value: 0.001
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f1
+  statement: 'Table III: SI1 f column 1 = 0.015'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f1
+  reference:
+    value: 0.015
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f2
+  statement: 'Table III: SI1 f column 2 = -0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f2
+  reference:
+    value: -0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f3
+  statement: 'Table III: SI1 f column 3 = -0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f3
+  reference:
+    value: -0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f4
+  statement: 'Table III: SI1 f column 4 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f4
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f5
+  statement: 'Table III: SI1 f column 5 = 0.549'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f5
+  reference:
+    value: 0.549
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f6
+  statement: 'Table III: SI1 f column 6 = -0.556'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f6
+  reference:
+    value: -0.556
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f7
+  statement: 'Table III: SI1 f column 7 = 0.005'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f7
+  reference:
+    value: 0.005
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f8
+  statement: 'Table III: SI1 f column 8 = -0.013'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f8
+  reference:
+    value: -0.013
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f9
+  statement: 'Table III: SI1 f column 9 = 0.018'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f9
+  reference:
+    value: 0.018
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f10
+  statement: 'Table III: SI1 f column 10 = -0.007'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f10
+  reference:
+    value: -0.007
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f11
+  statement: 'Table III: SI1 f column 11 = -0.061'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f11
+  reference:
+    value: -0.061
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-f12
+  statement: 'Table III: SI1 f column 12 = 0.066'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__f12
+  reference:
+    value: 0.066
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-sigma
+  statement: 'Table III: SI1 <sigma> = 0.029'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__sigma
+  reference:
+    value: 0.029
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g1
+  statement: 'Table III: SI1 g column 1 = 0.097'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g1
+  reference:
+    value: 0.097
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g2
+  statement: 'Table III: SI1 g column 2 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g2
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g3
+  statement: 'Table III: SI1 g column 3 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g3
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g4
+  statement: 'Table III: SI1 g column 4 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g4
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g5
+  statement: 'Table III: SI1 g column 5 = 1.363'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g5
+  reference:
+    value: 1.363
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g6
+  statement: 'Table III: SI1 g column 6 = 1.355'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g6
+  reference:
+    value: 1.355
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g7
+  statement: 'Table III: SI1 g column 7 = 1.053'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g7
+  reference:
+    value: 1.053
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g8
+  statement: 'Table III: SI1 g column 8 = 1.084'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g8
+  reference:
+    value: 1.084
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g9
+  statement: 'Table III: SI1 g column 9 = 1.219'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g9
+  reference:
+    value: 1.219
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g10
+  statement: 'Table III: SI1 g column 10 = 0.895'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g10
+  reference:
+    value: 0.895
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g11
+  statement: 'Table III: SI1 g column 11 = 0.705'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g11
+  reference:
+    value: 0.705
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI1-g12
+  statement: 'Table III: SI1 g column 12 = 0.693'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI1__g12
+  reference:
+    value: 0.693
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-mu
+  statement: 'Table III: SI2 <mu> = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__mu
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f1
+  statement: 'Table III: SI2 f column 1 = 0.029'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f1
+  reference:
+    value: 0.029
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f2
+  statement: 'Table III: SI2 f column 2 = -0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f2
+  reference:
+    value: -0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f3
+  statement: 'Table III: SI2 f column 3 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f3
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f4
+  statement: 'Table III: SI2 f column 4 = -0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f4
+  reference:
+    value: -0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f5
+  statement: 'Table III: SI2 f column 5 = -3.105'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f5
+  reference:
+    value: -3.105
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f6
+  statement: 'Table III: SI2 f column 6 = 3.121'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f6
+  reference:
+    value: 3.121
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f7
+  statement: 'Table III: SI2 f column 7 = -0.001'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f7
+  reference:
+    value: -0.001
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f8
+  statement: 'Table III: SI2 f column 8 = -0.037'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f8
+  reference:
+    value: -0.037
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f9
+  statement: 'Table III: SI2 f column 9 = 0.017'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f9
+  reference:
+    value: 0.017
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f10
+  statement: 'Table III: SI2 f column 10 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f10
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f11
+  statement: 'Table III: SI2 f column 11 = -8.256'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f11
+  reference:
+    value: -8.256
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-f12
+  statement: 'Table III: SI2 f column 12 = 7.736'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__f12
+  reference:
+    value: 7.736
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-sigma
+  statement: 'Table III: SI2 <sigma> = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__sigma
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g1
+  statement: 'Table III: SI2 g column 1 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g1
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g2
+  statement: 'Table III: SI2 g column 2 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g2
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g3
+  statement: 'Table III: SI2 g column 3 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g3
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g4
+  statement: 'Table III: SI2 g column 4 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g4
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g5
+  statement: 'Table III: SI2 g column 5 = 1.394'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g5
+  reference:
+    value: 1.394
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g6
+  statement: 'Table III: SI2 g column 6 = 1.399'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g6
+  reference:
+    value: 1.399
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g7
+  statement: 'Table III: SI2 g column 7 = 1.074'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g7
+  reference:
+    value: 1.074
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g8
+  statement: 'Table III: SI2 g column 8 = 1.666'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g8
+  reference:
+    value: 1.666
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g9
+  statement: 'Table III: SI2 g column 9 = 2.630'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g9
+  reference:
+    value: 2.63
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g10
+  statement: 'Table III: SI2 g column 10 = 0.968'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g10
+  reference:
+    value: 0.968
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g11
+  statement: 'Table III: SI2 g column 11 = 2.334'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g11
+  reference:
+    value: 2.334
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-SI2-g12
+  statement: 'Table III: SI2 g column 12 = 2.018'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: SI2__g12
+  reference:
+    value: 2.018
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-mu
+  statement: 'Table III: CCM <mu> = 0.001'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__mu
+  reference:
+    value: 0.001
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f1
+  statement: 'Table III: CCM f column 1 = 0.031'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f1
+  reference:
+    value: 0.031
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f2
+  statement: 'Table III: CCM f column 2 = -0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f2
+  reference:
+    value: -0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f3
+  statement: 'Table III: CCM f column 3 = -0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f3
+  reference:
+    value: -0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f4
+  statement: 'Table III: CCM f column 4 = 0.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f4
+  reference:
+    value: 0.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f5
+  statement: 'Table III: CCM f column 5 = -1.249'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f5
+  reference:
+    value: -1.249
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f6
+  statement: 'Table III: CCM f column 6 = 1.289'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f6
+  reference:
+    value: 1.289
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f7
+  statement: 'Table III: CCM f column 7 = -0.005'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f7
+  reference:
+    value: -0.005
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f8
+  statement: 'Table III: CCM f column 8 = -0.009'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f8
+  reference:
+    value: -0.009
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f9
+  statement: 'Table III: CCM f column 9 = -0.025'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f9
+  reference:
+    value: -0.025
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f10
+  statement: 'Table III: CCM f column 10 = 0.013'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f10
+  reference:
+    value: 0.013
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f11
+  statement: 'Table III: CCM f column 11 = 0.151'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f11
+  reference:
+    value: 0.151
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-f12
+  statement: 'Table III: CCM f column 12 = -0.075'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__f12
+  reference:
+    value: -0.075
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-sigma
+  statement: 'Table III: CCM <sigma> = 0.047'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__sigma
+  reference:
+    value: 0.047
+  abs_tol: 0.0005
+  importance: 2
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g1
+  statement: 'Table III: CCM g column 1 = 0.103'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g1
+  reference:
+    value: 0.103
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g2
+  statement: 'Table III: CCM g column 2 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g2
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g3
+  statement: 'Table III: CCM g column 3 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g3
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g4
+  statement: 'Table III: CCM g column 4 = 1.000'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g4
+  reference:
+    value: 1.0
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g5
+  statement: 'Table III: CCM g column 5 = 1.115'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g5
+  reference:
+    value: 1.115
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g6
+  statement: 'Table III: CCM g column 6 = 1.105'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g6
+  reference:
+    value: 1.105
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g7
+  statement: 'Table III: CCM g column 7 = 0.740'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g7
+  reference:
+    value: 0.74
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g8
+  statement: 'Table III: CCM g column 8 = 1.090'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g8
+  reference:
+    value: 1.09
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g9
+  statement: 'Table III: CCM g column 9 = 1.250'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g9
+  reference:
+    value: 1.25
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g10
+  statement: 'Table III: CCM g column 10 = 1.010'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g10
+  reference:
+    value: 1.01
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g11
+  statement: 'Table III: CCM g column 11 = 0.944'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g11
+  reference:
+    value: 0.944
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)
+- id: T3-CCM-g12
+  statement: 'Table III: CCM g column 12 = 0.959'
+  kind: tolerance
+  metric:
+    task: tab_ul_transforms
+    key: CCM__g12
+  reference:
+    value: 0.959
+  abs_tol: 0.0005
+  importance: 1
+  source: Table III (codecheck manifest figures/ul-transforms.txt; certificate 2021-001)

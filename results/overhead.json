@@ -1,0 +1,906 @@
+{
+ "rows": [
+  {
+   "case": "vader",
+   "task": "movies",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 1.1021423119818792,
+   "status": "ok"
+  },
+  {
+   "case": "vader",
+   "task": "movies",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 0.9502942529506981,
+   "status": "ok"
+  },
+  {
+   "case": "vader",
+   "task": "movies",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 0.9235196670051664,
+   "status": "ok"
+  },
+  {
+   "case": "vader",
+   "task": "movies",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 0.8329713419079781,
+   "status": "ok"
+  },
+  {
+   "case": "vader",
+   "task": "movies",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 0.8818921130150557,
+   "status": "ok"
+  },
+  {
+   "case": "vader",
+   "task": "movies",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 0.9603389489930123,
+   "status": "ok"
+  },
+  {
+   "case": "vader",
+   "task": "movies",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 0.9770656550535932,
+   "status": "ok"
+  },
+  {
+   "case": "vader",
+   "task": "movies",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 0.9082135109929368,
+   "status": "ok"
+  },
+  {
+   "case": "vader",
+   "task": "movies",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 0.9189002710627392,
+   "status": "ok"
+  },
+  {
+   "case": "vader",
+   "task": "movies",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 1.0272760159568861,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "karate",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 0.9651975800516084,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "karate",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 0.9825385600561276,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "karate",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 0.9492835850687698,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "karate",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 0.8386942989891395,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "karate",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 0.782513273996301,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "karate",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 1.0258698289981112,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "karate",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 1.025951946969144,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "karate",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 0.6687753200531006,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "karate",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 0.40704828908201307,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "karate",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 0.5952606480568647,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "gen_mu04",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 0.8794673039810732,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "gen_mu04",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 1.3535863539436832,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "gen_mu04",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 1.5095639009959996,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "gen_mu04",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 0.9731034609721974,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "gen_mu04",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 1.0704285679385066,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "gen_mu04",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 1.1164853069931269,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "gen_mu04",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 1.6351989839458838,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "gen_mu04",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 1.482286804006435,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "gen_mu04",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 1.6041549000656232,
+   "status": "ok"
+  },
+  {
+   "case": "louvain",
+   "task": "gen_mu04",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 1.8317059840774164,
+   "status": "ok"
+  },
+  {
+   "case": "qian",
+   "task": "fig6_nmda",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 4.2071654559113085,
+   "status": "ok"
+  },
+  {
+   "case": "qian",
+   "task": "fig6_nmda",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 4.195568663999438,
+   "status": "ok"
+  },
+  {
+   "case": "qian",
+   "task": "fig6_nmda",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 4.772587472107261,
+   "status": "ok"
+  },
+  {
+   "case": "qian",
+   "task": "fig6_nmda",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 3.554198576021008,
+   "status": "ok"
+  },
+  {
+   "case": "qian",
+   "task": "fig6_nmda",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 2.202604915946722,
+   "status": "ok"
+  },
+  {
+   "case": "qian",
+   "task": "fig6_nmda",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 3.7275168530177325,
+   "status": "ok"
+  },
+  {
+   "case": "qian",
+   "task": "fig6_nmda",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 3.886364293983206,
+   "status": "ok"
+  },
+  {
+   "case": "qian",
+   "task": "fig6_nmda",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 3.8012583889067173,
+   "status": "ok"
+  },
+  {
+   "case": "qian",
+   "task": "fig6_nmda",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 3.9634428899735212,
+   "status": "ok"
+  },
+  {
+   "case": "qian",
+   "task": "fig6_nmda",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 4.889722838066518,
+   "status": "ok"
+  },
+  {
+   "case": "causality",
+   "task": "fig_ul_gaussian",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 9.064224835950881,
+   "status": "ok"
+  },
+  {
+   "case": "causality",
+   "task": "fig_ul_gaussian",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 6.8360181209864095,
+   "status": "ok"
+  },
+  {
+   "case": "causality",
+   "task": "fig_ul_gaussian",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 8.198370958911255,
+   "status": "ok"
+  },
+  {
+   "case": "causality",
+   "task": "fig_ul_gaussian",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 8.785642337985337,
+   "status": "ok"
+  },
+  {
+   "case": "causality",
+   "task": "fig_ul_gaussian",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 7.846234207041562,
+   "status": "ok"
+  },
+  {
+   "case": "causality",
+   "task": "fig_ul_gaussian",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 6.911648852052167,
+   "status": "ok"
+  },
+  {
+   "case": "causality",
+   "task": "fig_ul_gaussian",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 9.679522881051525,
+   "status": "ok"
+  },
+  {
+   "case": "causality",
+   "task": "fig_ul_gaussian",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 9.653634252026677,
+   "status": "ok"
+  },
+  {
+   "case": "causality",
+   "task": "fig_ul_gaussian",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 6.238381832023151,
+   "status": "ok"
+  },
+  {
+   "case": "causality",
+   "task": "fig_ul_gaussian",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 7.460029442096129,
+   "status": "ok"
+  },
+  {
+   "case": "omeragic",
+   "task": "t12",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 1.8047821830259636,
+   "status": "ok"
+  },
+  {
+   "case": "omeragic",
+   "task": "t12",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 1.877862386056222,
+   "status": "ok"
+  },
+  {
+   "case": "omeragic",
+   "task": "t12",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 1.6565820209216326,
+   "status": "ok"
+  },
+  {
+   "case": "omeragic",
+   "task": "t12",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 1.5431383840041235,
+   "status": "ok"
+  },
+  {
+   "case": "omeragic",
+   "task": "t12",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 1.6201906739734113,
+   "status": "ok"
+  },
+  {
+   "case": "omeragic",
+   "task": "t12",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 1.9652137719094753,
+   "status": "ok"
+  },
+  {
+   "case": "omeragic",
+   "task": "t12",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 1.9764220280339941,
+   "status": "ok"
+  },
+  {
+   "case": "omeragic",
+   "task": "t12",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 1.6429924140684307,
+   "status": "ok"
+  },
+  {
+   "case": "omeragic",
+   "task": "t12",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 0.8720651490148157,
+   "status": "ok"
+  },
+  {
+   "case": "omeragic",
+   "task": "t12",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 0.9618705799803138,
+   "status": "ok"
+  },
+  {
+   "case": "peters",
+   "task": "adult",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 2.861803005100228,
+   "status": "ok"
+  },
+  {
+   "case": "peters",
+   "task": "adult",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 2.703831552993506,
+   "status": "ok"
+  },
+  {
+   "case": "peters",
+   "task": "adult",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 2.340089712990448,
+   "status": "ok"
+  },
+  {
+   "case": "peters",
+   "task": "adult",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 3.2714987780200318,
+   "status": "ok"
+  },
+  {
+   "case": "peters",
+   "task": "adult",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 2.983687730971724,
+   "status": "ok"
+  },
+  {
+   "case": "peters",
+   "task": "adult",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 3.4514669930795208,
+   "status": "ok"
+  },
+  {
+   "case": "peters",
+   "task": "adult",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 3.491605162038468,
+   "status": "ok"
+  },
+  {
+   "case": "peters",
+   "task": "adult",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 3.0801471980521455,
+   "status": "ok"
+  },
+  {
+   "case": "peters",
+   "task": "adult",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 3.074810660094954,
+   "status": "ok"
+  },
+  {
+   "case": "peters",
+   "task": "adult",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 2.72435138002038,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "analysis",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 21.00533773098141,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "analysis",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 22.129213463049382,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "analysis",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 21.84757612494286,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "analysis",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 20.719131303951144,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "analysis",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 19.131807899917476,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "analysis",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 20.6445137510309,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "analysis",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 21.751178578007966,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "analysis",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 18.672506482922472,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "analysis",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 19.159787743003108,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "analysis",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 20.194836254930124,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "iaa",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 0.7080173820722848,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "iaa",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 0.8799624789971858,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "iaa",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 0.9561092219082639,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "iaa",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 0.6880786600522697,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "iaa",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 0.5621048250468448,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "iaa",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 0.8718943808926269,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "iaa",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 0.8557522080373019,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "iaa",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 0.5997734429547563,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "iaa",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 0.5498353779548779,
+   "status": "ok"
+  },
+  {
+   "case": "camara",
+   "task": "iaa",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 1.1000182930147275,
+   "status": "ok"
+  },
+  {
+   "case": "evalsub",
+   "task": "sys_nmt",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 9.926518288906664,
+   "status": "ok"
+  },
+  {
+   "case": "evalsub",
+   "task": "sys_nmt",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 9.326892714947462,
+   "status": "ok"
+  },
+  {
+   "case": "evalsub",
+   "task": "sys_nmt",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 9.576803196105175,
+   "status": "ok"
+  },
+  {
+   "case": "evalsub",
+   "task": "sys_nmt",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 9.529915862018242,
+   "status": "ok"
+  },
+  {
+   "case": "evalsub",
+   "task": "sys_nmt",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 9.369378119939938,
+   "status": "ok"
+  },
+  {
+   "case": "evalsub",
+   "task": "sys_nmt",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 9.606558169936761,
+   "status": "ok"
+  },
+  {
+   "case": "evalsub",
+   "task": "sys_nmt",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 8.87597564200405,
+   "status": "ok"
+  },
+  {
+   "case": "evalsub",
+   "task": "sys_nmt",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 7.220657936064526,
+   "status": "ok"
+  },
+  {
+   "case": "evalsub",
+   "task": "sys_nmt",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 8.013653923990205,
+   "status": "ok"
+  },
+  {
+   "case": "evalsub",
+   "task": "sys_nmt",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 10.541313459048979,
+   "status": "ok"
+  },
+  {
+   "case": "verma",
+   "task": "synth",
+   "rep": 0,
+   "traced": false,
+   "wall_s": 15.002093732939102,
+   "status": "ok"
+  },
+  {
+   "case": "verma",
+   "task": "synth",
+   "rep": 0,
+   "traced": true,
+   "wall_s": 16.8411795940483,
+   "status": "ok"
+  },
+  {
+   "case": "verma",
+   "task": "synth",
+   "rep": 1,
+   "traced": true,
+   "wall_s": 16.409005803987384,
+   "status": "ok"
+  },
+  {
+   "case": "verma",
+   "task": "synth",
+   "rep": 1,
+   "traced": false,
+   "wall_s": 12.943775997962803,
+   "status": "ok"
+  },
+  {
+   "case": "verma",
+   "task": "synth",
+   "rep": 2,
+   "traced": false,
+   "wall_s": 13.802264960948378,
+   "status": "ok"
+  },
+  {
+   "case": "verma",
+   "task": "synth",
+   "rep": 2,
+   "traced": true,
+   "wall_s": 16.284800880006514,
+   "status": "ok"
+  },
+  {
+   "case": "verma",
+   "task": "synth",
+   "rep": 3,
+   "traced": true,
+   "wall_s": 16.625928475055844,
+   "status": "ok"
+  },
+  {
+   "case": "verma",
+   "task": "synth",
+   "rep": 3,
+   "traced": false,
+   "wall_s": 15.40906256204471,
+   "status": "ok"
+  },
+  {
+   "case": "verma",
+   "task": "synth",
+   "rep": 4,
+   "traced": false,
+   "wall_s": 13.81740137108136,
+   "status": "ok"
+  },
+  {
+   "case": "verma",
+   "task": "synth",
+   "rep": 4,
+   "traced": true,
+   "wall_s": 15.573810189962387,
+   "status": "ok"
+  }
+ ],
+ "ratio": {
+  "vader/movies": 1.0573933743212953,
+  "louvain/karate": 1.2556190325542926,
+  "louvain/gen_mu04": 1.4102425385593036,
+  "qian/fig6_nmda": 1.1037315106606391,
+  "causality/fig_ul_gaussian": 0.8491159957470806,
+  "omeragic/t12": 1.1590378936393255,
+  "peters/adult": 0.886022484368598,
+  "camara/analysis": 1.1352515419149776,
+  "camara/iaa": 1.4671581233441933,
+  "evalsub/sys_nmt": 1.0221386172603915,
+  "verma/synth": 1.1875609141911467
+ },
+ "macros": {
+  "ovTasks": 11,
+  "ovRep": 5,
+  "ovMedian": "1.14",
+  "ovMax": "1.47",
+  "ovMin": "0.85",
+  "ovAdd": "0.3",
+  "ovAddMax": "2.6"
+ }
+}

@@ -1,0 +1,3 @@
+{"case": "petcu", "stage": "leave-one-out", "task": "prophet_binomial", "package_tasks": ["sec_equal", "sec_general"], "rounds": 6, "asked": 6, "status": "ok", "flags": 0, "n_differ": 0, "needed": 6}
+{"case": "petcu", "stage": "one-to-one", "task": "prophet_binomial", "package_tasks": ["sec_equal"], "rounds": 6, "asked": 6, "status": "ok", "flags": 0, "n_differ": 0, "needed": 6}
+{"case": "petcu", "stage": "one-to-one", "task": "prophet_binomial", "package_tasks": ["sec_general"], "rounds": 6, "asked": 6, "status": "ok", "flags": 0, "n_differ": 0, "needed": 6}

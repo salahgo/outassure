@@ -1,0 +1,26 @@
+case: qian
+domain: computational neuroscience / dynamical-systems simulation
+title: "[Re] Mathematical analysis of depolarization block mediated by slow inactivation of fast sodium channels in midbrain dopamine neurons"
+paper_doi: 10.5281/zenodo.3842360        # ReScience C 6(3), 2020 (version DOI; concept DOI 10.5281/zenodo.3842359)
+original_doi: 10.1152/jn.00578.2014      # Qian et al., J Neurophysiol 2014
+paper_venue: ReScience C (peer-reviewed replication journal)
+repository: https://github.com/maryupshall/ReScience_Qian_2014
+upstream_dir: maryupshall_ReScience_Qian_2014
+reference_commit: d184bd6
+license: GPL-3.0 (code is executed, not redistributed)
+data: []
+notes: "Original environment: Python 3.6, scipy==1.3.0, PyDSTool==0.90.3 (+swig) for bifurcation figures 3C/4B. Figures 1, 2, 6 need only numpy/scipy/sympy/pint/matplotlib."
+changes:
+  history_paths: ["ode_functions/", "generators/", "units.py", "plotting.py"]
+  mutate_paths: ["ode_functions/", "generators/figure_1.py", "generators/figure_2.py", "generators/figure_6.py"]
+sesoi:
+  fig1b.first_min: 5.0
+  fig1b.last_min: 5.0
+  fig1d_5d.peak_mean: 1.0
+  fig1d_3d.peak_mean: 1.0
+  fig1d_3d.trough: 1.0
+  fig2a.block_potential: 1.0
+  fig3a.block_potential: 1.0
+  fig6_iapp.block_potential: 1.0
+  fig6_nmda.block_potential: 1.0
+  fig6_ampa.block_potential: 1.0

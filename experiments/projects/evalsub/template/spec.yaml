@@ -1,0 +1,37 @@
+project: evalsub
+title: "EvalSubtitle: evaluating subtitle segmentation (Karakanta et al., LREC 2022)"
+domain: natural language processing / evaluation metrics
+roots: {src: upstream}
+harness: harness
+# declared_inputs: inputs a user of Snakemake/DVC would declare for `python <script>` (the script and the data
+# directory); used only by the dvc/make baselines (decision log D33)
+config: {}
+tasks:
+  - {id: sys_nmt, fn: "evalsub_adapter:system", config: {system: nmt.fr}, timeout: 1800, declared_inputs: ["src:evalsub_main.py", "src:data"]}
+  - {id: sys_cascade, fn: "evalsub_adapter:system", config: {system: cascade.fr}, timeout: 1800, declared_inputs: ["src:evalsub_main.py", "src:data"]}
+  - {id: sys_e2e_base, fn: "evalsub_adapter:system", config: {system: e2e_base.fr}, timeout: 1800, declared_inputs: ["src:evalsub_main.py", "src:data"]}
+  - {id: sys_e2e_pt, fn: "evalsub_adapter:system", config: {system: e2e_pt.fr}, timeout: 1800, declared_inputs: ["src:evalsub_main.py", "src:data"]}
+  - {id: exp1, fn: "evalsub_adapter:exp1", replicates: {min: 5, max: 20}, timeout: 3600, declared_inputs: ["src:lrec/degrade_and_eval.py", "src:data"]}
+  - {id: exp2, fn: "evalsub_adapter:exp2", replicates: {min: 5, max: 20}, timeout: 3600, declared_inputs: ["src:lrec/bleu-br_upper_bound.py", "src:data"]}
+claims:
+  # Paper (LREC 2022, Sec. 4.3 and Table 1): scores computed directly on system outputs; margin = half a unit of
+  # the reported precision.  Claims encoded from the paper text only.
+  - {id: E-NMT-sigma, statement: "Sigma ranks NMT best with 89.2", kind: tolerance, metric: {task: sys_nmt, key: Sigma}, reference: {value: 89.2}, abs_tol: 0.05, importance: 3, source: "Sec. 4.3; Table 1"}
+  - {id: E-Cas-sigma, statement: "Cascade Sigma 83.1", kind: tolerance, metric: {task: sys_cascade, key: Sigma}, reference: {value: 83.1}, abs_tol: 0.05, importance: 2, source: "Sec. 4.3; Table 1"}
+  - {id: E-base-sigma, statement: "e2e_base Sigma 81.8", kind: tolerance, metric: {task: sys_e2e_base, key: Sigma}, reference: {value: 81.8}, abs_tol: 0.05, importance: 2, source: "Sec. 4.3; Table 1"}
+  - {id: E-pt-sigma, statement: "e2e_pt Sigma 81.5", kind: tolerance, metric: {task: sys_e2e_pt, key: Sigma}, reference: {value: 81.5}, abs_tol: 0.05, importance: 2, source: "Sec. 4.3; Table 1"}
+  - {id: E-NMT-bleubr, statement: "NMT BLEU_br on output 32.16", kind: tolerance, metric: {task: sys_nmt, key: BLEU_br}, reference: {value: 32.16}, abs_tol: 0.005, importance: 1, source: "Table 1"}
+  - {id: E-Cas-bleubr, statement: "Cascade BLEU_br on output 26.34", kind: tolerance, metric: {task: sys_cascade, key: BLEU_br}, reference: {value: 26.34}, abs_tol: 0.005, importance: 1, source: "Table 1"}
+  - {id: E-base-bleubr, statement: "e2e_base BLEU_br on output 22.53", kind: tolerance, metric: {task: sys_e2e_base, key: BLEU_br}, reference: {value: 22.53}, abs_tol: 0.005, importance: 1, source: "Table 1"}
+  - {id: E-pt-bleubr, statement: "e2e_pt BLEU_br on output 26.36", kind: tolerance, metric: {task: sys_e2e_pt, key: BLEU_br}, reference: {value: 26.36}, abs_tol: 0.005, importance: 1, source: "Table 1"}
+  - {id: E-NMT-ter, statement: "NMT TER_br on output 19.38", kind: tolerance, metric: {task: sys_nmt, key: TER_br}, reference: {value: 19.38}, abs_tol: 0.005, importance: 1, source: "Table 1"}
+  - {id: E-Cas-ter, statement: "Cascade TER_br on output 23.23", kind: tolerance, metric: {task: sys_cascade, key: TER_br}, reference: {value: 23.23}, abs_tol: 0.005, importance: 1, source: "Table 1"}
+  - {id: E-base-ter, statement: "e2e_base TER_br on output 24.48", kind: tolerance, metric: {task: sys_e2e_base, key: TER_br}, reference: {value: 24.48}, abs_tol: 0.005, importance: 1, source: "Table 1"}
+  - {id: E-pt-ter, statement: "e2e_pt TER_br on output 23.52", kind: tolerance, metric: {task: sys_e2e_pt, key: TER_br}, reference: {value: 23.52}, abs_tol: 0.005, importance: 1, source: "Table 1"}
+  - {id: E-pt-cpl, statement: "length conformity is 95% for e2e_pt", kind: tolerance, metric: {task: sys_e2e_pt, key: CPL_conf}, reference: {value: 95.0}, abs_tol: 0.5, importance: 1, source: "Sec. 4.3"}
+  - {id: E-Cas-cpl, statement: "length conformity is 91% for Cas", kind: tolerance, metric: {task: sys_cascade, key: CPL_conf}, reference: {value: 91.0}, abs_tol: 0.5, importance: 1, source: "Sec. 4.3"}
+  # Figure 7 text: Sigma ranges for mixed.0 and mixed.90 (one unseeded random realisation in the paper)
+  - {id: E-fig7-min0, statement: "Sigma range for mixed.0 starts at 74.3", kind: reproduce, metric: {task: exp2, key: sigma_min_txt0}, reference: {value: 74.3, precision: 0}, margin: 0.05, importance: 1, source: "Sec. 4.2 (Figure 7)"}
+  - {id: E-fig7-max0, statement: "Sigma range for mixed.0 ends at 100", kind: reproduce, metric: {task: exp2, key: sigma_max_txt0}, reference: {value: 100.0, precision: 0}, margin: 0.05, importance: 1, source: "Sec. 4.2 (Figure 7)"}
+  - {id: E-fig7-min90, statement: "Sigma range for mixed.90 starts at 63.2", kind: reproduce, metric: {task: exp2, key: sigma_min_txt90}, reference: {value: 63.2, precision: 0}, margin: 0.05, importance: 1, source: "Sec. 4.2 (Figure 7)"}
+  - {id: E-fig7-max90, statement: "Sigma range for mixed.90 ends at 95.8", kind: reproduce, metric: {task: exp2, key: sigma_max_txt90}, reference: {value: 95.8, precision: 0}, margin: 0.05, importance: 1, source: "Sec. 4.2 (Figure 7)"}

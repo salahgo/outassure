@@ -1,0 +1,1 @@
+{"scripts": 110, "guarded": 91, "packages_unguarded": ["TaxicabCA", "arrow", "checkglobals", "cli", "datamods", "formatBibtex", "gamclass", "move2", "pkgcache", "raster", "repsd", "tmle"]}

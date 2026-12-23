@@ -1,0 +1,3664 @@
+# Claims encoded from the article's Tables 2-5 (replication values) before any run on the reference state;
+# margin = half a unit of the printed precision (percentages printed as integers -> 0.5 points).
+project: casco
+title: '[Re] The Discriminative Kalman Filter, Experiment 4.5 (ReScience C 2025)'
+domain: computational neuroscience / Bayesian filtering
+roots:
+  src: upstream
+harness: harness
+config: {}
+tasks:
+- id: s42
+  fn: casco_adapter:run
+  config:
+    seed: 42
+  timeout: 3600
+  declared_inputs: &id001
+  - src:Paper_Script_45.ipynb
+  - src:flint-data-preprocessing
+- id: s0
+  fn: casco_adapter:run
+  config:
+    seed: 0
+  timeout: 3600
+  declared_inputs: *id001
+- id: s1
+  fn: casco_adapter:run
+  config:
+    seed: 1
+  timeout: 3600
+  declared_inputs: *id001
+- id: s2
+  fn: casco_adapter:run
+  config:
+    seed: 2
+  timeout: 3600
+  declared_inputs: *id001
+- id: s3
+  fn: casco_adapter:run
+  config:
+    seed: 3
+  timeout: 3600
+  declared_inputs: *id001
+- id: s4
+  fn: casco_adapter:run
+  config:
+    seed: 4
+  timeout: 3600
+  declared_inputs: *id001
+- id: s5
+  fn: casco_adapter:run
+  config:
+    seed: 5
+  timeout: 3600
+  declared_inputs: *id001
+- id: s6
+  fn: casco_adapter:run
+  config:
+    seed: 6
+  timeout: 3600
+  declared_inputs: *id001
+- id: s7
+  fn: casco_adapter:run
+  config:
+    seed: 7
+  timeout: 3600
+  declared_inputs: *id001
+- id: s8
+  fn: casco_adapter:run
+  config:
+    seed: 8
+  timeout: 3600
+  declared_inputs: *id001
+- id: avg10
+  fn: casco_adapter:aggregate
+  needs:
+  - s42
+  - s0
+  - s1
+  - s2
+  - s3
+  - s4
+  - s5
+  - s6
+  - s7
+  - s8
+  config:
+    seed_tasks:
+    - s42
+    - s0
+    - s1
+    - s2
+    - s3
+    - s4
+    - s5
+    - s6
+    - s7
+    - s8
+    seeds:
+      s42: 42
+      s0: 0
+      s1: 1
+      s2: 2
+      s3: 3
+      s4: 4
+      s5: 5
+      s6: 6
+      s7: 7
+      s8: 8
+  timeout: 600
+  declared_inputs:
+  - src:Paper_additional_tables.ipynb
+claims:
+- id: 2-K-t1
+  statement: 'Table 2 (nrmse, seed 42): K t1 = 0.765'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_K_t1
+  reference:
+    value: 0.765
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-K-t2
+  statement: 'Table 2 (nrmse, seed 42): K t2 = 0.945'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_K_t2
+  reference:
+    value: 0.945
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-K-t3
+  statement: 'Table 2 (nrmse, seed 42): K t3 = 0.788'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_K_t3
+  reference:
+    value: 0.788
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-K-t4
+  statement: 'Table 2 (nrmse, seed 42): K t4 = 0.792'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_K_t4
+  reference:
+    value: 0.792
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-K-t5
+  statement: 'Table 2 (nrmse, seed 42): K t5 = 0.779'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_K_t5
+  reference:
+    value: 0.779
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-K-t6
+  statement: 'Table 2 (nrmse, seed 42): K t6 = 0.761'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_K_t6
+  reference:
+    value: 0.761
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-K-avg_6
+  statement: 'Table 2 (nrmse, seed 42): K avg_6 = 0.805'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_K_avg_6
+  reference:
+    value: 0.805
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NW-t1
+  statement: 'Table 2 (nrmse, seed 42): DKF_NW t1 = -19%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NW_rel_t1
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NW-t2
+  statement: 'Table 2 (nrmse, seed 42): DKF_NW t2 = -18%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NW_rel_t2
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NW-t3
+  statement: 'Table 2 (nrmse, seed 42): DKF_NW t3 = -9%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NW_rel_t3
+  reference:
+    value: -9.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NW-t4
+  statement: 'Table 2 (nrmse, seed 42): DKF_NW t4 = -21%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NW_rel_t4
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NW-t5
+  statement: 'Table 2 (nrmse, seed 42): DKF_NW t5 = -19%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NW_rel_t5
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NW-t6
+  statement: 'Table 2 (nrmse, seed 42): DKF_NW t6 = -20%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NW_rel_t6
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NW-avg_6
+  statement: 'Table 2 (nrmse, seed 42): DKF_NW avg_6 = -18%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NW_rel_avg_6
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_GP-t1
+  statement: 'Table 2 (nrmse, seed 42): DKF_GP t1 = -7%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_GP_rel_t1
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_GP-t2
+  statement: 'Table 2 (nrmse, seed 42): DKF_GP t2 = -11%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_GP_rel_t2
+  reference:
+    value: -11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_GP-t3
+  statement: 'Table 2 (nrmse, seed 42): DKF_GP t3 = -8%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_GP_rel_t3
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_GP-t4
+  statement: 'Table 2 (nrmse, seed 42): DKF_GP t4 = -9%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_GP_rel_t4
+  reference:
+    value: -9.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_GP-t5
+  statement: 'Table 2 (nrmse, seed 42): DKF_GP t5 = -12%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_GP_rel_t5
+  reference:
+    value: -12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_GP-t6
+  statement: 'Table 2 (nrmse, seed 42): DKF_GP t6 = -9%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_GP_rel_t6
+  reference:
+    value: -9.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_GP-avg_6
+  statement: 'Table 2 (nrmse, seed 42): DKF_GP avg_6 = -9%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_GP_rel_avg_6
+  reference:
+    value: -9.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NN-t1
+  statement: 'Table 2 (nrmse, seed 42): DKF_NN t1 = -23%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NN_rel_t1
+  reference:
+    value: -23.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NN-t2
+  statement: 'Table 2 (nrmse, seed 42): DKF_NN t2 = 0%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NN_rel_t2
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NN-t3
+  statement: 'Table 2 (nrmse, seed 42): DKF_NN t3 = -7%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NN_rel_t3
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NN-t4
+  statement: 'Table 2 (nrmse, seed 42): DKF_NN t4 = -15%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NN_rel_t4
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NN-t5
+  statement: 'Table 2 (nrmse, seed 42): DKF_NN t5 = -19%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NN_rel_t5
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NN-t6
+  statement: 'Table 2 (nrmse, seed 42): DKF_NN t6 = -22%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NN_rel_t6
+  reference:
+    value: -22.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-DKF_NN-avg_6
+  statement: 'Table 2 (nrmse, seed 42): DKF_NN avg_6 = -14%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_DKF_NN_rel_avg_6
+  reference:
+    value: -14.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 2 (left values: this replication)'
+- id: 2-LSTM-t1
+  statement: 'Table 2 (nrmse, seed 42): LSTM t1 = -22%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_LSTM_rel_t1
+  reference:
+    value: -22.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-LSTM-t2
+  statement: 'Table 2 (nrmse, seed 42): LSTM t2 = -1%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_LSTM_rel_t2
+  reference:
+    value: -1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-LSTM-t3
+  statement: 'Table 2 (nrmse, seed 42): LSTM t3 = -21%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_LSTM_rel_t3
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-LSTM-t4
+  statement: 'Table 2 (nrmse, seed 42): LSTM t4 = -19%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_LSTM_rel_t4
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-LSTM-t5
+  statement: 'Table 2 (nrmse, seed 42): LSTM t5 = -21%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_LSTM_rel_t5
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-LSTM-t6
+  statement: 'Table 2 (nrmse, seed 42): LSTM t6 = -25%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_LSTM_rel_t6
+  reference:
+    value: -25.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-LSTM-avg_6
+  statement: 'Table 2 (nrmse, seed 42): LSTM avg_6 = -18%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_LSTM_rel_avg_6
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 2 (left values: this replication)'
+- id: 2-EKF-t1
+  statement: 'Table 2 (nrmse, seed 42): EKF t1 = -1%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_EKF_rel_t1
+  reference:
+    value: -1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-EKF-t2
+  statement: 'Table 2 (nrmse, seed 42): EKF t2 = 7%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_EKF_rel_t2
+  reference:
+    value: 7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-EKF-t3
+  statement: 'Table 2 (nrmse, seed 42): EKF t3 = 8%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_EKF_rel_t3
+  reference:
+    value: 8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-EKF-t4
+  statement: 'Table 2 (nrmse, seed 42): EKF t4 = 18%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_EKF_rel_t4
+  reference:
+    value: 18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-EKF-t5
+  statement: 'Table 2 (nrmse, seed 42): EKF t5 = 11%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_EKF_rel_t5
+  reference:
+    value: 11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-EKF-t6
+  statement: 'Table 2 (nrmse, seed 42): EKF t6 = 6%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_EKF_rel_t6
+  reference:
+    value: 6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-EKF-avg_6
+  statement: 'Table 2 (nrmse, seed 42): EKF avg_6 = 8%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_EKF_rel_avg_6
+  reference:
+    value: 8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 2 (left values: this replication)'
+- id: 2-UKF-t1
+  statement: 'Table 2 (nrmse, seed 42): UKF t1 = 1%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_UKF_rel_t1
+  reference:
+    value: 1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-UKF-t2
+  statement: 'Table 2 (nrmse, seed 42): UKF t2 = 1%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_UKF_rel_t2
+  reference:
+    value: 1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-UKF-t3
+  statement: 'Table 2 (nrmse, seed 42): UKF t3 = 6%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_UKF_rel_t3
+  reference:
+    value: 6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-UKF-t4
+  statement: 'Table 2 (nrmse, seed 42): UKF t4 = 11%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_UKF_rel_t4
+  reference:
+    value: 11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-UKF-t5
+  statement: 'Table 2 (nrmse, seed 42): UKF t5 = 5%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_UKF_rel_t5
+  reference:
+    value: 5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-UKF-t6
+  statement: 'Table 2 (nrmse, seed 42): UKF t6 = 3%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_UKF_rel_t6
+  reference:
+    value: 3.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 2 (left values: this replication)'
+- id: 2-UKF-avg_6
+  statement: 'Table 2 (nrmse, seed 42): UKF avg_6 = 4%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: nrmse_UKF_rel_avg_6
+  reference:
+    value: 4.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 2 (left values: this replication)'
+- id: 3-K-t1
+  statement: 'Table 3 (maae, seed 42): K t1 = 0.884'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_K_t1
+  reference:
+    value: 0.884
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-K-t2
+  statement: 'Table 3 (maae, seed 42): K t2 = 0.957'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_K_t2
+  reference:
+    value: 0.957
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-K-t3
+  statement: 'Table 3 (maae, seed 42): K t3 = 1.026'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_K_t3
+  reference:
+    value: 1.026
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-K-t4
+  statement: 'Table 3 (maae, seed 42): K t4 = 0.93'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_K_t4
+  reference:
+    value: 0.93
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-K-t5
+  statement: 'Table 3 (maae, seed 42): K t5 = 0.966'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_K_t5
+  reference:
+    value: 0.966
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-K-t6
+  statement: 'Table 3 (maae, seed 42): K t6 = 0.926'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_K_t6
+  reference:
+    value: 0.926
+    precision: 0
+  abs_tol: 0.0005
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-K-avg_6
+  statement: 'Table 3 (maae, seed 42): K avg_6 = 0.948'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_K_avg_6
+  reference:
+    value: 0.948
+    precision: 0
+  abs_tol: 0.0005
+  importance: 2
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NW-t1
+  statement: 'Table 3 (maae, seed 42): DKF_NW t1 = -14%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NW_rel_t1
+  reference:
+    value: -14.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NW-t2
+  statement: 'Table 3 (maae, seed 42): DKF_NW t2 = 0%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NW_rel_t2
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NW-t3
+  statement: 'Table 3 (maae, seed 42): DKF_NW t3 = -21%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NW_rel_t3
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NW-t4
+  statement: 'Table 3 (maae, seed 42): DKF_NW t4 = -15%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NW_rel_t4
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NW-t5
+  statement: 'Table 3 (maae, seed 42): DKF_NW t5 = -25%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NW_rel_t5
+  reference:
+    value: -25.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NW-t6
+  statement: 'Table 3 (maae, seed 42): DKF_NW t6 = -29%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NW_rel_t6
+  reference:
+    value: -29.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NW-avg_6
+  statement: 'Table 3 (maae, seed 42): DKF_NW avg_6 = -17%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NW_rel_avg_6
+  reference:
+    value: -17.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_GP-t1
+  statement: 'Table 3 (maae, seed 42): DKF_GP t1 = -5%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_GP_rel_t1
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_GP-t2
+  statement: 'Table 3 (maae, seed 42): DKF_GP t2 = 10%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_GP_rel_t2
+  reference:
+    value: 10.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_GP-t3
+  statement: 'Table 3 (maae, seed 42): DKF_GP t3 = -19%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_GP_rel_t3
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_GP-t4
+  statement: 'Table 3 (maae, seed 42): DKF_GP t4 = -7%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_GP_rel_t4
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_GP-t5
+  statement: 'Table 3 (maae, seed 42): DKF_GP t5 = -17%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_GP_rel_t5
+  reference:
+    value: -17.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_GP-t6
+  statement: 'Table 3 (maae, seed 42): DKF_GP t6 = -21%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_GP_rel_t6
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_GP-avg_6
+  statement: 'Table 3 (maae, seed 42): DKF_GP avg_6 = -10%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_GP_rel_avg_6
+  reference:
+    value: -10.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NN-t1
+  statement: 'Table 3 (maae, seed 42): DKF_NN t1 = -9%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NN_rel_t1
+  reference:
+    value: -9.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NN-t2
+  statement: 'Table 3 (maae, seed 42): DKF_NN t2 = 11%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NN_rel_t2
+  reference:
+    value: 11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NN-t3
+  statement: 'Table 3 (maae, seed 42): DKF_NN t3 = -15%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NN_rel_t3
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NN-t4
+  statement: 'Table 3 (maae, seed 42): DKF_NN t4 = -11%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NN_rel_t4
+  reference:
+    value: -11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NN-t5
+  statement: 'Table 3 (maae, seed 42): DKF_NN t5 = -19%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NN_rel_t5
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NN-t6
+  statement: 'Table 3 (maae, seed 42): DKF_NN t6 = -21%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NN_rel_t6
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-DKF_NN-avg_6
+  statement: 'Table 3 (maae, seed 42): DKF_NN avg_6 = -11%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_DKF_NN_rel_avg_6
+  reference:
+    value: -11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 3 (left values: this replication)'
+- id: 3-LSTM-t1
+  statement: 'Table 3 (maae, seed 42): LSTM t1 = -6%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_LSTM_rel_t1
+  reference:
+    value: -6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-LSTM-t2
+  statement: 'Table 3 (maae, seed 42): LSTM t2 = 13%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_LSTM_rel_t2
+  reference:
+    value: 13.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-LSTM-t3
+  statement: 'Table 3 (maae, seed 42): LSTM t3 = -18%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_LSTM_rel_t3
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-LSTM-t4
+  statement: 'Table 3 (maae, seed 42): LSTM t4 = -12%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_LSTM_rel_t4
+  reference:
+    value: -12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-LSTM-t5
+  statement: 'Table 3 (maae, seed 42): LSTM t5 = -20%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_LSTM_rel_t5
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-LSTM-t6
+  statement: 'Table 3 (maae, seed 42): LSTM t6 = -20%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_LSTM_rel_t6
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-LSTM-avg_6
+  statement: 'Table 3 (maae, seed 42): LSTM avg_6 = -11%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_LSTM_rel_avg_6
+  reference:
+    value: -11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 3 (left values: this replication)'
+- id: 3-EKF-t1
+  statement: 'Table 3 (maae, seed 42): EKF t1 = 1%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_EKF_rel_t1
+  reference:
+    value: 1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-EKF-t2
+  statement: 'Table 3 (maae, seed 42): EKF t2 = 12%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_EKF_rel_t2
+  reference:
+    value: 12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-EKF-t3
+  statement: 'Table 3 (maae, seed 42): EKF t3 = 2%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_EKF_rel_t3
+  reference:
+    value: 2.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-EKF-t4
+  statement: 'Table 3 (maae, seed 42): EKF t4 = 5%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_EKF_rel_t4
+  reference:
+    value: 5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-EKF-t5
+  statement: 'Table 3 (maae, seed 42): EKF t5 = -8%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_EKF_rel_t5
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-EKF-t6
+  statement: 'Table 3 (maae, seed 42): EKF t6 = -1%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_EKF_rel_t6
+  reference:
+    value: -1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-EKF-avg_6
+  statement: 'Table 3 (maae, seed 42): EKF avg_6 = 2%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_EKF_rel_avg_6
+  reference:
+    value: 2.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 3 (left values: this replication)'
+- id: 3-UKF-t1
+  statement: 'Table 3 (maae, seed 42): UKF t1 = -1%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_UKF_rel_t1
+  reference:
+    value: -1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-UKF-t2
+  statement: 'Table 3 (maae, seed 42): UKF t2 = 9%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_UKF_rel_t2
+  reference:
+    value: 9.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-UKF-t3
+  statement: 'Table 3 (maae, seed 42): UKF t3 = 1%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_UKF_rel_t3
+  reference:
+    value: 1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-UKF-t4
+  statement: 'Table 3 (maae, seed 42): UKF t4 = 2%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_UKF_rel_t4
+  reference:
+    value: 2.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-UKF-t5
+  statement: 'Table 3 (maae, seed 42): UKF t5 = -10%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_UKF_rel_t5
+  reference:
+    value: -10.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-UKF-t6
+  statement: 'Table 3 (maae, seed 42): UKF t6 = -6%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_UKF_rel_t6
+  reference:
+    value: -6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: 'Table 3 (left values: this replication)'
+- id: 3-UKF-avg_6
+  statement: 'Table 3 (maae, seed 42): UKF avg_6 = -1%'
+  kind: tolerance
+  metric:
+    task: s42
+    key: maae_UKF_rel_avg_6
+  reference:
+    value: -1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: 'Table 3 (left values: this replication)'
+- id: 4-K-t1
+  statement: 'Table 4 (nrmse, ten seeds): K t1 = 0.76'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_K_t1
+  reference:
+    value: 0.76
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 4
+- id: 4-K-t2
+  statement: 'Table 4 (nrmse, ten seeds): K t2 = 0.94'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_K_t2
+  reference:
+    value: 0.94
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 4
+- id: 4-K-t3
+  statement: 'Table 4 (nrmse, ten seeds): K t3 = 0.79'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_K_t3
+  reference:
+    value: 0.79
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 4
+- id: 4-K-t4
+  statement: 'Table 4 (nrmse, ten seeds): K t4 = 0.79'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_K_t4
+  reference:
+    value: 0.79
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 4
+- id: 4-K-t5
+  statement: 'Table 4 (nrmse, ten seeds): K t5 = 0.78'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_K_t5
+  reference:
+    value: 0.78
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 4
+- id: 4-K-t6
+  statement: 'Table 4 (nrmse, ten seeds): K t6 = 0.76'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_K_t6
+  reference:
+    value: 0.76
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 4
+- id: 4-K-t9
+  statement: 'Table 4 (nrmse, ten seeds): K t9 = 1.01'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_K_t9
+  reference:
+    value: 1.01
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 4
+- id: 4-K-t10
+  statement: 'Table 4 (nrmse, ten seeds): K t10 = 0.92'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_K_t10
+  reference:
+    value: 0.92
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 4
+- id: 4-K-avg
+  statement: 'Table 4 (nrmse, ten seeds): K avg = 0.84'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_K_avg
+  reference:
+    value: 0.84
+    precision: 0
+  abs_tol: 0.005
+  importance: 2
+  source: Table 4
+- id: 4-NW-t1
+  statement: 'Table 4 (nrmse, ten seeds): NW t1 = -15%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NW_t1
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NW-t2
+  statement: 'Table 4 (nrmse, ten seeds): NW t2 = -18%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NW_t2
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NW-t3
+  statement: 'Table 4 (nrmse, ten seeds): NW t3 = -18%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NW_t3
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NW-t4
+  statement: 'Table 4 (nrmse, ten seeds): NW t4 = -24%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NW_t4
+  reference:
+    value: -24.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NW-t5
+  statement: 'Table 4 (nrmse, ten seeds): NW t5 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NW_t5
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NW-t6
+  statement: 'Table 4 (nrmse, ten seeds): NW t6 = -21%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NW_t6
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NW-t9
+  statement: 'Table 4 (nrmse, ten seeds): NW t9 = -5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NW_t9
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NW-t10
+  statement: 'Table 4 (nrmse, ten seeds): NW t10 = 3%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NW_t10
+  reference:
+    value: 3.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NW-avg
+  statement: 'Table 4 (nrmse, ten seeds): NW avg = -15%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NW_avg
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 4
+- id: 4-DKF_NW-t1
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NW t1 = -18%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NW_t1
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NW-t2
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NW t2 = -18%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NW_t2
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NW-t3
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NW t3 = -12%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NW_t3
+  reference:
+    value: -12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NW-t4
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NW t4 = -19%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NW_t4
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NW-t5
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NW t5 = -18%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NW_t5
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NW-t6
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NW t6 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NW_t6
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NW-t9
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NW t9 = -5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NW_t9
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NW-t10
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NW t10 = 2%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NW_t10
+  reference:
+    value: 2.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NW-avg
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NW avg = -14%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NW_avg
+  reference:
+    value: -14.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 4
+- id: 4-GP-t1
+  statement: 'Table 4 (nrmse, ten seeds): GP t1 = -3%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_GP_t1
+  reference:
+    value: -3.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-GP-t2
+  statement: 'Table 4 (nrmse, ten seeds): GP t2 = -9%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_GP_t2
+  reference:
+    value: -9.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-GP-t3
+  statement: 'Table 4 (nrmse, ten seeds): GP t3 = -7%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_GP_t3
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-GP-t4
+  statement: 'Table 4 (nrmse, ten seeds): GP t4 = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_GP_t4
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-GP-t5
+  statement: 'Table 4 (nrmse, ten seeds): GP t5 = -10%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_GP_t5
+  reference:
+    value: -10.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-GP-t6
+  statement: 'Table 4 (nrmse, ten seeds): GP t6 = -6%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_GP_t6
+  reference:
+    value: -6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-GP-t9
+  statement: 'Table 4 (nrmse, ten seeds): GP t9 = -7%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_GP_t9
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-GP-t10
+  statement: 'Table 4 (nrmse, ten seeds): GP t10 = -14%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_GP_t10
+  reference:
+    value: -14.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-GP-avg
+  statement: 'Table 4 (nrmse, ten seeds): GP avg = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_GP_avg
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 4
+- id: 4-DKF_GP-t1
+  statement: 'Table 4 (nrmse, ten seeds): DKF_GP t1 = -6%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_GP_t1
+  reference:
+    value: -6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_GP-t2
+  statement: 'Table 4 (nrmse, ten seeds): DKF_GP t2 = -11%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_GP_t2
+  reference:
+    value: -11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_GP-t3
+  statement: 'Table 4 (nrmse, ten seeds): DKF_GP t3 = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_GP_t3
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_GP-t4
+  statement: 'Table 4 (nrmse, ten seeds): DKF_GP t4 = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_GP_t4
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_GP-t5
+  statement: 'Table 4 (nrmse, ten seeds): DKF_GP t5 = -12%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_GP_t5
+  reference:
+    value: -12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_GP-t6
+  statement: 'Table 4 (nrmse, ten seeds): DKF_GP t6 = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_GP_t6
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_GP-t9
+  statement: 'Table 4 (nrmse, ten seeds): DKF_GP t9 = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_GP_t9
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_GP-t10
+  statement: 'Table 4 (nrmse, ten seeds): DKF_GP t10 = -16%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_GP_t10
+  reference:
+    value: -16.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_GP-avg
+  statement: 'Table 4 (nrmse, ten seeds): DKF_GP avg = -10%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_GP_avg
+  reference:
+    value: -10.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 4
+- id: 4-NN-t1
+  statement: 'Table 4 (nrmse, ten seeds): NN t1 = -19%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NN_t1
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NN-t2
+  statement: 'Table 4 (nrmse, ten seeds): NN t2 = -17%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NN_t2
+  reference:
+    value: -17.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NN-t3
+  statement: 'Table 4 (nrmse, ten seeds): NN t3 = -21%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NN_t3
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NN-t4
+  statement: 'Table 4 (nrmse, ten seeds): NN t4 = -23%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NN_t4
+  reference:
+    value: -23.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NN-t5
+  statement: 'Table 4 (nrmse, ten seeds): NN t5 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NN_t5
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NN-t6
+  statement: 'Table 4 (nrmse, ten seeds): NN t6 = -23%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NN_t6
+  reference:
+    value: -23.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NN-t9
+  statement: 'Table 4 (nrmse, ten seeds): NN t9 = -5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NN_t9
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NN-t10
+  statement: 'Table 4 (nrmse, ten seeds): NN t10 = -7%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NN_t10
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-NN-avg
+  statement: 'Table 4 (nrmse, ten seeds): NN avg = -17%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_NN_avg
+  reference:
+    value: -17.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 4
+- id: 4-DKF_NN-t1
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NN t1 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NN_t1
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NN-t2
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NN t2 = -11%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NN_t2
+  reference:
+    value: -11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NN-t3
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NN t3 = -12%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NN_t3
+  reference:
+    value: -12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NN-t4
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NN t4 = -16%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NN_t4
+  reference:
+    value: -16.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NN-t5
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NN t5 = -17%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NN_t5
+  reference:
+    value: -17.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NN-t6
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NN t6 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NN_t6
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NN-t9
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NN t9 = -4%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NN_t9
+  reference:
+    value: -4.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NN-t10
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NN t10 = -9%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NN_t10
+  reference:
+    value: -9.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_NN-avg
+  statement: 'Table 4 (nrmse, ten seeds): DKF_NN avg = -14%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_NN_avg
+  reference:
+    value: -14.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 4
+- id: 4-LSTM-t1
+  statement: 'Table 4 (nrmse, ten seeds): LSTM t1 = -22%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_LSTM_t1
+  reference:
+    value: -22.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-LSTM-t2
+  statement: 'Table 4 (nrmse, ten seeds): LSTM t2 = 12%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_LSTM_t2
+  reference:
+    value: 12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-LSTM-t3
+  statement: 'Table 4 (nrmse, ten seeds): LSTM t3 = -23%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_LSTM_t3
+  reference:
+    value: -23.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-LSTM-t4
+  statement: 'Table 4 (nrmse, ten seeds): LSTM t4 = -21%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_LSTM_t4
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-LSTM-t5
+  statement: 'Table 4 (nrmse, ten seeds): LSTM t5 = -23%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_LSTM_t5
+  reference:
+    value: -23.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-LSTM-t6
+  statement: 'Table 4 (nrmse, ten seeds): LSTM t6 = -25%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_LSTM_t6
+  reference:
+    value: -25.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-LSTM-t9
+  statement: 'Table 4 (nrmse, ten seeds): LSTM t9 = -7%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_LSTM_t9
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-LSTM-t10
+  statement: 'Table 4 (nrmse, ten seeds): LSTM t10 = -12%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_LSTM_t10
+  reference:
+    value: -12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-LSTM-avg
+  statement: 'Table 4 (nrmse, ten seeds): LSTM avg = -15%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_LSTM_avg
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 4
+- id: 4-DKF_LSTM-t1
+  statement: 'Table 4 (nrmse, ten seeds): DKF_LSTM t1 = -15%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_LSTM_t1
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_LSTM-t2
+  statement: 'Table 4 (nrmse, ten seeds): DKF_LSTM t2 = 84%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_LSTM_t2
+  reference:
+    value: 84.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_LSTM-t3
+  statement: 'Table 4 (nrmse, ten seeds): DKF_LSTM t3 = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_LSTM_t3
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_LSTM-t4
+  statement: 'Table 4 (nrmse, ten seeds): DKF_LSTM t4 = -7%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_LSTM_t4
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_LSTM-t5
+  statement: 'Table 4 (nrmse, ten seeds): DKF_LSTM t5 = -15%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_LSTM_t5
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_LSTM-t6
+  statement: 'Table 4 (nrmse, ten seeds): DKF_LSTM t6 = -14%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_LSTM_t6
+  reference:
+    value: -14.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_LSTM-t9
+  statement: 'Table 4 (nrmse, ten seeds): DKF_LSTM t9 = -4%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_LSTM_t9
+  reference:
+    value: -4.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_LSTM-t10
+  statement: 'Table 4 (nrmse, ten seeds): DKF_LSTM t10 = -12%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_LSTM_t10
+  reference:
+    value: -12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-DKF_LSTM-avg
+  statement: 'Table 4 (nrmse, ten seeds): DKF_LSTM avg = 1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_DKF_LSTM_avg
+  reference:
+    value: 1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 4
+- id: 4-EKF-t1
+  statement: 'Table 4 (nrmse, ten seeds): EKF t1 = 2%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_EKF_t1
+  reference:
+    value: 2.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-EKF-t2
+  statement: 'Table 4 (nrmse, ten seeds): EKF t2 = 10%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_EKF_t2
+  reference:
+    value: 10.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-EKF-t3
+  statement: 'Table 4 (nrmse, ten seeds): EKF t3 = 11%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_EKF_t3
+  reference:
+    value: 11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-EKF-t4
+  statement: 'Table 4 (nrmse, ten seeds): EKF t4 = 18%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_EKF_t4
+  reference:
+    value: 18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-EKF-t5
+  statement: 'Table 4 (nrmse, ten seeds): EKF t5 = 14%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_EKF_t5
+  reference:
+    value: 14.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-EKF-t6
+  statement: 'Table 4 (nrmse, ten seeds): EKF t6 = 8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_EKF_t6
+  reference:
+    value: 8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-EKF-t9
+  statement: 'Table 4 (nrmse, ten seeds): EKF t9 = 5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_EKF_t9
+  reference:
+    value: 5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-EKF-t10
+  statement: 'Table 4 (nrmse, ten seeds): EKF t10 = 12%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_EKF_t10
+  reference:
+    value: 12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-EKF-avg
+  statement: 'Table 4 (nrmse, ten seeds): EKF avg = 10%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_EKF_avg
+  reference:
+    value: 10.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 4
+- id: 4-UKF-t1
+  statement: 'Table 4 (nrmse, ten seeds): UKF t1 = -1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_UKF_t1
+  reference:
+    value: -1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-UKF-t2
+  statement: 'Table 4 (nrmse, ten seeds): UKF t2 = -1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_UKF_t2
+  reference:
+    value: -1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-UKF-t3
+  statement: 'Table 4 (nrmse, ten seeds): UKF t3 = 6%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_UKF_t3
+  reference:
+    value: 6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-UKF-t4
+  statement: 'Table 4 (nrmse, ten seeds): UKF t4 = 15%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_UKF_t4
+  reference:
+    value: 15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-UKF-t5
+  statement: 'Table 4 (nrmse, ten seeds): UKF t5 = 10%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_UKF_t5
+  reference:
+    value: 10.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-UKF-t6
+  statement: 'Table 4 (nrmse, ten seeds): UKF t6 = 4%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_UKF_t6
+  reference:
+    value: 4.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-UKF-t9
+  statement: 'Table 4 (nrmse, ten seeds): UKF t9 = -5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_UKF_t9
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-UKF-t10
+  statement: 'Table 4 (nrmse, ten seeds): UKF t10 = 2%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_UKF_t10
+  reference:
+    value: 2.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 4
+- id: 4-UKF-avg
+  statement: 'Table 4 (nrmse, ten seeds): UKF avg = 4%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: nrmse_UKF_avg
+  reference:
+    value: 4.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 4
+- id: 5-K-t1
+  statement: 'Table 5 (maae, ten seeds): K t1 = 0.88'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_K_t1
+  reference:
+    value: 0.88
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 5
+- id: 5-K-t2
+  statement: 'Table 5 (maae, ten seeds): K t2 = 0.96'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_K_t2
+  reference:
+    value: 0.96
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 5
+- id: 5-K-t3
+  statement: 'Table 5 (maae, ten seeds): K t3 = 1.03'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_K_t3
+  reference:
+    value: 1.03
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 5
+- id: 5-K-t4
+  statement: 'Table 5 (maae, ten seeds): K t4 = 0.93'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_K_t4
+  reference:
+    value: 0.93
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 5
+- id: 5-K-t5
+  statement: 'Table 5 (maae, ten seeds): K t5 = 0.97'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_K_t5
+  reference:
+    value: 0.97
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 5
+- id: 5-K-t6
+  statement: 'Table 5 (maae, ten seeds): K t6 = 0.93'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_K_t6
+  reference:
+    value: 0.93
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 5
+- id: 5-K-t9
+  statement: 'Table 5 (maae, ten seeds): K t9 = 0.97'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_K_t9
+  reference:
+    value: 0.97
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 5
+- id: 5-K-t10
+  statement: 'Table 5 (maae, ten seeds): K t10 = 1.03'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_K_t10
+  reference:
+    value: 1.03
+    precision: 0
+  abs_tol: 0.005
+  importance: 1
+  source: Table 5
+- id: 5-K-avg
+  statement: 'Table 5 (maae, ten seeds): K avg = 0.96'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_K_avg
+  reference:
+    value: 0.96
+    precision: 0
+  abs_tol: 0.005
+  importance: 2
+  source: Table 5
+- id: 5-NW-t1
+  statement: 'Table 5 (maae, ten seeds): NW t1 = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NW_t1
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NW-t2
+  statement: 'Table 5 (maae, ten seeds): NW t2 = 1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NW_t2
+  reference:
+    value: 1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NW-t3
+  statement: 'Table 5 (maae, ten seeds): NW t3 = -21%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NW_t3
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NW-t4
+  statement: 'Table 5 (maae, ten seeds): NW t4 = -15%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NW_t4
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NW-t5
+  statement: 'Table 5 (maae, ten seeds): NW t5 = -21%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NW_t5
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NW-t6
+  statement: 'Table 5 (maae, ten seeds): NW t6 = -25%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NW_t6
+  reference:
+    value: -25.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NW-t9
+  statement: 'Table 5 (maae, ten seeds): NW t9 = -1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NW_t9
+  reference:
+    value: -1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NW-t10
+  statement: 'Table 5 (maae, ten seeds): NW t10 = -6%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NW_t10
+  reference:
+    value: -6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NW-avg
+  statement: 'Table 5 (maae, ten seeds): NW avg = -12%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NW_avg
+  reference:
+    value: -12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 5
+- id: 5-DKF_NW-t1
+  statement: 'Table 5 (maae, ten seeds): DKF_NW t1 = -14%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NW_t1
+  reference:
+    value: -14.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NW-t2
+  statement: 'Table 5 (maae, ten seeds): DKF_NW t2 = -1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NW_t2
+  reference:
+    value: -1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NW-t3
+  statement: 'Table 5 (maae, ten seeds): DKF_NW t3 = -21%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NW_t3
+  reference:
+    value: -21.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NW-t4
+  statement: 'Table 5 (maae, ten seeds): DKF_NW t4 = -16%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NW_t4
+  reference:
+    value: -16.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NW-t5
+  statement: 'Table 5 (maae, ten seeds): DKF_NW t5 = -25%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NW_t5
+  reference:
+    value: -25.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NW-t6
+  statement: 'Table 5 (maae, ten seeds): DKF_NW t6 = -28%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NW_t6
+  reference:
+    value: -28.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NW-t9
+  statement: 'Table 5 (maae, ten seeds): DKF_NW t9 = -5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NW_t9
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NW-t10
+  statement: 'Table 5 (maae, ten seeds): DKF_NW t10 = -5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NW_t10
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NW-avg
+  statement: 'Table 5 (maae, ten seeds): DKF_NW avg = -14%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NW_avg
+  reference:
+    value: -14.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 5
+- id: 5-GP-t1
+  statement: 'Table 5 (maae, ten seeds): GP t1 = 2%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_GP_t1
+  reference:
+    value: 2.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-GP-t2
+  statement: 'Table 5 (maae, ten seeds): GP t2 = 12%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_GP_t2
+  reference:
+    value: 12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-GP-t3
+  statement: 'Table 5 (maae, ten seeds): GP t3 = -18%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_GP_t3
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-GP-t4
+  statement: 'Table 5 (maae, ten seeds): GP t4 = -3%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_GP_t4
+  reference:
+    value: -3.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-GP-t5
+  statement: 'Table 5 (maae, ten seeds): GP t5 = -13%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_GP_t5
+  reference:
+    value: -13.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-GP-t6
+  statement: 'Table 5 (maae, ten seeds): GP t6 = -16%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_GP_t6
+  reference:
+    value: -16.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-GP-t9
+  statement: 'Table 5 (maae, ten seeds): GP t9 = 6%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_GP_t9
+  reference:
+    value: 6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-GP-t10
+  statement: 'Table 5 (maae, ten seeds): GP t10 = -4%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_GP_t10
+  reference:
+    value: -4.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-GP-avg
+  statement: 'Table 5 (maae, ten seeds): GP avg = -4%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_GP_avg
+  reference:
+    value: -4.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 5
+- id: 5-DKF_GP-t1
+  statement: 'Table 5 (maae, ten seeds): DKF_GP t1 = -5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_GP_t1
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_GP-t2
+  statement: 'Table 5 (maae, ten seeds): DKF_GP t2 = 11%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_GP_t2
+  reference:
+    value: 11.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_GP-t3
+  statement: 'Table 5 (maae, ten seeds): DKF_GP t3 = -19%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_GP_t3
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_GP-t4
+  statement: 'Table 5 (maae, ten seeds): DKF_GP t4 = -7%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_GP_t4
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_GP-t5
+  statement: 'Table 5 (maae, ten seeds): DKF_GP t5 = -19%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_GP_t5
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_GP-t6
+  statement: 'Table 5 (maae, ten seeds): DKF_GP t6 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_GP_t6
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_GP-t9
+  statement: 'Table 5 (maae, ten seeds): DKF_GP t9 = 0%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_GP_t9
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_GP-t10
+  statement: 'Table 5 (maae, ten seeds): DKF_GP t10 = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_GP_t10
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_GP-avg
+  statement: 'Table 5 (maae, ten seeds): DKF_GP avg = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_GP_avg
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 5
+- id: 5-NN-t1
+  statement: 'Table 5 (maae, ten seeds): NN t1 = 1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NN_t1
+  reference:
+    value: 1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NN-t2
+  statement: 'Table 5 (maae, ten seeds): NN t2 = 3%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NN_t2
+  reference:
+    value: 3.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NN-t3
+  statement: 'Table 5 (maae, ten seeds): NN t3 = -17%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NN_t3
+  reference:
+    value: -17.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NN-t4
+  statement: 'Table 5 (maae, ten seeds): NN t4 = -7%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NN_t4
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NN-t5
+  statement: 'Table 5 (maae, ten seeds): NN t5 = -15%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NN_t5
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NN-t6
+  statement: 'Table 5 (maae, ten seeds): NN t6 = -15%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NN_t6
+  reference:
+    value: -15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NN-t9
+  statement: 'Table 5 (maae, ten seeds): NN t9 = 4%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NN_t9
+  reference:
+    value: 4.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NN-t10
+  statement: 'Table 5 (maae, ten seeds): NN t10 = 3%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NN_t10
+  reference:
+    value: 3.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-NN-avg
+  statement: 'Table 5 (maae, ten seeds): NN avg = -5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_NN_avg
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 5
+- id: 5-DKF_NN-t1
+  statement: 'Table 5 (maae, ten seeds): DKF_NN t1 = -6%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NN_t1
+  reference:
+    value: -6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NN-t2
+  statement: 'Table 5 (maae, ten seeds): DKF_NN t2 = 2%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NN_t2
+  reference:
+    value: 2.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NN-t3
+  statement: 'Table 5 (maae, ten seeds): DKF_NN t3 = -17%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NN_t3
+  reference:
+    value: -17.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NN-t4
+  statement: 'Table 5 (maae, ten seeds): DKF_NN t4 = -10%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NN_t4
+  reference:
+    value: -10.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NN-t5
+  statement: 'Table 5 (maae, ten seeds): DKF_NN t5 = -19%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NN_t5
+  reference:
+    value: -19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NN-t6
+  statement: 'Table 5 (maae, ten seeds): DKF_NN t6 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NN_t6
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NN-t9
+  statement: 'Table 5 (maae, ten seeds): DKF_NN t9 = -3%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NN_t9
+  reference:
+    value: -3.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NN-t10
+  statement: 'Table 5 (maae, ten seeds): DKF_NN t10 = 1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NN_t10
+  reference:
+    value: 1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_NN-avg
+  statement: 'Table 5 (maae, ten seeds): DKF_NN avg = -9%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_NN_avg
+  reference:
+    value: -9.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 5
+- id: 5-LSTM-t1
+  statement: 'Table 5 (maae, ten seeds): LSTM t1 = -6%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_LSTM_t1
+  reference:
+    value: -6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-LSTM-t2
+  statement: 'Table 5 (maae, ten seeds): LSTM t2 = 15%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_LSTM_t2
+  reference:
+    value: 15.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-LSTM-t3
+  statement: 'Table 5 (maae, ten seeds): LSTM t3 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_LSTM_t3
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-LSTM-t4
+  statement: 'Table 5 (maae, ten seeds): LSTM t4 = -13%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_LSTM_t4
+  reference:
+    value: -13.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-LSTM-t5
+  statement: 'Table 5 (maae, ten seeds): LSTM t5 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_LSTM_t5
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-LSTM-t6
+  statement: 'Table 5 (maae, ten seeds): LSTM t6 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_LSTM_t6
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-LSTM-t9
+  statement: 'Table 5 (maae, ten seeds): LSTM t9 = -3%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_LSTM_t9
+  reference:
+    value: -3.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-LSTM-t10
+  statement: 'Table 5 (maae, ten seeds): LSTM t10 = -5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_LSTM_t10
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-LSTM-avg
+  statement: 'Table 5 (maae, ten seeds): LSTM avg = -9%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_LSTM_avg
+  reference:
+    value: -9.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 5
+- id: 5-DKF_LSTM-t1
+  statement: 'Table 5 (maae, ten seeds): DKF_LSTM t1 = -6%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_LSTM_t1
+  reference:
+    value: -6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_LSTM-t2
+  statement: 'Table 5 (maae, ten seeds): DKF_LSTM t2 = 24%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_LSTM_t2
+  reference:
+    value: 24.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_LSTM-t3
+  statement: 'Table 5 (maae, ten seeds): DKF_LSTM t3 = -18%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_LSTM_t3
+  reference:
+    value: -18.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_LSTM-t4
+  statement: 'Table 5 (maae, ten seeds): DKF_LSTM t4 = -12%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_LSTM_t4
+  reference:
+    value: -12.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_LSTM-t5
+  statement: 'Table 5 (maae, ten seeds): DKF_LSTM t5 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_LSTM_t5
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_LSTM-t6
+  statement: 'Table 5 (maae, ten seeds): DKF_LSTM t6 = -20%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_LSTM_t6
+  reference:
+    value: -20.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_LSTM-t9
+  statement: 'Table 5 (maae, ten seeds): DKF_LSTM t9 = -2%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_LSTM_t9
+  reference:
+    value: -2.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_LSTM-t10
+  statement: 'Table 5 (maae, ten seeds): DKF_LSTM t10 = -5%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_LSTM_t10
+  reference:
+    value: -5.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-DKF_LSTM-avg
+  statement: 'Table 5 (maae, ten seeds): DKF_LSTM avg = -7%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_DKF_LSTM_avg
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 5
+- id: 5-EKF-t1
+  statement: 'Table 5 (maae, ten seeds): EKF t1 = 0%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_EKF_t1
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-EKF-t2
+  statement: 'Table 5 (maae, ten seeds): EKF t2 = 8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_EKF_t2
+  reference:
+    value: 8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-EKF-t3
+  statement: 'Table 5 (maae, ten seeds): EKF t3 = 1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_EKF_t3
+  reference:
+    value: 1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-EKF-t4
+  statement: 'Table 5 (maae, ten seeds): EKF t4 = 1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_EKF_t4
+  reference:
+    value: 1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-EKF-t5
+  statement: 'Table 5 (maae, ten seeds): EKF t5 = -4%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_EKF_t5
+  reference:
+    value: -4.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-EKF-t6
+  statement: 'Table 5 (maae, ten seeds): EKF t6 = -2%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_EKF_t6
+  reference:
+    value: -2.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-EKF-t9
+  statement: 'Table 5 (maae, ten seeds): EKF t9 = 3%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_EKF_t9
+  reference:
+    value: 3.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-EKF-t10
+  statement: 'Table 5 (maae, ten seeds): EKF t10 = 19%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_EKF_t10
+  reference:
+    value: 19.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-EKF-avg
+  statement: 'Table 5 (maae, ten seeds): EKF avg = 3%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_EKF_avg
+  reference:
+    value: 3.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 5
+- id: 5-UKF-t1
+  statement: 'Table 5 (maae, ten seeds): UKF t1 = -4%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_UKF_t1
+  reference:
+    value: -4.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-UKF-t2
+  statement: 'Table 5 (maae, ten seeds): UKF t2 = 6%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_UKF_t2
+  reference:
+    value: 6.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-UKF-t3
+  statement: 'Table 5 (maae, ten seeds): UKF t3 = 0%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_UKF_t3
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-UKF-t4
+  statement: 'Table 5 (maae, ten seeds): UKF t4 = 0%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_UKF_t4
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-UKF-t5
+  statement: 'Table 5 (maae, ten seeds): UKF t5 = -8%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_UKF_t5
+  reference:
+    value: -8.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-UKF-t6
+  statement: 'Table 5 (maae, ten seeds): UKF t6 = -7%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_UKF_t6
+  reference:
+    value: -7.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-UKF-t9
+  statement: 'Table 5 (maae, ten seeds): UKF t9 = -1%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_UKF_t9
+  reference:
+    value: -1.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-UKF-t10
+  statement: 'Table 5 (maae, ten seeds): UKF t10 = 13%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_UKF_t10
+  reference:
+    value: 13.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 1
+  source: Table 5
+- id: 5-UKF-avg
+  statement: 'Table 5 (maae, ten seeds): UKF avg = 0%'
+  kind: tolerance
+  metric:
+    task: avg10
+    key: maae_UKF_avg
+  reference:
+    value: 0.0
+    precision: 0
+  abs_tol: 0.5
+  importance: 2
+  source: Table 5

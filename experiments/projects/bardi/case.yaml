@@ -1,0 +1,18 @@
+case: bardi
+domain: scientific machine learning / numerical PDE solvers
+title: '[Re] Learning Neural PDE Solvers with Convergence Guarantees'
+paper_doi: 10.5281/zenodo.3162890 (ReScience C 5.2 #3, 2019)
+source_of_claims: ReScience C article (replicating authors), Table 2
+repository: https://github.com/francescobardi/pde_solver_deep_learned
+upstream_dir: francescobardi_pde_solver_deep_learned
+reference_commit: ab60e9c
+license: GPL-3.0 (repository LICENSE); executed, not redistributed
+sampling: independent corpus (E1') - ReScience C frame, screening order 32
+environment: work/envs/bardi (Python 3.12, torch 2.5.1+cpu, numpy 1.26.4, pandas 2.2.3; configs/env-bardi.txt). The
+  repository pins Python 3.6 / torch 0.4.1, which cannot run on Python 3.12.
+changes:
+  history_paths:
+  - nnpde/
+  mutate_paths:
+  - nnpde/nnpde/
+sesoi: {}

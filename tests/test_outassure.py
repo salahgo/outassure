@@ -1,0 +1,204 @@
+"""Takeover packages: parser, shadows, planning, inheritance (D140)."""
+import itertools
+import math
+import os
+import random
+
+import pytest
+
+from outassure import inherit, package, plan, sandbox
+from outassure.record import parse
+
+
+def test_parser_covers_relative_unfinished_denied_and_children():
+    tr = parse([
+        '10 openat(AT_FDCWD</w>, "a.txt", O_RDONLY|O_CLOEXEC) = 3</w/a.txt>\n',
+        '10 openat(AT_FDCWD</w>, "d", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4</w/d>\n',
+        '11 openat(AT_FDCWD</w>, "b.txt", O_RDONLY <unfinished ...>\n',
+        '10 newfstatat(AT_FDCWD</w>, "../x", 0x7f, 0) = 0\n',
+        '11 <... openat resumed>)           = -1 EACCES (Permission denied)\n',
+        '10 access("/w/no", F_OK) = -1 ENOENT (No such file or directory)\n',
+        '10 openat(AT_FDCWD</w>, "out", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 5</w/out>\n',
+        '10 openat(AT_FDCWD</w>, "out", O_RDONLY) = 6</w/out>\n',
+        '10 execve("/bin/cat", ["cat", "z"], 0x0 /* 3 vars */) = 0\n',
+        '10 openat(AT_FDCWD</w>, "caf\\303\\251", O_RDONLY) = 7</w/caf\\303\\251>\n',
+        '10 connect(3<socket:[1]>, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr("1.2.3.4")}, 16) = 0\n',
+        '10 access("rel", R_OK) = -1 EACCES (Permission denied)\n'], "/w")
+    assert tr.reads == {"/w/a.txt", "/bin/cat", "/w/café"}
+    assert tr.dirs == {"/w/d"} and tr.denied == {"/w/b.txt", "/w/rel"} and tr.absent == {"/w/no"}
+    assert "/x" in tr.stats and tr.writes == {"/w/out"} and tr.network
+    assert tr.unresolved in (0, 1)
+
+
+@pytest.mark.skipif(os.geteuid() == 0, reason="root ignores permission bits")
+def test_shadow_keeps_metadata_and_refuses_content(tmp_path):
+    s = tmp_path / "s"
+    (s / "d").mkdir(parents=True)
+    (s / "d/a").write_text("hello")
+    (s / "d/b").write_text("secret!")
+    (s / "l").symlink_to("d/a")
+    package.build(s, tmp_path / "sh", {"d/a"}, "shadow", link=False)
+    package.build(s, tmp_path / "ba", {"d/a"}, "bare", link=False)
+    a, b = os.stat(s / "d/b"), os.stat(tmp_path / "sh/d/b")
+    assert (a.st_size, a.st_mtime_ns) == (b.st_size, b.st_mtime_ns) and b.st_blocks == 0
+    assert sorted(os.listdir(tmp_path / "sh/d")) == ["a", "b"] and os.listdir(tmp_path / "ba/d") == ["a"]
+    with pytest.raises(PermissionError):
+        open(tmp_path / "sh/d/b")
+    assert (tmp_path / "sh/l").read_text() == "hello"
+    m = package.manifest(s, {"d/a"})
+    assert m["d/b"]["sha256"] == package.digest(s / "d/b") and not m["d/b"]["content"]
+
+
+def _random_workflow(rng):
+    n = rng.randrange(2, 7)
+    needs = {t: [p for p in range(t) if rng.random() < 0.45] for t in range(n)}
+    files = [f"f{i}" for i in range(6)]
+    reads = {t: rng.sample(files, rng.randrange(1, 4)) for t in range(n)}
+    size = {f: math.inf if rng.random() < 0.1 else rng.randrange(1, 30) for f in files}
+    out = {t: rng.randrange(1, 30) for t in range(n)}
+    return needs, reads, size, out, rng.sample(files, rng.randrange(1, 3)), rng.sample(range(n), 1)
+
+
+def test_minimum_cut_equals_exhaustive_search():
+    rng = random.Random(7)
+    inf = 0
+    for _ in range(400):
+        needs, reads, size, out, ed, cl = _random_workflow(rng)
+        forced = plan.affected(needs, reads, ed, cl)
+        anc = plan.ancestors(needs, forced) - forced
+        best = min(plan.evaluate(needs, reads, size, out, forced | set(x))[0]
+                   for k in range(len(anc) + 1) for x in itertools.combinations(sorted(anc), k))
+        p = plan.optimal(needs, reads, size, out, ed, cl)
+        assert p.cost == best
+        inf += math.isinf(best)
+    assert inf  # unshippable inputs occur
+
+
+def test_inheritance_reacts_to_content_names_listings_and_absence():
+    f = lambda d: {"sha256": d, "size": 1, "mtime_ns": 0, "content": True}  # noqa: E731
+    old = {"d": {"dir": True}, "d/a": f("1"), "d/b": f("2"), "x": f("3")}
+    tr = {"reads": {"d/a"}, "dirs": {"d"}, "absent": {"opt.py"}, "stats": {"x"}}
+    assert inherit.changed_reads(tr, old, old) == []
+    assert inherit.changed_reads(tr, old, {**old, "d/a": f("9")}) == ["d/a"]
+    assert inherit.changed_reads(tr, old, {**old, "d/b": f("9")}) == []      # listed by name only
+    assert inherit.changed_reads(tr, old, {**old, "d/c": f("9")}) == ["d"]
+    assert inherit.changed_reads(tr, old, {**old, "opt.py": f("9")}) == ["opt.py"]
+    r = inherit.decide(["a", "b", "c"], {"b": ["a"], "c": ["b"]}, {k: tr for k in "abc"}, old, old,
+                       lambda *_: pytest.fail("nothing to rerun"))
+    assert {v[0] for v in r.values()} == {"inherited"}
+    r = inherit.decide(["a", "b"], {"b": ["a"]}, {"b": tr}, old, old, lambda t, i: (None, ["f"], False))
+    assert r["a"][0] == "flagged" and r["b"][0] == "blocked"
+
+
+def test_links_are_resolved_to_the_files_behind_them():
+    tr = parse(['1 symlink("/tk/state/up/data", "/tmp/t/data") = 0\n', '1 symlinkat("data/x", 5</tmp/t>, "y") = 0\n',
+                '1 openat(AT_FDCWD</tmp/t>, "y/v.csv", O_RDONLY) = -1 EACCES (Permission denied)\n'], "/tk/state")
+    assert tr.refusals == ["/tmp/t/y/v.csv"] and tr.original(tr.refusals[0]) == "/tk/state/up/data/x/v.csv"
+
+
+def test_refusal_through_an_alias_is_flagged():
+    """D140 A5: the program linked a package directory into /tmp and read a shadow through the link."""
+    tr = parse(['1 openat(AT_FDCWD</tmp/t>, "data/v.csv", O_RDONLY|O_CLOEXEC) = -1 EACCES (Permission denied)\n',
+                '1 openat(AT_FDCWD</tmp/t>, "/dev/nvidia-uvm", O_RDWR) = -1 EACCES (Permission denied)\n'], "/tk/state")
+    assert sandbox.flagged(tr) == ["/tmp/t/data/v.csv"]
+
+
+def test_certified_prefix_counts_only_writes_finished_before_the_first_refusal():
+    head = '1 write(1<pipe:[7]>, "ab", 2) = 2\n'
+    lines = [head, '1 write(2<pipe:[8]>, "err", 3) = 3\n', '2 openat(AT_FDCWD</w>, "x", O_RDONLY <unfinished ...>\n',
+             '1 write(1<pipe:[7]>, "cd", 2) = 2\n', '2 <... openat resumed>) = -1 EACCES (Permission denied)\n', '1 write(1<pipe:[7]>, "ef", 2) = 2\n']
+    assert parse(lines, "/w").certified == 2           # the refused call had begun before "cd" was written
+    assert parse([head, lines[3]], "/w").certified == 4
+    assert parse(['1 openat(AT_FDCWD</w>, "/usr/x", O_RDONLY) = -1 EACCES (x)\n', head], "/w").certified == 2
+
+
+def test_certified_prefix_ignores_the_pipelines_of_helper_processes():
+    lines = ['1 execve("/usr/bin/R", ["R"], 0x0 /* 3 vars */) = 0\n', '2 write(1<pipe:[9]>, "x86\\n", 4) = 4\n', '1 write(1<pipe:[7]>, "ab", 2) = 2\n', '3 write(1<pipe:[7]>, "child", 5) = 5\n']
+    assert parse(lines, "/w").certified == 7
+
+
+def _steps(*lines):
+    from outassure import islands
+    t = ""
+    for i, (names, extra) in enumerate(lines, 1):
+        t += f"step\t{i}\n" + "".join(f"names\t{n}\n" for n in names.split()) + "".join(f"{e.replace('=', chr(9), 1)}\n" for e in extra) + "end\n"
+    s = islands.read_steps(t)
+    s[1].refused = True
+    return s
+
+
+def test_islands_follow_variables_methods_exports_and_hidden_state():
+    from outassure import islands
+    meta = {"P": {"exports": {"foo"}, "methods": {("print", "pcl"), ("mygen", "lm")}, "attaches": set(), "needs": set()}}
+    s = _steps(("x", ["assigned=x", "clean=x"]), ("library P y <- z", ["assigned=y", "byref=e"]), ("x print", []), ("y", []), ("foo", []), ("e", []), ("x", ["classes=pcl"]),
+               ("x", ["classes=lm"]), ("x mygen", ["classes=lm"]), ("rnorm", ["rng=1"]), ("set.seed", ["rng=1", "clean=.Random.seed"]), ("lines x", []), ("get", ["reflective=1"]), ("y", ["clean=y"]), ("x", []))
+    ok = islands.certify(s, {"P"}, meta, {"print"}, {"lines"})
+    #              x   lib  use  y      foo    env    print.pcl  lm   mygen.lm rng    set.seed overwrites it, graphics reflective
+    assert ok == [True, False, True, False, False, False, False, True, False, False, True, False, False, False, True]
+    assert not any(islands.certify(_steps(("a", []), ("options", ["wide=options", "names=options"]), ("b", [])), set(), {}, set())[1:])
+    s = _steps(("a", []), ("library P", []), ("b", []))
+    assert islands.certify(s, {"P"}, {"P": {**meta["P"], "exports": None}}, set()) == [True, False, False]
+
+
+def test_absent_methods_for_generics_of_shipped_packages_and_packages_attached_by_code():
+    """D143 A2: broom's tidy() methods used inside crossmap; tidyverse attaching dplyr."""
+    from outassure import islands
+    e = {"methods": set(), "attaches": set(), "needs": set()}
+    meta = {"broom": {**e, "exports": {"tidy"}, "methods": {("tidy", "lm")}, "needs": {"generics"}}, "generics": {**e, "exports": {"tidy"}},
+            "crossmap": {**e, "exports": {"cross_fit"}, "needs": {"generics"}}, "other": {**e, "exports": {"h"}},
+            "tidyverse": {**e, "exports": set(), "needs": {"dplyr"}}, "dplyr": {**e, "exports": {"filter"}}}
+    s = _steps(("a", []), ("requireNamespace broom", []), ("cross_fit", []), ("h", []), ("filter", []))
+    assert islands.certify(s, {"broom"}, meta, set()) == [True, False, False, True, True]
+    s = _steps(("a", []), ("library crossmap", []), ("cross_fit", []), ("h", []))   # refused while a shipped package was attached
+    assert islands.certify(s, {"broom"}, meta, set()) == [True, False, False, True]
+    s = _steps(("a", []), ("library tidyverse", []), ("filter", []), ("h", []))
+    assert islands.certify(s, {"tidyverse"}, meta, set()) == [True, False, False, True]
+
+
+def test_attempted_packages_are_read_off_the_trace():
+    from outassure import islands
+    s = _steps(("a", []), ("b", []))
+    s[1].refused = False
+    m = '1 newfstatat(AT_FDCWD</w>, "/tk/mark/%s", 0x7, 0) = -1 ENOENT\n'
+    islands.locate([m % 1, m % 0, m % 2, '1 openat(AT_FDCWD</w>, "/tk/lib/broom/Meta/nsInfo.rds", O_RDONLY) = 3</tk/sh/broom/Meta/nsInfo.rds>\n', '1 openat(AT_FDCWD</w>, "/tk/lib/zoo/Meta/package.rds", O_RDONLY) = 3</x>\n',
+                    '1 openat(AT_FDCWD</w>, "/tk/lib/tidyr/R/tidyr", O_RDONLY) = -1 EACCES (Permission denied)\n', m % 0], s, "/w")
+    assert s[1].attempted == {"broom", "tidyr"} and s[1].refused and not s[0].attempted
+
+
+def test_refusals_are_charged_to_the_step_between_markers():
+    from outassure import islands
+    s = _steps(("a", []), ("b", []), ("c", []))
+    for x in s:
+        x.refused = False
+    early = islands.locate(['1 newfstatat(AT_FDCWD</w>, "/tk/mark/1", 0x7, 0) = -1 ENOENT\n', '1 openat(AT_FDCWD</w>, "f", O_RDONLY) = 3</w/f>\n', '2 openat(AT_FDCWD</w>, "/tk/lib/P/R/P", O_RDONLY <unfinished ...>\n',
+                            '1 newfstatat(AT_FDCWD</w>, "/tk/mark/2", 0x7, 0) = -1 ENOENT\n', '2 <... openat resumed>) = -1 EACCES (Permission denied)\n'], s, "/w")
+    assert not early and [x.refused for x in s] == [True, False, False] and s[0].reads_files
+    assert islands.locate(['1 openat(AT_FDCWD</w>, "/tk/lib/P/R/P", O_RDONLY) = -1 EACCES (Permission denied)\n'], s, "/w")
+
+
+def test_files_that_a_tainted_step_could_have_written_are_a_channel():
+    """D143 A1: a certified step looked for a file in /tmp that an exposed step would have created."""
+    from outassure import islands
+    m = '1 newfstatat(AT_FDCWD</w>, "/tk/mark/%s", 0x7, 0) = -1 ENOENT\n'
+
+    def reads(*calls):
+        s = _steps(("a", []), ("b", []))
+        islands.locate([m % 1, *calls, m % 0, m % 2, m % 0], s, "/w")
+        return s[0].reads_files
+    assert reads('1 newfstatat(AT_FDCWD</w>, "/tmp/RtmpAb/pkg", 0x7, 0) = -1 ENOENT\n') and reads('1 openat(AT_FDCWD</w>, "x.csv", O_RDONLY) = 3</w/x.csv>\n')
+    tmp = '1 newfstatat(AT_FDCWD</w>, "/tmp/RtmpAb/file1a2b3c4d5e", 0x7, 0) = -1 ENOENT\n'
+    assert not reads(tmp) and reads(tmp, tmp)          # choosing a fresh name is harmless, looking again is not
+    assert not reads('1 newfstatat(AT_FDCWD</w>, "/w", 0x7, 0) = 0\n', '1 openat(AT_FDCWD</w>, "Rplots.pdf", O_WRONLY|O_CREAT) = 3</w/Rplots.pdf>\n')
+
+
+@pytest.mark.skipif(os.geteuid() == 0, reason="root ignores permission bits")
+def test_boundary_permission_bits_differ_without_a_refusal(tmp_path):
+    """D145: what placeholders do not reproduce.  The paper states this limit; if it is ever repaired, change the text too."""
+    f, s = tmp_path / "f", tmp_path / "s"
+    f.write_text("x")
+    f.chmod(0o644)
+    package.make_shadow(str(s), 1, f.stat().st_mtime_ns)
+    assert f.stat().st_mode & 0o444 and not s.stat().st_mode & 0o444  # stat succeeds with another answer
+    assert os.access(f, os.R_OK) and not os.access(s, os.R_OK)  # asking for access is refused
+    tr = parse([f'1 newfstatat(AT_FDCWD</w>, "{s}", {{st_mode=S_IFREG|000, st_size=1, ...}}, 0) = 0\n'], "/w")
+    assert not tr.denied  # and only the latter leaves a refusal in the trace

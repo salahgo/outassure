@@ -1,0 +1,26 @@
+project: qian
+title: ReScience replication of Qian et al. 2014 (depolarization block in DA neuron models)
+domain: computational neuroscience / ODE simulation
+roots: {src: upstream}
+harness: harness
+config: {}
+tasks:
+  - {id: fig1b, fn: "qian_adapter:fig1b"}
+  - {id: fig1d_5d, fn: "qian_adapter:fig1d", config: {panel: 0}}
+  - {id: fig1d_3d, fn: "qian_adapter:fig1d", config: {panel: 1}}
+  - {id: fig2a, fn: "qian_adapter:fig2a"}
+  - {id: fig3a, fn: "qian_adapter:fig3a"}
+  - {id: fig6_iapp, fn: "qian_adapter:fig6", config: {channel: i_app, version: 0}}
+  - {id: fig6_nmda, fn: "qian_adapter:fig6", config: {channel: nmda, version: 0}}
+  - {id: fig6_ampa, fn: "qian_adapter:fig6", config: {channel: ampa, version: 1}}
+claims:
+  # Quantitative statements in the ReScience article text (approximate values -> tolerance = stated precision)
+  - {id: Q-2D-block, statement: "2D model: cessation of firing (depolarization block) around -19 mV", kind: tolerance, metric: {task: fig2a, key: block_potential}, reference: {value: -19.0}, abs_tol: 1.0, importance: 3, source: "ReScience art. Sec. Fig.2 / Discussion"}
+  - {id: Q-1D-peak-3d, statement: "3D model pacemaking peaks at approximately 10 mV", kind: tolerance, metric: {task: fig1d_3d, key: peak_mean}, reference: {value: 10.0}, abs_tol: 5.0, importance: 1, source: "Fig.1D text"}
+  - {id: Q-1D-trough-3d, statement: "3D model pacemaking troughs at approximately -70 mV", kind: tolerance, metric: {task: fig1d_3d, key: trough}, reference: {value: -70.0}, abs_tol: 5.0, importance: 1, source: "Fig.1D text"}
+  - {id: Q-1D-peak-5d, statement: "5D model pacemaking peaks at approximately 10 mV", kind: tolerance, metric: {task: fig1d_5d, key: peak_mean}, reference: {value: 10.0}, abs_tol: 5.0, importance: 1, source: "Fig.1D text"}
+  - {id: Q-1B-first, statement: "Slow inactivation: initial pulse current about -250 (pA in text; uA/cm2 in code)", kind: tolerance, metric: {task: fig1b, key: first_min}, reference: {value: -250.0}, abs_tol: 10.0, importance: 1, source: "Fig.1B text"}
+  - {id: Q-1B-last, statement: "Slow inactivation: later pulses ascend to about -200", kind: tolerance, metric: {task: fig1b, key: last_min}, reference: {value: -200.0}, abs_tol: 10.0, importance: 1, source: "Fig.1B text"}
+  - {id: Q-5A3-block, statement: "3D model with current pulse: depolarization block around -48 mV", kind: tolerance, metric: {task: fig6_iapp, key: block_potential}, reference: {value: -48.0}, abs_tol: 1.0, importance: 2, source: "Fig.5A3 text"}
+  - {id: Q-5A1-block, statement: "3D model with NMDA: depolarization block at -50 mV", kind: tolerance, metric: {task: fig6_nmda, key: block_potential}, reference: {value: -50.0}, abs_tol: 1.0, importance: 2, source: "Fig.5A1 text"}
+  - {id: Q-5B2-block, statement: "3D model with AMPA: depolarization block around -44 mV", kind: tolerance, metric: {task: fig6_ampa, key: block_potential}, reference: {value: -44.0}, abs_tol: 1.0, importance: 2, source: "Fig.5B2 text"}

@@ -1,0 +1,471 @@
+{
+ "sample": 400,
+ "status": {
+  "not installed": 16,
+  "ok": 3501,
+  "no examples": 8,
+  "error": 41
+ },
+ "packages": 371,
+ "examples": 3501,
+ "reads_beyond": 353,
+ "packages_beyond": 81,
+ "compared": 506,
+ "controls": 153,
+ "controls_differ": 0,
+ "silent_examples": 29,
+ "silent_packages": 14,
+ "silent_packages_ci": [
+  0.02078140431933858,
+  0.06250433848163693
+ ],
+ "silent_share": [
+  0.00612884282376409,
+  0.0027450111126873793,
+  0.010342371788809226
+ ],
+ "failed_examples": 95,
+ "failed_packages": 44,
+ "failed_share": [
+  0.054710747709754655,
+  0.035195835142458776,
+  0.07544752210715468
+ ],
+ "unjudged": 0,
+ "guarded_exact": 506,
+ "guarded_n": 506,
+ "inexact": [],
+ "guarded_unflagged_differ": [],
+ "n_unflagged_differ": 0,
+ "silent_flagged": 29,
+ "flagged": 353,
+ "prefix_judged": 353,
+ "prefix_wrong": 0,
+ "prefix_share": [
+  0.4186468480475064,
+  0.34477304289617927,
+  0.494117833774357
+ ],
+ "examples_list": [
+  [
+   "TaxicabCA",
+   "SearchGeneticAlgoritm",
+   [
+    "GA",
+    "Rcpp",
+    "cli",
+    "crayon"
+   ],
+   1,
+   [
+    "length 10 -> 4"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "nofrills",
+   "fn",
+   [
+    "R6",
+    "cli",
+    "dplyr",
+    "fansi"
+   ],
+   1,
+   [
+    "length 66 -> 61"
+   ],
+   "/tk/lib/cli/R/cli"
+  ],
+  [
+   "fableCount",
+   "GLARMA",
+   [
+    "feasts",
+    "urca"
+   ],
+   3,
+   [
+    "b'      auto_gla' -> b'        auto_gla'",
+    "b'       <model>' -> b'         <model>'"
+   ],
+   "/tk/lib/feasts/R/feasts"
+  ],
+  [
+   "arrow",
+   "to_duckdb",
+   [
+    "DBI",
+    "blob",
+    "dbplyr",
+    "dplyr"
+   ],
+   1,
+   [
+    "length 38 -> 21"
+   ],
+   "/tk/lib/DBI/R/DBI"
+  ],
+  [
+   "arrow",
+   "write_dataset",
+   [
+    "dplyr",
+    "fansi",
+    "generics",
+    "pillar"
+   ],
+   1,
+   [
+    "length 93 -> 49"
+   ],
+   "/tk/lib/generics/R/generics"
+  ],
+  [
+   "chouca",
+   "camodel",
+   [
+    "cli",
+    "igraph",
+    "lifecycle",
+    "magrittr"
+   ],
+   2,
+   [
+    "b'iter =   0 (  0 %) r:0.335 p:0.332 c:0.334 ' -> b'iter =   0 (  0 %) r:0.336 p:0.335 c:0.330 '",
+    "b'iter =   0 (  0 %) empty:0.201 plant:0.799 ' -> b'iter =   0 (  0 %) empty:0.203 plant:0.797 '"
+   ],
+   "/tk/lib/rlang/R/rlang"
+  ],
+  [
+   "chouca",
+   "chouca",
+   [
+    "cli",
+    "deSolve",
+    "igraph",
+    "lifecycle"
+   ],
+   1,
+   [
+    "b'iter =   0 (  0 %) bare:0.401 plant:0.599 ' -> b'iter =   0 (  0 %) bare:0.398 plant:0.602 '"
+   ],
+   "/tk/lib/rlang/R/rlang"
+  ],
+  [
+   "photobiologyInOut",
+   "hyperSpec2mspct",
+   [
+    "RColorBrewer",
+    "brio",
+    "colorspace",
+    "deldir"
+   ],
+   1,
+   [
+    "length 13 -> 12"
+   ],
+   "/tk/lib/gtable/R/gtable"
+  ],
+  [
+   "photobiologyInOut",
+   "spct_CCT",
+   [
+    "spacesXYZ"
+   ],
+   2,
+   [
+    "b'[1] 2716.4' -> b'[1] NA'",
+    "b'[1] 6109.408' -> b'[1] NA'"
+   ],
+   "/tk/lib/spacesXYZ/R/spacesXYZ"
+  ],
+  [
+   "photobiologyInOut",
+   "spct_SSI",
+   [
+    "spacesXYZ"
+   ],
+   1,
+   [
+    "b'[1] 37' -> b'[1] NA'"
+   ],
+   "/tk/lib/spacesXYZ/R/spacesXYZ"
+  ],
+  [
+   "photobiologyInOut",
+   "mspct2fdata",
+   [
+    "RCurl",
+    "SuppDists",
+    "bitops",
+    "colorspace"
+   ],
+   1,
+   [
+    "length 59 -> 13"
+   ],
+   "/tk/lib/mclust/R/mclust"
+  ],
+  [
+   "fMRItools",
+   "despike_3D",
+   [
+    "MatrixModels",
+    "RCurl",
+    "SparseM",
+    "bitops"
+   ],
+   1,
+   [
+    "length 41 -> 7"
+   ],
+   "/tk/lib/mclust/R/mclust"
+  ],
+  [
+   "textplot",
+   "example_btm",
+   [
+    "BTM",
+    "Rcpp"
+   ],
+   1,
+   [
+    "length 38 -> 18"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "ncvreg",
+   "summary.ncvreg",
+   [
+    "Rcpp",
+    "SQUAREM",
+    "ashr",
+    "invgamma"
+   ],
+   1,
+   [
+    "length 180 -> 183"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "ncvreg",
+   "cv.ncvreg",
+   [
+    "Rcpp",
+    "SQUAREM",
+    "ashr",
+    "invgamma"
+   ],
+   15,
+   [
+    "b'  Expected nonzero coefficients:   4.06' -> b'  Expected nonzero coefficients:   4.21'",
+    "b'  Average mfdr (8 features)    :   0.507' -> b'  Average mfdr (8 features)    :   0.526'"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "ncvreg",
+   "local_mfdr",
+   [
+    "Rcpp",
+    "SQUAREM",
+    "ashr",
+    "invgamma"
+   ],
+   31,
+   [
+    "b'lcavol  0.5387509  8.8807209 4.956187e-16        *' -> b'lcavol  0.5387509  8.8807209 8.638382e-17        *'",
+    "b'lweight 0.6382717  3.9554154 1.172927e-02        *' -> b'lweight 0.6382717  3.9554154 1.936029e-03        *'"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "ncvreg",
+   "summary.cv.ncvreg",
+   [
+    "Rcpp",
+    "SQUAREM",
+    "ashr",
+    "invgamma"
+   ],
+   23,
+   [
+    "b'  Expected nonzero coefficients:   4.06' -> b'  Expected nonzero coefficients:   4.21'",
+    "b'  Average mfdr (8 features)    :   0.507' -> b'  Average mfdr (8 features)    :   0.526'"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "tm",
+   "termFreq",
+   [
+    "SnowballC"
+   ],
+   1,
+   [
+    "length 61 -> 45"
+   ],
+   "/tk/lib/SnowballC/R/SnowballC"
+  ],
+  [
+   "ergmito",
+   "ergmito",
+   [
+    "lmtest",
+    "zoo"
+   ],
+   1,
+   [
+    "length 200 -> 184"
+   ],
+   "/tk/lib/zoo/R/zoo"
+  ],
+  [
+   "ergmito",
+   "geodesic",
+   [
+    "sna"
+   ],
+   1,
+   [
+    "length 62 -> 50"
+   ],
+   "/tk/lib/sna/R/sna"
+  ],
+  [
+   "WeightIt",
+   "method_gbm",
+   [
+    "dplyr",
+    "gbm",
+    "tidyselect"
+   ],
+   1,
+   [
+    "length 144 -> 83"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "WeightIt",
+   "method_npcbps",
+   [
+    "CBPS",
+    "MatchIt",
+    "Rcpp",
+    "dplyr"
+   ],
+   1,
+   [
+    "length 32 -> 30"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "WeightIt",
+   "method_ipt",
+   [
+    "dplyr",
+    "rootSolve",
+    "tidyselect"
+   ],
+   1,
+   [
+    "length 135 -> 27"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "WeightIt",
+   "calibrate",
+   [
+    "dplyr",
+    "gbm",
+    "tidyselect"
+   ],
+   1,
+   [
+    "length 72 -> 27"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "mmcif",
+   "mmcif_pd_cond",
+   [
+    "future",
+    "future.apply",
+    "globals",
+    "lava"
+   ],
+   1,
+   [
+    "length 98 -> 92"
+   ],
+   "/tk/lib/globals/R/globals"
+  ],
+  [
+   "mmcif",
+   "mmcif_start_values",
+   [
+    "future",
+    "future.apply",
+    "globals",
+    "lava"
+   ],
+   1,
+   [
+    "length 129 -> 33"
+   ],
+   "/tk/lib/globals/R/globals"
+  ],
+  [
+   "mmcif",
+   "mmcif_pd_univariate",
+   [
+    "future",
+    "future.apply",
+    "globals",
+    "lava"
+   ],
+   1,
+   [
+    "length 68 -> 65"
+   ],
+   "/tk/lib/globals/R/globals"
+  ],
+  [
+   "mmcif",
+   "mmcif_logLik",
+   [
+    "future",
+    "future.apply",
+    "globals",
+    "lava"
+   ],
+   1,
+   [
+    "length 49 -> 39"
+   ],
+   "/tk/lib/globals/R/globals"
+  ],
+  [
+   "gginnards",
+   "geom_debug_panel",
+   [
+    "DBI",
+    "Rcpp",
+    "classInt",
+    "e1071"
+   ],
+   1,
+   [
+    "length 257 -> 237"
+   ],
+   "/tk/lib/DBI/R/DBI"
+  ]
+ ]
+}

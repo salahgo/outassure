@@ -1,0 +1,9 @@
+{"case": "omeragic", "stage": "leave-one-out", "task": "t12", "package_tasks": ["t3", "t4"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "omeragic", "stage": "one-to-one", "task": "t12", "package_tasks": ["t3"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "omeragic", "stage": "one-to-one", "task": "t12", "package_tasks": ["t4"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "omeragic", "stage": "leave-one-out", "task": "t3", "package_tasks": ["t12", "t4"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "omeragic", "stage": "one-to-one", "task": "t3", "package_tasks": ["t12"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "omeragic", "stage": "one-to-one", "task": "t3", "package_tasks": ["t4"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "omeragic", "stage": "leave-one-out", "task": "t4", "package_tasks": ["t12", "t3"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "omeragic", "stage": "one-to-one", "task": "t4", "package_tasks": ["t12"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "omeragic", "stage": "one-to-one", "task": "t4", "package_tasks": ["t3"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}

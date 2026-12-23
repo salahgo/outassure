@@ -1,0 +1,7 @@
+{"case": "qian", "task": "fig1b", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 3, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "qian", "task": "fig1d_3d", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 4, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "qian", "task": "fig1d_5d", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 4, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "qian", "task": "fig2a", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 2, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "qian", "task": "fig6_ampa", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 2, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "qian", "task": "fig6_iapp", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 2, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "qian", "task": "fig6_nmda", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 2, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}

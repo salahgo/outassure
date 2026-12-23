@@ -1,0 +1,21 @@
+PY ?= python3
+export PYTHONPATH := $(CURDIR)/src
+export OUTASSURE_WORK ?= $(CURDIR)/work
+.PHONY: help checksums verify test images sample-check cran-check proofs
+help: ## list targets
+	@grep -E '^[a-z-]+:.*##' Makefile | awk -F':.*##' '{printf "  %-14s %s\n", $$1, $$2}'
+verify: test ## recompute every number, table and figure from the records and compare
+	$(PY) experiments/verify.py
+checksums: ## compare all files with SHA256SUMS
+	sha256sum --quiet -c SHA256SUMS && echo "all files unchanged"
+test: ## unit tests
+	$(PY) -m pytest -q -p no:cacheprovider tests
+images: ## build the container images
+	docker build -t outassure/base:1 -f docker/base.Dockerfile docker
+	docker build -t outassure/r:1 -f docker/r.Dockerfile docker
+sample-check: ## 40 generated programs end to end
+	mkdir -p $(OUTASSURE_WORK) && $(PY) experiments/generated.py 40 1 $(OUTASSURE_WORK)/generated.jsonl
+cran-check: ## six sampled CRAN packages from download to certificate
+	$(PY) experiments/cran/check.py
+proofs: ## check the Lean development and its axioms
+	cd proofs && export PATH="$$HOME/.elan/bin:$$PATH" && lake exe cache get && lake build && bash check_axioms.sh

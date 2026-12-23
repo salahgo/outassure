@@ -1,0 +1,56 @@
+# Reproducing the study
+
+All commands run from the root of this package. Downloads, libraries and raw traces go to `work/`; set `OUTASSURE_WORK=/some/large/disk` to put them elsewhere. Containers run without network unless they install packages.
+
+## 1. Numbers, tables and figures
+`make verify`. `experiments/verify.py` recomputes the summaries of the CRAN samples (`cran/analyse.py`, `cran/pool.py`), the study of projects (`analyse.py --skip-inherit`), the numbers (`macros.py`) and tables and figures (`figures.py`), and compares them with `paper/`. Figures are compared byte by byte.
+Other versions of matplotlib, fonttools or pillow than those in `requirements.txt` can write other bytes for the same figure; `--data-only` leaves the figures out. The checked files are never changed. `make checksums` compares all files with `SHA256SUMS`.
+
+`summary.json` also holds the results of `analyse.py` without `--skip-inherit`. This part reads the third-party projects, see 6.
+
+## 2. Proofs
+`make proofs` downloads Lean 4.35.0 and a compiled Mathlib (`v4.35.0`), builds the development and fails if a reported theorem depends on an axiom other than `propext`, `Classical.choice` and `Quot.sound`.
+
+| Article | Lean |
+|---|---|
+| Theorem 1 | `Model.flagged_iff`, `Model.run_eq_of_agree`, `Model.faithful_or_flagged` |
+| Theorem 2 | `Model.certified_prefix`, `Model.certified_all` (file `Prefix.lean`) |
+| Theorem 3, Corollary 1 | `Model.prefix_optimal`, `Model.clearing_needs_all` (`Prefix.lean`) |
+| Theorem 4 | `Model.islands` (`Dependence.lean`), `Model.analysis_sound` (`Hierarchy.lean`) |
+| Theorem 5 | `Model.mono`, `Model.prefix_always`, `Model.universal_frame` (`Hierarchy.lean`) |
+| Supplement: Lemma 1, Theorems S1 to S4 | `Model.edit_shadow`, `metadata_necessary`, `flag_unavoidable`, `complete_sound`, `complete_total`, `inheritance_sound` |
+
+## 3. Method on generated programs
+`make images` (once), then `make sample-check`. The article uses 500 programs: `python experiments/generated.py 500 140002 out.jsonl`.
+
+## 4. Six CRAN packages from download to certificate
+`make cran-check`. The packages come from all four samples. They include `wsyn` (Fig. 1 of the article) and `pkgcache` (the incorrect certificate of the final test). The script compares outcomes, refusals, altered lines and certified lines with the records. Totals of lines are not compared where complete runs differ among
+themselves, for example because a package prints progress and times. Other sampled packages can be given: `python experiments/cran/check.py PACKAGE...`.
+
+## 5. Complete CRAN samples and R projects
+| Sample | Arguments | Records | Dependency-aware level |
+|---|---|---|---|
+| A | (none) | `results/cran/` | development; `results/islands/dev_v3.jsonl` |
+| B | `--skip 400` | `results/cran/skip400/` | test 1: `test_v1.jsonl`, code `history/dependence_analysis_test1.py`; final version: `test_v3.jsonl` |
+| C | `--skip 800` | `results/cran/skip800/` | test 2: `test2_v2.jsonl`, code `history/dependence_analysis_test2.py`; final version: `test2_v3.jsonl` |
+| D | `--skip 1200` | `results/cran/skip1200/` | test 3: `test3.jsonl`, code `src/outassure/islands.py` |
+
+Move the recorded files of a sample away first; the scripts continue existing files. Then
+```bash
+python experiments/cran/study.py frame   --skip 1200
+python experiments/cran/study.py install --skip 1200     # about 8 GB for all four samples
+python experiments/cran/study.py run     --skip 1200     # hours
+python experiments/cran/analyse.py skip1200
+python experiments/cran/notices.py skip1200
+python experiments/islands/island_study.py results/cran/skip1200/rows.jsonl new.jsonl
+```
+The packages come from a dated snapshot of CRAN (15 October 2024), so the versions are fixed as long as the snapshot is served.
+
+R projects (Journal of Statistical Software): `frame.py`, `enrol.py 20`, `run.py`, `analyse.py`, `salvage.py` in `experiments/jss/`, in this order. The journal's site limits request rates, so enrolment takes many hours.
+
+## 6. What cannot be repeated from this package
+The runs of the Python projects (`run.py`, `restricted.py`, `fine_inherit.py`, `overhead.py`, `hazards.py`, `listing_order.py`, `reprozip_check.py`) need the projects at up to 40 versions each, their data and interpreters, and for some a graphics processor. They are not included, because several projects have no licence
+that permits redistribution. The package contains the sources and commits (`experiments/projects/*/case.yaml`), the adapters, the scripts and the records of every run. These scripts are provided for inspection.
+
+## What was tested
+Steps 1 to 4 were run from a fresh copy of this package, step 1 also in a clean container; step 5 was run for the study but not repeated in full for the release.

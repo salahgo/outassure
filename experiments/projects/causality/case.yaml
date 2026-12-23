@@ -1,0 +1,20 @@
+case: causality
+domain: statistics / time-series causality methodology
+title: "Causality indices for bivariate time series data: a comparative review of performance"
+paper_doi: 10.1063/5.0053519           # Chaos 31, 083111 (2021); preprint arXiv:2104.00718
+codecheck_certificate: 2021-001        # https://doi.org/10.5281/zenodo.22205872 (register entry)
+source_of_claims: "CODECHECK manifest output figures/ul-transforms.txt (Table III), reproduced by the codechecker"
+repository: https://github.com/codecheckers/causality-review   # fork of tedinburgh/causality-review
+upstream_dir: codecheckers_causality-review
+reference_commit: 7db8658
+license: "MIT (LICENSE file in repository); code executed, not redistributed"
+sampling: "independent corpus (E1') - pre-registered protocol benchmarks/corpus2/PROTOCOL.md, screening order 16"
+scope: "analysis stage only (misc_ci.py from the deposited simulation data, ~15 min); regenerating the simulations takes ~3-60 h and exceeds the 2 CPU-hour criterion"
+environment: "work/envs/causality (Python 3.12; configs/env-causality.txt)"
+changes:
+  history_paths: ["causality-review-code/"]
+  mutate_paths: ["causality-review-code/misc_ci.py"]
+sesoi:
+  tab_ul_transforms.EGC__mu: 0.0005
+  tab_ul_transforms.TE_KSG__mu: 0.0005
+  tab_ul_transforms.CCM__sigma: 0.0005

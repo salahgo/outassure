@@ -1,0 +1,30 @@
+case: louvain
+domain: algorithms / network science
+title: "Fast unfolding of communities in large networks (Louvain method)"
+paper_doi: 10.1088/1742-5468/2008/10/P10008
+paper_venue: J. Stat. Mech. 2008 (peer reviewed)
+repository: https://github.com/taynaud/python-louvain
+upstream_dir: taynaud_python-louvain
+reference_commit: def9179      # HEAD (2024-03-16), release 0.16+
+license: BSD-3-Clause
+data: []
+notes: "python-louvain is a widely used third-party implementation, not the authors' original C++ code; Table 1 of the paper reports Q=0.42 on Zachary's karate club for the method."
+changes:
+  history_paths: ["community/"]
+  mutate_paths: ["community/"]
+  config:
+    - {id: c-lfr-seed, desc: "benchmark generator seed 42->43 (changes the LFR graphs)", semantic: true, spec_edits: [{file: spec.yaml, old: "seed: 42}", new: "seed: 43}"}]}
+    - {id: c-lfr-deg, desc: "LFR average degree 10->12", semantic: true, spec_edits: [{file: spec.yaml, old: "avg_degree: 10", new: "avg_degree: 12"}]}
+    - {id: c-res, desc: "lesmis_res05 resolution 0.5->0.6", semantic: true, spec_edits: [{file: spec.yaml, old: "resolution: 0.5}", new: "resolution: 0.6}"}]}
+    - {id: c-unused, desc: "add an unused configuration key", semantic: false, spec_edits: [{file: spec.yaml, old: "  lfr: {n: 1000", new: "  unused_note: 1\n  lfr: {n: 1000"}]}
+# Smallest effect sizes of interest (declared before analysing change-corpus results; D10)
+sesoi:
+  karate.q: 0.005
+  karate_w.q: 0.005
+  lesmis.q: 0.005
+  florentine.q: 0.005
+  lesmis_res05.q: 0.005
+  dendro.q_top: 0.005
+  lfr_mu01.nmi: 0.01
+  lfr_mu04.nmi: 0.01
+  known_q.q: 0.0005

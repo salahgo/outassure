@@ -1,0 +1,1621 @@
+package,version_in_snapshot,licence,used_as
+satellite,1.0.5,MIT + file LICENSE,CRAN sample A
+vvtableau,0.7.0,MIT + file LICENSE,CRAN sample A
+api2lm,0.2,GPL-3,CRAN sample A
+TransTGGM,1.0.0,GPL-2,CRAN sample A
+fluxible,0.0.1,GPL (>= 3),CRAN sample A
+mdbr,0.2.1,GPL-3,CRAN sample A
+bayesPO,0.5.0,GPL-3,CRAN sample A
+disprofas,0.2.0,GPL (>= 2),CRAN sample A
+umbridge,1.0,MIT + file LICENSE,CRAN sample A
+GDSARM,0.1.1,GPL (>= 3),CRAN sample A
+tagtools,0.2.0,GPL (>= 3),CRAN sample A
+ibawds,1.0.0,MIT + file LICENSE,CRAN sample A
+oglcnac,0.1.2,GPL-2,CRAN sample A
+IJSE,0.1.1,MIT + file LICENSE,CRAN sample A
+FACT,0.1.1,LGPL-3,CRAN sample A
+njgeo,0.1.0,GPL (>= 3),CRAN sample A
+pmultinom,1.0.0,AGPL-3,CRAN sample A
+simtimer,4.0.0,GPL-3,CRAN sample A
+QuickJSR,1.4.0,MIT + file LICENSE,CRAN sample A
+PooledCohort,0.0.2,MIT + file LICENSE,CRAN sample A
+dlim,0.1.0,GPL-3,CRAN sample A
+pedprobr,0.9.4,GPL (>= 2),CRAN sample A
+reprex,2.1.1,MIT + file LICENSE,CRAN sample A
+thaipdf,0.1.2,MIT + file LICENSE,CRAN sample A
+mrds,2.3.0,GPL (>= 2),CRAN sample A
+CytOpT,0.9.4,GPL (>= 2),CRAN sample A
+bluebike,0.0.3,MIT + file LICENSE,CRAN sample A
+coop,0.6-3,BSD 2-clause License + file LICENSE,CRAN sample A
+nphRCT,0.1.1,GPL (>= 3),CRAN sample A
+FuzzyImputationTest,0.3.3,GPL-3,CRAN sample A
+contingencytables,3.0.1,GPL-3,CRAN sample A
+radarchart,0.3.1,MIT + file LICENSE,CRAN sample A
+fitbitr,0.3.0,GPL (>= 3),CRAN sample A
+GameTheory,2.7.1,GPL (>= 2),CRAN sample A
+rankCorr,1.0.1,GPL (>= 2),CRAN sample A
+passport,0.3.0,GPL-3 | file LICENSE,CRAN sample A
+neuralnet,1.44.2,GPL (>= 2),CRAN sample A
+autoCovariateSelection,1.0.0,MIT + file LICENSE,CRAN sample A
+optionstrat,1.4.1,GPL-3,CRAN sample A
+cartographer,0.2.1,MIT + file LICENSE,CRAN sample A
+stpm,1.7.12,GPL,CRAN sample A
+graphicalExtremes,0.3.2,GPL-3,CRAN sample A
+supernova,3.0.0,GPL (>= 3),CRAN sample A
+solaR2,0.10,GPL-3,CRAN sample A
+ROpenCVLite,4.90.2,GPL-3,CRAN sample A
+gghighlight,0.4.1,MIT + file LICENSE,CRAN sample A
+guidedPLS,1.0.0,MIT + file LICENSE,CRAN sample A
+ordPens,1.1.0,GPL-2,CRAN sample A
+multbxxc,1.0.3,GPL (>= 2),CRAN sample A
+QAIG,0.1.7,GPL-3,CRAN sample A
+galamm,0.2.1,GPL (>= 3),CRAN sample A
+bcROCsurface,1.0-6,GPL-3,CRAN sample A
+arules,1.7-8,GPL-3,CRAN sample A
+emphatic,0.1.8,MIT + file LICENSE,CRAN sample A
+wavemulcor,3.1.2,GPL-3,CRAN sample A
+colorhcplot,1.3.1,GPL-2,CRAN sample A
+splitstackshape,1.4.8,GPL-3,CRAN sample A
+glmtlp,2.0.2,GPL-3,CRAN sample A
+sBIC,0.2.0,GPL (>= 3),CRAN sample A
+wcox,1.0,GPL-3,CRAN sample A
+sfdep,0.2.5,GPL-3,CRAN sample A
+AzureTableStor,1.0.0,MIT + file LICENSE,CRAN sample A
+SQUAREM,2021.1,GPL (>= 2),CRAN sample A
+rifreg,0.1.0,GPL (>= 3),CRAN sample A
+multiclassPairs,0.4.3,GPL (>= 2),CRAN sample A
+idx2r,1.0.0,MIT + file LICENSE,CRAN sample A
+tabshiftr,0.4.1,GPL-3,CRAN sample A
+ehelp,1.2.1,GPL (>= 2),CRAN sample A
+otp,0.1.1,MIT + file LICENSE,CRAN sample A
+extraoperators,0.3.0,GPL-3,CRAN sample A
+zoom,2.0.6,GPL (>= 3),CRAN sample A
+MOSS,0.2.2,GPL-2,CRAN sample A
+WGCNA,1.73,GPL (>= 2),CRAN sample A
+mvp,1.0-14,GPL (>= 2),CRAN sample A
+arenar,0.2.0,GPL-3,CRAN sample A
+rwisp,1.0.5,GPL (>= 3),CRAN sample A
+kdevine,0.4.5,GPL-3,CRAN sample A
+disastr.api,1.0.6,GPL-3,CRAN sample A
+TukeyC,1.3-42,GPL (>= 2),CRAN sample A
+roughsf,1.0.0,MIT + file LICENSE,CRAN sample A
+timeROC,0.4,GPL (>= 2),CRAN sample A
+horseshoenlm,0.0.6,GPL-3,CRAN sample A
+rtf,0.4-14.1,GPL (>= 2),CRAN sample A
+IRTest,2.1.0,GPL (>= 3),CRAN sample A
+iemisctext,1.0.1,Artistic License 2.0,CRAN sample A
+eff2,1.0.2,MIT + file LICENSE,CRAN sample A
+confintROB,1.0-1,GPL-2,CRAN sample A
+ETASbootstrap,0.2.0,MIT + file LICENSE,CRAN sample A
+RAppArmor,3.2.5,Apache License 2.0,CRAN sample A
+npregfast,1.5.2,MIT + file LICENSE,CRAN sample A
+Brobdingnag,1.2-9,GPL,CRAN sample A
+matconv,0.4.2,GPL (>= 2),CRAN sample A
+mark,0.8.1,MIT + file LICENSE,CRAN sample A
+ontologyPlot,1.7,GPL (>= 2),CRAN sample A
+MazamaSpatialPlots,0.2.0,GPL-3,CRAN sample A
+pewdata,0.3.2,MIT + file LICENSE,CRAN sample A
+svgtools,1.1.2,GPL-3,CRAN sample A
+spbal,1.0.0,MIT + file LICENSE,CRAN sample A
+parallelPlot,0.4.0,MIT + file LICENSE,CRAN sample A
+sValues,0.1.6,GPL-3,CRAN sample A
+subplex,1.9,GPL-3,CRAN sample A
+RStoolbox,1.0.0,GPL (>= 3),CRAN sample A
+rddapp,1.3.2,GPL (>= 2),CRAN sample A
+tinytex,0.53,MIT + file LICENSE,CRAN sample A
+LinRegInteractive,0.3-3,GPL-2,CRAN sample A
+tuckerR.mmgg,1.5.1,GPL-3,CRAN sample A
+esquisse,2.0.1,GPL-3 | file LICENSE,CRAN sample A
+slim,0.1.1,GPL-3,CRAN sample A
+rockchalk,1.8.157,GPL (>= 3.0),CRAN sample A
+ezEDA,0.1.1,MIT + file LICENSE,CRAN sample A
+forestplot,3.1.5,GPL-2,CRAN sample A
+semver,0.2.0,MIT + file LICENSE,CRAN sample A
+vkR,0.2,GPL-3,CRAN sample A
+DataSpaceR,0.7.6,GPL-3,CRAN sample A
+REN,0.1.0,AGPL (>= 3),CRAN sample A
+biscale,1.0.0,GPL-3,CRAN sample A
+cheatsheet,0.1.2,MIT + file LICENSE,CRAN sample A
+ymd,0.1.2,MIT + file LICENSE,CRAN sample A
+FastKM,1.1,GPL-2,CRAN sample A
+nproc,2.1.5,GPL-2,CRAN sample A
+psychotools,0.7-4,GPL-2 | GPL-3,CRAN sample A
+tidyREDCap,1.1.2,MIT + file LICENSE,CRAN sample A
+sfinx,1.7.99,Apache License 2.0,CRAN sample A
+SAVER,1.1.2,GPL-2,CRAN sample A
+shinyjs,2.1.0,MIT + file LICENSE,CRAN sample A
+ADLP,0.1.0,GPL-3,CRAN sample A
+leaflet.esri,1.0.0,GPL-3 | file LICENSE,CRAN sample A
+ravelRy,0.1.0,MIT + file LICENSE,CRAN sample A
+alpha.correction.bh,0.0.1,MIT + file LICENSE,CRAN sample A
+mase,0.1.5.2,GPL-2,CRAN sample A
+ascii,2.6,GPL (>= 2),CRAN sample A
+OptimalGoldstandardDesigns,1.0.1,GPL (>= 3),CRAN sample A
+tanaka,0.4.0,GPL-3,CRAN sample A
+cvar,0.5,GPL (>= 2),CRAN sample A
+actLifer,1.0.0,MIT + file LICENSE,CRAN sample A
+delayed,0.5.0,GPL-3,CRAN sample A
+wordcloud2,0.2.1,GPL-2,CRAN sample A
+CORElearn,1.57.3,GPL-3,CRAN sample A
+queuecomputer,1.2.0,GPL-2 | file LICENSE,CRAN sample A
+b64,0.1.3,MIT + file LICENSE,CRAN sample A
+MCMCglmm,2.36,GPL (>= 2),CRAN sample A
+pandocfilters,0.1-6,GPL-3,CRAN sample A
+ctbi,2.0.5,GPL-3,CRAN sample A
+bootnet,1.6,GPL-2,CRAN sample A
+fsbrain,0.5.5,MIT + file LICENSE,CRAN sample A
+newsanchor,0.1.1,MIT + file LICENSE,CRAN sample A
+optedr,2.0.0,GPL-3,CRAN sample A
+ipdw,2.0-0,GPL (>= 2),CRAN sample A
+eList,0.2.0,MIT + file LICENSE,CRAN sample A
+dupree,0.3.0,MIT + file LICENSE,CRAN sample A
+SPEI,1.8.1,GPL-2,CRAN sample A
+lpda,1.0.1,GPL (>= 2),CRAN sample A
+aggutils,1.0.2,MIT + file LICENSE,CRAN sample A
+CIplot,1.0,GPL (>= 2),CRAN sample A
+growthrates,0.8.4,GPL (>= 2),CRAN sample A
+graphlayouts,1.2.0,MIT + file LICENSE,CRAN sample A
+simukde,1.3.0,GPL (>= 3) | file LICENSE,CRAN sample A
+irrCAC,1.0,GPL (>= 2),CRAN sample A
+boxr,0.3.6,MIT + file LICENSE,CRAN sample A
+SC.MEB,1.1,GPL-3,CRAN sample A
+facerec,0.1.0,MIT + file LICENSE,CRAN sample A
+fitode,0.1.1,GPL (>= 2),CRAN sample A
+sRdpData,0.1.0,MIT + file LICENSE,CRAN sample A
+scrutiny,0.5.0,MIT + file LICENSE,CRAN sample A
+forestat,1.1.0,GPL (>= 3),CRAN sample A
+RRreg,0.7.5,GPL-3,CRAN sample A
+bfsl,0.2.0,MIT + file LICENSE,CRAN sample A
+GlmSimulatoR,1.0.0,GPL-3,CRAN sample A
+Rfit,0.27.0,GPL (>= 2),CRAN sample A
+labNorm,1.0.1,MIT + file LICENSE,CRAN sample A
+bdDwC,0.1.15,GPL-3,CRAN sample A
+ncdump,0.0.3,GPL-3,CRAN sample A
+flatr,0.1.1,MIT + file LICENSE,CRAN sample A
+proto,1.0.0,GPL-2,CRAN sample A
+NormalLaplace,0.3-1,GPL (>= 2),CRAN sample A
+cem,1.1.31,GPL-2,CRAN sample A
+clifford,1.0-8,GPL (>= 2),CRAN sample A
+tvReg,0.5.9,GPL (>= 3),CRAN sample A
+cgmquantify,0.1.0,MIT License + file LICENSE,CRAN sample A
+servr,0.32,GPL,CRAN sample A
+freedom,1.0.1,GPL-3,CRAN sample A
+ARUtools,0.7.1,MIT + file LICENSE,CRAN sample A
+stgam,0.0.1.2,MIT + file LICENSE,CRAN sample A
+OpEnHiMR,0.1.1,GPL-3,CRAN sample A
+BayesGmed,0.0.3,MIT + file LICENSE,CRAN sample A
+RcppUUID,1.1.1,GPL (>= 2),CRAN sample A
+gvc,6.4.0,GPL-3,CRAN sample A
+WeightSVM,1.7-16,GPL-2 | GPL-3,CRAN sample A
+ambient,1.0.2,MIT + file LICENSE,CRAN sample A
+pollster,0.1.6,CC0,CRAN sample A
+fMRIscrub,0.14.5,GPL-3,CRAN sample A
+mirai,1.3.0,GPL (>= 3),CRAN sample A
+swa,0.8.1,GPL-3,CRAN sample A
+peakRAM,1.0.2,GPL-2,CRAN sample A
+Monte.Carlo.se,0.1.1,GPL-3,CRAN sample A
+log,1.1.1,AGPL-3,CRAN sample A
+replacer,1.0.2,GPL-3,CRAN sample A
+sgolay,1.0.3,GPL (>= 2),CRAN sample A
+moocore,0.1.2,LGPL (>= 2),CRAN sample A
+MSG,0.8,GPL,CRAN sample A
+confidence,1.1-2,GPL (>= 3),CRAN sample A
+avesperu,0.0.2,MIT + file LICENSE,CRAN sample A
+bupaR,0.5.4,MIT + file LICENSE,CRAN sample A
+KMEANS.KNN,0.1.0,GPL-3,CRAN sample A
+SSRMST,0.1.1,GPL-2,CRAN sample A
+SpatialEpi,1.2.8,GPL-2,CRAN sample A
+PDQutils,0.1.6,LGPL-3,CRAN sample A
+REDCapR,1.2.0,MIT + file LICENSE,CRAN sample A
+NutrienTrackeR,1.3.0,GPL-3,CRAN sample A
+AdhereRViz,0.2.1,GPL (>= 2),CRAN sample A
+Rwtss,0.9.2,GPL-3,CRAN sample A
+staplr,3.2.2,GPL-3,CRAN sample A
+metaEnsembleR,0.1.0,GPL (>= 2),CRAN sample A
+wpa,1.9.1,MIT + file LICENSE,CRAN sample A
+quadform,0.0-2,GPL,CRAN sample A
+HTT,0.1.2,GPL-3,CRAN sample A
+ukbabynames,0.3.0,CC0,CRAN sample A
+matrixStats,1.4.1,Artistic-2.0,CRAN sample A
+paws.storage,0.7.0,Apache License (>= 2.0),CRAN sample A
+emoji,15.0,MIT + file LICENSE,CRAN sample A
+gtsummary,2.0.3,MIT + file LICENSE,CRAN sample A
+rbi.helpers,0.4.0,GPL-3,CRAN sample A
+pensim,1.3.6,GPL (>= 2),CRAN sample A
+RWeka,0.4-46,GPL-2,CRAN sample A
+representr,0.1.5,GPL-3,CRAN sample A
+fMultivar,4031.84,GPL (>= 2),CRAN sample A
+fhircrackr,2.2.0,GPL-3,CRAN sample A
+yodel,1.0.0,MIT + file LICENSE,CRAN sample A
+MAGEE,1.4.2,GPL (>= 3),CRAN sample A
+pcSteiner,1.0.0.1,GPL-3,CRAN sample A
+RDML,1.0,MIT + file LICENSE,CRAN sample A
+ferrn,0.1.0,MIT + file LICENSE,CRAN sample A
+Isinglandr,0.1.1,GPL (>= 3),CRAN sample A
+eyeTrackR,1.0.1,GPL-3,CRAN sample A
+MethodOpt,1.0.0,GPL (>= 3),CRAN sample A
+frontier,1.1-8,GPL (>= 2),CRAN sample A
+PROsetta,0.4.1,GPL-3,CRAN sample A
+designr,0.1.13,GPL-3,CRAN sample A
+rPACI,0.2.2,GPL-3,CRAN sample A
+implyr,0.5.0,Apache License 2.0 | file LICENSE,CRAN sample A
+fmf,1.1.1,MIT + file LICENSE,CRAN sample A
+organizr,0.1.0,MIT + file LICENSE,CRAN sample A
+colorblindcheck,1.0.2,MIT + file LICENSE,CRAN sample A
+geostan,0.7.0,GPL (>= 3),CRAN sample A
+Tlasso,1.0.2,GPL (>= 2),CRAN sample A
+AHPGaussian,0.1.1,GPL (>= 2),CRAN sample A
+datadogr,0.1.2,MIT + file LICENSE,CRAN sample A
+serrsBayes,0.5-0,GPL (>= 2) | file LICENSE,CRAN sample A
+lowpassFilter,1.0-2,GPL-3,CRAN sample A
+gofreg,1.0.0,MIT + file LICENSE,CRAN sample A
+skyscapeR,1.0.0,GPL (>= 2),CRAN sample A
+thorn,0.2.0,GPL-3,CRAN sample A
+projpred,2.8.0,GPL-3 | file LICENSE,CRAN sample A
+RCytoGPS,1.2.7,Apache License (== 2.0),CRAN sample A
+echor,0.1.9,MIT + file LICENSE,CRAN sample A
+revengc,1.0.4,MIT + file LICENSE,CRAN sample A
+labelVector,0.1.2,MIT + file LICENSE,CRAN sample A
+utiml,0.1.7,GPL-3,CRAN sample A
+rcrossref,1.2.0,MIT + file LICENSE,CRAN sample A
+mlts,1.0.0,GPL (>= 3),CRAN sample A
+modelStudio,3.1.2,GPL-3,CRAN sample A
+txshift,0.3.8,MIT + file LICENSE,CRAN sample A
+iNEXT,3.0.1,GPL (>= 3),CRAN sample A
+funr,0.3.2,MIT + file LICENSE,CRAN sample A
+simitation,0.0.7,GPL-3,CRAN sample A
+googlesheets4,1.1.1,MIT + file LICENSE,CRAN sample A
+gap,1.6,GPL (>= 2),CRAN sample A
+lime,0.5.3,MIT + file LICENSE,CRAN sample A
+eseis,0.7.3,GPL-3,CRAN sample A
+vivo,0.2.1,GPL-2,CRAN sample A
+TrendLSW,1.0.2,GPL (>= 3),CRAN sample A
+tfdeploy,0.6.1,Apache License 2.0,CRAN sample A
+gpuR,2.0.6,GPL (>= 2),CRAN sample A
+edina,0.1.1,GPL (>= 2),CRAN sample A
+cardx,0.2.1,Apache License 2.0,CRAN sample A
+SimSurvey,0.1.6,GPL-3,CRAN sample A
+LZeroSpikeInference,1.0.3,GPL-3,CRAN sample A
+restatapi,0.23.2,EUPL,CRAN sample A
+correlationfunnel,0.2.0,MIT + file LICENSE,CRAN sample A
+zipangu,0.3.2,MIT + file LICENSE,CRAN sample A
+ch,0.1.0.2,Artistic-2.0,CRAN sample A
+PlatformDesign,2.1.4,GPL (>= 3),CRAN sample A
+rollinglda,0.1.3,GPL (>= 3),CRAN sample A
+childdevdata,1.1.0,CC BY 4.0,CRAN sample A
+PredTest,0.1.0,MIT + file LICENSE,CRAN sample A
+AzureCognitive,1.0.1,MIT + file LICENSE,CRAN sample A
+JuliaFormulae,0.1.0,MIT + file LICENSE,CRAN sample A
+braidrm,1.0.3,GPL (>= 3),CRAN sample A
+sehrnett,0.1.0,GPL (>= 3),CRAN sample A
+biogram,1.6.3,GPL-3,CRAN sample A
+cxxfunplus,1.0.2,GPL-3,CRAN sample A
+rankinPlot,1.1.0,GPL (>= 2.0),CRAN sample A
+BayesTreePrior,1.0.1,GPL-3,CRAN sample A
+sweater,0.1.8,GPL (>= 3),CRAN sample A
+preventr,0.10.0,MIT + file LICENSE,CRAN sample A
+phaseR,2.2.1,MIT + file LICENSE,CRAN sample A
+rcartocolor,2.1.1,MIT + file LICENSE,CRAN sample A
+PhilipsHue,1.0.0,GPL (>= 3),CRAN sample A
+iglu,4.1.6,GPL-2,CRAN sample A
+POMADE,0.2.0,MIT + file LICENSE,CRAN sample A
+comorbidity,1.1.0,GPL (>= 3),CRAN sample A
+SpaDES.core,2.1.0,GPL-3,CRAN sample A
+mipplot,0.3.1,MIT + file LICENSE,CRAN sample A
+EpiInvert,0.3.1,GPL (>= 2),CRAN sample A
+binman,0.1.3,MIT + file LICENSE,CRAN sample A
+processpredictR,0.1.0,MIT + file LICENSE,CRAN sample A
+VALERIE,1.1.0,GPL-3,CRAN sample A
+oaii,0.5.0,MIT + file LICENSE,CRAN sample A
+migui,1.3,GPL (>= 2),CRAN sample A
+postpack,0.5.4,MIT + file LICENSE,CRAN sample A
+raster,3.6-30,GPL (>= 3),CRAN sample A
+RVenn,1.1.0,GPL-3,CRAN sample A
+sharpshootR,2.3.1,GPL (>= 3),CRAN sample A
+debugme,1.2.0,MIT + file LICENSE,CRAN sample A
+diffdfs,0.9.0,MIT + file LICENSE,CRAN sample A
+epiworldR,0.3-2,MIT + file LICENSE,CRAN sample A
+UBL,0.0.9,GPL (>= 2),CRAN sample A
+ispdata,1.1.2,MIT + file LICENSE,CRAN sample A
+connectwidgets,0.2.1,MIT + file LICENSE,CRAN sample A
+decisionSupport,1.114,GPL-3,CRAN sample A
+psd,2.1.1,GPL (>= 2),CRAN sample A
+mycor,0.1.1,CC0,CRAN sample A
+gemini.R,0.5.2,MIT + file LICENSE,CRAN sample A
+rly,1.7.4,MIT + file LICENSE,CRAN sample A
+aggTrees,2.1.0,MIT + file LICENSE,CRAN sample A
+tidyfst,1.8.1,MIT + file LICENSE,CRAN sample A
+mlr3oml,0.10.0,LGPL-3,CRAN sample A
+nmfbin,0.2.1,MIT + file LICENSE,CRAN sample A
+symbol.equation.gpt,1.1.4,MIT + file LICENSE,CRAN sample A
+SIHR,2.1.0,GPL-3,CRAN sample A
+sdmpredictors,0.2.15,MIT + file LICENSE,CRAN sample A
+ggimg,0.1.2,GPL-2,CRAN sample A
+hash,2.2.6.3,GPL (>= 2),CRAN sample A
+FuzzyClass,0.1.6,MIT + file LICENSE,CRAN sample A
+DanielBiostatistics10th,0.2.5,GPL-2,CRAN sample A
+apexcharter,0.4.4,MIT + file LICENSE,CRAN sample A
+rEDM,1.15.4,BSD_2_clause + file LICENSE,CRAN sample A
+yll,1.0.0,GPL (>= 2),CRAN sample A
+rAmCharts4,1.6.0,GPL-3,CRAN sample A
+peruse,0.3.1,GPL-2,CRAN sample A
+relatable,1.0.0,MIT + file LICENSE,CRAN sample A
+poset,1.0.0,CC BY 4.0,CRAN sample A
+mcompanion,0.6,GPL (>= 2),CRAN sample A
+paleotree,3.4.7,CC0,CRAN sample A
+colorspace,2.1-1,BSD_3_clause + file LICENSE,CRAN sample A
+bubbleHeatmap,0.1.1,GPL-3,CRAN sample A
+phenesse,0.1.2,CC0,CRAN sample A
+ssddata,1.0.0,Apache License (== 2.0),CRAN sample A
+fractional,0.1.3,GPL (>= 2),CRAN sample A
+pmxpartab,0.5.0,GPL-3,CRAN sample A
+mFilter,0.1-5,GPL (>= 2),CRAN sample A
+rQSAR,1.0.0,MIT + file LICENSE,CRAN sample A
+RESI,1.2.4,GPL-3,CRAN sample A
+polished,0.8.1,MIT + file LICENSE,CRAN sample A
+SharkDemography,1.1.0,GPL (>= 3),CRAN sample A
+fdaACF,1.0.0,GPL (>= 2),CRAN sample A
+BayesRep,0.42.2,GPL-3,CRAN sample A
+DiscreteQvalue,1.1,GPL-2,CRAN sample A
+DMRnet,0.4.0,GPL-2,CRAN sample A
+RMT4DS,0.0.1,MIT + file LICENSE,CRAN sample A
+kriens,0.1,BSD_3_clause + file LICENSE,CRAN sample A
+ggpointdensity,0.1.0,GPL-3 | file LICENSE,CRAN sample A
+scPloidy,0.6.2,MIT + file LICENSE,CRAN sample A
+samplesizeCMH,0.0.3,GPL-2 | GPL-3,CRAN sample A
+haplotyper,0.1,GPL-3,CRAN sample A
+bpnreg,2.0.3,GPL-3,CRAN sample A
+didimputation,0.3.0,MIT + file LICENSE,CRAN sample A
+plm,2.6-4,GPL (>= 2),CRAN sample A
+PoolDilutionR,1.0.0,MIT + file LICENSE,CRAN sample A
+SpatialfdaR,1.0.0,GPL (>= 2),CRAN sample A
+openintro,2.5.0,GPL-3,CRAN sample A
+broman,0.84,GPL-3,CRAN sample A
+asymLD,0.1,GPL-2,CRAN sample A
+minsample1,0.1.0,GPL-3,CRAN sample A
+neighbr,1.0.3,GPL (>= 2.1),CRAN sample A
+decido,0.3.0,MIT + file LICENSE,CRAN sample A
+etm,1.1.1,MIT + file LICENSE,CRAN sample A
+parzer,0.4.1,MIT + file LICENSE,CRAN sample A
+multiROC,1.1.1,GPL-3,CRAN sample A
+permChacko,1.0.1,GPL (>= 3),CRAN sample A
+fastRG,0.3.2,MIT + file LICENSE,CRAN sample A
+midrangeMCP,3.1.1,GPL (>= 2),CRAN sample A
+ggstatsplot,0.12.4,GPL-3 | file LICENSE,CRAN sample A
+nn2poly,0.1.1,MIT + file LICENSE,CRAN sample A
+bbotk,1.1.0,LGPL-3,CRAN sample A
+lest,1.1.0,MIT + file LICENSE,CRAN sample A
+fgeo,1.1.4,GPL-3,CRAN sample A
+pcds.ugraph,0.1.1,GPL-2,CRAN sample A
+detrendr,0.6.15,BSD_3_clause + file LICENSE,CRAN sample A
+gie,0.1.2,MIT + file LICENSE,CRAN sample A
+outlierensembles,0.1.0,GPL (>= 3),CRAN sample A
+memo,1.1.1,MIT + file LICENSE,CRAN sample A
+checkglobals,0.1.0,MIT + file LICENSE,CRAN sample A
+eventstudyr,1.1.3,MIT + file LICENSE,CRAN sample A
+ampir,1.1.0,GPL-2,CRAN sample A
+nnls,1.5,GPL (>= 2),CRAN sample A
+wdm,0.2.4,MIT + file LICENSE,CRAN sample A
+LRMF3,0.1.0,MIT + file LICENSE,CRAN sample A
+elevatr,0.99.0,MIT + file LICENSE,CRAN sample A
+bayesmeta,3.4,GPL (>= 2),CRAN sample A
+aire.zmvm,1.0.0,BSD_3_clause + file LICENSE,CRAN sample B
+Coxmos,1.0.2,CC BY 4.0,CRAN sample B
+SPAS,2024.1.31,GPL (>= 2),CRAN sample B
+packager,1.15.2,BSD_2_clause + file LICENSE,CRAN sample B
+cpp11eigen,0.2.0,Apache License (>= 2),CRAN sample B
+SpaCOAP,1.2,GPL-3,CRAN sample B
+readODS,2.3.0,GPL-3,CRAN sample B
+cordillera,1.0-3,GPL-2 | GPL-3,CRAN sample B
+energy,1.7-12,GPL (>= 2),CRAN sample B
+ecr,2.1.1,GPL-3,CRAN sample B
+gitr,0.0.1,MIT + file LICENSE,CRAN sample B
+LTRCforests,0.7.0,GPL (>= 2),CRAN sample B
+formatBibtex,0.1.0,GPL (>= 3),CRAN sample B
+LATERmodel,0.2.0,MIT + file LICENSE,CRAN sample B
+tvtools,0.0.3,GPL-3,CRAN sample B
+shapeNA,0.0.2,GPL-3,CRAN sample B
+ATE.ERROR,1.0.0,GPL (>= 3),CRAN sample B
+BASiNET,0.0.5,GPL-3,CRAN sample B
+SAMprior,1.1.1,GPL (>= 3),CRAN sample B
+WAnova,0.4.0,GPL (>= 3),CRAN sample B
+dilp,1.1.0,GPL (>= 3),CRAN sample B
+CPBayes,1.1.0,GPL-3,CRAN sample B
+vectorwavelet,0.1.0,GPL (>= 2),CRAN sample B
+lisa,0.1.2,MIT + file LICENSE,CRAN sample B
+readabs,0.4.16,MIT + file LICENSE,CRAN sample B
+slcm,0.1.0,GPL (>= 2),CRAN sample B
+UpSetVP,1.0.0,GPL (>= 2),CRAN sample B
+FuncNN,1.0,GPL-3,CRAN sample B
+evolqg,0.3-4,MIT + file LICENSE,CRAN sample B
+tangram,0.8.2,GPL-3,CRAN sample B
+CJIVE,0.1.0,MIT + file LICENSE,CRAN sample B
+RcppBlaze,1.0.1,BSD_3_clause + file LICENSE,CRAN sample B
+queryup,1.0.5,GPL-3,CRAN sample B
+fable,0.4.0,GPL-3,CRAN sample B
+idcnrba,1.1.0,GPL (>= 3),CRAN sample B
+spiralize,1.1.0,MIT + file LICENSE,CRAN sample B
+ontoFAST,1.0.0,GPL (>= 2),CRAN sample B
+AeroSampleR,0.2.0,GPL-3,CRAN sample B
+cmocean,0.3-2,MIT + file LICENSE,CRAN sample B
+QuadratiK,1.1.1,GPL (>= 3),CRAN sample B
+hlidacr,0.2.0,MIT + file LICENSE,CRAN sample B
+tinysnapshot,0.0.6,GPL (>= 3),CRAN sample B
+CausalGPS,0.5.0,GPL-3,CRAN sample B
+cleanr,1.4.0,BSD_2_clause + file LICENSE,CRAN sample B
+SentimentAnalysis,1.3-5,MIT + file LICENSE,CRAN sample B
+SIRthresholded,1.0.2,GPL (>= 2.0),CRAN sample B
+CSIndicators,1.1.1,GPL-3,CRAN sample B
+lmfor,1.6,GPL-2,CRAN sample B
+updateme,0.1.0,MIT + file LICENSE,CRAN sample B
+dtts,0.1.3,GPL (>= 2),CRAN sample B
+jetpack,0.5.5,MIT + file LICENSE,CRAN sample B
+rockr,1.0.0,MIT + file LICENSE,CRAN sample B
+agtboost,0.9.3,GPL-3,CRAN sample B
+ebreg,0.1.3,GPL-3,CRAN sample B
+leaflet.extras,2.0.1,GPL-3 | file LICENSE,CRAN sample B
+faersquarterlydata,1.2.0,GPL (>= 3),CRAN sample B
+threshr,1.0.6,GPL (>= 2),CRAN sample B
+gfer,0.1.12,GPL-2,CRAN sample B
+mueRelativeRisk,0.1.1,GPL-3,CRAN sample B
+OPC,0.0.2,MIT + file LICENSE,CRAN sample B
+colorizer,0.1.0,MIT + file LICENSE,CRAN sample B
+MicroSEC,2.1.6,MIT + file LICENSE,CRAN sample B
+binaryMM,0.1.1,MIT + file LICENSE,CRAN sample B
+briqr,0.1.0,MIT + file LICENSE,CRAN sample B
+lorem,1.0.0,MIT + file LICENSE,CRAN sample B
+TBox,0.1.2,MIT + file LICENSE,CRAN sample B
+textreuse,0.1.5,MIT + file LICENSE,CRAN sample B
+GIMMEgVAR,0.1.0,GPL-2,CRAN sample B
+EdSurvey,4.0.7,GPL-2,CRAN sample B
+HDMAADMM,0.0.1,MIT + file LICENSE,CRAN sample B
+MESS,0.5.12,GPL-2,CRAN sample B
+pkgnews,0.0.2,MIT + file LICENSE,CRAN sample B
+mstherm,0.4.7,GPL-3,CRAN sample B
+genCountR,1.0.0,MIT + file LICENSE,CRAN sample B
+RcppCCTZ,0.2.12,GPL (>= 2),CRAN sample B
+MultEq,2.4,GPL,CRAN sample B
+iNEXT.beta3D,1.0.2,GPL (>= 3),CRAN sample B
+bootUR,1.0.4,GPL (>= 2),CRAN sample B
+stratallo,2.2.1,GPL-2,CRAN sample B
+updater,0.1.2,MIT + file LICENSE,CRAN sample B
+washi,0.2.0,MIT + file LICENSE,CRAN sample B
+etwfe,0.4.0,MIT + file LICENSE,CRAN sample B
+EstimDiagnostics,0.0.3,GPL-3,CRAN sample B
+RRF,1.9.4,GPL (>= 2),CRAN sample B
+PAC,1.1.4,GPL-3,CRAN sample B
+datasauRus,0.1.8,MIT + file LICENSE,CRAN sample B
+cmmr,1.0.3,GPL-3,CRAN sample B
+LipinskiFilters,1.0.1,MIT + file LICENSE,CRAN sample B
+censusr,0.0.4,MIT + file LICENSE,CRAN sample B
+dkanr,0.1.3,MIT + file LICENSE,CRAN sample B
+jsonld,2.2.1,BSD_3_clause + file LICENSE,CRAN sample B
+SpatialPOP,0.1.0,GPL (>= 2.0),CRAN sample B
+SoilManageR,1.0.1,MIT + file LICENSE,CRAN sample B
+unicol,0.3.0,CC BY-SA 4.0,CRAN sample B
+AgroR,1.3.6,GPL (>= 2),CRAN sample B
+esDesign,1.0.3,GPL-2,CRAN sample B
+smartDesign,0.74,GPL (>= 3),CRAN sample B
+overlap,0.3.9,GPL (>= 3),CRAN sample B
+peperr,1.5,GPL (>= 2),CRAN sample B
+parsnip,1.2.1,MIT + file LICENSE,CRAN sample B
+spectralGraphTopology,0.2.3,GPL-3,CRAN sample B
+noaastormevents,0.2.0,GPL (>= 2),CRAN sample B
+HKRbook,0.1.3,GPL-3,CRAN sample B
+sepkoski,0.0.1,GPL (>= 3),CRAN sample B
+adeptdata,1.1,GPL-3,CRAN sample B
+DepLogo,1.2.1,GPL-3,CRAN sample B
+nonet,0.4.0,MIT + file LICENSE,CRAN sample B
+SEset,1.0.1,GPL-3,CRAN sample B
+MIIPW,0.1.1,GPL-3,CRAN sample B
+Ternary,2.3.3,GPL (>= 2),CRAN sample B
+survout,0.1.0,GPL-3,CRAN sample B
+actogrammr,0.2.3,GPL-3,CRAN sample B
+epiR,2.0.76,GPL (>= 2),CRAN sample B
+RSentiment,2.2.2,GPL-2,CRAN sample B
+iCARH,2.0.2.1,GPL (>= 3),CRAN sample B
+ggfx,1.0.1,MIT + file LICENSE,CRAN sample B
+EKMCMC,1.1.2,GPL-3,CRAN sample B
+fftwtools,0.9-11,GPL (>= 2),CRAN sample B
+distops,0.1.0,MIT + file LICENSE,CRAN sample B
+forested,0.1.0,MIT + file LICENSE,CRAN sample B
+metamisc,0.4.0,GPL-3,CRAN sample B
+microbiomeMQC,1.0.2,GPL-3,CRAN sample B
+SomaDataIO,6.1.0,MIT + file LICENSE,CRAN sample B
+SurfaceTortoise,2.0.1,MIT + file LICENSE,CRAN sample B
+RCGLS,1.0.3,MIT + file LICENSE,CRAN sample B
+geneset,0.2.7,GPL-3,CRAN sample B
+spNetwork,0.4.4.3,GPL-2,CRAN sample B
+onsr,1.0.2,GPL (>= 3),CRAN sample B
+kesernetwork,0.1.0,GPL (>= 3),CRAN sample B
+ICSsmoothing,1.2.8,GPL-2,CRAN sample B
+PoweREST,0.1.0,MIT + file LICENSE,CRAN sample B
+colocPropTest,0.9.1,GPL (>= 3),CRAN sample B
+jordan,1.0-6,GPL (>= 2),CRAN sample B
+rapidsplithalf,0.3,GPL (>= 2),CRAN sample B
+mclm,0.2.7,GPL-2,CRAN sample B
+StuteTest,1.0.2,MIT + file LICENSE,CRAN sample B
+activegp,1.1.1,BSD_3_clause + file LICENSE,CRAN sample B
+scientific,2024.2,MIT + file LICENSE,CRAN sample B
+trialr,0.1.6,GPL (>= 3),CRAN sample B
+Rraven,1.0.14,GPL (>= 2),CRAN sample B
+dbhydroR,0.2-8,GPL,CRAN sample B
+butcher,0.3.4,MIT + file LICENSE,CRAN sample B
+MSRDT,0.1.0,GPL-3,CRAN sample B
+mcauchyd,1.3.2,GPL (>= 3),CRAN sample B
+phenocamr,1.1.5,AGPL-3,CRAN sample B
+aka,0.1.0,MIT + file LICENSE,CRAN sample B
+reflimR,1.0.6,GPL-2,CRAN sample B
+wsyn,1.0.4,GPL-3,CRAN sample B
+mxmmod,1.1.0,Apache License 2.0,CRAN sample B
+PCICt,0.5-4.4,GPL-2,CRAN sample B
+rugarch,1.5-3,GPL-3,CRAN sample B
+reconstructr,2.0.4,MIT + file LICENSE,CRAN sample B
+httr2,1.0.5,MIT + file LICENSE,CRAN sample B
+sperich,1.5-9,GPL (>= 2),CRAN sample B
+PPforest,0.1.3,GPL (>= 2),CRAN sample B
+simEd,2.0.1,MIT + file LICENSE,CRAN sample B
+scpoisson,0.0.1,MIT + file LICENSE,CRAN sample B
+Directional,6.8,GPL (>= 2),CRAN sample B
+MMWRweek,0.1.3,GPL (>= 2) | file LICENSE,CRAN sample B
+sweep,0.2.5,GPL (>= 3),CRAN sample B
+PerMat,0.1.0,MIT + file LICENSE,CRAN sample B
+sqltargets,0.2.1,MIT + file LICENSE,CRAN sample B
+googler,0.0.1,MIT + file LICENSE,CRAN sample B
+pvar,2.2.7,GPL-2,CRAN sample B
+pyinit,1.1.3,GPL (>= 2),CRAN sample B
+maxent.ot,1.0.0,GPL (>= 3),CRAN sample B
+igrf,1.0,AGPL-3,CRAN sample B
+fpc,2.2-13,GPL,CRAN sample B
+mixgb,1.0.2,GPL (>= 3),CRAN sample B
+workflowsets,1.1.0,MIT + file LICENSE,CRAN sample B
+fontawesome,0.5.2,MIT + file LICENSE,CRAN sample B
+asbio,1.9-7,GPL (>= 2),CRAN sample B
+apcluster,1.4.13,GPL (>= 2),CRAN sample B
+malan,1.0.3,GPL-2 | file LICENSE,CRAN sample B
+Massign,1.1.0,MIT + file LICENSE,CRAN sample B
+krm,2022.10-17,GPL-2,CRAN sample B
+rroad,0.0.5,MIT + file LICENSE,CRAN sample B
+LPCM,0.47-6,GPL (>= 2),CRAN sample B
+clust.bin.pair,0.1.2,MIT + file LICENSE,CRAN sample B
+dynatop,0.2.3,GPL-2,CRAN sample B
+detector,0.1.0,MIT + file LICENSE,CRAN sample B
+virtualPollen,1.0.1,GPL (>= 2),CRAN sample B
+Signac,1.14.0,MIT + file LICENSE,CRAN sample B
+gasanalyzer,0.4.1,GPL-3,CRAN sample B
+DevTreatRules,1.1.0,GPL (>= 2),CRAN sample B
+exactextractr,0.10.0,Apache License (== 2.0),CRAN sample B
+SeqFeatR,0.3.1,GPL (>= 3),CRAN sample B
+partition,0.2.2,MIT + file LICENSE,CRAN sample B
+kernstadapt,0.4.0,MIT + file LICENSE,CRAN sample B
+sFFLHD,0.1.2,GPL-3,CRAN sample B
+tRigon,0.3.3,GPL (>= 3),CRAN sample B
+factorial2x2,0.2.0,GPL-2,CRAN sample B
+lglasso,0.1.0,GPL-3,CRAN sample B
+reconstructKM,0.3.0,GPL-3,CRAN sample B
+diffr,0.1,GPL-2,CRAN sample B
+tidyplus,0.0.2,MIT + file LICENSE,CRAN sample B
+pharmr,1.0.1,LGPL (>= 3),CRAN sample B
+WRI,0.2.0,GPL-2,CRAN sample B
+canvasXpress.data,1.34.2,GPL-3,CRAN sample B
+AmigaFFH,0.4.5,GPL-3,CRAN sample B
+sparsio,1.0.1,GPL (>= 2) | file LICENSE,CRAN sample B
+Counternull,0.2.12,MIT + file LICENSE,CRAN sample B
+cartogramR,1.2-0,MIT + file LICENSE,CRAN sample B
+redland,1.0.17-18,Apache License 2.0,CRAN sample B
+AntMAN,1.1.0,MIT + file LICENSE,CRAN sample B
+pim,2.0.2,GPL (>= 2),CRAN sample B
+stars,0.6-6,Apache License,CRAN sample B
+BoostMLR,1.0.3,GPL (>= 2),CRAN sample B
+instagramadsR,0.1.0,GPL-3,CRAN sample B
+manhattanly,0.3.0,MIT + file LICENSE,CRAN sample B
+StateLevelForest,0.1.0,CC BY 4.0,CRAN sample B
+NBR,0.1.5,GPL (>= 3),CRAN sample B
+dynpred,0.1.2,GPL (>= 2),CRAN sample B
+future.apply,1.11.2,GPL (>= 2),CRAN sample B
+vines,1.1.5,GPL (>= 2),CRAN sample B
+vetiver,0.2.5,MIT + file LICENSE,CRAN sample B
+fixest,0.12.1,GPL-3,CRAN sample B
+mcmcderive,0.1.2,MIT + file LICENSE,CRAN sample B
+glmmSeq,0.5.5,MIT + file LICENSE,CRAN sample B
+trajr,1.5.1,MIT + file LICENSE,CRAN sample B
+NNTbiomarker,0.29.11,GPL-3,CRAN sample B
+bigGP,0.1.8,GPL (>= 2),CRAN sample B
+datamods,1.5.3,GPL-3,CRAN sample B
+pedalfast.data,1.0.2,GPL-2,CRAN sample B
+languagelayeR,1.2.4,MIT + file LICENSE,CRAN sample B
+nmaINLA,1.1.0,GPL (>= 2),CRAN sample B
+tmap,3.3-4,GPL-3,CRAN sample B
+scCAN,1.0.5,LGPL,CRAN sample B
+teal.transform,0.5.0,Apache License 2.0,CRAN sample B
+auctestr,1.0.0,MIT + file LICENSE,CRAN sample B
+intendo,0.1.1,MIT + file LICENSE,CRAN sample B
+kmeRs,2.1.0,GPL-3,CRAN sample B
+imager,1.0.2,LGPL-3,CRAN sample B
+jomo,2.7-6,GPL-2,CRAN sample B
+pbr,0.0.2,MIT + file LICENSE,CRAN sample B
+bvartools,0.2.4,GPL (>= 2),CRAN sample B
+visa,0.1.0,GPL-3,CRAN sample B
+extremeStat,1.5.9,GPL (>= 2),CRAN sample B
+marqLevAlg,2.0.8,GPL (>= 2.0),CRAN sample B
+ppcSpatial,0.3.0,GPL-3,CRAN sample B
+figuRes2,1.0.0,GPL-2,CRAN sample B
+gamclass,0.62.5,GPL (>= 2),CRAN sample B
+cli,3.6.3,MIT + file LICENSE,CRAN sample B
+ORFID,1.0.2,MIT + file LICENSE,CRAN sample B
+crossvalidationCP,1.1,GPL-3,CRAN sample B
+suntools,1.0.0,GPL (>= 3),CRAN sample B
+paleobuddy,1.0.0,GPL-3,CRAN sample B
+catSurv,1.5.0,GPL-3,CRAN sample B
+bizicount,1.3.3,GPL (>= 3),CRAN sample B
+densityClust,0.3.3,GPL (>= 2),CRAN sample B
+hitandrun,0.5-6,GPL-3,CRAN sample B
+geofi,1.0.16,BSD_2_clause + file LICENSE,CRAN sample B
+forecast,8.23.0,GPL-3,CRAN sample B
+nmrrr,1.0.0,MIT + file LICENSE,CRAN sample B
+VFS,1.0.2,GPL-3,CRAN sample B
+FastUtils,0.2.1,MIT + file LICENSE,CRAN sample B
+SPARRAfairness,0.0.0.1,GPL (>= 3),CRAN sample B
+cjbart,0.3.2,Apache License (>= 2.0),CRAN sample B
+Dark,0.9.8,GPL-3,CRAN sample B
+damr,0.3.7,GPL-3,CRAN sample B
+goweragreement,1.0-1,GPL (>= 2),CRAN sample B
+DiceEval,1.6.1,GPL-3,CRAN sample B
+aglm,0.4.0,GPL-2,CRAN sample B
+AIUQ,0.5.3,GPL (>= 3),CRAN sample B
+iMediate,0.5.5,GPL (>= 2),CRAN sample B
+semhelpinghands,0.1.11,GPL (>= 3),CRAN sample B
+seqtrie,0.2.8,GPL-3,CRAN sample B
+benchmarkme,1.0.8,GPL-2 | GPL-3,CRAN sample B
+tabula,3.1.1,GPL (>= 3),CRAN sample B
+tidylda,0.0.5,MIT + file LICENSE,CRAN sample B
+hystReet,0.0.3,GPL-2,CRAN sample B
+weibullness,1.24.1,GPL-2 | GPL-3,CRAN sample B
+ldaPrototype,0.3.1,GPL (>= 3),CRAN sample B
+HandTill2001,1.0.1,BSD_2_clause + file LICENSE,CRAN sample B
+shinyChakraUI,1.1.1,GPL (>= 3),CRAN sample B
+datasetjson,0.2.0,Apache License (>= 2),CRAN sample B
+pCODE,0.9.4,GPL,CRAN sample B
+fitteR,0.2.0,GPL (>= 2),CRAN sample B
+czso,0.4.1,MIT + file LICENSE,CRAN sample B
+drugprepr,0.0.4,MIT + file LICENSE,CRAN sample B
+PAsso,0.1.10,GPL (>= 2),CRAN sample B
+pleio,1.9,GPL (>= 2),CRAN sample B
+RGCxGC,1.2.0,MIT + file LICENSE,CRAN sample B
+shinyRGL,0.1.0,MIT + file LICENSE,CRAN sample B
+MLMOI,0.1.2,GPL-3,CRAN sample B
+ROptEst,1.3.4,LGPL-3,CRAN sample B
+FAIRmaterials,0.4.2.1,BSD_3_clause + file LICENSE,CRAN sample B
+em,1.0.0,GPL (>= 3),CRAN sample B
+bmstdr,0.7.9,GPL-2,CRAN sample B
+genBaRcode,1.2.7,LGPL,CRAN sample B
+goric,1.1-2,GPL (>= 2),CRAN sample B
+signalHsmm,1.5,GPL-3,CRAN sample B
+SimCorrMix,0.1.1,GPL-2,CRAN sample B
+csmpv,1.0.3,MIT + file LICENSE,CRAN sample B
+readABF,1.0.2,GPL-3,CRAN sample B
+gaiah,0.0.5,CC0,CRAN sample B
+geslaR,1.0-1,GPL (>= 3),CRAN sample B
+hlaR,1.0.0,MIT + file LICENSE,CRAN sample B
+Rborist,0.3-7,MPL (>= 2) | GPL (>= 2) | file LICENSE,CRAN sample B
+smiles,0.1-0,GPL (>= 3),CRAN sample B
+baskexact,1.0.1,GPL (>= 3),CRAN sample B
+skimr,2.1.5,GPL-3,CRAN sample B
+cosa,2.1.0,GPL (>= 3),CRAN sample B
+transformer,0.2.0,MIT + file LICENSE,CRAN sample B
+exceldata,0.1.1.3,MIT + file LICENSE,CRAN sample B
+rdtLite,1.4,GPL-3,CRAN sample B
+TeXCheckR,0.8.1,GPL-2,CRAN sample B
+oceanwaves,0.2.0,GPL-3,CRAN sample B
+mosaicModel,0.3.0,MIT + file LICENSE,CRAN sample B
+ggstats,0.7.0,GPL (>= 3),CRAN sample B
+panelPomp,1.4,GPL-3,CRAN sample B
+rtematres,0.2,GPL-3,CRAN sample B
+chessboard,0.1,GPL (>= 2),CRAN sample B
+svUnit,1.0.6,GPL-2,CRAN sample B
+terra,1.7-83,GPL (>= 3),CRAN sample B
+injectoR,0.2.4,LGPL (>= 3),CRAN sample B
+spatialising,0.6.0,MIT + file LICENSE,CRAN sample B
+memgene,1.0.2,GPL (>= 2),CRAN sample B
+fiery,1.2.1,MIT + file LICENSE,CRAN sample B
+CircSpaceTime,0.9.0,GPL-3,CRAN sample B
+fipp,1.0.0,GPL-2,CRAN sample B
+SuppDists,1.1-9.8,GPL (>= 2),CRAN sample B
+RcmdrPlugin.NMBU,1.8.15,GPL (>= 2),CRAN sample B
+metaGE,1.1.0,GPL-3,CRAN sample B
+covid19italy,0.3.1,MIT + file LICENSE,CRAN sample B
+matlib,1.0.0,GPL (>= 2),CRAN sample B
+SDGdetector,2.7.3,GPL (>= 3),CRAN sample B
+rmcfs,1.3.6,GPL-3,CRAN sample B
+CoTiMA,0.8.0,GPL-3,CRAN sample B
+simplegraphdb,2021.03.10,MIT + file LICENSE,CRAN sample B
+survRM2,1.0-4,GPL-2,CRAN sample B
+skedastic,2.0.2,MIT + file LICENSE,CRAN sample B
+SeqDetect,1.0.7,LGPL-3,CRAN sample B
+TNC,0.1.0,GPL-3,CRAN sample B
+vcr,1.6.0,MIT + file LICENSE,CRAN sample B
+gdi,1.6.0,GPL (>= 3),CRAN sample B
+aws.ecx,1.0.5,GPL-3,CRAN sample B
+modelbpp,0.1.5,GPL (>= 3),CRAN sample B
+stickyr,0.1.2,MIT + file LICENSE,CRAN sample B
+googleAnalyticsR,1.2.0,MIT + file LICENSE,CRAN sample B
+rgplates,0.5.0,CC BY 4.0,CRAN sample B
+rpact,4.1.0,LGPL-3,CRAN sample B
+blscrapeR,4.0.1,MIT + file LICENSE,CRAN sample B
+slp,1.0-5,GPL (>= 2),CRAN sample B
+mcmcr,0.6.1,MIT + file LICENSE,CRAN sample B
+onlineBcp,0.1.8,GPL,CRAN sample B
+frair,0.5.100,GPL-2,CRAN sample B
+idem,5.2,GPL (>= 3),CRAN sample B
+micromap,1.9.9,GPL (>= 2),CRAN sample B
+ini,0.3.1,GPL-3,CRAN sample B
+BETS,0.4.9,GPL-3,CRAN sample B
+mstrio,11.3.5.101,Apache License 2.0 | file LICENSE,CRAN sample B
+CausCor,0.1.3,MIT + file LICENSE,CRAN sample B
+DTComPair,1.2.6,GPL (>= 3),CRAN sample B
+move2,0.3.0,GPL (>= 3),CRAN sample B
+OptimaRegion,1.2,GPL-3,CRAN sample B
+qicharts,0.5.8,GPL-3,CRAN sample B
+SurvivalTests,1.0,GPL (>= 2),CRAN sample B
+ic.infer,1.1-7,GPL (>= 2),CRAN sample B
+JNplots,0.1.1,MIT + file LICENSE,CRAN sample B
+RankAggregator,0.0.1,GPL-3,CRAN sample B
+estimators,0.8.5,GPL (>= 3),CRAN sample B
+rcaiman,1.2.2,GPL-3,CRAN sample B
+sparsegl,1.1.1,MIT + file LICENSE,CRAN sample B
+kfa,0.2.2,GPL (>= 3),CRAN sample B
+metajam,0.3.1,Apache License (== 2.0),CRAN sample B
+precisePlacement,0.1.0,MIT + file LICENSE,CRAN sample B
+MFPCA,1.3-10,GPL-2,CRAN sample B
+cosinor2,0.2.1,GPL-3,CRAN sample B
+repsd,1.0.1,MIT + file LICENSE,CRAN sample B
+dispmod,1.2,GPL (>= 2),CRAN sample B
+diseasemapping,2.0.6,GPL,CRAN sample B
+restfulr,0.0.15,Artistic-2.0,CRAN sample B
+calibmsm,1.1.1,MIT + file LICENSE,CRAN sample B
+HydroPortailStats,1.1.0,GPL-3,CRAN sample B
+cccp,0.3-1,GPL (>= 3),CRAN sample B
+pwr4exp,0.1.0,MIT + file LICENSE,CRAN sample B
+truh,1.0.0,GPL (>= 3),CRAN sample B
+SEI,0.2.0,GPL (>= 2),CRAN sample B
+quanteda.textplots,0.95,GPL-3,CRAN sample B
+PBD,1.4,GPL-2,CRAN sample B
+nat,1.8.24,GPL-3,CRAN sample B
+greed,0.6.1,GPL,CRAN sample B
+SkewHyperbolic,0.4-2,GPL (>= 2),CRAN sample B
+pomodoro,3.8.0,GPL-3,CRAN sample B
+i18n,0.2.0,MIT + file LICENSE,CRAN sample B
+arkhe,1.7.0,GPL (>= 3),CRAN sample B
+dropR,1.0.3,GPL (>= 3),CRAN sample B
+copcor,2024.7-31,GPL (>= 2),CRAN sample B
+erify,0.6.0,MIT + file LICENSE,CRAN sample B
+binst,0.2.1,MIT + file LICENSE,CRAN sample B
+gnomonicM,1.0.1,GPL-2,CRAN sample B
+pomdp,1.2.3,GPL (>= 3),CRAN sample B
+chromote,0.3.1,GPL-2,CRAN sample B
+likelihoodAsy,0.51,GPL (>= 2),CRAN sample B
+VineCopula,2.5.1,GPL (>= 2),CRAN sample B
+crypto2,2.0.3,MIT + file LICENSE,CRAN sample B
+StepReg,1.5.4,MIT + file LICENSE,CRAN sample B
+ie2misc,0.9.1,CC0,CRAN sample B
+scMappR,1.0.11,GPL-3,CRAN sample B
+quantilogram,3.1.1,GPL (>= 3),CRAN sample C
+fastTS,1.0.1,GPL (>= 3),CRAN sample C
+arulesViz,1.5.3,GPL-3,CRAN sample C
+latex2exp,0.9.6,MIT + file LICENSE,CRAN sample C
+rredlist,0.7.1,MIT + file LICENSE,CRAN sample C
+TaxicabCA,0.1.1,GPL (>= 2),CRAN sample C
+HDShOP,0.1.5,GPL-3,CRAN sample C
+susieR,0.12.35,BSD_3_clause + file LICENSE,CRAN sample C
+shinyExprPortal,1.2.1,MIT + file LICENSE,CRAN sample C
+nofrills,0.3.2,MIT + file LICENSE,CRAN sample C
+spsurv,1.0.0,GPL-3,CRAN sample C
+fableCount,0.1.0,MIT + file LICENSE,CRAN sample C
+recurrentpseudo,1.0.0,GPL (>= 2),CRAN sample C
+growthcleanr,2.2.0,MIT + file LICENSE,CRAN sample C
+prettyB,0.2.2,GPL-2 | GPL-3,CRAN sample C
+decoder,1.2.2,GPL-2,CRAN sample C
+stratifyR,1.0-3,GPL-2,CRAN sample C
+ymlthis,0.1.7,MIT + file LICENSE,CRAN sample C
+mitml,0.4-5,GPL (>= 2),CRAN sample C
+dfadjust,1.0.5,MIT + file LICENSE,CRAN sample C
+statgenQTLxT,1.0.2,GPL-3,CRAN sample C
+dsm,2.3.3,GPL (>= 2),CRAN sample C
+urlshorteneR,1.5.7,Apache License 2.0,CRAN sample C
+ORTH.Ord,1.0.1,GPL (>= 2),CRAN sample C
+tramvs,0.0-6,GPL-3,CRAN sample C
+parttime,0.1.2,MIT + file LICENSE,CRAN sample C
+OneStep,0.9.3,GPL (>= 2),CRAN sample C
+sentiment.ai,0.1.1,MIT + file LICENSE,CRAN sample C
+CorrectedFDR,1.1,LGPL-3,CRAN sample C
+parSim,0.1.5,GPL-2,CRAN sample C
+scGate,1.6.2,GPL-3,CRAN sample C
+ReinforcementLearning,1.0.5,MIT + file LICENSE,CRAN sample C
+chainbinomial,0.1.5,GPL-3,CRAN sample C
+DEoptim,2.2-8,GPL (>= 2),CRAN sample C
+diffviewer,0.1.2,MIT + file LICENSE,CRAN sample C
+fctutils,0.0.7,GPL-3,CRAN sample C
+interleave,0.1.2,MIT + file LICENSE,CRAN sample C
+VIC5,0.2.6,GPL-3,CRAN sample C
+BinaryDosage,1.0.0,GPL-3,CRAN sample C
+bama,1.3.0,GPL-3,CRAN sample C
+collections,0.3.7,MIT + file LICENSE,CRAN sample C
+rollama,0.1.0,GPL (>= 3),CRAN sample C
+survHE,2.0.2,GPL (>= 3),CRAN sample C
+SuperCell,1.0,GPL-3,CRAN sample C
+Durga,2.0,MIT + file LICENSE,CRAN sample C
+disttools,0.1.8,MIT + file LICENSE,CRAN sample C
+lfmm,1.1,GPL-3,CRAN sample C
+yatah,1.0.0,GPL-3,CRAN sample C
+chronicler,0.2.2,GPL (>= 3),CRAN sample C
+SDPDmod,0.0.5,GPL (>= 3),CRAN sample C
+featureflag,0.1.0,MIT + file LICENSE,CRAN sample C
+greeks,1.4.3,MIT + file LICENSE,CRAN sample C
+highlightr,1.0.0,MIT + file LICENSE,CRAN sample C
+glober,1.0,GPL-2,CRAN sample C
+arrow,17.0.0.1,Apache License (>= 2.0),CRAN sample C
+geneticae,0.4.0,GPL-2,CRAN sample C
+scriptuRs,0.1.0,MIT + file LICENSE,CRAN sample C
+expirest,0.1.6,GPL (>= 2),CRAN sample C
+regsem,1.9.5,GPL (>= 2),CRAN sample C
+fdasrvf,2.3.3,GPL-3,CRAN sample C
+gargle,1.5.2,MIT + file LICENSE,CRAN sample C
+cbsodataR,1.1,GPL-2,CRAN sample C
+Petersen,2024.6.1,GPL-2,CRAN sample C
+RI2by2,1.4,GPL (>= 3),CRAN sample C
+spanish,0.4.2,GPL-3,CRAN sample C
+createLogicalPCM,0.1.0,GPL-3,CRAN sample C
+doBy,4.6.24,GPL (>= 2),CRAN sample C
+librarian,1.8.1,GPL-3,CRAN sample C
+cvcrand,0.1.1,GPL (>= 2),CRAN sample C
+RCSF,1.0.2,Apache License 2.0,CRAN sample C
+crone,0.1.1,GPL-2,CRAN sample C
+longreadvqs,0.1.3,GPL-3,CRAN sample C
+gptzeror,0.0.1,MIT + file LICENSE,CRAN sample C
+photobiologyInOut,0.4.28-1,GPL (>= 2),CRAN sample C
+SpaTopic,1.1.0,GPL (>= 3),CRAN sample C
+metan,1.18.0,GPL-3,CRAN sample C
+PDN,0.1.0,GPL-2,CRAN sample C
+databraryr,0.6.6,MIT + file LICENSE,CRAN sample C
+phateR,1.0.7,GPL-2 | file LICENSE,CRAN sample C
+re2,0.1.3,MIT + file LICENSE,CRAN sample C
+crossmap,0.4.0,MIT + file LICENSE,CRAN sample C
+smpic,0.1.0,MIT + file LICENSE,CRAN sample C
+cartographr,0.2.2,GPL (>= 3),CRAN sample C
+statebins,1.4.0,MIT + file LICENSE,CRAN sample C
+easycensus,1.1.1,MIT + file LICENSE,CRAN sample C
+optRF,1.0.1,GPL (>= 2),CRAN sample C
+svs,3.1.1,GPL-3,CRAN sample C
+gratis,1.0.7,GPL-3,CRAN sample C
+cvasi,1.2.0,GPL (>= 3),CRAN sample C
+robustmatrix,0.1.2,GPL-3,CRAN sample C
+fromo,0.2.1,LGPL-3,CRAN sample C
+boot.heterogeneity,1.1.5,GPL (>= 2),CRAN sample C
+FossilSim,2.4.1,GPL-3,CRAN sample C
+readMDTable,0.2.0,GPL (>= 3),CRAN sample C
+rddi,0.1.1,GPL-3,CRAN sample C
+chouca,0.1.99,GPL (>= 3),CRAN sample C
+cotram,0.5-2,GPL-2,CRAN sample C
+usmapdata,0.3.0,GPL (>= 3),CRAN sample C
+MultiRobust,1.0.5,GPL (>= 2),CRAN sample C
+rMIDAS,1.0.0,Apache License (>= 2.0),CRAN sample C
+vectorbitops,1.1.2,MIT + file LICENSE,CRAN sample C
+ppmf,0.1.3,MIT + file LICENSE,CRAN sample C
+wCorr,1.9.8,GPL-2,CRAN sample C
+gridtext,0.1.5,MIT + file LICENSE,CRAN sample C
+survRM2adapt,1.1.0,GPL-2,CRAN sample C
+semfindr,0.1.8,GPL-3,CRAN sample C
+DataFakeR,0.1.3,MIT + file LICENSE,CRAN sample C
+icensmis,1.5.0,GPL (>= 2),CRAN sample C
+PubMedMining,1.0.0,MIT + file LICENSE,CRAN sample C
+EasyMx,0.3-2,GPL,CRAN sample C
+CMapViz,0.1.0,GPL-3,CRAN sample C
+GetoptLong,1.0.5,MIT + file LICENSE,CRAN sample C
+SoupX,1.6.2,GPL-2,CRAN sample C
+SSsimple,0.6.6,GPL (>= 2),CRAN sample C
+tsibbledata,0.4.1,GPL-3,CRAN sample C
+ISEtools,3.2.0,GPL-2,CRAN sample C
+dail,1.5.2,MIT + file LICENSE,CRAN sample C
+fracdist,0.1.1,GPL-3,CRAN sample C
+treenomial,1.1.4,GPL (>= 2),CRAN sample C
+netmhc2pan,1.3.2,GPL-3,CRAN sample C
+entropart,1.6-15,GNU General Public License,CRAN sample C
+textplot,0.2.2,GPL-2,CRAN sample C
+gfoRmula,1.1.0,GPL-3,CRAN sample C
+mstDIF,0.1.8,GPL-2 | GPL-3,CRAN sample C
+phylometrics,0.0.1,GPL (>= 2),CRAN sample C
+FAMoS,0.3.0,MIT + file LICENSE,CRAN sample C
+RNetCDF,2.9-2,GPL (>= 2) | file LICENSE,CRAN sample C
+spemd,0.1-1,GPL-3,CRAN sample C
+wkutils,0.1.3,MIT + file LICENSE,CRAN sample C
+ari,0.3.5,MIT + file LICENSE,CRAN sample C
+vistime,1.2.4,GPL-3 | file LICENSE,CRAN sample C
+mort,0.0.1,GPL (>= 3),CRAN sample C
+ream,1.0-5,GPL (>= 2),CRAN sample C
+mefa,3.2-9,GPL-2,CRAN sample C
+QDiabetes,1.0-2,AGPL-3 + file LICENSE,CRAN sample C
+rangeModelMetadata,0.1.5,GPL (>= 3),CRAN sample C
+tidygapminder,0.1.1,GPL-2,CRAN sample C
+DynForest,1.1.3,LGPL (>= 3),CRAN sample C
+tidier,0.2.0,GPL (>= 3),CRAN sample C
+DSL,0.1-7,GPL-3,CRAN sample C
+FishPhyloMaker,0.2.0,MIT + file LICENSE,CRAN sample C
+cpi,0.1.4,GPL (>= 3),CRAN sample C
+nseq,0.1.1,MIT + file LICENSE,CRAN sample C
+transform.hazards,0.1.1,GPL (>= 3),CRAN sample C
+DR.SC,3.4,GPL-3,CRAN sample C
+performanceEstimation,1.1.0,GPL (>= 2),CRAN sample C
+mlr3shiny,0.3.0,BSD_2_clause + file LICENSE,CRAN sample C
+unsystation,0.2.0,GPL-2,CRAN sample C
+kergp,0.5.7,GPL-3,CRAN sample C
+genodds,1.1.2,GPL (>= 2.0),CRAN sample C
+worcs,0.1.15,GPL (>= 3),CRAN sample C
+outreg,0.2.2,MIT + file LICENSE,CRAN sample C
+WeightIt,1.3.1,GPL (>= 2),CRAN sample C
+evola,1.0.2,GPL (>= 2),CRAN sample C
+OrthoPanels,1.2-4,GPL (>= 3),CRAN sample C
+ergmito,0.3-1,MIT + file LICENSE,CRAN sample C
+expperm,1.6,GPL-3,CRAN sample C
+patientProfilesVis,2.0.9,MIT + file LICENSE,CRAN sample C
+messydates,0.4.1,MIT + file LICENSE,CRAN sample C
+eatDB,0.5.0,GPL (>= 2),CRAN sample C
+tidyrgee,0.1.0,MIT + file LICENSE,CRAN sample C
+rayvertex,0.11.4,GPL (>= 3),CRAN sample C
+modsem,1.0.3,MIT + file LICENSE,CRAN sample C
+SHELF,1.11.0,GPL-2 | GPL-3,CRAN sample C
+indiedown,0.1.1,MIT + file LICENSE,CRAN sample C
+xesreadR,0.2.3,MIT + file LICENSE,CRAN sample C
+teda,0.1.1,GPL (>= 3),CRAN sample C
+ncvreg,3.14.3,GPL-3,CRAN sample C
+clusterCrit,1.3.0,GPL (>= 2),CRAN sample C
+priorCON,0.1.1,GPL-3,CRAN sample C
+dsos,0.1.2,GPL (>= 3),CRAN sample C
+dynamite,1.5.2,GPL (>= 3),CRAN sample C
+LLSR,0.0.3.1,GPL-3,CRAN sample C
+mvord,1.2.5,GPL-3,CRAN sample C
+valr,0.8.2,MIT + file LICENSE,CRAN sample C
+fMRItools,0.4.7,GPL-3,CRAN sample C
+dfidx,0.1-0,GPL (>= 2),CRAN sample C
+nflreadr,1.4.1,MIT + file LICENSE,CRAN sample C
+EIEntropy,0.0.1.1,GPL-3,CRAN sample C
+distfromq,1.0.4,GPL (>= 3),CRAN sample C
+TreeBUGS,1.5.0,GPL-3,CRAN sample C
+viralmodels,1.2.0,GPL (>= 3),CRAN sample C
+vietnamcode,0.1.1,GPL-3,CRAN sample C
+fitlandr,0.1.0,GPL (>= 3),CRAN sample C
+fastbackward,1.0.1,Apache License (>= 2),CRAN sample C
+surrosurv,1.1.26,GPL-2,CRAN sample C
+mfp,1.5.4.1,GPL (>= 2),CRAN sample C
+shapper,0.1.3,GPL,CRAN sample C
+phytoclass,1.2.0,MIT + file LICENSE,CRAN sample C
+ggplotAssist,0.1.3,GPL-3,CRAN sample C
+Bchron,4.7.6,GPL (>= 2),CRAN sample C
+hubEnsembles,0.1.9,MIT + file LICENSE,CRAN sample C
+mixtur,1.2.1,GPL-3,CRAN sample C
+quint,2.2.2,GPL (>= 3),CRAN sample C
+mhurdle,1.3-1,GPL (>= 2),CRAN sample C
+GB5mcPred,0.1.0,GPL-3,CRAN sample C
+PSF,0.5,GPL (>= 2),CRAN sample C
+rplanes,0.1.0,MIT + file LICENSE,CRAN sample C
+HYPEtools,1.6.3,LGPL-3,CRAN sample C
+ZIM,1.1.0,GPL-3,CRAN sample C
+extremefit,1.0.2,GPL-2,CRAN sample C
+colourlovers,0.3.6,GPL-2,CRAN sample C
+wk,0.9.4,MIT + file LICENSE,CRAN sample C
+treesitter.r,1.1.0,MIT + file LICENSE,CRAN sample C
+jrSiCKLSNMF,1.2.1,GPL-3,CRAN sample C
+rang,0.3.0,GPL (>= 3),CRAN sample C
+missCompare,1.0.3,MIT + file LICENSE,CRAN sample C
+audiometry,0.3.0,GPL-3,CRAN sample C
+ToolsForCoDa,1.0.9,GPL (>= 2),CRAN sample C
+rlas,1.8.0,GPL-3,CRAN sample C
+UpAndDownPlots,0.5.0,GPL (>= 2),CRAN sample C
+RGreenplum,0.1.2,GPL-2,CRAN sample C
+pipeR,0.6.1.3,MIT + file LICENSE,CRAN sample C
+amazonspR,0.1.0,GPL-3,CRAN sample C
+acid,1.1,GPL-3,CRAN sample C
+spaa,0.2.2,GPL-2,CRAN sample C
+OmicsQC,1.1.0,GPL-2,CRAN sample C
+cities,0.1.3,GPL (>= 3),CRAN sample C
+imgrec,0.1.4,MIT + file LICENSE,CRAN sample C
+shinyloadtest,1.2.0,GPL-3,CRAN sample C
+eggCounts,2.4,GPL (>= 3),CRAN sample C
+RCDT,1.3.0,GPL-3,CRAN sample C
+googledrive,2.1.1,MIT + file LICENSE,CRAN sample C
+betaSandwich,1.0.7,MIT + file LICENSE,CRAN sample C
+codalm,0.1.2,GPL-2,CRAN sample C
+synr,1.0.0,MIT + file LICENSE,CRAN sample C
+DOT,0.1,MIT + file LICENSE,CRAN sample C
+proPubBills,0.1,MIT + file LICENSE,CRAN sample C
+sodium,1.3.2,MIT + file LICENSE,CRAN sample C
+RagGrid,0.2.0,MIT + file LICENSE,CRAN sample C
+scan,0.61.0,GPL (>= 3),CRAN sample C
+tm,0.7-14,GPL-3,CRAN sample C
+quantdr,1.2.2,GPL-2 | GPL-3,CRAN sample C
+rrnni,0.1.1,GPL (>= 3),CRAN sample C
+smdocker,0.1.4,MIT + file LICENSE,CRAN sample C
+tclust,2.0-4,GPL-3,CRAN sample C
+statgenGWAS,1.0.9,GPL-3,CRAN sample C
+RcppDynProg,0.2.1,GPL-2 | GPL-3,CRAN sample C
+rgl,1.3.1,GPL,CRAN sample C
+FKF,0.2.6,GPL (>= 2),CRAN sample C
+keyringr,0.4.0,MIT + file LICENSE,CRAN sample C
+MullerPlot,0.1.3,GPL-3,CRAN sample C
+VarSelLCM,2.1.3.1,GPL (>= 2),CRAN sample C
+Rirt,0.0.2,GPL (>= 3),CRAN sample C
+covidsymptom,1.0.0,MIT + file LICENSE,CRAN sample C
+USpopcenters,0.2.0,CC0,CRAN sample C
+GPUmatrix,1.0.2,Artistic-2.0,CRAN sample C
+Mapinguari,2.0.1,GPL-2,CRAN sample C
+twoway,0.6.3,GPL-3,CRAN sample C
+flowTraceR,0.1.0,MIT + file LICENSE,CRAN sample C
+itol.toolkit,1.1.7,MIT + file LICENSE,CRAN sample C
+ClustAssess,0.3.0,MIT + file LICENSE,CRAN sample C
+narray,0.5.1,Apache License (== 2.0) | file LICENSE,CRAN sample C
+miniLNM,0.1.0,CC0,CRAN sample C
+sdcSpatial,0.5.2,GPL-2,CRAN sample C
+magicaxis,2.4.5,GPL-3,CRAN sample C
+minioclient,0.0.6,MIT + file LICENSE,CRAN sample C
+speaq,2.7.0,Apache License 2.0,CRAN sample C
+bayesboot,0.2.2,MIT + file LICENSE,CRAN sample C
+respR,2.3.3,GPL-3,CRAN sample C
+rfold,0.2.0,MIT + file LICENSE,CRAN sample C
+ajv,1.0.0,GPL-2,CRAN sample C
+tor,1.1.3,GPL-3,CRAN sample C
+roger,1.5-1,GPL (>= 2),CRAN sample C
+Rmst,0.0.3,GPL (>= 3),CRAN sample C
+ROI.models.netlib,1.1-2,GPL-3,CRAN sample C
+vDiveR,2.0.0,MIT + file LICENSE,CRAN sample C
+shinydashboardPlus,2.0.5,GPL (>= 2) | file LICENSE,CRAN sample C
+unheadr,0.4.0,MIT + file LICENSE,CRAN sample C
+iMRMC,2.1.0,CC0,CRAN sample C
+sars,1.3.7,GPL-3 | file LICENSE,CRAN sample C
+RAQSAPI,2.0.5,MIT + file LICENSE,CRAN sample C
+SixSigma,0.11.1,GPL (>= 2),CRAN sample C
+odeGUTS,1.0.3,GPL (>= 3),CRAN sample C
+SelectionBias,2.0.0,MIT + file LICENSE,CRAN sample C
+rcpptimer,1.2.1,GPL (>= 3),CRAN sample C
+tubern,0.1.0,MIT + file LICENSE,CRAN sample C
+SMLE,2.1-1,GPL-3,CRAN sample C
+PWEXP,0.5.0,MIT + file LICENSE,CRAN sample C
+yarrr,0.1.5,GPL-2,CRAN sample C
+reactCheckbox,1.0.0,GPL (>= 3),CRAN sample C
+lmomPi,0.6.6,GPL (>= 3),CRAN sample C
+wcde,0.0.7,GPL-3,CRAN sample C
+openrouteservice,0.5.3,Apache License 2.0,CRAN sample C
+texmex,2.4.9,GPL (>= 2),CRAN sample C
+citmre,0.1.0,MIT + file LICENSE,CRAN sample C
+pakret,0.2.1,GPL (>= 3),CRAN sample C
+flowchart,0.5.1,GPL (>= 3),CRAN sample C
+roundyh,0.1.0,MIT + file LICENSE,CRAN sample C
+FuzzySimRes,0.4.3,GPL-3,CRAN sample C
+PracticalEquiDesign,0.0.3,GPL-3,CRAN sample C
+IndexWizard,0.2.1.0,MIT + file LICENSE,CRAN sample C
+altdoc,0.4.0,MIT + file LICENSE,CRAN sample C
+widgetframe,0.3.1,MIT + file LICENSE,CRAN sample C
+AHM,1.0.1,GPL-3,CRAN sample C
+msgr,1.1.2,MIT + file LICENSE,CRAN sample C
+qPCRhelper,0.1.0,GPL-3,CRAN sample C
+corx,1.0.7.2,MIT + file LICENSE,CRAN sample C
+exploreR,0.1,GPL-3,CRAN sample C
+MAd,0.8-3,GPL (>= 2),CRAN sample C
+deflist,0.2.0,LGPL (>= 2.1),CRAN sample C
+clusternomics,0.1.1,MIT + file LICENSE,CRAN sample C
+sparseHessianFD,0.3.3.7,MPL (== 2.0),CRAN sample C
+COMPoissonReg,0.8.1,GPL-2 | GPL-3,CRAN sample C
+Elja,1.0.0,GPL (>= 3),CRAN sample C
+NCC,1.0,MIT + file LICENSE,CRAN sample C
+FastRCS,0.0.9,GPL (>= 2),CRAN sample C
+antitrust,0.99.26,CC0,CRAN sample C
+BNPdensity,2023.3.8,GPL (>= 2),CRAN sample C
+beans,0.1.0,MIT + file LICENSE,CRAN sample C
+mmcif,0.1.1,GPL (>= 3),CRAN sample C
+JMH,1.0.3,GPL (>= 3),CRAN sample C
+BayesianPower,0.2.3,LGPL-3,CRAN sample C
+autoharp,0.0.10,MIT + file LICENSE,CRAN sample C
+MVN,5.9,GPL (>= 2),CRAN sample C
+opera,1.2.0,LGPL,CRAN sample C
+heplots,1.7.0,GPL (>= 2),CRAN sample C
+intccr,3.0.4,GPL (>= 2),CRAN sample C
+mulea,1.1.0,GPL-2,CRAN sample C
+microsimulation,1.4.4,GPL (>= 3),CRAN sample C
+sisal,0.48,GPL (>= 2),CRAN sample C
+ocs4R,0.2-3,MIT + file LICENSE,CRAN sample C
+SEERaBomb,2019.2,GPL (>= 2),CRAN sample C
+MUVR2,0.1.0,GPL-3,CRAN sample C
+kangar00,1.4.2,GPL-2,CRAN sample C
+vistributions,0.1.2,MIT + file LICENSE,CRAN sample C
+TSEind,0.1.0,GPL (>= 2),CRAN sample C
+TideCurves,0.0.5,GPL-3,CRAN sample C
+RivRetrieve,0.1.5,MIT + file LICENSE,CRAN sample C
+oncoPredict,1.2,GPL-2,CRAN sample C
+hexfont,0.4.0,GPL (>= 2),CRAN sample C
+Rage,1.6.0,GPL-3,CRAN sample C
+stochLAB,1.1.2,GPL (>= 3),CRAN sample C
+comparator,0.1.2,GPL (>= 2),CRAN sample C
+matrixmodp,0.2.0,GPL (>= 2),CRAN sample C
+udpipe,0.8.11,MPL-2.0,CRAN sample C
+HDTSA,1.0.4,GPL-3,CRAN sample C
+encryptr,0.1.3,MIT + file LICENSE,CRAN sample C
+fastadi,0.1.1,MIT + file LICENSE,CRAN sample C
+scSorter,0.0.2,GPL-3,CRAN sample C
+mvGPS,1.2.2,MIT + file LICENSE,CRAN sample C
+latdiag,0.3,GPL-2,CRAN sample C
+wrswoR,1.1.1,GPL-3,CRAN sample C
+NHSRdatasets,0.3.0,CC0,CRAN sample C
+eltr,0.1.0,LGPL (>= 2.1),CRAN sample C
+collapsibleTree,0.1.8,GPL (>= 3),CRAN sample C
+PRISMAstatement,1.1.1,GPL-3,CRAN sample C
+pacs,0.6.0,GPL (>= 3),CRAN sample C
+wearables,0.8.1,GPL-2,CRAN sample C
+micar,1.1.2,GPL-3,CRAN sample C
+saemix,3.3,GPL (>= 2),CRAN sample C
+hetu,1.0.7,BSD_2_clause + file LICENSE,CRAN sample C
+RcppSpdlog,0.0.18,GPL (>= 2),CRAN sample C
+logitr,1.1.2,MIT + file LICENSE,CRAN sample C
+SIPDIBGE,0.2.1,GPL-3,CRAN sample C
+ecotraj,0.1.1,GPL (>= 2),CRAN sample C
+sarima,0.9.3,GPL (>= 2),CRAN sample C
+gglorenz,0.0.2,MIT + file LICENSE,CRAN sample C
+essHist,1.2.2,GPL-3,CRAN sample C
+svDialogstcltk,1.0.0,GPL-2,CRAN sample C
+treeheatr,0.2.1,MIT + file LICENSE,CRAN sample C
+saePseudo,0.1.0,GPL-3,CRAN sample C
+anovir,0.1.0,GPL-3,CRAN sample C
+NeuralEstimators,0.1.0,GPL (>= 2),CRAN sample C
+VennDiagram,1.7.3,GPL-2,CRAN sample C
+midastouch,1.3,GPL-2 | GPL-3,CRAN sample C
+xsp,0.1.2,MIT + file LICENSE,CRAN sample C
+ctsemOMX,1.0.6,GPL-3,CRAN sample C
+labelr,0.1.9,GPL (>= 3),CRAN sample C
+ggpval,0.2.5,GPL-3,CRAN sample C
+sGBJ,0.1.0,GPL (>= 3),CRAN sample C
+LDATS,0.3.0,MIT + file LICENSE,CRAN sample C
+kstIO,0.4-0,GPL (>= 3),CRAN sample C
+LoopRig,0.1.1,GPL-3 | file LICENSE,CRAN sample C
+archetyper,0.1.0,GPL (>= 3),CRAN sample C
+ggsolvencyii,0.1.2,GPL-3,CRAN sample C
+admtools,0.4.0,GPL (>= 3),CRAN sample C
+navigatr,0.2.1,MIT + file LICENSE,CRAN sample C
+f1dataR,1.6.0,MIT + file LICENSE,CRAN sample C
+tiledb,0.30.2,MIT + file LICENSE,CRAN sample C
+BiasCorrector,0.2.2,GPL-3,CRAN sample C
+MultiATSM,0.3.6,GPL-2 | GPL-3,CRAN sample C
+mousetrap,3.2.3,GPL-3,CRAN sample C
+corset,0.1-5,GPL-3,CRAN sample C
+ox,0.1.0,GPL (>= 2),CRAN sample C
+shrinkTVPVAR,0.1.1,GPL (>= 2),CRAN sample C
+h3r,0.1.1,MIT + file LICENSE,CRAN sample C
+openair,2.18-2,GPL (>= 2),CRAN sample C
+phm,1.1.2,GPL-3,CRAN sample C
+mdendro,2.2.1,AGPL-3,CRAN sample C
+gginnards,0.2.0,GPL (>= 2),CRAN sample C
+eurlex,0.4.8,GPL-3,CRAN sample C
+stringx,0.2.8,GPL (>= 2),CRAN sample C
+Rsampling,0.1.1,GPL-2,CRAN sample C
+popbio,2.8,GPL-3,CRAN sample C
+antaresEditObject,0.7.1,GPL (>= 2),CRAN sample C
+HuraultMisc,1.1.1,MIT + file LICENSE,CRAN sample C
+horseshoe,0.2.0,GPL-3,CRAN sample C
+conflicted,1.2.0,MIT + file LICENSE,CRAN sample C
+wmm,1.1.1,MIT + file LICENSE,CRAN sample C
+scriptName,1.0.1,MIT + file LICENSE,CRAN sample D
+collUtils,1.0.5,GPL-3,CRAN sample D
+ooplah,0.2.0,MIT + file LICENSE,CRAN sample D
+MGMM,1.0.1.1,GPL-3,CRAN sample D
+ggdensity,1.0.0,MIT + file LICENSE,CRAN sample D
+findviews,0.1.3,MIT + file LICENSE,CRAN sample D
+realTimeloads,1.0.0,GPL (>= 3),CRAN sample D
+metamicrobiomeR,1.2,GPL-2,CRAN sample D
+CytobankAPI,2.2.1,GPL-3,CRAN sample D
+openeo,1.3.1,Apache License (>= 2),CRAN sample D
+pkgcache,2.2.3,MIT + file LICENSE,CRAN sample D
+VirtualPop,2.0.2,GPL-2,CRAN sample D
+ncmeta,0.4.0,GPL-3,CRAN sample D
+metaRange,1.1.4,GPL-3,CRAN sample D
+forestmodel,0.6.2,GPL-2,CRAN sample D
+funkycells,1.1.1,GPL (>= 3),CRAN sample D
+qmethod,1.8.4,GPL (>= 2),CRAN sample D
+shinyalert,3.1.0,MIT + file LICENSE,CRAN sample D
+Tejapi,1.0.1,MIT + file LICENSE,CRAN sample D
+CITMIC,0.1.1,GPL (>= 2),CRAN sample D
+taxlist,0.3.0,GPL (>= 2),CRAN sample D
+Taba,1.0.0,GPL-3,CRAN sample D
+AalenJohansen,1.0,GPL (>= 2),CRAN sample D
+kamila,0.1.2,GPL-3 | file LICENSE,CRAN sample D
+Umoments,1.0.1,GPL (>= 2),CRAN sample D
+causaloptim,0.9.8,MIT + file LICENSE,CRAN sample D
+dataspice,1.1.0,MIT + file LICENSE,CRAN sample D
+DGEobj.utils,1.0.6,GPL-3,CRAN sample D
+vein,1.1.3,MIT + file LICENSE,CRAN sample D
+glmpca,0.2.0,LGPL (>= 3) | file LICENSE,CRAN sample D
+dycdtools,0.4.4,MIT + file LICENSE,CRAN sample D
+rgee,1.1.7,Apache License (>= 2.0),CRAN sample D
+rasterList,0.5.20,GPL (>= 3),CRAN sample D
+leafem,0.2.3,MIT + file LICENSE,CRAN sample D
+validata,0.1.0,MIT + file LICENSE,CRAN sample D
+bcpa,1.3.2,Unlimited,CRAN sample D
+Racmacs,1.2.9,AGPL-3,CRAN sample D
+sapfluxnetr,0.1.4,MIT + file LICENSE,CRAN sample D
+curesurv,0.1.1,GPL (>= 3),CRAN sample D
+multcompView,0.1-10,GPL,CRAN sample D
+utile.visuals,0.3.3,LGPL (>= 2),CRAN sample D
+dbmss,2.9-2,GNU General Public License,CRAN sample D
+historicalborrow,1.1.0,MIT + file LICENSE,CRAN sample D
+pracma,2.4.4,GPL (>= 3),CRAN sample D
+plotMCMC,2.0.1,GPL-3,CRAN sample D
+arcpbf,0.1.6,Apache License (>= 2),CRAN sample D
+Libra,1.7,GPL-2,CRAN sample D
+lrequire,0.1.3,MIT + file LICENSE,CRAN sample D
+tidyfit,0.7.2,GPL-3,CRAN sample D
+clinmon,0.6.0,MIT + file LICENSE,CRAN sample D
+nycflights23,0.1.0,CC0,CRAN sample D
+applicable,0.1.1,MIT + file LICENSE,CRAN sample D
+inTextSummaryTable,3.3.3,MIT + file LICENSE,CRAN sample D
+mgss,1.2,MIT + file LICENSE,CRAN sample D
+mildsvm,0.4.0,MIT + file LICENSE,CRAN sample D
+eaf,2.5.1,GPL (>= 2),CRAN sample D
+survivalAnalysis,0.3.0,GPL-3,CRAN sample D
+RSSL,0.9.7,GPL (>= 2),CRAN sample D
+webexercises,1.1.0,CC BY-SA 4.0,CRAN sample D
+npsm,2.0.0,GPL (>= 2),CRAN sample D
+memofunc,1.0.2,GPL-3,CRAN sample D
+bootES,1.3.0,GPL (>= 2),CRAN sample D
+cranlike,1.0.3,GPL (>= 2),CRAN sample D
+voiceR,0.1.0,GPL-2,CRAN sample D
+crmPack,1.0.6,GPL (>= 2),CRAN sample D
+condTruncMVN,0.0.2,GPL-3,CRAN sample D
+ReDaMoR,0.7.6,GPL-3,CRAN sample D
+virustotal,0.2.2,MIT + file LICENSE,CRAN sample D
+QHScrnomo,3.0.1,GPL (>= 3),CRAN sample D
+gitgadget,0.8.1,GPL-3,CRAN sample D
+MSGARCH,2.51,GPL (>= 2),CRAN sample D
+mgc,2.0.2,GPL-2,CRAN sample D
+goeveg,0.7.5,GPL (>= 2),CRAN sample D
+commonmark,1.9.2,BSD_2_clause + file LICENSE,CRAN sample D
+comparer,0.2.4,GPL-3,CRAN sample D
+CodelistGenerator,3.2.0,Apache License (>= 2),CRAN sample D
+scaRabee,1.1-4,GPL-3,CRAN sample D
+TreatmentPatterns,2.6.9,Apache License 2.0,CRAN sample D
+datos,0.5.1,CC0,CRAN sample D
+NTS,1.1.3,GPL (>= 2),CRAN sample D
+ramify,0.3.3,GPL (>= 2),CRAN sample D
+gcdnet,1.0.6,GPL (>= 2),CRAN sample D
+job,0.3.1,MIT + file LICENSE,CRAN sample D
+HRW,1.0-5,GPL (>= 2),CRAN sample D
+tidyjson,0.3.2,MIT + file LICENSE,CRAN sample D
+EbayesThresh,1.4-12,GPL (>= 2),CRAN sample D
+drord,1.0.1,MIT + file LICENSE,CRAN sample D
+eyelinker,0.2.1,GPL-3 | file LICENCE,CRAN sample D
+rhype,0.3.0,GPL (>= 3),CRAN sample D
+sdcHierarchies,0.21.0,GPL-3,CRAN sample D
+translit.uk,1.0.0,MIT + file LICENSE,CRAN sample D
+maps,3.4.2,GPL-2,CRAN sample D
+spatialTIME,1.3.4-5,MIT + file LICENSE,CRAN sample D
+micEconCES,1.0-2,GPL (>= 2),CRAN sample D
+ZIprop,0.1.1,GPL-3,CRAN sample D
+vmdTDNN,0.1.1,GPL-3,CRAN sample D
+nestfs,1.0.3,GPL-2 | file LICENSE,CRAN sample D
+thematic,0.1.6,MIT + file LICENSE,CRAN sample D
+ROI,1.0-1,GPL-3,CRAN sample D
+mlrintermbo,0.5.1-1,LGPL-3,CRAN sample D
+ammistability,0.1.4,GPL-2 | GPL-3,CRAN sample D
+daff,1.1.1,MIT + file LICENSE,CRAN sample D
+msma,3.1,GPL (>= 2),CRAN sample D
+msu,0.0.1,GPL-3 | file LICENSE,CRAN sample D
+darksky,1.3.0,MIT + file LICENSE,CRAN sample D
+vectorsurvR,1.2.1,GPL-3,CRAN sample D
+DescriptiveStats.OBeu,1.3.2,GPL-2 | file LICENSE,CRAN sample D
+manymome,0.2.4,GPL (>= 3),CRAN sample D
+do,2.0.0.1,GPL-3,CRAN sample D
+vdiffr,1.0.7,MIT + file LICENSE,CRAN sample D
+lmtestrob,0.1,GPL-2,CRAN sample D
+googlePolylines,0.8.4,MIT + file LICENSE,CRAN sample D
+leaflet.extras2,1.2.2,GPL-3 | file LICENSE,CRAN sample D
+oysteR,0.1.1,Apache License 2.0 | file LICENSE,CRAN sample D
+standardlastprofile,1.0.0,CC0,CRAN sample D
+SDCNway,1.0.1,GPL-2,CRAN sample D
+ETLUtils,1.5,GPL-2,CRAN sample D
+qfasar,1.2.1,Unlimited,CRAN sample D
+TurtleGraphics,1.0-8,GPL (>= 3),CRAN sample D
+oddnet,0.1.1,GPL (>= 3),CRAN sample D
+EstimateGroupNetwork,0.3.1,GPL (>= 2),CRAN sample D
+ethnobotanyR,0.1.9,GPL,CRAN sample D
+stminsights,0.4.3,MIT + file LICENSE,CRAN sample D
+adklakedata,0.6.1,MIT + file LICENSE,CRAN sample D
+BTSPAS,2024.5.9,GPL (>= 2),CRAN sample D
+Surrogate,3.3.0,GPL (>= 2),CRAN sample D
+VIM,6.2.2,GPL (>= 2),CRAN sample D
+enrichR,3.2,GPL (>= 2),CRAN sample D
+MCTrend,1.0.1,GPL-3,CRAN sample D
+clinfun,1.1.5,GPL (>= 2),CRAN sample D
+rollup,0.1.0,MIT + file LICENSE,CRAN sample D
+emuR,2.5.0,GPL (>= 2),CRAN sample D
+WgtEff,0.1.2,GPL (>= 2),CRAN sample D
+DOSPortfolio,0.1.0,GPL-3,CRAN sample D
+misc3d,0.9-1,GPL,CRAN sample D
+PolicyPortfolios,0.3,GPL-3,CRAN sample D
+xfun,0.48,MIT + file LICENSE,CRAN sample D
+ggsmc,0.1.2.0,MIT + file LICENSE,CRAN sample D
+MultiGlarmaVarSel,1.0,GPL-2,CRAN sample D
+concaveman,1.1.0,GPL-3,CRAN sample D
+crosstalk,1.2.1,MIT + file LICENSE,CRAN sample D
+neuroim,0.0.6,GPL (>= 2),CRAN sample D
+modelenv,0.2.0,MIT + file LICENSE,CRAN sample D
+ConNEcT,0.7.27,GPL (>= 2),CRAN sample D
+psych,2.4.6.26,GPL (>= 2),CRAN sample D
+mergingTools,1.0.1,GPL-3,CRAN sample D
+dampack,1.0.2.1000,GPL-3,CRAN sample D
+R.utils,2.12.3,LGPL (>= 2.1),CRAN sample D
+Infusion,2.2.0,CeCILL-2,CRAN sample D
+tabnet,0.6.0,MIT + file LICENSE,CRAN sample D
+surveytable,0.9.5,Apache License (>= 2),CRAN sample D
+tidyfast,0.4.0,GPL-3,CRAN sample D
+FuzzyM,0.1.0,MIT + file LICENSE,CRAN sample D
+stats19,3.1.0,GPL-3,CRAN sample D
+phyr,1.1.0,GPL-3,CRAN sample D
+MultiStatM,2.0.0,GPL-3,CRAN sample D
+english,1.2-6,GPL-2,CRAN sample D
+popbayes,1.2.0,GPL (>= 2),CRAN sample D
+candisc,0.9.0,GPL (>= 2),CRAN sample D
+finnsurveytext,2.0.0,MIT + file LICENSE,CRAN sample D
+archeoViz,1.3.5,GPL-3,CRAN sample D
+sfnetworks,0.6.4,Apache License (>= 2),CRAN sample D
+speechbr,2.0.0,MIT + file LICENSE,CRAN sample D
+omu,1.1.2,GPL-2,CRAN sample D
+gumboot,1.0.1,GPL-3,CRAN sample D
+bndesr,1.0.3,MIT + file LICENSE,CRAN sample D
+nbconvertR,1.3.2,GPL-3,CRAN sample D
+tsdistributions,1.0.2,GPL-2,CRAN sample D
+RSAtools,0.1.1,GPL (>= 2),CRAN sample D
+PELVIS,2.0.4,CeCILL-2 | file LICENSE,CRAN sample D
+streamDAG,1.5,GPL (>= 2),CRAN sample D
+risks,0.4.2,GPL-3,CRAN sample D
+SCEnt,0.0.1,GPL (>= 3),CRAN sample D
+spmodel,0.8.0,GPL-3,CRAN sample D
+bmggum,0.1.0,GPL (>= 3),CRAN sample D
+AQuadtree,1.0.4,MIT + file LICENSE,CRAN sample D
+ICvectorfields,0.1.2,GPL (>= 3),CRAN sample D
+nlmrt,2016.3.2,GPL-2,CRAN sample D
+adaptMT,1.0.0,MIT + file LICENSE,CRAN sample D
+Sleuth2,2.0-7,GPL (>= 2),CRAN sample D
+odbc,1.5.0,MIT + file LICENSE,CRAN sample D
+bigsimr,0.12.0,GPL-3,CRAN sample D
+gglasso,1.5.1,GPL-2,CRAN sample D
+postcards,0.2.3,MIT + file LICENSE,CRAN sample D
+RSelenium,1.7.9,AGPL-3,CRAN sample D
+ConfidenceEllipse,1.0.0,MIT + file LICENSE,CRAN sample D
+visNetwork,2.1.2,MIT + file LICENSE,CRAN sample D
+GGMnonreg,1.0.0,GPL-2,CRAN sample D
+tehtuner,0.3.0,GPL (>= 3),CRAN sample D
+nuts,1.1.0,MIT + file LICENSE,CRAN sample D
+RSpectra,0.16-2,MPL (>= 2),CRAN sample D
+contrastable,1.0.2,MIT + file LICENSE,CRAN sample D
+DiSCos,0.1.1,MIT + file LICENSE,CRAN sample D
+samadb,0.3.0,GPL-3,CRAN sample D
+PubChemR,2.1.1,GPL (>= 2),CRAN sample D
+CDCPLACES,1.1.8,MIT + file LICENSE,CRAN sample D
+cellKey,1.0.2,GPL-2,CRAN sample D
+nabor,0.5.0,BSD_3_clause + file LICENSE,CRAN sample D
+psychmeta,2.7.0,GPL (>= 3),CRAN sample D
+fastNaiveBayes,2.2.1,GPL-3,CRAN sample D
+dpmr,0.1.9,GPL-3,CRAN sample D
+clinUtils,0.2.0,MIT + file LICENSE,CRAN sample D
+photobiologySun,0.5.0,GPL (>= 2),CRAN sample D
+refugees,2023.12.0,CC BY 4.0,CRAN sample D
+ExpDE,0.1.4,GPL-2,CRAN sample D
+networkD3,0.4,GPL (>= 3),CRAN sample D
+Dtableone,1.1.0,GPL-2,CRAN sample D
+findPackage,0.2.0,GPL-3,CRAN sample D
+dtComb,1.0.4,MIT + file LICENSE,CRAN sample D
+higlasso,0.9.0,GPL-3,CRAN sample D
+pharmaverse,0.0.2,MIT + file LICENSE,CRAN sample D
+BWStest,0.2.3,LGPL-3,CRAN sample D
+ERPM,0.2.0,GPL (>= 3),CRAN sample D
+mvabund,4.2.1,LGPL (>= 2.1),CRAN sample D
+progress,1.2.3,MIT + file LICENSE,CRAN sample D
+V8,6.0.0,MIT + file LICENSE,CRAN sample D
+WorldMapR,0.1.1,GPL-3,CRAN sample D
+pcutils,0.2.6,GPL-3,CRAN sample D
+sgsR,1.4.5,GPL (>= 3),CRAN sample D
+skeletor,1.0.4,MIT + file LICENSE,CRAN sample D
+rsppfp,1.0.4,GPL-3,CRAN sample D
+BayesGWQS,0.1.1,GPL-3,CRAN sample D
+squeezy,1.1-1,GPL (>= 3),CRAN sample D
+SampleSizeDiagnostics,0.1.0,GPL-3,CRAN sample D
+shinyrecipes,0.1.0,GPL-3,CRAN sample D
+andurinha,0.0.2,GPL-2 | file LICENSE,CRAN sample D
+duckplyr,0.4.1,MIT + file LICENSE,CRAN sample D
+foto,1.1,AGPL-3,CRAN sample D
+micromodal,1.0.0,MIT + file LICENSE,CRAN sample D
+IRon,0.1.4,CC0,CRAN sample D
+tsviz,0.1.0,MIT + file LICENSE,CRAN sample D
+stabs,0.6-4,GPL-2,CRAN sample D
+goldfish,1.6.10,GPL (>= 3),CRAN sample D
+NetworkComparr,0.0.0.9,GPL-2,CRAN sample D
+triebeard,0.4.1,MIT + file LICENSE,CRAN sample D
+NUCOMBog,1.0.4.2,GPL,CRAN sample D
+TriMatch,0.9.9,GPL (>= 2),CRAN sample D
+ggRtsy,0.1.0,CC0,CRAN sample D
+bayesMeanScale,0.1.4,GPL (>= 3),CRAN sample D
+nbc4va,1.2,GPL-3,CRAN sample D
+MGDrivE,1.6.0,GPL-3,CRAN sample D
+ihpdr,1.2.1,GPL-3,CRAN sample D
+PupillometryR,0.0.5,MIT + file LICENSE,CRAN sample D
+tweedie,2.3.5,GPL (>= 2),CRAN sample D
+tidycat,0.1.2,GPL-3,CRAN sample D
+sudachir,0.1.0,Apache License (>= 2.0),CRAN sample D
+ngboostForecast,0.1.1,Apache License (>= 2),CRAN sample D
+dockerfiler,0.2.4,MIT + file LICENSE,CRAN sample D
+randomForestSRC,3.3.1,GPL (>= 3),CRAN sample D
+windows.pls,0.1.0,MIT + file LICENSE,CRAN sample D
+tidybayes,3.0.7,GPL (>= 3),CRAN sample D
+BatchExperiments,1.4.3,BSD_3_clause + file LICENSE,CRAN sample D
+PreProcessing,0.1.0,GPL-3,CRAN sample D
+SVDNF,0.1.10,GPL-3,CRAN sample D
+AlleleRetain,2.0.2,GPL (>= 2),CRAN sample D
+ASGS.foyer,0.3.3,MPL,CRAN sample D
+SARP.compo,0.1.8,Artistic-2.0,CRAN sample D
+MLVSBM,0.2.4,GPL-3,CRAN sample D
+list,9.2.6,GPL (>= 2),CRAN sample D
+LakeMetabolizer,1.5.5,GPL (>= 2),CRAN sample D
+islasso,1.5.2,GPL (>= 2),CRAN sample D
+d3r,1.1.0,BSD_3_clause + file LICENSE,CRAN sample D
+unikn,1.0.0,CC BY-SA 4.0,CRAN sample D
+dataclass,1.0.0,MIT + file LICENSE,CRAN sample D
+simfit,0.1.0,GPL-3,CRAN sample D
+mlr3resampling,2024.9.6,GPL-3,CRAN sample D
+OmicNavigator,1.13.13,MIT + file LICENSE,CRAN sample D
+coinmarketcapr,0.4,MIT + file LICENSE,CRAN sample D
+readrba,0.1.11,MIT + file LICENSE,CRAN sample D
+iq,1.9.12,BSD_3_clause + file LICENSE,CRAN sample D
+proxirr,0.4,MIT + file LICENSE,CRAN sample D
+cosimmr,1.0.12,GPL (>= 2),CRAN sample D
+treebase,0.1.5,CC0,CRAN sample D
+hal9001,0.4.6,GPL-3,CRAN sample D
+abd,0.2-8,GPL-2,CRAN sample D
+Rogue,2.1.6,GPL (>= 3),CRAN sample D
+symmoments,1.2.1,GPL,CRAN sample D
+mlr3fairness,0.3.2,LGPL-3,CRAN sample D
+reactable.extras,0.2.0,LGPL-3,CRAN sample D
+botor,0.4.0,AGPL-3,CRAN sample D
+scCATCH,3.2.2,GPL (>= 3),CRAN sample D
+insect,1.4.2,GPL-3,CRAN sample D
+gtfsrouter,0.1.2,GPL-3,CRAN sample D
+bsvars,3.1,GPL (>= 3),CRAN sample D
+seedreg,1.0.3,GPL (>= 2),CRAN sample D
+tntpr,1.1.0,CC BY 4.0,CRAN sample D
+spelling,2.3.1,MIT + file LICENSE,CRAN sample D
+aldvmm,0.8.8,GPL-3,CRAN sample D
+poolr,1.1-1,GPL (>= 2),CRAN sample D
+nodbi,0.10.7,MIT + file LICENSE,CRAN sample D
+rddtools,1.6.0,GPL (>= 2),CRAN sample D
+ordinalbayes,0.1.1,MIT + file LICENSE,CRAN sample D
+ipolygrowth,1.0.0,GPL (>= 3),CRAN sample D
+osmextract,0.5.1,GPL-3,CRAN sample D
+ggraph,2.2.1,MIT + file LICENSE,CRAN sample D
+PAMhm,0.1.2,GPL-3,CRAN sample D
+IgAScores,0.1.2,GPL-3,CRAN sample D
+pqrfe,1.1,GPL (>= 2),CRAN sample D
+Pareto,2.4.5,GPL (>= 2),CRAN sample D
+webshot2,0.1.1,GPL-2,CRAN sample D
+mde,0.3.2,GPL-3,CRAN sample D
+tictoc,1.2.1,Apache License (== 2.0) | file LICENSE,CRAN sample D
+ipaddress,1.0.2,MIT + file LICENSE,CRAN sample D
+tmle,2.0.1.1,BSD_3_clause + file LICENSE | GPL-2,CRAN sample D
+rucrdtw,0.1.6,Apache License,CRAN sample D
+anscombiser,1.1.0,GPL (>= 2),CRAN sample D
+mully,2.1.38,GPL (>= 2),CRAN sample D
+rgugik,0.4.1,MIT + file LICENSE,CRAN sample D
+robnptests,1.1.0,GPL (>= 2),CRAN sample D
+robustlm,0.1.0,GPL-3,CRAN sample D
+clickableImageMap,1.0,GPL (>= 2),CRAN sample D
+reliabilitydiag,0.2.1,GPL-3,CRAN sample D
+InterVA5,1.1.3,GPL-3,CRAN sample D
+distdichoR,0.1-1,MIT + file LICENSE,CRAN sample D
+creditmodel,1.3.1,AGPL-3,CRAN sample D
+wactor,0.0.1,MIT + file LICENSE,CRAN sample D
+OnAge,1.0.1,GPL-3,CRAN sample D
+OLStrajr,0.1.0,MIT + file LICENSE,CRAN sample D
+flimo,0.1.5,CeCILL,CRAN sample D
+DemographicTable,0.1.9,GPL-2,CRAN sample D
+linelist,1.1.4,MIT + file LICENSE,CRAN sample D
+smartmap,0.1.1,MIT + file LICENSE,CRAN sample D
+chk,0.9.2,MIT + file LICENSE,CRAN sample D
+metR,0.16.0,GPL-3,CRAN sample D
+stringmagic,1.1.2,GPL (>= 2),CRAN sample D
+LorenzRegression,2.1.0,GPL-3,CRAN sample D
+posologyr,1.2.7,AGPL-3,CRAN sample D
+wmwm,1.0.0,MIT + file LICENSE,CRAN sample D
+grpreg,3.5.0,GPL-3,CRAN sample D
+MKomics,0.7,LGPL-3,CRAN sample D
+gbp,0.1.0.4,MIT + file LICENSE,CRAN sample D
+alkahest,1.2.0,GPL (>= 3),CRAN sample D
+twfy,0.1.0,GPL-3,CRAN sample D
+oceanis,1.8.5,GPL (>= 2.0) | file LICENSE,CRAN sample D
+sphereTessellation,1.2.0,GPL-3,CRAN sample D
+CamelUp,2.0.3,GPL-3,CRAN sample D
+spup,1.4-0,GPL (>= 3),CRAN sample D
+RMySQL,0.10.29,GPL-2,CRAN sample D
+gmapsdistance,4.0.4,GPL (>= 3),CRAN sample D
+splithalf,0.8.2,GPL-3,CRAN sample D
+appleadsR,0.1.0,GPL-3,CRAN sample D
+osc,1.0.5,GPL,CRAN sample D
+WLogit,2.1,GPL-2,CRAN sample D
+scaleAlign,1.0.0.0,GPL-3,CRAN sample D
+momentfit,0.5,GPL (>= 2),CRAN sample D
+ctqr,2.1,GPL-2,CRAN sample D
+mmiCATs,0.2.0,MIT + file LICENSE,CRAN sample D
+WH,1.1.2,GPL (>= 3),CRAN sample D
+spsComps,0.3.3.0,GPL (>= 3),CRAN sample D
+jackstraw,1.3.17,GPL-2,CRAN sample D
+XLS,0.1.0,GPL (>= 3),CRAN sample D
+gglgbtq,0.2.0,GPL (>= 3),CRAN sample D
+curstatCI,0.1.1,GPL-3,CRAN sample D
+pheble,0.1.0,GPL (>= 3),CRAN sample D
+rope,1.0,GPL-3,CRAN sample D
+rpyANTs,0.0.3,Apache License 2.0,CRAN sample D
+RWmisc,0.1.2,GPL (>= 3),CRAN sample D
+postHoc,0.1.3,GPL (>= 3),CRAN sample D
+MPSEM,0.4-4,GPL-3,CRAN sample D
+M2SMF,2.0,GPL (>= 2),CRAN sample D
+tidymv,3.4.2,GPL (>= 3),CRAN sample D
+gamsel,1.8-5,GPL-2,CRAN sample D
+coil,1.2.4,GPL-3,CRAN sample D
+SpaDES,2.0.11,GPL-3,CRAN sample D
+htestClust,0.2.2,MIT + file LICENSE,CRAN sample D
+iadf,0.1.2,GPL-3,CRAN sample D
+frailtySurv,1.3.8,LGPL-2,CRAN sample D
+metaDigitise,1.0.1,GPL (>= 2),CRAN sample D
+showtextdb,3.0,Apache License (>= 2.0),CRAN sample D
+optimx,2023-10.21,GPL-2,CRAN sample D
+MSinference,0.2.1,GPL (>= 2),CRAN sample D
+cv,2.0.3,GPL (>= 2),CRAN sample D
+dga,2.0.1,GPL (>= 2),CRAN sample D
+wru,3.0.3,GPL (>= 3),CRAN sample D
+bipartite,2.20,GPL,CRAN sample D
+convdistr,1.6.2,GPL (>= 3),CRAN sample D
+ElliptCopulas,0.1.4.1,GPL-3,CRAN sample D
+saeRobust,0.5.0,MIT + file LICENSE,CRAN sample D
+janitor,2.2.0,MIT + file LICENSE,CRAN sample D
+RankAggSIgFUR,1.0.0,GPL (>= 3),CRAN sample D
+lavacreg,0.2-2,GPL (>= 2),CRAN sample D
+descstatsr,0.1.0,GPL-2,CRAN sample D
+SDMtune,1.3.1,GPL-3,CRAN sample D
+hockeystick,0.8.4,MIT + file LICENSE,CRAN sample D
+riskscores,1.1.1,GPL (>= 3),CRAN sample D
+isopleuros,1.2.0,GPL (>= 3),CRAN sample D
+thunder,1.1.3,GPL (>= 2),CRAN sample D
+nipnTK,0.2.0,GPL-3,CRAN sample D
+fishRman,1.2.3,AGPL (>= 3),CRAN sample D
+HH,3.1-52,GPL (>= 2),CRAN sample D
+LAM,0.7-22,GPL (>= 2),CRAN sample D
+curl,5.2.3,MIT + file LICENSE,CRAN sample D
+GetQuandlData,1.0.0,GPL-2,CRAN sample D
+PesticideLoadIndicator,1.3.1,MIT + file LICENSE,CRAN sample D
+PPQplan,1.1.0,GPL-3,CRAN sample D
+rflexscan,1.1.0,GPL-3,CRAN sample D
+ecolRxC,0.1.1-10,GPL (>= 2),CRAN sample D
+migraph,1.4.2,MIT + file LICENSE,CRAN sample D
+tibbletime,0.1.8,MIT + file LICENSE,CRAN sample D
+CopernicusMarine,0.2.3,GPL (>= 3),CRAN sample D
+PAFit,1.2.10,GPL-3,R project v092i03
+cgam,1.21,GPL (>= 2),R project v089i05
+sensobol,1.1.5,GPL-3,R project v102i05
+queuecomputer,1.2.0,GPL-2 | file LICENSE,R project v095i05
+ordinalNet,2.12,MIT + file LICENSE,R project v099i06
+nprobust,0.4.0,GPL-2,R project v091i08
+BOIN,2.7.2,GPL-2,R project v094i13
+lpdensity,2.5,GPL-2,R project v101i02
+bayesTFR,7.4-2,GPL-3 | file LICENSE,R project v106i08
+dosearch,1.0.11,GPL (>= 3),R project v099i05
+OBsMD,12.0,GPL (>= 2),R project v094i02
+BSL,3.2.5,GPL (>= 2),R project v101i11
+RBesT,1.7-3,GPL (>= 3),R project v100i19
+fuzzyforest,1.0.8,GPL-3,R project v091i09
+logitr,1.1.2,MIT + file LICENSE,R project v105i10
+stochvol,3.2.4,GPL (>= 2),R project v100i12
+pre,1.0.7,GPL-2 | GPL-3,R project v092i12
+BVAR,1.0.5,GPL-3 | file LICENSE,R project v100i14
+stringi,1.8.4,file LICENSE,R project v103i02
+cdfquantreg,1.3.1-2,GPL-3,R project v088i01

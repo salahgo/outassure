@@ -1,0 +1,26 @@
+case: verma
+domain: machine learning / explainability
+title: '[Re] Explaining Groups of Points in Low-Dimensional Representations'
+paper_doi: 10.5281/zenodo.4835602
+source_of_claims: ReScience C article (replicating authors), Tables 2-3
+repository: https://github.com/elfrink1/FACT
+upstream_dir: elfrink1_FACT
+reference_commit: ebdc2a6
+license: MIT (repository LICENSE); executed, not redistributed
+sampling: independent corpus (E1') - PROTOCOL.md amendment frame (ReScience C), screening order 5
+environment: 'work/envs/verma (Python 3.12; torch 2.5.1+cpu, torchvision 0.20.1, scikit-learn 1.3.2, numpy 1.26; configs/env-verma.txt). Adaptation: the deposited KMeans labels (kmeans.pkl) are used because
+  a refit in current scikit-learn permutes cluster numbers.'
+changes:
+  history_paths:
+  - eldr/
+  - Model.py
+  - configs/
+  - experiments/Synthetic/
+  mutate_paths:
+  - eldr/explain/
+  - eldr/models/autoencoder.py
+  - Model.py
+sesoi:
+  mod_tgt.delta_0_1: 0.0005
+  mod_scaling.delta_0_1: 0.0005
+  synth.delta_0_1: 0.005

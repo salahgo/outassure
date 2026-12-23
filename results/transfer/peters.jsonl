@@ -1,0 +1,3 @@
+{"case": "peters", "task": "adult", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 4, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "peters", "task": "celeba", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 4, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}
+{"case": "peters", "task": "civil", "status": "ok", "n_flags": 0, "flags": [], "n_outputs": 4, "unstable": 0, "n_differ": 0, "differ": [], "archive_differ": 0, "archive_list": [], "max_rel": null, "error": null}

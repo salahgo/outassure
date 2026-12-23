@@ -1,0 +1,12 @@
+{"case": "camara", "stage": "leave-one-out", "task": "corr_ablation", "package_tasks": ["analysis", "corr_orig", "iaa"], "rounds": 59, "asked": 118, "status": "error", "flags": 2, "n_differ": null, "needed": 20}
+{"case": "camara", "stage": "one-to-one", "task": "corr_ablation", "package_tasks": ["analysis"], "rounds": 59, "asked": 116, "status": "error", "flags": 2, "n_differ": null, "needed": 20}
+{"case": "camara", "stage": "one-to-one", "task": "corr_ablation", "package_tasks": ["corr_orig"], "rounds": 59, "asked": 118, "status": "error", "flags": 2, "n_differ": null, "needed": 20}
+{"case": "camara", "stage": "one-to-one", "task": "corr_ablation", "package_tasks": ["iaa"], "rounds": 59, "asked": 118, "status": "error", "flags": 2, "n_differ": null, "needed": 20}
+{"case": "camara", "stage": "leave-one-out", "task": "corr_orig", "package_tasks": ["analysis", "corr_ablation", "iaa"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "camara", "stage": "one-to-one", "task": "corr_orig", "package_tasks": ["analysis"], "rounds": 4, "asked": 4, "status": "ok", "flags": 0, "n_differ": 0, "needed": 4}
+{"case": "camara", "stage": "one-to-one", "task": "corr_orig", "package_tasks": ["corr_ablation"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "camara", "stage": "one-to-one", "task": "corr_orig", "package_tasks": ["iaa"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "camara", "stage": "leave-one-out", "task": "iaa", "package_tasks": ["analysis", "corr_ablation", "corr_orig"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}
+{"case": "camara", "stage": "one-to-one", "task": "iaa", "package_tasks": ["analysis"], "rounds": 4, "asked": 4, "status": "ok", "flags": 0, "n_differ": 0, "needed": 4}
+{"case": "camara", "stage": "one-to-one", "task": "iaa", "package_tasks": ["corr_ablation"], "rounds": 2, "asked": 2, "status": "ok", "flags": 0, "n_differ": 0, "needed": 2}
+{"case": "camara", "stage": "one-to-one", "task": "iaa", "package_tasks": ["corr_orig"], "rounds": 1, "asked": 1, "status": "ok", "flags": 0, "n_differ": 0, "needed": 1}

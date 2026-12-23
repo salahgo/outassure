@@ -1,0 +1,257 @@
+# Claims encoded from the article's Table 1 (synthetic columns) and Table 2 before any run on the reference state (D111);
+# margin = half a unit of the printed precision.
+project: petcu
+title: '[Re] Fairness and Bias in Online Selection (ReScience C 8.2 #32), synthetic experiments'
+domain: online algorithms / algorithmic fairness
+roots:
+  src: upstream
+harness: harness
+config: {}
+tasks:
+- id: sec_equal
+  fn: petcu_adapter:secretary
+  config:
+    experiment: synthetic_experiment
+  replicates:
+    min: 10
+    max: 20
+  timeout: 1800
+  declared_inputs:
+  - src:python implementation/secretary
+- id: sec_general
+  fn: petcu_adapter:secretary
+  config:
+    experiment: unbalanced_synthetic_experiment
+  replicates:
+    min: 10
+    max: 20
+  timeout: 1800
+  declared_inputs:
+  - src:python implementation/secretary
+- id: prophet_uniform
+  fn: petcu_adapter:prophet_uniform
+  config:
+    reps: 100000
+    n_candidates: 50
+  replicates:
+    min: 10
+    max: 20
+  timeout: 3600
+  declared_inputs:
+  - src:python implementation/prophet
+- id: prophet_binomial
+  fn: petcu_adapter:prophet_binomial
+  timeout: 600
+  declared_inputs:
+  - src:python implementation/prophet/data
+claims:
+- id: T1-picked-eq
+  statement: 'Table 1 (Secretary, synthetic Equal p): No. picked ratio = 1.354'
+  kind: reproduce
+  metric:
+    task: sec_equal
+    key: picked_ratio
+  reference:
+    value: 1.354
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 1
+- id: T1-picked-gen
+  statement: 'Table 1 (Secretary, synthetic General p): No. picked ratio = 1.35'
+  kind: reproduce
+  metric:
+    task: sec_general
+    key: picked_ratio
+  reference:
+    value: 1.35
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 1
+- id: T1-max-eq
+  statement: 'Table 1 (Secretary, synthetic Equal p): Max candid. ratio = 1.684'
+  kind: reproduce
+  metric:
+    task: sec_equal
+    key: max_ratio
+  reference:
+    value: 1.684
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 1
+- id: T1-max-gen
+  statement: 'Table 1 (Secretary, synthetic General p): Max candid. ratio = 1.636'
+  kind: reproduce
+  metric:
+    task: sec_general
+    key: max_ratio
+  reference:
+    value: 1.636
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 1
+- id: T2-uni-FairPA
+  statement: 'Table 2 (Prophet, Uniform): FairPA mean value = 0.500'
+  kind: reproduce
+  metric:
+    task: prophet_uniform
+    key: FairPA
+    range:
+    - 0.0
+    - 1.0
+  reference:
+    value: 0.5
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 2
+- id: T2-uni-FairIID
+  statement: 'Table 2 (Prophet, Uniform): FairIID mean value = 0.660'
+  kind: reproduce
+  metric:
+    task: prophet_uniform
+    key: FairIID
+    range:
+    - 0.0
+    - 1.0
+  reference:
+    value: 0.66
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 2
+- id: T2-uni-SC
+  statement: 'Table 2 (Prophet, Uniform): SC mean value = 0.497'
+  kind: reproduce
+  metric:
+    task: prophet_uniform
+    key: SC
+    range:
+    - 0.0
+    - 1.0
+  reference:
+    value: 0.497
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 2
+- id: T2-uni-EHKS
+  statement: 'Table 2 (Prophet, Uniform): EHKS mean value = 0.630'
+  kind: reproduce
+  metric:
+    task: prophet_uniform
+    key: EHKS
+    range:
+    - 0.0
+    - 1.0
+  reference:
+    value: 0.63
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 2
+- id: T2-uni-CFHOV
+  statement: 'Table 2 (Prophet, Uniform): CFHOV mean value = 0.752'
+  kind: reproduce
+  metric:
+    task: prophet_uniform
+    key: CFHOV
+    range:
+    - 0.0
+    - 1.0
+  reference:
+    value: 0.752
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 2
+- id: T2-uni-DP
+  statement: 'Table 2 (Prophet, Uniform): DP mean value = 0.750'
+  kind: reproduce
+  metric:
+    task: prophet_uniform
+    key: DP
+    range:
+    - 0.0
+    - 1.0
+  reference:
+    value: 0.75
+    precision: 0
+  margin: 0.0005
+  importance: 2
+  source: Table 2
+- id: T2-bin-FairPA
+  statement: 'Table 2 (Prophet, Binomial): FairPA mean value = 299'
+  kind: reproduce
+  metric:
+    task: prophet_binomial
+    key: FairPA
+  reference:
+    value: 299.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 2
+- id: T2-bin-FairIID
+  statement: 'Table 2 (Prophet, Binomial): FairIID mean value = 389'
+  kind: reproduce
+  metric:
+    task: prophet_binomial
+    key: FairIID
+  reference:
+    value: 389.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 2
+- id: T2-bin-SC
+  statement: 'Table 2 (Prophet, Binomial): SC mean value = 279'
+  kind: reproduce
+  metric:
+    task: prophet_binomial
+    key: SC
+  reference:
+    value: 279.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 2
+- id: T2-bin-EHKS
+  statement: 'Table 2 (Prophet, Binomial): EHKS mean value = 363'
+  kind: reproduce
+  metric:
+    task: prophet_binomial
+    key: EHKS
+  reference:
+    value: 363.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 2
+- id: T2-bin-CFHOV
+  statement: 'Table 2 (Prophet, Binomial): CFHOV mean value = 429'
+  kind: reproduce
+  metric:
+    task: prophet_binomial
+    key: CFHOV
+  reference:
+    value: 429.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 2
+- id: T2-bin-DP
+  statement: 'Table 2 (Prophet, Binomial): DP mean value = 512'
+  kind: reproduce
+  metric:
+    task: prophet_binomial
+    key: DP
+  reference:
+    value: 512.0
+    precision: 0
+  margin: 0.5
+  importance: 1
+  source: Table 2

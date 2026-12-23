@@ -1,0 +1,533 @@
+{
+ "sample": 400,
+ "status": {
+  "ok": 3956,
+  "error": 55,
+  "no examples": 13,
+  "not installed": 4
+ },
+ "packages": 379,
+ "examples": 3956,
+ "reads_beyond": 387,
+ "packages_beyond": 93,
+ "compared": 581,
+ "controls": 194,
+ "controls_differ": 0,
+ "silent_examples": 36,
+ "silent_packages": 18,
+ "silent_packages_ci": [
+  0.02838706778116643,
+  0.07402334444166969
+ ],
+ "silent_share": [
+  0.010292422410224676,
+  0.004213530758909464,
+  0.017943746492268136
+ ],
+ "failed_examples": 95,
+ "failed_packages": 53,
+ "failed_share": [
+  0.03257475921219519,
+  0.021399137340663028,
+  0.0454024570416391
+ ],
+ "unjudged": 0,
+ "guarded_exact": 581,
+ "guarded_n": 581,
+ "inexact": [],
+ "guarded_unflagged_differ": [],
+ "n_unflagged_differ": 0,
+ "silent_flagged": 36,
+ "flagged": 387,
+ "prefix_judged": 387,
+ "prefix_wrong": 0,
+ "prefix_share": [
+  0.38420503233887965,
+  0.31436904802204985,
+  0.4578777921700086
+ ],
+ "examples_list": [
+  [
+   "multcompView",
+   "extract_p",
+   [
+    "DBI",
+    "Rcpp",
+    "classInt",
+    "deldir"
+   ],
+   1,
+   [
+    "length 62 -> 40"
+   ],
+   "/tk/lib/sp/R/sp"
+  ],
+  [
+   "pkgcache",
+   "ppm_snapshots",
+   [
+    "fansi",
+    "glue",
+    "lifecycle",
+    "pillar"
+   ],
+   1,
+   [
+    "length 28 -> 3375"
+   ],
+   "/tk/lib/rlang/R/rlang"
+  ],
+  [
+   "pkgcache",
+   "ppm_platforms",
+   [
+    "fansi",
+    "glue",
+    "lifecycle",
+    "pillar"
+   ],
+   2,
+   [
+    "b'# A data frame: 0 \\xc3\\x97 1' -> b'[1] binary_url'",
+    "b'# \\xe2\\x84\\xb9 1 variable: binary_url <chr>' -> b'<0 rows> (or 0-length row.names)'"
+   ],
+   "/tk/lib/rlang/R/rlang"
+  ],
+  [
+   "maps",
+   "area.map",
+   [
+    "mapproj"
+   ],
+   1,
+   [
+    "length 25 -> 23"
+   ],
+   "/tk/lib/mapproj/R/mapproj"
+  ],
+  [
+   "maps",
+   "identify.map",
+   [
+    "mapproj"
+   ],
+   1,
+   [
+    "length 8 -> 7"
+   ],
+   "/tk/lib/mapproj/R/mapproj"
+  ],
+  [
+   "psych",
+   "count.pairwise",
+   [
+    "R.methodsS3",
+    "R.oo",
+    "psychTools",
+    "rtf"
+   ],
+   1,
+   [
+    "length 93 -> 59"
+   ],
+   "/tk/lib/R.methodsS3/R/R.methodsS3"
+  ],
+  [
+   "psych",
+   "headtail",
+   [
+    "R.methodsS3",
+    "R.oo",
+    "psychTools",
+    "rtf"
+   ],
+   1,
+   [
+    "length 33 -> 24"
+   ],
+   "/tk/lib/R.methodsS3/R/R.methodsS3"
+  ],
+  [
+   "stats19",
+   "format_ppp",
+   [
+    "deldir",
+    "polyclip",
+    "spatstat.data",
+    "spatstat.geom"
+   ],
+   1,
+   [
+    "length 19 -> 6"
+   ],
+   "/tk/lib/spatstat.utils/R/spatstat.utils"
+  ],
+  [
+   "contrastable",
+   "use_contrasts.hypr",
+   [
+    "hypr",
+    "pracma"
+   ],
+   1,
+   [
+    "length 21 -> 15"
+   ],
+   "/tk/lib/pracma/R/pracma"
+  ],
+  [
+   "squeezy",
+   "normalityCheckQQ",
+   [
+    "R6",
+    "cli",
+    "colorspace",
+    "fansi"
+   ],
+   1,
+   [
+    "length 26 -> 27"
+   ],
+   "/tk/lib/rlang/R/rlang"
+  ],
+  [
+   "pcutils",
+   "multitest",
+   [
+    "multcompView"
+   ],
+   1,
+   [
+    "length 9 -> 5"
+   ],
+   "/tk/lib/multcompView/R/multcompView"
+  ],
+  [
+   "IRon",
+   "eval.stats",
+   [
+    "earth",
+    "plotmo",
+    "plotrix"
+   ],
+   1,
+   [
+    "length 31 -> 25"
+   ],
+   "/tk/lib/plotrix/R/plotrix"
+  ],
+  [
+   "tidybayes",
+   "emmeans_comparison",
+   [
+    "emmeans",
+    "estimability",
+    "mvtnorm",
+    "xtable"
+   ],
+   1,
+   [
+    "length 72 -> 33"
+   ],
+   "/tk/lib/estimability/R/estimability"
+  ],
+  [
+   "stabs",
+   "fitfuns",
+   [
+    "Rcpp",
+    "TH.data",
+    "foreach",
+    "glmnet"
+   ],
+   1,
+   [
+    "length 32 -> 28"
+   ],
+   "/tk/lib/TH.data/data/Rdata.rdx"
+  ],
+  [
+   "stabs",
+   "stabsel",
+   [
+    "Formula",
+    "Rcpp",
+    "TH.data",
+    "foreach"
+   ],
+   1,
+   [
+    "length 100 -> 95"
+   ],
+   "/tk/lib/TH.data/data/Rdata.rdx"
+  ],
+  [
+   "tmle",
+   "tmle",
+   [
+    "WeightedROC"
+   ],
+   1,
+   [
+    "length 140 -> 139"
+   ],
+   "/tk/lib/WeightedROC/R/WeightedROC"
+  ],
+  [
+   "tmle",
+   "summary.tmle",
+   [
+    "WeightedROC"
+   ],
+   1,
+   [
+    "length 65 -> 64"
+   ],
+   "/tk/lib/WeightedROC/R/WeightedROC"
+  ],
+  [
+   "sfnetworks",
+   "as_sfnetwork",
+   [
+    "abind",
+    "colorspace",
+    "deldir",
+    "ggplot2"
+   ],
+   1,
+   [
+    "length 140 -> 92"
+   ],
+   "/tk/lib/gtable/R/gtable"
+  ],
+  [
+   "scaleAlign",
+   "align",
+   [
+    "CDM",
+    "Rcpp",
+    "TAM",
+    "admisc"
+   ],
+   1,
+   [
+    "length 592 -> 111"
+   ],
+   "/tk/lib/mvtnorm/R/mvtnorm"
+  ],
+  [
+   "scaleAlign",
+   "get_thresh",
+   [
+    "CDM",
+    "Rcpp",
+    "TAM",
+    "admisc"
+   ],
+   1,
+   [
+    "length 125 -> 23"
+   ],
+   "/tk/lib/mvtnorm/R/mvtnorm"
+  ],
+  [
+   "curl",
+   "curl_echo",
+   [
+    "R6",
+    "Rcpp",
+    "cli",
+    "httpuv"
+   ],
+   1,
+   [
+    "length 96 -> 16"
+   ],
+   "/tk/lib/R6/R/R6"
+  ],
+  [
+   "linelist",
+   "tags",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 51 -> 12"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "make_linelist",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 34 -> 33"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "validate_types",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 40 -> 20"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "tags_df",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 32 -> 18"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "validate_linelist",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 33 -> 32"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "select_tags",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 217 -> 28"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "linelist-package",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 88 -> 70"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "print.linelist",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 50 -> 30"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "set_tags",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 40 -> 28"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "validate_tags",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 26 -> 25"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "has_tag",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 31 -> 20"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "linelist",
+   "sub_linelist",
+   [
+    "outbreaks"
+   ],
+   1,
+   [
+    "length 46 -> 27"
+   ],
+   "/tk/lib/outbreaks/R/outbreaks"
+  ],
+  [
+   "optimx",
+   "optimx",
+   [
+    "BB",
+    "Rcpp",
+    "dfoptim",
+    "minqa"
+   ],
+   59,
+   [
+    "b'spg          1.0000000 1.0000000 1.0000000 1.0000000  1.0000000 1.0000' -> b'spg                 NA        NA        NA        NA         NA       '",
+    "b'ucminf       1.0000000 1.0000000 1.0000000 1.0000000  1.0000000 1.0000' -> b'ucminf              NA        NA        NA        NA         NA       '"
+   ],
+   "/tk/lib/quadprog/R/quadprog"
+  ],
+  [
+   "cv",
+   "cv",
+   [
+    "ISLR2"
+   ],
+   1,
+   [
+    "length 189 -> 83"
+   ],
+   "/tk/lib/ISLR2/data/Rdata.rdx"
+  ],
+  [
+   "cv",
+   "cv.function",
+   [
+    "ISLR2"
+   ],
+   1,
+   [
+    "length 183 -> 109"
+   ],
+   "/tk/lib/ISLR2/data/Rdata.rdx"
+  ]
+ ]
+}

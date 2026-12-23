@@ -1,0 +1,1002 @@
+{
+ "sample": 400,
+ "status": {
+  "no examples": 13,
+  "ok": 3467,
+  "error": 128,
+  "not installed": 11
+ },
+ "packages": 365,
+ "examples": 3467,
+ "reads_beyond": 456,
+ "packages_beyond": 82,
+ "compared": 619,
+ "controls": 163,
+ "controls_differ": 0,
+ "silent_examples": 67,
+ "silent_packages": 18,
+ "silent_packages_ci": [
+  0.029485608077297602,
+  0.07682121232812616
+ ],
+ "silent_share": [
+  0.015974353692450302,
+  0.006453745665533698,
+  0.027375386239571517
+ ],
+ "failed_examples": 112,
+ "failed_packages": 46,
+ "failed_share": [
+  0.04525810978820013,
+  0.02909455868384364,
+  0.06348053829614221
+ ],
+ "unjudged": 0,
+ "guarded_exact": 619,
+ "guarded_n": 619,
+ "inexact": [],
+ "guarded_unflagged_differ": [],
+ "n_unflagged_differ": 0,
+ "silent_flagged": 67,
+ "flagged": 456,
+ "prefix_judged": 456,
+ "prefix_wrong": 0,
+ "prefix_share": [
+  0.332600337856671,
+  0.26795247589822857,
+  0.40038926298483213
+ ],
+ "examples_list": [
+  [
+   "disprofas",
+   "dip3",
+   [
+    "T2EQ"
+   ],
+   1,
+   [
+    "length 23 -> 18"
+   ],
+   "/tk/lib/T2EQ/R/T2EQ"
+  ],
+  [
+   "disprofas",
+   "dip4",
+   [
+    "T2EQ"
+   ],
+   1,
+   [
+    "length 21 -> 16"
+   ],
+   "/tk/lib/T2EQ/R/T2EQ"
+  ],
+  [
+   "confintROB",
+   "confintROB",
+   [
+    "DEoptimR",
+    "fastGHQuad",
+    "robustbase",
+    "robustlmm"
+   ],
+   1,
+   [
+    "length 17 -> 11"
+   ],
+   "/tk/lib/fastGHQuad/R/fastGHQuad"
+  ],
+  [
+   "slim",
+   "slim",
+   [
+    "Formula",
+    "Rcpp",
+    "jmcm",
+    "lme4"
+   ],
+   1,
+   [
+    "length 54 -> 31"
+   ],
+   "/tk/lib/Rcpp/R/Rcpp"
+  ],
+  [
+   "cvar",
+   "VaR",
+   [
+    "PerformanceAnalytics",
+    "quadprog",
+    "xts",
+    "zoo"
+   ],
+   1,
+   [
+    "length 129 -> 95"
+   ],
+   "/tk/lib/zoo/R/zoo"
+  ],
+  [
+   "FastKM",
+   "KITkernel",
+   [
+    "SKAT",
+    "SPAtest"
+   ],
+   1,
+   [
+    "length 35 -> 14"
+   ],
+   "/tk/lib/SPAtest/R/SPAtest"
+  ],
+  [
+   "FastKM",
+   "KITdesign",
+   [
+    "SKAT",
+    "SPAtest"
+   ],
+   1,
+   [
+    "length 35 -> 14"
+   ],
+   "/tk/lib/SPAtest/R/SPAtest"
+  ],
+  [
+   "queuecomputer",
+   "queue_step",
+   [
+    "colorspace",
+    "farver",
+    "ggplot2",
+    "gtable"
+   ],
+   1,
+   [
+    "length 67 -> 63"
+   ],
+   "/tk/lib/gtable/R/gtable"
+  ],
+  [
+   "rockchalk",
+   "waldt",
+   [
+    "Formula",
+    "abind",
+    "car"
+   ],
+   1,
+   [
+    "length 48 -> 38"
+   ],
+   "/tk/lib/abind/R/abind"
+  ],
+  [
+   "sfdep",
+   "as_spacetime",
+   [
+    "R6",
+    "dplyr",
+    "fansi",
+    "generics"
+   ],
+   1,
+   [
+    "length 1710 -> 22"
+   ],
+   "/tk/lib/vctrs/R/vctrs"
+  ],
+  [
+   "sfdep",
+   "is_spacetime_cube",
+   [
+    "zoo"
+   ],
+   1,
+   [
+    "length 29 -> 21"
+   ],
+   "/tk/lib/zoo/R/zoo"
+  ],
+  [
+   "sfdep",
+   "local_jc_uni",
+   [
+    "R6",
+    "dplyr",
+    "fansi",
+    "generics"
+   ],
+   1,
+   [
+    "length 32 -> 13"
+   ],
+   "/tk/lib/vctrs/R/vctrs"
+  ],
+  [
+   "edina",
+   "edina",
+   [
+    "simcdm"
+   ],
+   1,
+   [
+    "length 69 -> 38"
+   ],
+   "/tk/lib/simcdm/R/simcdm"
+  ],
+  [
+   "etm",
+   "closPseudo",
+   [
+    "DBI",
+    "kmi",
+    "mitools"
+   ],
+   1,
+   [
+    "length 42 -> 43"
+   ],
+   "/tk/lib/DBI/R/DBI"
+  ],
+  [
+   "checkglobals",
+   "check_source",
+   [
+    "cli"
+   ],
+   1,
+   [
+    "length 92 -> 106"
+   ],
+   "/tk/lib/cli/R/cli"
+  ],
+  [
+   "checkglobals",
+   "print.checkglobalsi",
+   [
+    "cli"
+   ],
+   1,
+   [
+    "length 73 -> 81"
+   ],
+   "/tk/lib/cli/R/cli"
+  ],
+  [
+   "checkglobals",
+   "print.checkglobals",
+   [
+    "cli"
+   ],
+   1,
+   [
+    "length 116 -> 134"
+   ],
+   "/tk/lib/cli/R/cli"
+  ],
+  [
+   "checkglobals",
+   "print.checkglobalsg",
+   [
+    "cli"
+   ],
+   1,
+   [
+    "length 55 -> 61"
+   ],
+   "/tk/lib/cli/R/cli"
+  ],
+  [
+   "checkglobals",
+   "check_pkg",
+   [
+    "cli"
+   ],
+   1,
+   [
+    "length 45 -> 51"
+   ],
+   "/tk/lib/cli/R/cli"
+  ],
+  [
+   "checkglobals",
+   "checkglobals",
+   [
+    "cli"
+   ],
+   1,
+   [
+    "length 132 -> 152"
+   ],
+   "/tk/lib/cli/R/cli"
+  ],
+  [
+   "cardx",
+   "ard_continuous_ci.survey.design",
+   [
+    "DBI",
+    "Rcpp",
+    "mitools",
+    "survey"
+   ],
+   1,
+   [
+    "length 33 -> 17"
+   ],
+   "/tk/lib/DBI/R/DBI"
+  ],
+  [
+   "cardx",
+   "ard_categorical_ci",
+   [
+    "backports",
+    "broom"
+   ],
+   1,
+   [
+    "length 60 -> 17"
+   ],
+   "/tk/lib/broom/R/broom"
+  ],
+  [
+   "cardx",
+   "ard_stats_aov",
+   [
+    "bayestestR",
+    "broom.helpers",
+    "coda",
+    "datawizard"
+   ],
+   1,
+   [
+    "length 20 -> 13"
+   ],
+   "/tk/lib/broom.helpers/R/broom.helpers"
+  ],
+  [
+   "cardx",
+   "ard_stats_prop_test",
+   [
+    "backports",
+    "broom"
+   ],
+   1,
+   [
+    "length 30 -> 14"
+   ],
+   "/tk/lib/broom/R/broom"
+  ],
+  [
+   "cardx",
+   "construction_helpers",
+   [
+    "Rcpp",
+    "backports",
+    "broom",
+    "broom.helpers"
+   ],
+   1,
+   [
+    "length 56 -> 28"
+   ],
+   "/tk/lib/broom.helpers/R/broom.helpers"
+  ],
+  [
+   "cardx",
+   "ard_survival_survdiff",
+   [
+    "backports",
+    "broom",
+    "colorspace",
+    "ggplot2"
+   ],
+   1,
+   [
+    "length 24 -> 16"
+   ],
+   "/tk/lib/broom/R/broom"
+  ],
+  [
+   "cardx",
+   "ard_regression_basic",
+   [
+    "backports",
+    "broom",
+    "broom.helpers",
+    "forcats"
+   ],
+   1,
+   [
+    "length 29 -> 14"
+   ],
+   "/tk/lib/broom.helpers/R/broom.helpers"
+  ],
+  [
+   "cardx",
+   "ard_stats_anova",
+   [
+    "Rcpp",
+    "backports",
+    "broom",
+    "lme4"
+   ],
+   1,
+   [
+    "length 90 -> 32"
+   ],
+   "/tk/lib/broom/R/broom"
+  ],
+  [
+   "cardx",
+   "ard_stats_fisher_test",
+   [
+    "backports",
+    "broom"
+   ],
+   1,
+   [
+    "length 29 -> 14"
+   ],
+   "/tk/lib/broom/R/broom"
+  ],
+  [
+   "cardx",
+   "ard_stats_wilcox_test_onesample",
+   [
+    "backports",
+    "broom"
+   ],
+   1,
+   [
+    "length 27 -> 14"
+   ],
+   "/tk/lib/broom/R/broom"
+  ],
+  [
+   "cardx",
+   "ard_emmeans_mean_difference",
+   [
+    "coda",
+    "emmeans",
+    "estimability",
+    "mvtnorm"
+   ],
+   1,
+   [
+    "length 55 -> 25"
+   ],
+   "/tk/lib/estimability/R/estimability"
+  ],
+  [
+   "cardx",
+   "ard_regression",
+   [
+    "backports",
+    "broom",
+    "broom.helpers",
+    "forcats"
+   ],
+   1,
+   [
+    "length 27 -> 14"
+   ],
+   "/tk/lib/broom.helpers/R/broom.helpers"
+  ],
+  [
+   "cardx",
+   "ard_dichotomous.survey.design",
+   [
+    "DBI",
+    "Rcpp",
+    "mitools",
+    "survey"
+   ],
+   1,
+   [
+    "length 27 -> 14"
+   ],
+   "/tk/lib/DBI/R/DBI"
+  ],
+  [
+   "cardx",
+   "ard_stats_mood_test",
+   [
+    "backports",
+    "broom"
+   ],
+   1,
+   [
+    "length 21 -> 14"
+   ],
+   "/tk/lib/broom/R/broom"
+  ],
+  [
+   "UBL",
+   "TomekClassif",
+   [
+    "DMwR2",
+    "TTR",
+    "curl",
+    "dplyr"
+   ],
+   1,
+   [
+    "length 29 -> 28"
+   ],
+   "/tk/lib/generics/R/generics"
+  ],
+  [
+   "bbotk",
+   "mlr_optimizers_gensa",
+   [
+    "GenSA",
+    "crayon"
+   ],
+   1,
+   [
+    "length 91 -> 33"
+   ],
+   "/tk/lib/crayon/R/crayon"
+  ],
+  [
+   "bbotk",
+   "mlr_optimizers_cmaes",
+   [
+    "adagio",
+    "crayon",
+    "lpSolve"
+   ],
+   1,
+   [
+    "length 93 -> 35"
+   ],
+   "/tk/lib/crayon/R/crayon"
+  ],
+  [
+   "gtsummary",
+   "add_ci",
+   [
+    "backports",
+    "broom",
+    "cardx"
+   ],
+   1,
+   [
+    "length 1009 -> 31"
+   ],
+   "/tk/lib/cardx/R/cardx"
+  ],
+  [
+   "gtsummary",
+   "add_vif",
+   [
+    "Formula",
+    "abind",
+    "backports",
+    "broom"
+   ],
+   1,
+   [
+    "length 1034 -> 21"
+   ],
+   "/tk/lib/carData/data/Rdata.rdx"
+  ],
+  [
+   "gtsummary",
+   "add_q",
+   [
+    "Formula",
+    "abind",
+    "backports",
+    "bayestestR"
+   ],
+   1,
+   [
+    "length 567 -> 30"
+   ],
+   "/tk/lib/cardx/R/cardx"
+  ],
+  [
+   "gtsummary",
+   "add_significance_stars",
+   [
+    "Formula",
+    "abind",
+    "backports",
+    "bayestestR"
+   ],
+   1,
+   [
+    "length 2028 -> 53"
+   ],
+   "/tk/lib/carData/data/Rdata.rdx"
+  ],
+  [
+   "gtsummary",
+   "add_nevent_regression",
+   [
+    "backports",
+    "broom",
+    "broom.helpers",
+    "cardx"
+   ],
+   1,
+   [
+    "length 1046 -> 27"
+   ],
+   "/tk/lib/broom.helpers/R/broom.helpers"
+  ],
+  [
+   "gtsummary",
+   "add_n_summary",
+   [
+    "DBI",
+    "cardx",
+    "mitools",
+    "survey"
+   ],
+   1,
+   [
+    "length 1032 -> 21"
+   ],
+   "/tk/lib/DBI/R/DBI"
+  ],
+  [
+   "gtsummary",
+   "add_p.tbl_continuous",
+   [
+    "backports",
+    "broom",
+    "cardx"
+   ],
+   1,
+   [
+    "length 507 -> 15"
+   ],
+   "/tk/lib/cardx/R/cardx"
+  ],
+  [
+   "gtsummary",
+   "add_p.tbl_cross",
+   [
+    "backports",
+    "broom",
+    "cardx"
+   ],
+   1,
+   [
+    "length 1012 -> 1004"
+   ],
+   "/tk/lib/cardx/R/cardx"
+  ],
+  [
+   "gtsummary",
+   "as_hux_table",
+   [
+    "assertthat",
+    "backports",
+    "broom",
+    "cardx"
+   ],
+   1,
+   [
+    "length 34 -> 16"
+   ],
+   "/tk/lib/assertthat/R/assertthat"
+  ],
+  [
+   "gtsummary",
+   "add_global_p",
+   [
+    "Formula",
+    "abind",
+    "backports",
+    "bayestestR"
+   ],
+   1,
+   [
+    "length 1035 -> 26"
+   ],
+   "/tk/lib/broom/R/broom"
+  ],
+  [
+   "gtsummary",
+   "as_flex_table",
+   [
+    "askpass",
+    "backports",
+    "broom",
+    "cardx"
+   ],
+   1,
+   [
+    "length 33 -> 17"
+   ],
+   "/tk/lib/data.table/R/data.table"
+  ],
+  [
+   "gtsummary",
+   "add_nevent.tbl_survfit",
+   [
+    "backports",
+    "broom",
+    "cardx"
+   ],
+   1,
+   [
+    "length 514 -> 21"
+   ],
+   "/tk/lib/broom/R/broom"
+  ],
+  [
+   "gtsummary",
+   "add_p.tbl_survfit",
+   [
+    "backports",
+    "broom",
+    "cardx"
+   ],
+   1,
+   [
+    "length 1035 -> 29"
+   ],
+   "/tk/lib/broom/R/broom"
+  ],
+  [
+   "raster",
+   "projection",
+   [
+    "DBI",
+    "classInt",
+    "e1071",
+    "magrittr"
+   ],
+   1,
+   [
+    "length 119 -> 60"
+   ],
+   "/tk/lib/DBI/R/DBI"
+  ],
+  [
+   "SpaDES.core",
+   "moduleVersion",
+   [
+    "DBI",
+    "RSQLite",
+    "SpaDES.tools",
+    "backports"
+   ],
+   1,
+   [
+    "length 23 -> 22"
+   ],
+   "/tk/lib/DBI/R/DBI"
+  ],
+  [
+   "projpred",
+   "as_draws_matrix.projection",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 98 -> 52"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "summary.vsel",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 72 -> 29"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "as.matrix.projection",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 84 -> 46"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "plot.cv_proportions",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 77 -> 43"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "project",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 69 -> 39"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "plot.vsel",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 49 -> 29"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "performances",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 62 -> 29"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "pred-projection",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 51 -> 33"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "suggest_size",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 50 -> 29"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "refmodel-init-get",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 96 -> 56"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "force_search_terms",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 64 -> 36"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "predictor_terms",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 45 -> 29"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "run_cvfun",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 137 -> 66"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "varsel",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 49 -> 30"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ],
+  [
+   "projpred",
+   "cv_varsel",
+   [
+    "DT",
+    "QuickJSR",
+    "StanHeaders",
+    "base64enc"
+   ],
+   1,
+   [
+    "length 53 -> 30"
+   ],
+   "/tk/lib/tidyselect/R/tidyselect"
+  ]
+ ]
+}

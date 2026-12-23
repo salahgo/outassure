@@ -1,0 +1,67 @@
+# Claims encoded from the article's Table 4 (column Ours) before any run; margin = half a unit of the printed precision.
+project: wagner
+title: '[Re] When Does Label Smoothing Help? (ReScience C 10.1 #1), Table 4'
+domain: machine learning / training methodology
+roots:
+  src: upstream
+harness: harness
+config: {}
+tasks:
+- id: kd
+  fn: wagner_adapter:kd
+  device: gpu
+  timeout: 5400
+  declared_inputs:
+  - src:FC_MNIST_Accuracy_IMC_Toy.ipynb
+  - src:architectures
+  - src:datasets
+  - src:util
+claims:
+- id: T4-teacher_dropout_err
+  statement: 'Table 4 (ours): Teacher w/o LS error = 0.81%'
+  kind: tolerance
+  metric:
+    task: kd
+    key: teacher_dropout_err
+  reference:
+    value: 0.81
+    precision: 0
+  abs_tol: 0.005
+  importance: 2
+  source: Table 4 (column Ours)
+- id: T4-teacher_ls_err
+  statement: 'Table 4 (ours): Teacher w/ LS error = 0.69%'
+  kind: tolerance
+  metric:
+    task: kd
+    key: teacher_ls_err
+  reference:
+    value: 0.69
+    precision: 0
+  abs_tol: 0.005
+  importance: 2
+  source: Table 4 (column Ours)
+- id: T4-student_dropout_err
+  statement: 'Table 4 (ours): Student w/o LS error = 0.93%'
+  kind: tolerance
+  metric:
+    task: kd
+    key: student_dropout_err
+  reference:
+    value: 0.93
+    precision: 0
+  abs_tol: 0.005
+  importance: 2
+  source: Table 4 (column Ours)
+- id: T4-student_ls_err
+  statement: 'Table 4 (ours): Student w/ LS error = 1.05%'
+  kind: tolerance
+  metric:
+    task: kd
+    key: student_ls_err
+  reference:
+    value: 1.05
+    precision: 0
+  abs_tol: 0.005
+  importance: 2
+  source: Table 4 (column Ours)

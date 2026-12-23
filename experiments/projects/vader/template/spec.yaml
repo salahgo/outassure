@@ -1,0 +1,27 @@
+project: vader
+title: VADER sentiment intensity (Hutto & Gilbert, ICWSM 2014)
+domain: computational social science
+roots: {src: upstream}
+data_roots: {gt: data}
+harness: harness
+config:
+  thresholds: {pos: 0.05, neg: -0.05}
+  gt_scale: 4.0
+tasks:
+  - {id: tweets, fn: "vader_adapter:evaluate", config: {corpus: tweets_GroundTruth.txt}, declared_inputs: ["gt:tweets_GroundTruth.txt"]}
+  - {id: movies, fn: "vader_adapter:evaluate", config: {corpus: movieReviewSnippets_GroundTruth.txt}, declared_inputs: ["gt:movieReviewSnippets_GroundTruth.txt"]}
+  - {id: amazon, fn: "vader_adapter:evaluate", config: {corpus: amazonReviewSnippets_GroundTruth.txt}, declared_inputs: ["gt:amazonReviewSnippets_GroundTruth.txt"]}
+  - {id: nyt, fn: "vader_adapter:evaluate", config: {corpus: nytEditorialSnippets_GroundTruth.txt}, declared_inputs: ["gt:nytEditorialSnippets_GroundTruth.txt"]}
+  - {id: examples, fn: "vader_adapter:examples", config: {}}
+claims:
+  # Table 4, VADER rows: Pearson r to ground truth (reported to 3 decimals) and overall F1 (2 decimals)
+  - {id: V-r-tweets,  statement: "VADER correlates r=0.881 with tweet ground truth",       kind: tolerance, metric: {task: tweets, key: r}, reference: {value: 0.881}, abs_tol: 0.0005, importance: 3, source: "Table 4; Sec. 4"}
+  - {id: V-r-movies,  statement: "VADER correlates r=0.451 with movie-review ground truth", kind: tolerance, metric: {task: movies, key: r}, reference: {value: 0.451}, abs_tol: 0.0005, importance: 2, source: "Table 4"}
+  - {id: V-r-amazon,  statement: "VADER correlates r=0.565 with product-review ground truth", kind: tolerance, metric: {task: amazon, key: r}, reference: {value: 0.565}, abs_tol: 0.0005, importance: 2, source: "Table 4"}
+  - {id: V-r-nyt,     statement: "VADER correlates r=0.492 with NYT-editorial ground truth", kind: tolerance, metric: {task: nyt, key: r}, reference: {value: 0.492}, abs_tol: 0.0005, importance: 2, source: "Table 4"}
+  - {id: V-f1-tweets, statement: "VADER 3-class F1=0.96 on tweets",  kind: tolerance, metric: {task: tweets, key: f1}, reference: {value: 0.96}, abs_tol: 0.005, importance: 3, source: "Table 4; Sec. 4"}
+  - {id: V-f1-movies, statement: "VADER 3-class F1=0.61 on movie reviews", kind: tolerance, metric: {task: movies, key: f1}, reference: {value: 0.61}, abs_tol: 0.005, importance: 1, source: "Table 4"}
+  - {id: V-f1-amazon, statement: "VADER 3-class F1=0.63 on product reviews", kind: tolerance, metric: {task: amazon, key: f1}, reference: {value: 0.63}, abs_tol: 0.005, importance: 1, source: "Table 4"}
+  - {id: V-f1-nyt,    statement: "VADER 3-class F1=0.55 on NYT editorials", kind: tolerance, metric: {task: nyt, key: f1}, reference: {value: 0.55}, abs_tol: 0.005, importance: 1, source: "Table 4"}
+  # Qualitative comparative claims (Sec. 4): VADER outperforms individual humans on tweet F1 (0.84)
+  - {id: V-f1-tweets-gt-human, statement: "VADER F1 on tweets exceeds individual human raters (0.84)", kind: threshold, metric: {task: tweets, key: f1}, reference: {value: 0.84}, margin: 0.0, expect: holds, importance: 3, source: "Sec. 4"}

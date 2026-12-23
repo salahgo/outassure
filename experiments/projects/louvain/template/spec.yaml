@@ -1,0 +1,21 @@
+project: louvain
+title: Louvain community detection (Blondel et al. 2008), python-louvain implementation
+domain: algorithms / network science
+roots: {src: upstream}
+harness: harness
+config:
+  lfr: {n: 1000, tau1: 3, tau2: 1.5, avg_degree: 10, min_community: 30, seed: 42}
+tasks:
+  - {id: karate, fn: "louvain_adapter:detect", config: {graph: karate, unweighted: true}, replicates: {min: 10, max: 200}, timeout: 60}
+  - {id: karate_w, fn: "louvain_adapter:detect", config: {graph: karate}, replicates: {min: 10, max: 200}, timeout: 60}
+  - {id: lesmis, fn: "louvain_adapter:detect", config: {graph: lesmis}, replicates: {min: 10, max: 200}, timeout: 60}
+  - {id: florentine, fn: "louvain_adapter:detect", config: {graph: florentine}, replicates: {min: 10, max: 200}, timeout: 60}
+  - {id: lesmis_res05, fn: "louvain_adapter:detect", config: {graph: lesmis, resolution: 0.5}, replicates: {min: 10, max: 200}, timeout: 60}
+  - {id: gen_mu01, fn: "louvain_adapter:gen_lfr", config: {mu: 0.1}, timeout: 60}
+  - {id: gen_mu04, fn: "louvain_adapter:gen_lfr", config: {mu: 0.4}, timeout: 60}
+  - {id: lfr_mu01, fn: "louvain_adapter:detect_lfr", config: {source: gen_mu01}, needs: [gen_mu01], replicates: {min: 10, max: 200}, timeout: 60}
+  - {id: lfr_mu04, fn: "louvain_adapter:detect_lfr", config: {source: gen_mu04}, needs: [gen_mu04], replicates: {min: 10, max: 200}, timeout: 60}
+  - {id: known_q, fn: "louvain_adapter:known_partition_q", timeout: 60}
+  - {id: dendro, fn: "louvain_adapter:dendrogram", config: {graph: lesmis}, replicates: {min: 10, max: 200}, timeout: 60}
+claims:
+  - {id: L-karate-Q, statement: "The Louvain method attains modularity 0.42 on Zachary's karate club", kind: reproduce, metric: {task: karate, key: q, range: [-0.5, 1.0]}, reference: {value: 0.42}, margin: 0.005, importance: 3, source: "Blondel et al. 2008, Table 1"}

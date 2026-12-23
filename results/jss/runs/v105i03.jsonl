@@ -1,0 +1,1 @@
+{"key": "ae7697f5b1515226979f", "version": "5.4.1", "exp": "script:v105i03.R", "mode": "full", "rep": 0, "status": "ok", "lines": 934, "sha": "4f366391cf682813124a", "wall_s": 730.93, "flags": [], "network": ["{sa_family=AF_INET, sin_port=htons(11306), sin_addr=inet_addr(\"127.0.0.1\")}, 16"], "stderr": null}
