@@ -238,7 +238,8 @@ def do_run(ix, names, inst, jobs):
 
 
 def install(ix, names):
-    """One library with the packages, their dependencies and suggestions, and the suggestions' dependencies; and placeholders for all of them."""
+    """One library with the packages, their dependencies and suggestions, and the suggestions' dependencies; and placeholders for all of them.
+    Returns the packages whose download failed for another reason than that the snapshot does not serve them."""
     lib = W / "lib"
     lib.mkdir(parents=True, exist_ok=True)
     need = sorted((set().union(*(closure(ix, [n]) | closure(ix, ix[n]["sug"]) for n in names)) - BASE) & set(ix))
@@ -265,7 +266,10 @@ def install(ix, names):
             except Exception as e:
                 err = repr(e)[:80]
                 time.sleep(5 * (k + 1))
+        if not err.startswith("<HTTPError"):
+            lost.append(p)
         return err
+    lost = []
     with ThreadPoolExecutor(12) as ex:
         for n, (p, r) in enumerate(zip(todo, ex.map(get, todo))):
             if r != "ok":
@@ -285,6 +289,7 @@ def install(ix, names):
     with ThreadPoolExecutor(8) as ex:
         list(ex.map(shadow, need))
     print("installed", sum((lib / p / "DESCRIPTION").exists() for p in need), "of", len(need), "shadows", len(list(sh.iterdir())))
+    return sorted(lost)
 
 
 def main():
@@ -306,8 +311,8 @@ def main():
         print(len(ix), len(frame), names[:8])
         return
     if a.what == "install":
-        install(ix, names)
-        return
+        lost = install(ix, names)
+        sys.exit(f"{len(lost)} downloads failed; run the command again" if lost else 0)
     lib = W / "lib"
     inst = {p.name for p in lib.iterdir() if (p / "DESCRIPTION").exists()}
     if a.what == "run":

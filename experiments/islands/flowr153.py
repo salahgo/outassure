@@ -111,6 +111,7 @@ def main():
         n, ref = len(q["certified"]), {i - 1 for i in q["refused"]}
         assert len(st[k]) == n, k
         sl, first = slices(k, st[k]), min(ref, default=n)
+        assert set(sl) == set(range(n)) and all(sl.values()), k  # a slice for every step
         ok = [not q["early"] and (i < first or (i not in ref and i in sl and not ref & set(sl[i]))) for i in range(n)]
         return {"sample": s, "package": r["package"], "topic": r["topic"], "certified": "".join("01"[o] for o in ok)}
     with ThreadPoolExecutor(jobs) as ex:

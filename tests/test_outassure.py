@@ -3,6 +3,8 @@ import itertools
 import math
 import os
 import random
+import sys
+from pathlib import Path
 
 import pytest
 
@@ -246,3 +248,17 @@ def test_an_affected_variable_is_not_recovered_by_overwriting_it():
     from outassure.islands import certify
     s = _infos({"names": {"x"}, "assigned": {"x"}, "refused": True}, {"names": {"<-", "x"}, "assigned": {"x"}, "clean": {"x"}}, {"names": {"print", "x"}})
     assert certify(s, set(), {}, set()) == [False] * 3
+
+
+def test_partial_recovery_counts_unchanged_output_from_the_first_refusal_on():
+    """Definitions of D154: step 2 is refused, step 3 changes, steps 4 and 6 are unchanged, step 5 prints in neither run; the rule certifies steps 4 and 7, and 7 is false."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments"))
+    import recovery as rv
+    r = rv.classify({"package": "p", "topic": "t", "reference": [2, 0, 3, 4, 0, 1, 10], "monitored": [2, 0, 1, 4, 0, 1, 90], "refused": [2], "differs": [3, 7], "certified": "1001001"})
+    r["rules"] = dict.fromkeys(rv.RULES, r["certified"])
+    assert (r["first"], r["group"], r["open"]) == (1, "mixed", [3, 5])
+    o = rv.recovery([r], rv.weights([r]))
+    assert (o["with_opportunity"], o["opportunity_steps"], o["opportunity_points"], o["frozen"]["recovered_steps"], o["frozen"]["recovered_points"], o["frozen"]["false_scripts"]) == (1, 2, 25, 1, 20, 1)
+    x = rv.received([r], "frozen")
+    assert (x["lines"], x["certified"], x["false"]) == (98, 96, 90)
+    assert rv.classify({**r, "differs": []})["group"] == "equal" and rv.classify({**r, "differs": [1, 3, 4, 6, 7]})["group"] == "all changed"

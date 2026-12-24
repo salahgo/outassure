@@ -1,7 +1,7 @@
 """Repeat six recorded CRAN packages from the download to the certificates and compare with the records (D146).
 
 The packages have small dependency sets; `wsyn` is the example of the paper, `pkgcache` contains the incorrect certificate of the final test.
-usage: check.py [PACKAGE...]     exit status 0 iff every comparison agrees.  Needs Docker, the R image, network for the downloads, about 1 GB.
+usage: check.py [PACKAGE...]     exit status 0 iff every comparison agrees; stops before any run if a download fails.  Needs Docker, the R image, network for the downloads, about 1 GB.
 """
 import json
 import sys
@@ -24,7 +24,9 @@ for d, f in SAMPLES:
     rec |= {(r["package"], r["topic"]): r for r in map(json.loads, open(cran.RES / d / "rows.jsonl")) if r["package"] in names}
     isl |= {(r["package"], r["topic"]): r for r in map(json.loads, open(steps.RES0 / f"{f}.jsonl")) if r["package"] in names}
 ix = cran.index()
-cran.install(ix, names)
+lost = cran.install(ix, names)
+if lost:
+    sys.exit(f"Download failed: {', '.join(lost)}.  Nothing was compared; run the command again, finished downloads are kept.")
 inst = {p.name for p in (cran.W / "lib").iterdir() if (p / "DESCRIPTION").exists()}
 P = {n: cran.Pkg(ix, n, inst) for n in names}
 topics = [(n, t) for n in names for t in P[n].topics()]

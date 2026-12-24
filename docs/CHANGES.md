@@ -1,6 +1,6 @@
 # Changes after protocols had been fixed
 
-The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Identifiers run from D140 to D153; the article refers to D143 A3. *A1, A2, ...* are amendments.
+The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Identifiers run from D140 to D154; the article refers to D143 A3. *A1, A2, ...* are amendments.
 Terms of these notes: *shadow* = placeholder; *flag* = missing-dependency event; *guarded* = monitored incomplete environment; *island* = step certified by the dependency-aware level only; *round* = stage of the study.
 The dates come from the development repository, whose history is not part of this package.
 
@@ -162,3 +162,13 @@ The dates come from the development repository, whose history is not part of thi
 - **flowR as bound on reads.** Coverage 18.4, 27.3 and 23.2 % on samples B to D, false certificates for 12, 12 and 2 scripts; the frozen versions had 26.7, 38.0 and 26.6 % and 8, 4 and 1. In no single test is the difference in coverage significant. Of the 22 scripts written against our rules, 7 receive a false certificate.
 - **Monitor corrected.** Refusals below any path that begins with `/lib` were ignored, also for a project in `/library`. Only the library directories of the image are ignored now. No recorded result is affected.
 - **Text corrected.** The reference environment lacks at least one suggested or required package for 51 of 1,478 packages. Exports of a missing package are part of the frame only if the step names the package together with `library` or `require`. Methods are S3 methods.
+
+## D154 (2026-12-24) Partial recovery, lines a user receives, incomplete environments, for version 1.3.0 (retrospective; no earlier record changed)
+- The definitions were written down before the computations. All numbers come from the recorded runs; they were recomputed with separate code.
+- **Partial recovery.** The groups of D153 use the default run, whereas certificates compare the monitored with the complete run. The monitored output differs in 120, 82 and 84 scripts of tests 1 to 3. In 6, 9 and 20 of them some output from the first refused step on is unchanged (1.1, 3.2 and 5.3 points of coverage). The frozen versions certify part of it in 3, 4 and 5 scripts, the strict rule in 0, 1 and 2, the flowR-based rule in 3, 3 and 5. Of the 3, 3 and 7 scripts that end normally by default, 1, 2 and 0 gained.
+- **Lines a user receives.** Coverage counts lines of the complete run. In the final test the monitored runs print 13,179 lines; 4,756 lie in certified steps, and 3,363 of these in the one step with a false certificate, which prints 15 lines in the complete run. Mean over packages: 48 % certified, 0.2 % falsely.
+- **Falsely certified steps of tests 1 and 2.** 32 of 36 stop with an error in the monitored run only and print nothing; the complete run prints in 26 of them. The other 4, in 4 scripts of test 1, show no error, like the one of test 3.
+- **Incomplete environments.** 16 of the 51 packages are among the 327 with requesting scripts, 8 have altered output, 5 without a message; 1, 5 and 3 are in tests 1 to 3. Without them altered output occurs in 4.1 % and without a message in 2.2 % of the packages, and the final test has a coverage of 25.0 % and a gain of 14.6 points (7.4-22.8). The numbers of false certificates do not change.
+- **Interval corrected.** The interval for the 11 altered among 197 scripts treated scripts as independent. With resampled packages it is 2.1-11.2 %.
+- **Statement of the article corrected.** The slices of flowR cover only some of the mechanisms of D153: the flowR-based rule fails on 7 of the 20 scripts on which the rules of the study fail.
+- **`make cran-check`.** If a download fails, the command now stops with a message. Before, it went on with an incomplete library and reported differences that come from the missing packages. No recorded result is affected.

@@ -53,8 +53,8 @@ R projects (Journal of Statistical Software): `frame.py`, `enrol.py 20`, `run.py
 `results/audit149/` holds their records. They need the runs of all four samples in the work directory: `cran/unscreened.py` (default runs of scripts that had not been selected), `islands/prefix149.py`, `jss/prefix149.py` (prefixes without echo), `islands/audit149.py` (correct and false lines, alternative rules, frozen versions of tests 1 and 2), `islands/audit150.py` (kinds of altered output, unfiltered comparison, overlap), `islands/witness.py`
 (causes of failures). `islands/boundary.py` (controlled scripts) needs only the R image.
 
-## 7. Retrospective analyses of version 1.2.0
-`results/audit152/` and `results/audit153/` hold their records. Most need the work directory of all four samples and the R image. Run in this order, in `experiments/islands/`:
+## 7. Retrospective analyses of versions 1.2.0 and 1.3.0
+`results/audit152/`, `results/audit153/` and, for version 1.3.0, `results/audit154/` hold their records. Most need the work directory of all four samples and the R image. Run in this order, in `experiments/islands/`:
 
 | Script | What it does | Result |
 |---|---|---|
@@ -65,6 +65,8 @@ R projects (Journal of Statistical Software): `frame.py`, `enrol.py 20`, `run.py
 | `origin153.py` | per script: refused, certified, printing and differing steps, from the recorded runs; `macros.py` computes the origin of the gain and the numbers on covered scripts from it | `steps.jsonl` |
 | `adversarial153.py --write` | scripts written against the rules; needs only the image, and the library of the study or of `make cran-check` for its last case | `adversarial.json` |
 | `flowr153.py`, then `flowr153.py --against` | the static slices of flowR 2.17.23 as bound on reads, on the samples and on the scripts of `adversarial153.py`; uses the public image of flowR (0.7 GB), about ten minutes | `flowr.jsonl`, `flowr_against.json` |
+| `strict154.py` | steps certified by the strict rule, and the falsely certified steps of the three tests with their errors, from the recorded runs | `strict.jsonl`, `false_steps.json` |
+| `../recovery.py` | partial recovery, printed lines in certified steps, results without incomplete environments; needs only the records and is part of `make verify` | `summary.json` |
 | `idioms153.py` | counts constructs in the R scripts of the screened JSS articles; needs the downloads of `experiments/jss/enrol.py` | `idioms.json` |
 
 Dates printed by some scripts differ between runs of different days, so counts of agreeing scripts can differ slightly.
@@ -74,4 +76,4 @@ The runs of the Python projects (`run.py`, `restricted.py`, `fine_inherit.py`, `
 that permits redistribution. The package contains the sources and commits (`experiments/projects/*/case.yaml`), the adapters, the scripts and the records of every run. These scripts are provided for inspection.
 
 ## What was tested
-Steps 1 to 4 and `make limits-check` were run from a fresh copy of this package, step 1 also in a clean container. Of step 7, `origin153.py`, `adversarial153.py`, `flowr153.py` and `idioms153.py` were repeated from a copy with the work directory of the study. The rest of steps 5 to 7 was run for the study but not repeated for the release.
+Steps 1 to 4 and `make limits-check` were run from a fresh copy of this package, step 1 also in a clean container. Of step 7, `origin153.py`, `strict154.py`, `adversarial153.py`, `flowr153.py` and `idioms153.py` were repeated from a copy with the work directory of the study. The rest of steps 5 to 7 was run for the study but not repeated for the release.

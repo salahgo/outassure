@@ -29,7 +29,10 @@ The article and the code use different names:
 | certified share of printed lines in the final test, observational / dependency-aware, **mean over packages** | 11 % / 27 % |
 | the same, **pooled over all lines** (a few scripts with very long output dominate) | 2 % / 8 % |
 | the same, crediting only steps in which every line could be compared and is equal, mean over packages | 10.5 % / 24.6 % |
-| origin of the gain of 15.3 points in the final test | 12.1 in scripts whose output the missing packages do not change, 3.0 in scripts that fail by default, 0.2 in scripts with altered output |
+| the same, without the packages whose complete environment could not be installed completely, mean over packages | 10.5 % / 25.0 % |
+| origin of the gain of 15.3 points in the final test, by the run in a default installation | 12.1 in scripts with unaltered output, 3.0 in scripts that fail, 0.2 in scripts that end normally with altered output (1 of these 34 gained, and its certificate is the false one) |
+| recovery of correct output next to changed output | in the final test the monitored output of 84 scripts differs from the complete run; 20 of them have unchanged output after the first refusal, and part of it was certified in 5; in all three tests 12 of 35 |
+| printed lines of the monitored runs in the final test | 4,756 of 13,179 lie in certified steps, 3,363 of these in the one step with a false certificate; mean over packages 48 % certified, 0.2 % falsely |
 | scripts of the three tests that end normally by default | 24 % (106 of 443) have altered output; 5.6 % (11 of 197) if every line that the monitored run prints is certified, 10 of them because further lines are missing |
 | scripts with an incorrect dependency-aware certificate in the final test | 1 of 240; 1 of the 70 that gained certificates |
 
@@ -77,7 +80,8 @@ make verify
   - prints an object of a class that the script never shows, reads a mutable object under another name, or follows a step that ends the interpreter in the complete environment only (`results/audit149/boundary.json`).
 
   The list is not complete. The samples contain no certified step that lists loaded packages, so the measured error rates do not cover such code.
-- The dependency-aware level was tested on documentation examples and for missing packages only, not for missing data files.
+- The dependency-aware level was tested on documentation examples and for missing packages only, not for missing data files. Whether its certificates help people who take over software was not studied.
+- For 51 of the 1,478 CRAN packages the complete environment lacks a suggested or required package that could not be installed; "complete" means as complete as the installation.
 - A step on which the analysis abstains can have printed output in the complete environment even if it prints nothing here.
 - A program that prints the resolved path of a missing package prints another path without a refusal, because placeholders are mounted in another directory. Do not mount a project below the system directories listed as `BASE_IMAGE` in `src/outassure/record.py`: refusals there are ignored.
 - The step runner inspects variables and thereby forces delayed values, which can change later output. No effect was found on 925 scripts, but a constructed script does change (`results/audit152/delayed.json`). Certificates concern executions under this runner.

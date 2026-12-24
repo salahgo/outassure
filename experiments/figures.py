@@ -52,8 +52,8 @@ def main():
     n = t["packages"]
     pc = lambda q, d=1: f"{100 * q:.{d}f}"  # noqa: E731
     num = lambda q: f"{q:,}".replace(",", "{,}")  # noqa: E731
-    # --- outcomes: 180 x 60 mm, two panels --------------------------------------------------------
-    fig, (a, b) = plt.subplots(1, 2, figsize=(180 * MM, 66 * MM), gridspec_kw={"width_ratios": [1.25, 1], "wspace": .43, "left": .2, "right": .985, "top": .8, "bottom": .18})
+    # --- outcomes: 180 x 58 mm, two panels --------------------------------------------------------
+    fig, (a, b) = plt.subplots(1, 2, figsize=(180 * MM, 58 * MM), gridspec_kw={"width_ratios": [1.25, 1], "wspace": .43, "left": .2, "right": .985, "top": .772, "bottom": .205})
     for y, k, c, mk, fl, lab in ((3, t["packages_beyond"], UNCE, "D", True, "reference requests\noptional content"), (2, t["failed_packages"], UNCE, "s", True, "default run fails"),
                                  (1, t["silent_packages"], CONS, "o", True, "altered output,\nnormal exit"), (0, t["no_notice"], VIOL, "o", False, "of these, no missing-\npackage message")):
         forest(a, y, k, n, c, mk, f"{k}  ({100 * k / n:.1f}%)", fl, .7)
@@ -77,12 +77,12 @@ def main():
              bbox_to_anchor=(-.03, .97), ncol=2, handlelength=1.6, columnspacing=1.2, borderpad=0)
     clean(b)
     save(fig, "fig_prevalence")
-    # --- rules: 180 x 78 mm, two aligned dot plots --------------------------------------------------
+    # --- rules: 180 x 70 mm, two aligned dot plots --------------------------------------------------
     A = json.loads((AD / "variants.json").read_text())
     v = {x["name"]: x for x in A["variants"]}
     seq = [("observation", "completed steps before the first refusal"), ("base only", "base R only after a refusal (post hoc)"), ("strict", "strict print rule (post hoc)"), ("final", "final version of the analysis"), ("+ methods", "without: callers of missing methods"),
            ("+ exports", "also without: missing methods"), ("+ files", "also without: exports of missing packages"), ("+ state", "also without: files"), ("variables", "program variables only")]
-    fig, (a, b) = plt.subplots(1, 2, figsize=(180 * MM, 78 * MM), sharey=True, gridspec_kw={"width_ratios": [1.35, 1], "wspace": .07, "left": .32, "right": .985, "top": .83, "bottom": .14})
+    fig, (a, b) = plt.subplots(1, 2, figsize=(180 * MM, 70 * MM), sharey=True, gridspec_kw={"width_ratios": [1.35, 1], "wspace": .07, "left": .32, "right": .985, "top": .81, "bottom": .156})
     for i, (k, _) in enumerate(seq):
         y = len(seq) - 1 - i
         x, z, w = 100 * v[k]["issued"][0], 100 * v[k]["correct"][0], v[k]["wrong_scripts"]
@@ -128,7 +128,7 @@ def main():
           f"Generated programs & check & -- & {s0['generated']['n']} & {s0['generated']['n']} & {s0['generated']['shadow_flagged']} \\\\", r"\bottomrule", r"\end{tabular}"]
     (M / "tab_corpora.tex").write_text("\n".join(L) + "\n")
     Y = json.loads((AD / "yield.json").read_text())
-    L = [r"\begin{tabular}{@{}llrrrrrrrrr@{}}", r"\toprule", r" & & \multicolumn{5}{c}{Coverage (\% of lines)} & \multicolumn{2}{c}{False, all} & \multicolumn{2}{c}{False, additional coverage} \\",
+    L = [r"\begin{tabular}{@{}llrrrrrrrrr@{}}", r"\toprule", r" & & \multicolumn{5}{c}{Coverage (\% of lines)} & \multicolumn{2}{c}{False certificate} & \multicolumn{2}{c}{False, if coverage was added} \\",
          r"Test & Sample & Completed- & Issued & Gain (95\,\% & Without & Unchanged & Scripts & Packages & Scripts & Packages (95\,\% \\", r" & & step baseline & & interval) & detected errors & steps & & & & interval, \%) \\", r"\midrule"]
     for i, (k, c) in enumerate((("one", "B"), ("two", "C"), ("three", "D")), 1):
         q, y = I[k], Y[c]
