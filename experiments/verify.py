@@ -15,7 +15,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parents[1]
 E = R / "experiments"
-OUT = [R / "paper" / f for f in ("numbers.tex", "tab_corpora.tex", "tab_tests.tex", "tab_samples.tex", "tab_ablation.tex", "tab_boundary.tex", "tab_cases.tex")]
+OUT = [R / "paper" / f for f in ("numbers.tex", "tab_corpora.tex", "tab_tests.tex", "tab_origin.tex", "tab_rules.tex", "tab_samples.tex", "tab_ablation.tex", "tab_boundary.tex", "tab_cases.tex")]
 SUM = [R / "results" / f for f in ("cran/summary.json", "cran/skip400/summary.json", "cran/skip800/summary.json", "cran/skip1200/summary.json", "cran/pooled.json")]
 
 

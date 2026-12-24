@@ -103,6 +103,13 @@ def test_refusal_through_an_alias_is_flagged():
     assert sandbox.flagged(tr) == ["/tmp/t/data/v.csv"]
 
 
+def test_directories_of_the_base_image_are_matched_as_directories():
+    """D153: the prefix "/lib" also matched "/library", so refusals of a project mounted there were ignored."""
+    for p, n in (("/library/data.csv", 1), ("/libdata/x", 1), ("/lib/x86_64-linux-gnu/libc.so.6", 0), ("/lib64/ld-linux-x86-64.so.2", 0), ("/usr/lib/R/x", 0)):
+        tr = parse(['1 write(1<pipe:[7]>, "ab", 2) = 2\n', f'1 openat(AT_FDCWD</w>, "{p}", O_RDONLY) = -1 EACCES (Permission denied)\n', '1 write(1<pipe:[7]>, "cd", 2) = 2\n'], "/w")
+        assert len(sandbox.flagged(tr)) == n and tr.certified == (2 if n else 4), p
+
+
 def test_certified_prefix_counts_only_writes_finished_before_the_first_refusal():
     head = '1 write(1<pipe:[7]>, "ab", 2) = 2\n'
     lines = [head, '1 write(2<pipe:[8]>, "err", 3) = 3\n', '2 openat(AT_FDCWD</w>, "x", O_RDONLY <unfinished ...>\n',

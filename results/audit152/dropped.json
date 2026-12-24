@@ -1,0 +1,94 @@
+{
+ "scripts": 926,
+ "other_steps": 0,
+ "A": {
+  "scripts": 293,
+  "scripts_with_dropped_access": 0,
+  "scripts_changed": 0,
+  "packages_changed": 0,
+  "steps_lost": 0,
+  "steps_lost_with_output": 0,
+  "lines_lost": 0,
+  "coverage_old": 0.2679828112033188,
+  "coverage_new": 0.2679828112033188,
+  "false_scripts_old": 0,
+  "false_scripts_new": 0
+ },
+ "B": {
+  "scripts": 181,
+  "scripts_with_dropped_access": 0,
+  "scripts_changed": 0,
+  "packages_changed": 0,
+  "steps_lost": 0,
+  "steps_lost_with_output": 0,
+  "lines_lost": 0,
+  "coverage_old": 0.1915432649191128,
+  "coverage_new": 0.1915432649191128,
+  "false_scripts_old": 0,
+  "false_scripts_new": 0
+ },
+ "C": {
+  "scripts": 212,
+  "scripts_with_dropped_access": 0,
+  "scripts_changed": 0,
+  "packages_changed": 0,
+  "steps_lost": 0,
+  "steps_lost_with_output": 0,
+  "lines_lost": 0,
+  "coverage_old": 0.2780733899167344,
+  "coverage_new": 0.2780733899167344,
+  "false_scripts_old": 0,
+  "false_scripts_new": 0
+ },
+ "D": {
+  "scripts": 240,
+  "scripts_with_dropped_access": 1,
+  "scripts_changed": 1,
+  "packages_changed": 1,
+  "steps_lost": 1,
+  "steps_lost_with_output": 1,
+  "lines_lost": 1,
+  "coverage_old": 0.26578028624867267,
+  "coverage_new": 0.2656564165595856,
+  "false_scripts_old": 1,
+  "false_scripts_new": 1
+ },
+ "all": {
+  "scripts": 926,
+  "scripts_with_dropped_access": 1,
+  "scripts_changed": 1,
+  "packages_changed": 1,
+  "steps_lost": 1,
+  "steps_lost_with_output": 1,
+  "lines_lost": 1,
+  "coverage_old": 0.25476552496030097,
+  "coverage_new": 0.25473006019454575,
+  "false_scripts_old": 1,
+  "false_scripts_new": 1
+ },
+ "changed": [
+  {
+   "sample": "D",
+   "package": "HH",
+   "topic": "latex.array",
+   "lines": 13,
+   "old": 13,
+   "new": 12,
+   "access_missed": [
+    8
+   ],
+   "lost": [
+    [
+     8,
+     1,
+     [
+      "[1] TRUE"
+     ]
+    ]
+   ],
+   "gained": 0,
+   "false_old": 0,
+   "false_new": 0
+  }
+ ]
+}

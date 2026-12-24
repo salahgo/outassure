@@ -3,7 +3,7 @@ import json
 import os
 from pathlib import Path
 
-os.environ.setdefault("SOURCE_DATE_EPOCH", "1798675200")  # fixed date in the files: rebuilding changes nothing
+os.environ.setdefault("SOURCE_DATE_EPOCH", "1798070400")  # fixed date in the files: rebuilding changes nothing
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -53,14 +53,14 @@ def main():
     pc = lambda q, d=1: f"{100 * q:.{d}f}"  # noqa: E731
     num = lambda q: f"{q:,}".replace(",", "{,}")  # noqa: E731
     # --- outcomes: 180 x 60 mm, two panels --------------------------------------------------------
-    fig, (a, b) = plt.subplots(1, 2, figsize=(180 * MM, 66 * MM), gridspec_kw={"width_ratios": [1.25, 1], "wspace": .4, "left": .215, "right": .985, "top": .8, "bottom": .18})
+    fig, (a, b) = plt.subplots(1, 2, figsize=(180 * MM, 66 * MM), gridspec_kw={"width_ratios": [1.25, 1], "wspace": .43, "left": .2, "right": .985, "top": .8, "bottom": .18})
     for y, k, c, mk, fl, lab in ((3, t["packages_beyond"], UNCE, "D", True, "reference requests\noptional content"), (2, t["failed_packages"], UNCE, "s", True, "default run fails"),
-                                 (1, t["silent_packages"], CONS, "o", True, "altered output,\nnormal exit"), (0, t["no_notice"], VIOL, "o", False, "of these, without\na notice")):
+                                 (1, t["silent_packages"], CONS, "o", True, "altered output,\nnormal exit"), (0, t["no_notice"], VIOL, "o", False, "of these, no missing-\npackage message")):
         forest(a, y, k, n, c, mk, f"{k}  ({100 * k / n:.1f}%)", fl, .7)
         a.text(-.02, y, lab, transform=a.get_yaxis_transform(), ha="right", va="center", fontsize=8, linespacing=1.0)
     a.set_yticks([])
     a.set_ylim(-.6, 3.6)
-    a.set_xlim(0, 31)
+    a.set_xlim(0, 33)
     a.set_xlabel("packages with at least one such script (%)")
     a.set_title(f"(a) Samples A\u2013D pooled, {n:,} packages", loc="left", fontweight="bold", pad=17)
     clean(a)
@@ -68,19 +68,19 @@ def main():
         y = 3 - i
         forest(b, y + .16, q["silent_packages"], q["packages"], CONS, "o", f"{q['silent_packages']}/{q['packages']}", True, .15)
         forest(b, y - .18, q["no_notice"], q["packages"], VIOL, "o", f"{q['no_notice']}/{q['packages']}", False, .15)
-    b.set_yticks(range(4), ["D", "C", "B", "A (notice rule\ndefined here)"])
+    b.set_yticks(range(4), ["D", "C", "B", "A (message\nrule set)"])
     b.set_ylim(-.6, 3.6)
     b.set_xlim(0, 10)
     b.set_xlabel("packages (%)")
     b.set_title("(b) By sample", loc="left", fontweight="bold", pad=17)
-    b.legend([Line2D([], [], color=CONS, marker="o", ms=5, lw=1.3), Line2D([], [], color=VIOL, marker="o", mfc="white", ms=5, lw=1.3)], ["altered output", "without a notice"], frameon=False, fontsize=8, loc="lower left",
+    b.legend([Line2D([], [], color=CONS, marker="o", ms=5, lw=1.3), Line2D([], [], color=VIOL, marker="o", mfc="white", ms=5, lw=1.3)], ["altered output", "no such message"], frameon=False, fontsize=8, loc="lower left",
              bbox_to_anchor=(-.03, .97), ncol=2, handlelength=1.6, columnspacing=1.2, borderpad=0)
     clean(b)
     save(fig, "fig_prevalence")
     # --- rules: 180 x 78 mm, two aligned dot plots --------------------------------------------------
     A = json.loads((AD / "variants.json").read_text())
     v = {x["name"]: x for x in A["variants"]}
-    seq = [("observation", "completed steps before the first refusal"), ("base only", "base R only after a refusal (post hoc)"), ("strict", "strict print rule (post hoc)"), ("final", "final version"), ("+ methods", "without: callers of missing methods"),
+    seq = [("observation", "completed steps before the first refusal"), ("base only", "base R only after a refusal (post hoc)"), ("strict", "strict print rule (post hoc)"), ("final", "final version of the analysis"), ("+ methods", "without: callers of missing methods"),
            ("+ exports", "also without: missing methods"), ("+ files", "also without: exports of missing packages"), ("+ state", "also without: files"), ("variables", "program variables only")]
     fig, (a, b) = plt.subplots(1, 2, figsize=(180 * MM, 78 * MM), sharey=True, gridspec_kw={"width_ratios": [1.35, 1], "wspace": .07, "left": .32, "right": .985, "top": .83, "bottom": .14})
     for i, (k, _) in enumerate(seq):
@@ -96,7 +96,7 @@ def main():
         b.text(w + 4.5, y, str(w), va="center", fontsize=8)
     u = 100 * A["unchanged"][0]
     a.axvline(u, color=INK, lw=.8, ls=(0, (4, 3)), zorder=0)
-    a.text(u - .8, len(seq) - 1.5, "unchanged\nsteps", ha="right", va="center", fontsize=8, bbox={"fc": "white", "ec": "none", "pad": .8})
+    a.text(u - .8, len(seq) - 1.5, f"unchanged\nsteps {u:.1f}", ha="right", va="center", fontsize=8, bbox={"fc": "white", "ec": "none", "pad": .8})
     a.set_yticks(range(len(seq)), [s[1] for s in seq][::-1])
     a.set_ylim(-.6, len(seq) - .4)
     a.set_xlim(0, 80)
@@ -129,7 +129,7 @@ def main():
     (M / "tab_corpora.tex").write_text("\n".join(L) + "\n")
     Y = json.loads((AD / "yield.json").read_text())
     L = [r"\begin{tabular}{@{}llrrrrrrrrr@{}}", r"\toprule", r" & & \multicolumn{5}{c}{Coverage (\% of lines)} & \multicolumn{2}{c}{False, all} & \multicolumn{2}{c}{False, additional coverage} \\",
-         r"Test & Sample & Completed & Conditional & Gain (95\,\% & Correct & Unchanged & Scripts & Packages & Scripts & Packages (95\,\% \\", r" & & steps & certificates & interval) & only & steps & & & & interval, \%) \\", r"\midrule"]
+         r"Test & Sample & Completed- & Issued & Gain (95\,\% & Without & Unchanged & Scripts & Packages & Scripts & Packages (95\,\% \\", r" & & step baseline & & interval) & detected errors & steps & & & & interval, \%) \\", r"\midrule"]
     for i, (k, c) in enumerate((("one", "B"), ("two", "C"), ("three", "D")), 1):
         q, y = I[k], Y[c]
         g = y["gain_issued"]

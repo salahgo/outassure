@@ -1,0 +1,12 @@
+{
+ "script": "n <- 0\ndelayedAssign(\"z\", { n <<- n + 1; 1 })\nf <- function(a) if (FALSE) z\nf(1)\nprint(n)\n",
+ "inspected": [
+  "[1] 1"
+ ],
+ "uninspected": [
+  "[1] 0"
+ ],
+ "ordinary": [
+  "[1] 0"
+ ]
+}

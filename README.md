@@ -6,8 +6,19 @@ This package accompanies the article *Certifying Research Software Outputs with 
 
 ## How it works
 1. Every missing file is represented by a *placeholder* with the original name, size and time that refuses to be read. A system-call trace records each refused read.
-2. **Observational level.** Everything printed before the first refused read is certified. No method that only observes executions can soundly certify more.
-3. **Dependency-aware level** (R scripts). Later steps that the missing content cannot have influenced are certified as well. This is sound if the reads and writes of the steps are bounded correctly.
+2. **Observational level.** Everything printed before the first refused read is certified. No method that only observes executions can certify more for every program, unless one of its runs receives the true content of the first refused file.
+3. **Dependency-aware level** (R scripts). Later steps that the missing content cannot have influenced are certified as well. This is sound if the reads and writes of the steps are bounded correctly. **For R they often are not, so these certificates can be wrong; see [Limitations](#limitations).**
+
+The article and the code use different names:
+
+| Article | Code and records |
+|---|---|
+| placeholder; monitored environment | shadow; `guarded` |
+| missing package; present package | absent; shipped |
+| certified prefix | observational level, `prefix` |
+| conditional step certificate | dependency-aware level, island, `ok` |
+| affected step | exposed step |
+| false certificate | wrong, incorrect |
 
 ## Main results
 | | |
@@ -17,6 +28,9 @@ This package accompanies the article *Certifying Research Software Outputs with 
 | false certificates for output before the first refusal | 0 in 880 runs with such output; only 156 of these contain program output other than echoed source code |
 | certified share of printed lines in the final test, observational / dependency-aware, **mean over packages** | 11 % / 27 % |
 | the same, **pooled over all lines** (a few scripts with very long output dominate) | 2 % / 8 % |
+| the same, crediting only steps in which every line could be compared and is equal, mean over packages | 10.5 % / 24.6 % |
+| origin of the gain of 15.3 points in the final test | 12.1 in scripts whose output the missing packages do not change, 3.0 in scripts that fail by default, 0.2 in scripts with altered output |
+| scripts of the three tests that end normally by default | 24 % (106 of 443) have altered output; 5.6 % (11 of 197) if every line that the monitored run prints is certified, 10 of them because further lines are missing |
 | scripts with an incorrect dependency-aware certificate in the final test | 1 of 240; 1 of the 70 that gained certificates |
 
 ## Quick start
@@ -34,6 +48,7 @@ make verify
 | `make proofs` | checks the Lean development and its axioms | [elan](https://github.com/leanprover/elan), 5 GB for Mathlib | 10 min or more |
 | `make images` | builds the container images | Docker, Linux | 10 min or more |
 | `make sample-check` | runs 40 generated programs end to end and compares with an independent evaluator | images | 1 min |
+| `make limits-check` | runs the scripts that show known limits, and checks that they behave as recorded | images | 1 min |
 | `make cran-check` | downloads six sampled CRAN packages, repeats all their runs and certificates, compares with the records | images, network, 1 GB | 3 min |
 
 [docs/REPRODUCING.md](docs/REPRODUCING.md) explains how to repeat the complete CRAN samples and the study of R projects, and which part cannot be repeated from this package alone.
@@ -54,7 +69,21 @@ make verify
 ## Limitations
 - The dependency-aware level can be wrong: its premises failed for some scripts in each of three tests, mostly because a read was missed. Use the observational level where a guarantee is needed.
 - Certificates presuppose a deterministic program that does not inspect attributes of missing files other than name, kind, size and time. Permission bits are not reproduced.
-- Known cases in which the dependency-aware level issues a false certificate without noticing: an object of a class that the script never shows, a mutable object that is changed under one name and read under another, and a step that ends the interpreter in the complete environment only. Scripts with these patterns are outside the supported use (`results/audit149/boundary.json`).
+- **The dependency-aware level is unsound for R, and ordinary code can defeat it without any sign.** 20 of 22 scripts written against its rules receive a false certificate (`experiments/islands/adversarial153.py`, `make limits-check`). After a package was refused, do not trust a certificate for a step that
+  - lists loaded or attached packages, for example `sessionInfo()` as last line, or asks for registered methods;
+  - uses a formula, expression, connection or function that was stored earlier, or calls a function of the script by its name in a string;
+  - calls a function that a missing package would have masked, if the package was attached by a variable, as in `for (p in pkgs) library(p, character.only = TRUE)`;
+  - depends on options, on a state inside a package, on a present package that is attached only in the complete environment, or on S4 methods of the missing package;
+  - prints an object of a class that the script never shows, reads a mutable object under another name, or follows a step that ends the interpreter in the complete environment only (`results/audit149/boundary.json`).
+
+  The list is not complete. The samples contain no certified step that lists loaded packages, so the measured error rates do not cover such code.
+- The dependency-aware level was tested on documentation examples and for missing packages only, not for missing data files.
+- A step on which the analysis abstains can have printed output in the complete environment even if it prints nothing here.
+- A program that prints the resolved path of a missing package prints another path without a refusal, because placeholders are mounted in another directory. Do not mount a project below the system directories listed as `BASE_IMAGE` in `src/outassure/record.py`: refusals there are ignored.
+- The step runner inspects variables and thereby forces delayed values, which can change later output. No effect was found on 925 scripts, but a constructed script does change (`results/audit152/delayed.json`). Certificates concern executions under this runner.
+- `experiments/islands/island_study.py` records file calls only if the trace shows an absolute path or the working directory. Calls such as `unlink` and `rename` with a relative path are missed, so a step that depends on them can be certified wrongly. With calls that have a relative path recorded, 1 step in 926 scripts changes its status; its output was equal. The recorder is left as it was in the three tests, so that they can be repeated.
+- Output that child processes or compiled code write directly is not captured by the step runner.
+- This is the software of a study. There is no command for arbitrary scripts; `experiments/islands/island_study.py` shows how a script is run, classified and judged.
 - The proofs cover the definitions, not this code.
 - Linux only. Run as an ordinary user: `root` ignores permission bits, which disables placeholders.
 

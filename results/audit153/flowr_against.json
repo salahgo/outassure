@@ -1,0 +1,112 @@
+[
+ {
+  "case": "search()",
+  "ours": "-x",
+  "flowr": "--"
+ },
+ {
+  "case": "sessionInfo()",
+  "ours": "-x",
+  "flowr": "--"
+ },
+ {
+  "case": ".packages()",
+  "ours": "-x",
+  "flowr": "--"
+ },
+ {
+  "case": "loadedNamespaces()",
+  "ours": "-x",
+  "flowr": "-x"
+ },
+ {
+  "case": "isNamespaceLoaded()",
+  "ours": "-x",
+  "flowr": "-x"
+ },
+ {
+  "case": "query of a registered S3 method",
+  "ours": "-x",
+  "flowr": "-x"
+ },
+ {
+  "case": "library() over a vector of names, masked function",
+  "ours": "c-x",
+  "flowr": "c--"
+ },
+ {
+  "case": "formula stored before its variable is affected",
+  "ours": "ccc-x",
+  "flowr": "ccc-x"
+ },
+ {
+  "case": "stored expression",
+  "ours": "c-x",
+  "flowr": "c--"
+ },
+ {
+  "case": "function of the script named in a string",
+  "ours": "c-x",
+  "flowr": "c--"
+ },
+ {
+  "case": "function of the script stored in a list",
+  "ours": "c-x",
+  "flowr": "c--"
+ },
+ {
+  "case": "position of an open connection",
+  "ours": "c-x",
+  "flowr": "c--"
+ },
+ {
+  "case": "state inside a present package",
+  "ours": "-x",
+  "flowr": "-x"
+ },
+ {
+  "case": "present package attached in the reference only",
+  "ours": "-x",
+  "flowr": "--"
+ },
+ {
+  "case": "options set by a function of a present package",
+  "ours": "-x",
+  "flowr": "-x"
+ },
+ {
+  "case": "options set by attaching the missing package",
+  "ours": "-x",
+  "flowr": "--"
+ },
+ {
+  "case": "S4 method of the missing package",
+  "ours": "c-x",
+  "flowr": "c-x"
+ },
+ {
+  "case": "file in the parent directory",
+  "ours": "-x",
+  "flowr": "--"
+ },
+ {
+  "case": "file in shared memory",
+  "ours": "-x",
+  "flowr": "--"
+ },
+ {
+  "case": "query of the kind of random generator",
+  "ours": "-x",
+  "flowr": "--"
+ },
+ {
+  "case": "objects()",
+  "ours": "--",
+  "flowr": "--"
+ },
+ {
+  "case": "output of a child process",
+  "ours": "--c",
+  "flowr": "--c"
+ }
+]

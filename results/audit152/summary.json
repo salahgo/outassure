@@ -1,0 +1,1209 @@
+{
+ "A": {
+  "scripts": 293,
+  "packages": 61,
+  "runner": {
+   "same_steps": 293,
+   "eligible": 293,
+   "fully_stable": 270,
+   "agree": 293,
+   "agree_packages": 61,
+   "differ": {
+    "reference": 0,
+    "monitored": 0,
+    "refusals": 0
+   },
+   "same_day": {
+    "eligible": 293,
+    "agree": 291
+   },
+   "false_raw_records": 0,
+   "raw_records_other_verdict": 0,
+   "length_varies_raw": 0,
+   "false_against_bare": 1,
+   "plain_eligible": 293,
+   "plain": {
+    "equal": 293
+   },
+   "agreeing": {
+    "completed": [
+     0.15040116932942696,
+     0.08978530880539456,
+     0.21910802533078366
+    ],
+    "issued": [
+     0.2679828112033188,
+     0.18151417806813785,
+     0.35826250290003137
+    ],
+    "false_scripts": 0
+   }
+  },
+  "accounting": {
+   "recorded": {
+    "issued": 5806,
+    "wrong_lines": 0,
+    "open_lines": 211,
+    "full_lines": 2467,
+    "wrong_steps": 0,
+    "steps_out": 291,
+    "steps_length_varies": 0,
+    "steps_partial": 16,
+    "steps_full": 275,
+    "steps_reference_silent": 0,
+    "false_scripts": 0
+   },
+   "three": {
+    "issued": 5806,
+    "wrong_lines": 0,
+    "open_lines": 211,
+    "full_lines": 2467,
+    "wrong_steps": 0,
+    "steps_out": 291,
+    "steps_length_varies": 0,
+    "steps_partial": 16,
+    "steps_full": 275,
+    "steps_reference_silent": 0,
+    "false_scripts": 0
+   },
+   "eight": {
+    "issued": 5806,
+    "wrong_lines": 0,
+    "open_lines": 211,
+    "full_lines": 2467,
+    "wrong_steps": 0,
+    "steps_out": 291,
+    "steps_length_varies": 0,
+    "steps_partial": 16,
+    "steps_full": 275,
+    "steps_reference_silent": 0,
+    "false_scripts": 0
+   }
+  },
+  "conservative": {
+   "recorded": {
+    "completed": [
+     0.14057955942687178,
+     0.08085949483489166,
+     0.2081262233898496
+    ],
+    "certified": [
+     0.24335475974695028,
+     0.16063660254433035,
+     0.3309426904862862
+    ],
+    "gain": [
+     0.10277520032007849,
+     0.042069785516303033,
+     0.17384495125634908
+    ],
+    "false_scripts": 0
+   },
+   "three": {
+    "completed": [
+     0.14057955942687178,
+     0.08085949483489166,
+     0.2081262233898496
+    ],
+    "certified": [
+     0.24335475974695028,
+     0.16063660254433035,
+     0.3309426904862862
+    ],
+    "gain": [
+     0.10277520032007849,
+     0.042069785516303033,
+     0.17384495125634908
+    ],
+    "false_scripts": 0
+   },
+   "eight": {
+    "completed": [
+     0.14057955942687178,
+     0.08085949483489166,
+     0.2081262233898496
+    ],
+    "certified": [
+     0.24335475974695028,
+     0.16063660254433035,
+     0.3309426904862862
+    ],
+    "gain": [
+     0.10277520032007849,
+     0.042069785516303033,
+     0.17384495125634908
+    ],
+    "false_scripts": 0
+   }
+  },
+  "open_share": [
+   0.003660232391817162,
+   2.2314123352473892e-05,
+   0.008186583349315532
+  ],
+  "rules": {
+   "event prefix": {
+    "mean": [
+     0.15542831431558837,
+     0.09486771712085469,
+     0.22386016196861977
+    ],
+    "pooled": 0.15407398631638183,
+    "gain_scripts": 4,
+    "gain_packages": 3,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 7
+   },
+   "completed steps": {
+    "mean": [
+     0.15040116932942696,
+     0.08978530880539456,
+     0.21910802533078366
+    ],
+    "pooled": 0.13938334863608093,
+    "gain_scripts": 0,
+    "gain_packages": 0,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 7
+   },
+   "base": {
+    "mean": [
+     0.1606169098730364,
+     0.09979420586196287,
+     0.22934145702556705
+    ],
+    "pooled": 0.14009418594319226,
+    "gain_scripts": 13,
+    "gain_packages": 3,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 7
+   },
+   "strict": {
+    "mean": [
+     0.1546962050201613,
+     0.0938324003208074,
+     0.22330459849692916
+    ],
+    "pooled": 0.14003494950093298,
+    "gain_scripts": 2,
+    "gain_packages": 1,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 7
+   },
+   "frozen": {
+    "mean": [
+     0.2679828112033188,
+     0.18151417806813785,
+     0.35826250290003137
+    ],
+    "pooled": 0.17196339187868376,
+    "gain_scripts": 60,
+    "gain_packages": 13,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 16
+   },
+   "union": {
+    "mean": [
+     0.27300995618948015,
+     0.18785027525098988,
+     0.3627405024425244
+    ],
+    "pooled": 0.1866540295589847,
+    "gain_scripts": 64,
+    "gain_packages": 16,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 16
+   }
+  },
+  "event_prefix": {
+   "aligned": 291,
+   "nonempty": 33,
+   "wrong_lines": 0
+  },
+  "raw": {
+   "certificate": 5,
+   "references": 5,
+   "both": 5
+  }
+ },
+ "B": {
+  "scripts": 181,
+  "packages": 48,
+  "runner": {
+   "same_steps": 181,
+   "eligible": 181,
+   "fully_stable": 171,
+   "agree": 180,
+   "agree_packages": 48,
+   "differ": {
+    "reference": 0,
+    "monitored": 1,
+    "refusals": 0
+   },
+   "same_day": {
+    "eligible": 181,
+    "agree": 180
+   },
+   "false_raw_records": 8,
+   "raw_records_other_verdict": 0,
+   "length_varies_raw": 0,
+   "false_against_bare": 8,
+   "plain_eligible": 181,
+   "plain": {
+    "equal": 178,
+    "line breaks": 1,
+    "lines": 1,
+    "stops at an error": 1
+   },
+   "agreeing": {
+    "completed": [
+     0.10694176848370927,
+     0.035138392857142854,
+     0.19297056932696321
+    ],
+    "issued": [
+     0.2665131662008934,
+     0.1540359017245292,
+     0.3854155589176997
+    ],
+    "false_scripts": 8
+   }
+  },
+  "accounting": {
+   "recorded": {
+    "issued": 2515,
+    "wrong_lines": 77,
+    "open_lines": 2,
+    "full_lines": 2422,
+    "wrong_steps": 21,
+    "steps_out": 214,
+    "steps_length_varies": 0,
+    "steps_partial": 2,
+    "steps_full": 197,
+    "steps_reference_silent": 0,
+    "false_scripts": 8
+   },
+   "three": {
+    "issued": 2515,
+    "wrong_lines": 77,
+    "open_lines": 2,
+    "full_lines": 2422,
+    "wrong_steps": 21,
+    "steps_out": 214,
+    "steps_length_varies": 0,
+    "steps_partial": 2,
+    "steps_full": 197,
+    "steps_reference_silent": 0,
+    "false_scripts": 8
+   },
+   "eight": {
+    "issued": 2515,
+    "wrong_lines": 77,
+    "open_lines": 2,
+    "full_lines": 2422,
+    "wrong_steps": 21,
+    "steps_out": 214,
+    "steps_length_varies": 0,
+    "steps_partial": 2,
+    "steps_full": 197,
+    "steps_reference_silent": 0,
+    "false_scripts": 8
+   }
+  },
+  "conservative": {
+   "recorded": {
+    "completed": [
+     0.10694176848370927,
+     0.035138392857142854,
+     0.19297056932696321
+    ],
+    "certified": [
+     0.23881941927615846,
+     0.13144464652051815,
+     0.35607602821691603
+    ],
+    "gain": [
+     0.1318776507924492,
+     0.04816084186826042,
+     0.22837101743709295
+    ],
+    "false_scripts": 8
+   },
+   "three": {
+    "completed": [
+     0.10694176848370927,
+     0.035138392857142854,
+     0.19297056932696321
+    ],
+    "certified": [
+     0.23881941927615846,
+     0.13144464652051815,
+     0.35607602821691603
+    ],
+    "gain": [
+     0.1318776507924492,
+     0.04816084186826042,
+     0.22837101743709295
+    ],
+    "false_scripts": 8
+   },
+   "eight": {
+    "completed": [
+     0.10694176848370927,
+     0.035138392857142854,
+     0.19297056932696321
+    ],
+    "certified": [
+     0.23881941927615846,
+     0.13144464652051815,
+     0.35607602821691603
+    ],
+    "gain": [
+     0.1318776507924492,
+     0.04816084186826042,
+     0.22837101743709295
+    ],
+    "false_scripts": 8
+   }
+  },
+  "open_share": [
+   3.255208333333333e-05,
+   0.0,
+   9.765625000000002e-05
+  ],
+  "rules": {
+   "event prefix": {
+    "mean": [
+     0.10694176848370927,
+     0.035138392857142854,
+     0.19297056932696321
+    ],
+    "pooled": 0.0411895086811969,
+    "gain_scripts": 0,
+    "gain_packages": 0,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 0
+   },
+   "completed steps": {
+    "mean": [
+     0.10694176848370927,
+     0.035138392857142854,
+     0.19297056932696321
+    ],
+    "pooled": 0.0411895086811969,
+    "gain_scripts": 0,
+    "gain_packages": 0,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 0
+   },
+   "base": {
+    "mean": [
+     0.11110843515037594,
+     0.03890029761904761,
+     0.19697362873329155
+    ],
+    "pooled": 0.042297746582933136,
+    "gain_scripts": 1,
+    "gain_packages": 1,
+    "false_steps": 1,
+    "false_scripts": 1,
+    "false_packages": 1,
+    "open_steps": 0
+   },
+   "strict": {
+    "mean": [
+     0.11088913690476192,
+     0.03602061631944444,
+     0.19968315972222214
+    ],
+    "pooled": 0.044514222386405615,
+    "gain_scripts": 1,
+    "gain_packages": 1,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 0
+   },
+   "frozen": {
+    "mean": [
+     0.2666939014886341,
+     0.1541750599182918,
+     0.38557036511786885
+    ],
+    "pooled": 0.46453638714444034,
+    "gain_scripts": 53,
+    "gain_packages": 11,
+    "false_steps": 21,
+    "false_scripts": 8,
+    "false_packages": 2,
+    "open_steps": 2
+   },
+   "union": {
+    "mean": [
+     0.2666939014886341,
+     0.1541750599182918,
+     0.38557036511786885
+    ],
+    "pooled": 0.46453638714444034,
+    "gain_scripts": 53,
+    "gain_packages": 11,
+    "false_steps": 21,
+    "false_scripts": 8,
+    "false_packages": 2,
+    "open_steps": 2
+   }
+  },
+  "event_prefix": {
+   "aligned": 180,
+   "nonempty": 11,
+   "wrong_lines": 0
+  },
+  "raw": {
+   "certificate": 9,
+   "references": 3,
+   "both": 3
+  }
+ },
+ "C": {
+  "scripts": 212,
+  "packages": 63,
+  "runner": {
+   "same_steps": 212,
+   "eligible": 212,
+   "fully_stable": 202,
+   "agree": 211,
+   "agree_packages": 63,
+   "differ": {
+    "reference": 0,
+    "monitored": 1,
+    "refusals": 0
+   },
+   "same_day": {
+    "eligible": 212,
+    "agree": 210
+   },
+   "false_raw_records": 4,
+   "raw_records_other_verdict": 0,
+   "length_varies_raw": 0,
+   "false_against_bare": 4,
+   "plain_eligible": 212,
+   "plain": {
+    "equal": 205,
+    "line breaks": 5,
+    "number": 2
+   },
+   "agreeing": {
+    "completed": [
+     0.1782873614969644,
+     0.10232412722714798,
+     0.2632220256103954
+    ],
+    "issued": [
+     0.37951275209139074,
+     0.27614940768538454,
+     0.4832423344884884
+    ],
+    "false_scripts": 4
+   }
+  },
+  "accounting": {
+   "recorded": {
+    "issued": 3994,
+    "wrong_lines": 227,
+    "open_lines": 0,
+    "full_lines": 3767,
+    "wrong_steps": 15,
+    "steps_out": 357,
+    "steps_length_varies": 0,
+    "steps_partial": 0,
+    "steps_full": 342,
+    "steps_reference_silent": 0,
+    "false_scripts": 4
+   },
+   "three": {
+    "issued": 3994,
+    "wrong_lines": 227,
+    "open_lines": 0,
+    "full_lines": 3767,
+    "wrong_steps": 15,
+    "steps_out": 357,
+    "steps_length_varies": 0,
+    "steps_partial": 0,
+    "steps_full": 342,
+    "steps_reference_silent": 0,
+    "false_scripts": 4
+   },
+   "eight": {
+    "issued": 3994,
+    "wrong_lines": 227,
+    "open_lines": 0,
+    "full_lines": 3767,
+    "wrong_steps": 15,
+    "steps_out": 357,
+    "steps_length_varies": 0,
+    "steps_partial": 0,
+    "steps_full": 342,
+    "steps_reference_silent": 0,
+    "false_scripts": 4
+   }
+  },
+  "conservative": {
+   "recorded": {
+    "completed": [
+     0.1782873614969644,
+     0.10232412722714798,
+     0.2632220256103954
+    ],
+    "certified": [
+     0.3604551290421711,
+     0.25935256059451506,
+     0.4629878058606804
+    ],
+    "gain": [
+     0.18216776754520664,
+     0.10178997696065245,
+     0.2682200532506089
+    ],
+    "false_scripts": 4
+   },
+   "three": {
+    "completed": [
+     0.1782873614969644,
+     0.10232412722714798,
+     0.2632220256103954
+    ],
+    "certified": [
+     0.3604551290421711,
+     0.25935256059451506,
+     0.4629878058606804
+    ],
+    "gain": [
+     0.18216776754520664,
+     0.10178997696065245,
+     0.2682200532506089
+    ],
+    "false_scripts": 4
+   },
+   "eight": {
+    "completed": [
+     0.1782873614969644,
+     0.10232412722714798,
+     0.2632220256103954
+    ],
+    "certified": [
+     0.3604551290421711,
+     0.25935256059451506,
+     0.4629878058606804
+    ],
+    "gain": [
+     0.18216776754520664,
+     0.10178997696065245,
+     0.2682200532506089
+    ],
+    "false_scripts": 4
+   }
+  },
+  "open_share": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rules": {
+   "event prefix": {
+    "mean": [
+     0.21003339324299616,
+     0.12893999985832072,
+     0.2981172777123765
+    ],
+    "pooled": 0.08329031147823095,
+    "gain_scripts": 3,
+    "gain_packages": 3,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 0
+   },
+   "completed steps": {
+    "mean": [
+     0.1782873614969644,
+     0.10232412722714798,
+     0.2632220256103954
+    ],
+    "pooled": 0.07373945964549991,
+    "gain_scripts": 0,
+    "gain_packages": 0,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 0
+   },
+   "base": {
+    "mean": [
+     0.18225561546521835,
+     0.10550633563209418,
+     0.2669719812243383
+    ],
+    "pooled": 0.07399759077611427,
+    "gain_scripts": 1,
+    "gain_packages": 1,
+    "false_steps": 1,
+    "false_scripts": 1,
+    "false_packages": 1,
+    "open_steps": 0
+   },
+   "strict": {
+    "mean": [
+     0.20873099194059483,
+     0.1251175699907531,
+     0.2994133966570842
+    ],
+    "pooled": 0.08191361211495439,
+    "gain_scripts": 15,
+    "gain_packages": 3,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 0
+   },
+   "frozen": {
+    "mean": [
+     0.37951275209139074,
+     0.27614940768538454,
+     0.4832423344884884
+    ],
+    "pooled": 0.34365857855790743,
+    "gain_scripts": 100,
+    "gain_packages": 18,
+    "false_steps": 15,
+    "false_scripts": 4,
+    "false_packages": 2,
+    "open_steps": 0
+   },
+   "union": {
+    "mean": [
+     0.4112587838374224,
+     0.3082699299924385,
+     0.5142566764105362
+    ],
+    "pooled": 0.35320943039063846,
+    "gain_scripts": 103,
+    "gain_packages": 21,
+    "false_steps": 15,
+    "false_scripts": 4,
+    "false_packages": 2,
+    "open_steps": 0
+   }
+  },
+  "event_prefix": {
+   "aligned": 211,
+   "nonempty": 26,
+   "wrong_lines": 0
+  },
+  "raw": {
+   "certificate": 4,
+   "references": 0,
+   "both": 0
+  }
+ },
+ "D": {
+  "scripts": 240,
+  "packages": 69,
+  "runner": {
+   "same_steps": 240,
+   "eligible": 239,
+   "fully_stable": 222,
+   "agree": 234,
+   "agree_packages": 69,
+   "differ": {
+    "reference": 3,
+    "monitored": 4,
+    "refusals": 0
+   },
+   "same_day": {
+    "eligible": 239,
+    "agree": 235
+   },
+   "false_raw_records": 1,
+   "raw_records_other_verdict": 0,
+   "length_varies_raw": 0,
+   "false_against_bare": 3,
+   "plain_eligible": 239,
+   "plain": {
+    "equal": 234,
+    "lines": 3,
+    "line breaks": 1,
+    "number": 1
+   },
+   "agreeing": {
+    "completed": [
+     0.1132293949851781,
+     0.05841993198611666,
+     0.17611979666706756
+    ],
+    "issued": [
+     0.2660799851538537,
+     0.18031660163047816,
+     0.3540421123874033
+    ],
+    "false_scripts": 0
+   }
+  },
+  "accounting": {
+   "recorded": {
+    "issued": 1408,
+    "wrong_lines": 15,
+    "open_lines": 12,
+    "full_lines": 1314,
+    "wrong_steps": 1,
+    "steps_out": 176,
+    "steps_length_varies": 0,
+    "steps_partial": 5,
+    "steps_full": 170,
+    "steps_reference_silent": 0,
+    "false_scripts": 1
+   },
+   "three": {
+    "issued": 1408,
+    "wrong_lines": 15,
+    "open_lines": 12,
+    "full_lines": 1314,
+    "wrong_steps": 1,
+    "steps_out": 176,
+    "steps_length_varies": 0,
+    "steps_partial": 5,
+    "steps_full": 170,
+    "steps_reference_silent": 0,
+    "false_scripts": 1
+   },
+   "eight": {
+    "issued": 1408,
+    "wrong_lines": 15,
+    "open_lines": 13,
+    "full_lines": 1306,
+    "wrong_steps": 1,
+    "steps_out": 176,
+    "steps_length_varies": 0,
+    "steps_partial": 6,
+    "steps_full": 169,
+    "steps_reference_silent": 0,
+    "false_scripts": 1
+   }
+  },
+  "conservative": {
+   "recorded": {
+    "completed": [
+     0.10518009865648655,
+     0.05126541140398875,
+     0.16709540805508105
+    ],
+    "certified": [
+     0.24639825807508442,
+     0.16355097663858384,
+     0.3330200529358739
+    ],
+    "gain": [
+     0.1412181594185979,
+     0.07241946324478846,
+     0.2162781065586685
+    ],
+    "false_scripts": 1
+   },
+   "three": {
+    "completed": [
+     0.10518009865648655,
+     0.05126541140398875,
+     0.16709540805508105
+    ],
+    "certified": [
+     0.24639825807508442,
+     0.16355097663858384,
+     0.3330200529358739
+    ],
+    "gain": [
+     0.1412181594185979,
+     0.07241946324478846,
+     0.2162781065586685
+    ],
+    "false_scripts": 1
+   },
+   "eight": {
+    "completed": [
+     0.10518009865648655,
+     0.05126541140398875,
+     0.16709540805508105
+    ],
+    "certified": [
+     0.24549246097363514,
+     0.16305776323879279,
+     0.3321143117978926
+    ],
+    "gain": [
+     0.1403123623171486,
+     0.07208387517219518,
+     0.21493057144355704
+    ],
+    "false_scripts": 1
+   }
+  },
+  "open_share": [
+   0.0023757087376013205,
+   0.000319693094629156,
+   0.005121855505487219
+  ],
+  "rules": {
+   "event prefix": {
+    "mean": [
+     0.10833069727022314,
+     0.05562534935902169,
+     0.16916953691927036
+    ],
+    "pooled": 0.02149213634073991,
+    "gain_scripts": 0,
+    "gain_packages": 0,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 1
+   },
+   "completed steps": {
+    "mean": [
+     0.11323162844714676,
+     0.05842439891005401,
+     0.1761242077544557
+    ],
+    "pooled": 0.022275703811496055,
+    "gain_scripts": 0,
+    "gain_packages": 0,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 1
+   },
+   "base": {
+    "mean": [
+     0.11323162844714676,
+     0.05842439891005401,
+     0.1761242077544557
+    ],
+    "pooled": 0.022275703811496055,
+    "gain_scripts": 0,
+    "gain_packages": 0,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 1
+   },
+   "strict": {
+    "mean": [
+     0.1586983350187671,
+     0.09132036272544337,
+     0.23244165304531292
+    ],
+    "pooled": 0.037499300386186825,
+    "gain_scripts": 18,
+    "gain_packages": 4,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 4
+   },
+   "frozen": {
+    "mean": [
+     0.26578028624867267,
+     0.18026645290357854,
+     0.3537256623504977
+    ],
+    "pooled": 0.07880449991604634,
+    "gain_scripts": 70,
+    "gain_packages": 16,
+    "false_steps": 1,
+    "false_scripts": 1,
+    "false_packages": 1,
+    "open_steps": 5
+   },
+   "union": {
+    "mean": [
+     0.26578028624867267,
+     0.18026645290357854,
+     0.3537256623504977
+    ],
+    "pooled": 0.07880449991604634,
+    "gain_scripts": 70,
+    "gain_packages": 16,
+    "false_steps": 1,
+    "false_scripts": 1,
+    "false_packages": 1,
+    "open_steps": 5
+   }
+  },
+  "event_prefix": {
+   "aligned": 239,
+   "nonempty": 21,
+   "wrong_lines": 0
+  },
+  "raw": {
+   "certificate": 6,
+   "references": 5,
+   "both": 5
+  }
+ },
+ "all": {
+  "scripts": 926,
+  "packages": 241,
+  "runner": {
+   "same_steps": 926,
+   "eligible": 925,
+   "fully_stable": 865,
+   "agree": 918,
+   "agree_packages": 241,
+   "differ": {
+    "reference": 3,
+    "monitored": 6,
+    "refusals": 0
+   },
+   "same_day": {
+    "eligible": 925,
+    "agree": 916
+   },
+   "false_raw_records": 13,
+   "raw_records_other_verdict": 0,
+   "length_varies_raw": 0,
+   "false_against_bare": 16,
+   "plain_eligible": 925,
+   "plain": {
+    "equal": 910,
+    "line breaks": 7,
+    "lines": 4,
+    "stops at an error": 1,
+    "number": 3
+   },
+   "agreeing": {
+    "completed": [
+     0.13839256533028688,
+     0.10334322395846392,
+     0.17564275401956086
+    ],
+    "issued": [
+     0.2963004390805762,
+     0.24873537813478994,
+     0.3456002573953556
+    ],
+    "false_scripts": 12
+   }
+  },
+  "accounting": {
+   "recorded": {
+    "issued": 13723,
+    "wrong_lines": 319,
+    "open_lines": 225,
+    "full_lines": 9970,
+    "wrong_steps": 37,
+    "steps_out": 1038,
+    "steps_length_varies": 0,
+    "steps_partial": 23,
+    "steps_full": 984,
+    "steps_reference_silent": 0,
+    "false_scripts": 13
+   },
+   "three": {
+    "issued": 13723,
+    "wrong_lines": 319,
+    "open_lines": 225,
+    "full_lines": 9970,
+    "wrong_steps": 37,
+    "steps_out": 1038,
+    "steps_length_varies": 0,
+    "steps_partial": 23,
+    "steps_full": 984,
+    "steps_reference_silent": 0,
+    "false_scripts": 13
+   },
+   "eight": {
+    "issued": 13723,
+    "wrong_lines": 319,
+    "open_lines": 226,
+    "full_lines": 9962,
+    "wrong_steps": 37,
+    "steps_out": 1038,
+    "steps_length_varies": 0,
+    "steps_partial": 24,
+    "steps_full": 983,
+    "steps_reference_silent": 0,
+    "false_scripts": 13
+   }
+  },
+  "conservative": {
+   "recorded": {
+    "completed": [
+     0.13360202736042967,
+     0.09902009263036123,
+     0.17035592812456216
+    ],
+    "certified": [
+     0.27393413031807956,
+     0.2273266712402756,
+     0.3227554686461592
+    ],
+    "gain": [
+     0.14033210295764986,
+     0.10234521740883272,
+     0.18045713071722783
+    ],
+    "false_scripts": 13
+   },
+   "three": {
+    "completed": [
+     0.13360202736042967,
+     0.09902009263036123,
+     0.17035592812456216
+    ],
+    "certified": [
+     0.27393413031807956,
+     0.2273266712402756,
+     0.3227554686461592
+    ],
+    "gain": [
+     0.14033210295764986,
+     0.10234521740883272,
+     0.18045713071722783
+    ],
+    "false_scripts": 13
+   },
+   "eight": {
+    "completed": [
+     0.13360202736042967,
+     0.09902009263036123,
+     0.17035592812456216
+    ],
+    "certified": [
+     0.2736747942184945,
+     0.2270784323465854,
+     0.3221674844415341
+    ],
+    "gain": [
+     0.1400727668580648,
+     0.10215448149201424,
+     0.18021933308058682
+    ],
+    "false_scripts": 13
+   }
+  },
+  "open_share": [
+   0.0016131144348354273,
+   0.0004790185835057232,
+   0.0029855179965066017
+  ],
+  "rules": {
+   "event prefix": {
+    "mean": [
+     0.14656121969470162,
+     0.11121420635012416,
+     0.1845394766687554
+    ],
+    "pooled": 0.09869513296245594,
+    "gain_scripts": 7,
+    "gain_packages": 6,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 8
+   },
+   "completed steps": {
+    "mean": [
+     0.1383932047862032,
+     0.10334448688389869,
+     0.17564400095859772
+    ],
+    "pooled": 0.09005912678763872,
+    "gain_scripts": 0,
+    "gain_packages": 0,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 8
+   },
+   "base": {
+    "mean": [
+     0.14284615156280145,
+     0.10840065991191741,
+     0.17995531463324713
+    ],
+    "pooled": 0.09053971397780561,
+    "gain_scripts": 15,
+    "gain_packages": 5,
+    "false_steps": 2,
+    "false_scripts": 2,
+    "false_packages": 2,
+    "open_steps": 8
+   },
+   "strict": {
+    "mean": [
+     0.16124226010875858,
+     0.12333017072503463,
+     0.20124649414636608
+    ],
+    "pooled": 0.09598636879969709,
+    "gain_scripts": 36,
+    "gain_packages": 9,
+    "false_steps": 0,
+    "false_scripts": 0,
+    "false_packages": 0,
+    "open_steps": 11
+   },
+   "frozen": {
+    "mean": [
+     0.29625063023972165,
+     0.24866479363151217,
+     0.345584684145317
+    ],
+    "pooled": 0.19985145486849387,
+    "gain_scripts": 283,
+    "gain_packages": 58,
+    "false_steps": 37,
+    "false_scripts": 13,
+    "false_packages": 5,
+    "open_steps": 23
+   },
+   "union": {
+    "mean": [
+     0.30582181631505706,
+     0.2576237313040004,
+     0.35594974859636197
+    ],
+    "pooled": 0.20869134651792737,
+    "gain_scripts": 290,
+    "gain_packages": 64,
+    "false_steps": 37,
+    "false_scripts": 13,
+    "false_packages": 5,
+    "open_steps": 23
+   }
+  },
+  "event_prefix": {
+   "aligned": 921,
+   "nonempty": 91,
+   "wrong_lines": 0
+  },
+  "raw": {
+   "certificate": 24,
+   "references": 13,
+   "both": 13
+  }
+ }
+}

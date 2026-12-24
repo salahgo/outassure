@@ -12,7 +12,8 @@ STRACE = ["strace", "-f", "--seccomp-bpf", "-y", "-qq", "-s", "4096", "-e", "sig
           "-e", "trace=%file,connect,fchdir"]
 STRACE_OUT = [*STRACE[:-1], "trace=%file,connect,fchdir,write,writev"]  # also orders standard output against refusals
 # Refusals on these paths cannot concern a package: the base image is read-only and does not refer to it (D140 A5).
-BASE_IMAGE = ("/usr/", "/etc/", "/bin/", "/sbin/", "/lib", "/var/", "/opt/", "/sys/", "/dev/")
+# A project must therefore not be mounted below them.
+BASE_IMAGE = ("/usr/", "/etc/", "/bin/", "/sbin/", "/lib/", "/lib32/", "/lib64/", "/libx32/", "/var/", "/opt/", "/sys/", "/dev/")
 
 
 def concerns_package(path: str) -> bool:

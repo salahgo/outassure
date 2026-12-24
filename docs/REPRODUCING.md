@@ -6,7 +6,7 @@ All commands run from the root of this package. Downloads, libraries and raw tra
 `make verify`. `experiments/verify.py` recomputes the summaries of the CRAN samples (`cran/analyse.py`, `cran/pool.py`), the study of projects (`analyse.py --skip-inherit`), the numbers (`macros.py`) and tables and figures (`figures.py`), and compares them with `paper/`. Figures are compared byte by byte.
 Other versions of matplotlib, fonttools or pillow than those in `requirements.txt` can write other bytes for the same figure; `--data-only` leaves the figures out. The checked files are never changed. `make checksums` compares all files with `SHA256SUMS`.
 
-`summary.json` also holds the results of `analyse.py` without `--skip-inherit`. This part reads the third-party projects, see 6.
+`summary.json` also holds the results of `analyse.py` without `--skip-inherit`. This part reads the third-party projects, see 8.
 
 ## 2. Proofs
 `make proofs` downloads Lean 4.35.0 and a compiled Mathlib (`v4.35.0`), builds the development and fails if a reported theorem depends on an axiom other than `propext`, `Classical.choice` and `Quot.sound`.
@@ -22,7 +22,7 @@ Other versions of matplotlib, fonttools or pillow than those in `requirements.tx
 | not in the article | `Model.universal_frame`, `Model.edit_shadow`, `Model.flag_unavoidable`, `Model.inheritance_sound` |
 
 ## 3. Method on generated programs
-`make images` (once), then `make sample-check`. The article uses 500 programs: `python experiments/generated.py 500 140002 out.jsonl`.
+`make images` (once), then `make sample-check`. `make limits-check` runs small scripts that show where certificates fail. The article uses 500 programs: `python experiments/generated.py 500 140002 out.jsonl`.
 
 ## 4. Six CRAN packages from download to certificate
 `make cran-check`. The packages come from all four samples. They include `wsyn` (Fig. 1 of the article) and `pkgcache` (the incorrect certificate of the final test). The script compares outcomes, refusals, altered lines and certified lines with the records. Totals of lines are not compared where complete runs differ among
@@ -53,9 +53,25 @@ R projects (Journal of Statistical Software): `frame.py`, `enrol.py 20`, `run.py
 `results/audit149/` holds their records. They need the runs of all four samples in the work directory: `cran/unscreened.py` (default runs of scripts that had not been selected), `islands/prefix149.py`, `jss/prefix149.py` (prefixes without echo), `islands/audit149.py` (correct and false lines, alternative rules, frozen versions of tests 1 and 2), `islands/audit150.py` (kinds of altered output, unfiltered comparison, overlap), `islands/witness.py`
 (causes of failures). `islands/boundary.py` (controlled scripts) needs only the R image.
 
-## 7. What cannot be repeated from this package
+## 7. Retrospective analyses of version 1.2.0
+`results/audit152/` and `results/audit153/` hold their records. Most need the work directory of all four samples and the R image. Run in this order, in `experiments/islands/`:
+
+| Script | What it does | Result |
+|---|---|---|
+| `runner_check.py` | runs the scripts without inspection of variables (`bare_runner.R`) and as ordinary `Rscript` runs, and completes eight reference executions of the step runner; 14,816 runs, about half an hour on 18 threads | work directory |
+| `dropped152.py` | one monitored run per script in which file calls with a relative path are recorded too; compares both recorders | `dropped.json` |
+| `runner152.py` | evaluates the runs: comparison of runners, accounting of certified lines, strict coverage, rules on the same scripts | `summary.json`, `rows.jsonl` |
+| `delayed152.py` | a script whose output changes under inspection; needs only the image | `delayed.json` |
+| `origin153.py` | per script: refused, certified, printing and differing steps, from the recorded runs; `macros.py` computes the origin of the gain and the numbers on covered scripts from it | `steps.jsonl` |
+| `adversarial153.py --write` | scripts written against the rules; needs only the image, and the library of the study or of `make cran-check` for its last case | `adversarial.json` |
+| `flowr153.py`, then `flowr153.py --against` | the static slices of flowR 2.17.23 as bound on reads, on the samples and on the scripts of `adversarial153.py`; uses the public image of flowR (0.7 GB), about ten minutes | `flowr.jsonl`, `flowr_against.json` |
+| `idioms153.py` | counts constructs in the R scripts of the screened JSS articles; needs the downloads of `experiments/jss/enrol.py` | `idioms.json` |
+
+Dates printed by some scripts differ between runs of different days, so counts of agreeing scripts can differ slightly.
+
+## 8. What cannot be repeated from this package
 The runs of the Python projects (`run.py`, `restricted.py`, `fine_inherit.py`, `overhead.py`, `hazards.py`, `listing_order.py`, `reprozip_check.py`) need the projects at up to 40 versions each, their data and interpreters, and for some a graphics processor. They are not included, because several projects have no licence
 that permits redistribution. The package contains the sources and commits (`experiments/projects/*/case.yaml`), the adapters, the scripts and the records of every run. These scripts are provided for inspection.
 
 ## What was tested
-Steps 1 to 4 were run from a fresh copy of this package, step 1 also in a clean container; step 5 was run for the study but not repeated in full for the release.
+Steps 1 to 4 and `make limits-check` were run from a fresh copy of this package, step 1 also in a clean container. Of step 7, `origin153.py`, `adversarial153.py`, `flowr153.py` and `idioms153.py` were repeated from a copy with the work directory of the study. The rest of steps 5 to 7 was run for the study but not repeated for the release.

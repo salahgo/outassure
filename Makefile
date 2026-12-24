@@ -1,7 +1,7 @@
 PY ?= python3
 export PYTHONPATH := $(CURDIR)/src
 export OUTASSURE_WORK ?= $(CURDIR)/work
-.PHONY: help checksums verify test images sample-check cran-check proofs
+.PHONY: help checksums verify test images sample-check limits-check cran-check proofs
 help: ## list targets
 	@grep -E '^[a-z-]+:.*##' Makefile | awk -F':.*##' '{printf "  %-14s %s\n", $$1, $$2}'
 verify: test ## recompute every number, table and figure from the records and compare
@@ -15,6 +15,9 @@ images: ## build the container images
 	docker build -t outassure/r:1 -f docker/r.Dockerfile docker
 sample-check: ## 40 generated programs end to end
 	mkdir -p $(OUTASSURE_WORK) && $(PY) experiments/generated.py 40 1 $(OUTASSURE_WORK)/generated.jsonl
+limits-check: ## scripts that show known limits of the certificates
+	$(PY) experiments/islands/boundary.py
+	$(PY) experiments/islands/adversarial153.py
 cran-check: ## six sampled CRAN packages from download to certificate
 	$(PY) experiments/cran/check.py
 proofs: ## check the Lean development and its axioms

@@ -1,6 +1,6 @@
 # Changes after protocols had been fixed
 
-The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Identifiers (D140 to D146) are those used in the appendix of the article. *A1, A2, ...* are amendments.
+The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Identifiers run from D140 to D153; the article refers to D143 A3. *A1, A2, ...* are amendments.
 Terms of these notes: *shadow* = placeholder; *flag* = missing-dependency event; *guarded* = monitored incomplete environment; *island* = step certified by the dependency-aware level only; *round* = stage of the study.
 The dates come from the development repository, whose history is not part of this package.
 
@@ -144,3 +144,21 @@ The dates come from the development repository, whose history is not part of thi
 - Five more controlled scripts. Two of them receive a false certificate, as expected from reading the code: a mutable object that is changed under one name and read under another, and a step that ends the interpreter in the reference execution only. The implementation detects neither; such scripts are outside its supported use.
 - Kinds of altered output (`islands/audit150.py`): 139 scripts print a part of the reference output, 3 differ in numbers only, 33 in other text, 1 in a running time. A first rule had taken the unit "secs" that `move2` loses for a running time; it was corrected.
 - Results without the exclusion of unstable lines, overlap of dependencies between samples, accounting of all monitored runs.
+
+## D152 (2026-12-24) Runner check and scoring sensitivity for version 1.2.0 (retrospective; no earlier record changed)
+- Rules written before the runs. The results of the three tests, their records and criteria stay as they are.
+- **Runner.** The step runner looks up variables and so forces delayed values. Of 925 scripts that can be paired, 918 agree with a runner without inspection in output, errors and refused steps, in both environments. The other seven print dates, clock or running times, addresses or names of temporary files. The uninspected runs were made one or two days later;
+  with step-runner executions of the same day, a comparison added after the first evaluation, 916 agree, and one further script has a simulation that varies between identical runs. Ordinary `Rscript` runs print the same lines in 910 scripts. A constructed script does change under inspection.
+- **Accounting.** Certified lines without a stable reference had been counted as correct: 2, 0 and 12 lines in tests 1 to 3. If a step is credited only when all its lines are comparable and equal, the final test has a coverage of 24.6 % and a gain of 14.1 points (7.2-21.6). With eight reference executions for every script the numbers of scripts with a false certificate are the same.
+- **Rules on sample D.** Strict print rule: 15.9 %, gain in 4 packages, no false certificate; analysis of test 3: 26.6 %, 16 packages, one false certificate.
+- **Defect of the recorder, all versions.** File calls with a relative path that the trace does not annotate with the working directory (`unlink`, `rename`, `mkdir`, ...) were dropped. Found in `HH`, `latex.array`: `file.remove("tmp3.tex")` was certified directly after an affected step that writes this file. With file calls that have a relative path recorded, this is the only step in 926 scripts whose status changes; its output was equal.
+- **Records.** Of a printed line with a carriage return only the part before it had been compared. Comparing whole lines changes no verdict.
+
+## D153 (2026-12-24) Origin of the gain, scripts written against the rules, comparison with flowR, for version 1.2.0 (retrospective; no earlier record changed)
+- The results were known from trial runs when the definitions were written down; the analyses were then repeated with these definitions.
+- **Origin of the gain.** In the final test, 12.1 of the 15.3 points lie in scripts whose output is unaltered in a default installation, 3.0 in scripts that fail there and 0.2 in scripts with altered output. In 58 of the 70 scripts with a gain, missing content is read only while the package under test is attached.
+- **What a user can conclude.** Of 443 scripts of the three tests that end normally by default, 106 (24 %) have altered output. Of the 197 in which every line that the monitored run prints is certified, 11 do (5.6 %); in 10 of them the printed lines are right and the complete run prints further lines in a step on which the analysis abstains. A first count (2 of 187) had used the output of the complete run, which a user does not have; it is not used.
+- **Scripts written against the rules.** 20 of 22 receive a false certificate, among them ordinary R code. The script of Fig. 1 with `sessionInfo()` as last line does too.
+- **flowR as bound on reads.** Coverage 18.4, 27.3 and 23.2 % on samples B to D, false certificates for 12, 12 and 2 scripts; the frozen versions had 26.7, 38.0 and 26.6 % and 8, 4 and 1. In no single test is the difference in coverage significant. Of the 22 scripts written against our rules, 7 receive a false certificate.
+- **Monitor corrected.** Refusals below any path that begins with `/lib` were ignored, also for a project in `/library`. Only the library directories of the image are ignored now. No recorded result is affected.
+- **Text corrected.** The reference environment lacks at least one suggested or required package for 51 of 1,478 packages. Exports of a missing package are part of the frame only if the step names the package together with `library` or `require`. Methods are S3 methods.

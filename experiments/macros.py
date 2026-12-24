@@ -1,13 +1,15 @@
 """Write paper/numbers.tex, tables and figures from results/summary.json."""
 import json
 import subprocess
+from collections import Counter
 from pathlib import Path
 
 import os
-os.environ.setdefault("SOURCE_DATE_EPOCH", "1798675200")
+os.environ.setdefault("SOURCE_DATE_EPOCH", "1798070400")
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+import numpy as np  # noqa: E402
 
 R = Path(__file__).resolve().parents[1]
 M = R / "paper"
@@ -244,6 +246,8 @@ def cpi(k, n):
 
 
 AD = R / "results/audit149"
+import glob as _g  # noqa: E402
+s_rz = int(N["rzCases"])
 rowsc = [dict(json.loads(l), s=s_) for d_, s_ in (("", "A"), ("skip400", "B"), ("skip800", "C"), ("skip1200", "D")) for l in open(R / "results/cran" / d_ / "rows.jsonl")]
 usedc = [r for r in rowsc if r["used"]]
 okp = {r["package"] for r in usedc}
@@ -282,7 +286,7 @@ for s_, n_ in (("B", "yon"), ("C", "ytw"), ("D", "yth")):
     y = Y[s_]; q = PO["islands"][{"B": "one", "C": "two", "D": "three"}[s_]]
     assert y["records_reproduced"] == y["scripts"] == q["scripts"] and abs(y["issued"][0] - q["islands"]) < 1e-9 and abs(y["observation"][0] - q["prefix"]) < 1e-9, (s_, y["records_reproduced"])
     put(n_ + "N", y["scripts"]); put(n_ + "Pk", y["packages"]); put(n_ + "W", q["wrong"]); put(n_ + "WPk", q["wrong_packages"]); put(n_ + "Any", y["scripts_any"]); put(n_ + "Ext", y["scripts_extended"]); put(n_ + "ExtPk", q["extended_packages"])
-    put(n_ + "Obs", pct(y["observation"][0])); put(n_ + "Iss", pct(y["issued"][0])); put(n_ + "Cor", pct(y["correct"][0], 1)); put(n_ + "Err", pct(y["erroneous"][0], 1)); put(n_ + "ErrLines", num(y["erroneous_lines"]))
+    put(n_ + "Obs", pct(y["observation"][0])); put(n_ + "ObsD", pct(y["observation"][0], 1)); put(n_ + "IssD", pct(y["issued"][0], 1)); put(n_ + "Iss", pct(y["issued"][0])); put(n_ + "Cor", pct(y["correct"][0], 1)); put(n_ + "Err", pct(y["erroneous"][0], 1)); put(n_ + "ErrLines", num(y["erroneous_lines"]))
     for k_, m2 in (("gain_issued", "Gain"), ("gain_correct", "GainCor")):
         for x_, z_ in zip(y[k_], ("", "Lo", "Hi")):
             put(n_ + m2 + z_, pct(x_, 1))
@@ -293,6 +297,7 @@ assert VR["nested"] and VR["scripts"] == AB["scripts"]
 vv = {v["name"]: v for v in VR["variants"]}
 for k_, n_ in (("observation", "Obs"), ("strict", "Str"), ("final", "Fin"), ("variables", "Var"), ("base only", "Bas")):
     put(f"va{n_}Iss", pct(vv[k_]["issued"][0], 1 if n_ in ("Obs", "Bas", "Str") else 0)); put(f"va{n_}Cor", pct(vv[k_]["correct"][0])); put(f"va{n_}W", vv[k_]["wrong_scripts"])
+put("vaMetIss", pct(vv["+ methods"]["issued"][0])); put("vaMetW", vv["+ methods"]["wrong_scripts"])
 put("vaStrGain", pct(vv["strict"]["issued"][0] - vv["observation"]["issued"][0], 1))
 P2 = json.loads((AD / "pass2.json").read_text())
 for k_, n_ in (("omission", "Om"), ("text", "Tx"), ("numbers", "Nu"), ("elapsed time", "Ti")):
@@ -305,16 +310,129 @@ for s_ in "ABCD":
 put("ovD", num(P2["overlap"]["dependencies"]["D"])); put("ovShared", num(P2["overlap"]["D_shared_with_ABC"])); put("ovPkg", P2["overlap"]["D_sampled_packages_used_as_dependency_before"]); assert P2["overlap"]["sampled_packages_disjoint"]
 bv = PJ["by_variant"]
 put("vrTrPre", bv["shadow"][1]); put("vrTrOut", bv["shadow"][2]); put("vrWhPre", bv["guarded"][1]); put("vrWhOut", bv["guarded"][2]); put("vrCrPre", PX["all"]["nonempty_with_echo"])
+jx = {(r["case"], r["exp"]) for x in _g.glob(str(R / "results/jss/rows/*.jsonl")) if "v087" not in x for l in open(x) for r in [json.loads(l)] if r["mode"] in ("shadow", "guarded") and r.get("status")}
+sc_ = {k for k in jx if k[1].startswith("script:")}
+assert len({c for c, _ in jx}) == 20 and len(jx) - len(sc_) == 5 * 20
+put("pyRefAll", num(s["all"]["shadow"]["flagged"] + s["all"]["guarded"]["flagged"])); put("rExp", len(jx)); put("rScr", len(sc_)); put("pyExp", sum(z["tasks"] for z in s["sizes"].values())); put("rzCasesW", {7: "seven"}[s_rz])
 BN = json.loads((AD / "boundary.json").read_text()); assert all(r["as_expected"] for r in BN["cases"])
 put("bnCases", BN["n"])
 WI = json.loads((AD / "witness.json").read_text())
 put("unstScripts", sum(y["scripts_with_unstable"] for y in Y.values())); put("ythStepsOut", Y["D"]["certified_steps_with_output"]); put("ythStepsPre", Y["D"]["prefix_steps_with_output"]); put("ythStepsCond", Y["D"]["certified_steps_with_output"] - Y["D"]["prefix_steps_with_output"])
 put("causeAll", len(WI)); put("causeRead", sum(r["missed"] == "read" for r in json.loads((AD / "causes.json").read_text())))
-import glob as _g  # noqa: E402
 st_ = lambda fs, f: [r for x in fs for l in open(x) for r in [json.loads(l)] if r["mode"] == "shadow" and f(r)]  # noqa: E731
 py_ = st_([x for d_ in ("continue", "extend") for x in _g.glob(str(R / f"results/{d_}/*.jsonl"))], lambda r: r.get("flags"))
 rr_ = st_([x for x in _g.glob(str(R / "results/jss/rows/*.jsonl")) if "v087" not in x], lambda r: r.get("n_flags"))
 put("pyRefErr", sum(r["status"] == "error" for r in py_)); put("pyRefOk", sum(r["status"] == "ok" for r in py_)); put("rRefErr", sum(r["status"] == "error" for r in rr_)); put("rRefOk", sum(r["status"] == "ok" for r in rr_)); put("rRefAlt", sum(r["status"] == "ok" and bool(r["n_differ"]) for r in rr_))
+# D152: runner check, accounting, conservative coverage, rules on sample D, dropped accesses
+A2 = json.loads((R / "results/audit152/summary.json").read_text()); DR = json.loads((R / "results/audit152/dropped.json").read_text())
+ru, rd = A2["all"]["runner"], A2["D"]["runner"]
+assert ru["same_steps"] == AB["scripts"] and ru["raw_records_other_verdict"] == 0 and ru["length_varies_raw"] == 0 and ru["differ"]["refusals"] == 0, "the text says so"
+put("rcElig", ru["eligible"]); put("rcAgree", ru["agree"]); put("rcOther", ru["eligible"] - ru["agree"]); put("rcDay", ru["same_day"]["agree"]); put("rcDayOther", ru["same_day"]["eligible"] - ru["same_day"]["agree"])
+put("rcEligD", rd["eligible"]); put("rcAgreeD", rd["agree"]); put("rcIssD", pct(rd["agreeing"]["issued"][0], 1)); put("rcObsD", pct(rd["agreeing"]["completed"][0], 1)); put("rcMoreFalse", ru["false_against_bare"] - len(WI)); put("rcMoreFalseD", rd["false_against_bare"] - 1)
+pl_ = ru["plain"]; put("plEq", pl_["equal"]); put("plBreak", pl_["line breaks"]); put("plRest", ru["plain_eligible"] - pl_["equal"] - pl_["line breaks"]); assert pl_["lines"] == 4 and pl_["stops at an error"] == 1 and pl_["number"] == 3
+for s_, n_ in (("B", "B"), ("C", "C"), ("D", "D")):
+    c_, k_ = A2[s_]["accounting"]["recorded"], A2[s_]["conservative"]
+    assert c_["issued"] and c_["steps_length_varies"] == 0 and all(A2[s_]["accounting"][h]["false_scripts"] == c_["false_scripts"] for h in ("three", "eight"))
+    put("ac" + n_ + "Open", c_["open_lines"]); put("cs" + n_, pct(k_["recorded"]["certified"][0], 1)); put("cs" + n_ + "Pre", pct(k_["recorded"]["completed"][0], 1))
+    for x_, z_ in zip(k_["recorded"]["gain"], ("", "Lo", "Hi")):
+        put("cs" + n_ + "Gain" + z_, pct(x_, 1))
+    put("cs" + n_ + "Eight", pct(k_["eight"]["certified"][0], 1))
+put("acDIss", num(A2["D"]["accounting"]["recorded"]["issued"])); put("acDPart", A2["D"]["accounting"]["recorded"]["steps_partial"]); put("csDGainEight", pct(A2["D"]["conservative"]["eight"]["gain"][0], 1))
+rw = A2["D"]["raw"]; assert rw["both"] == rw["references"] == rw["certificate"] - 1
+ur = A2["D"]["rules"]; put("ruStrD", pct(ur["strict"]["mean"][0], 1)); put("ruStrDPk", ur["strict"]["gain_packages"]); put("ruEvD", pct(ur["event prefix"]["mean"][0], 1)); assert ur["union"]["mean"] == ur["frozen"]["mean"] and ur["base"]["gain_scripts"] == 0
+put("ruUniAll", pct(A2["all"]["rules"]["union"]["mean"][0], 1)); put("ruFroAll", pct(A2["all"]["rules"]["frozen"]["mean"][0], 1))
+DL = json.loads((R / "results/audit152/delayed.json").read_text()); assert DL["ordinary"] == DL["uninspected"] != DL["inspected"], "the text says so"
+assert DR["all"]["steps_lost"] == 1 and DR["all"]["scripts_with_dropped_access"] == 1 and abs(DR["D"]["coverage_old"] - Y["D"]["issued"][0]) < 1e-9
+put("ythReach", pct(Y["D"]["gain_correct"][0] / (Y["D"]["unchanged"][0] - Y["D"]["observation"][0]))); put("ythUnch", pct(Y["D"]["unchanged"][0], 1)); put("ythAnyPkPct", pct(PO["islands"]["three"]["extended_packages"] / Y["D"]["packages"])); put("ythExtPct", pct(Y["D"]["scripts_extended"] / Y["D"]["scripts"]))
+pr_ = [json.loads(l) for l in open(AD / "prefix_rows.jsonl")]
+no_ = sum(bool(r["step_lines"]) and not r["ref_noecho"] for r in pr_); put("maOnlyEcho", no_); put("maBoth", no_ + PX["steps"]["with_code_that_example_skips"] - (AB["scripts"] - m_["scripts"])); put("maOut", AB["scripts"] - m_["scripts"])
+put("poIncNoTime", t["silent_packages"] - 1); put("poIncNoTimePct", pct((t["silent_packages"] - 1) / t["packages"], 1)); put("poSilNoTime", t["no_notice"] - 1); put("bcdSilNoTime", bs - 1); assert "bmstdr" in non_
+# the counts of Table 7 are written in the text of s6_results.tex; they have to agree with the recorded causes
+assert Counter((r["sample"], r["missed"]) for r in json.loads((AD / "causes.json").read_text())) == {("B", "read"): 8, ("C", "read"): 3, ("C", "change"): 1, ("D", "read"): 1}, "Table 7"
+put("causeTemp", sum("temporary directory" in r["witness"] for r in json.loads((AD / "causes.json").read_text())))
+pp_ = [r["plain"] for r in CO["rows"]]; put("mcPlain", f"{CO['plain_s']:.2f}"); put("mcPlainLo", f"{min(pp_):.1f}"); put("mcPlainHi", f"{max(pp_):.1f}")
+# D153: origin of the gain, covered scripts, flowR as read bound, scripts written against the rules.  All from per-script records.
+A3 = R / "results/audit153"
+ST = [json.loads(l) for l in open(A3 / "steps.jsonl")]
+FR = {(r["package"], r["topic"]): r["certified"] for r in map(json.loads, open(A3 / "flowr.jsonl"))}
+assert len(ST) == len(FR) == AB["scripts"]
+dflt = {(r["package"], r["topic"]): "fails" if err_(r) else "altered" if alt_(r) else "same" for r in usedc if "default" in r}
+first_no = lambda c: c.index("0") if "0" in c else len(c)  # noqa: E731
+lines_ = lambda r, c: sum(n for n, x in zip(r["reference"], c) if x == "1")  # noqa: E731
+base_ = lambda r: sum(r["reference"][:first_no(r["certified"])])  # noqa: E731
+false_ = lambda r, c: any(c[i - 1] == "1" for i in r["differs"])  # noqa: E731
+
+
+def origin(s):
+    """Points of the mean over packages, by outcome of the default run and by place of the refusals."""
+    q = [r for r in ST if r["sample"] == s]
+    n, out = Counter(r["package"] for r in q), {}
+    for r in q:
+        w, c = 100 / sum(r["reference"]) / n[r["package"]] / len(n), r["certified"]
+        for k in ("all", dflt[r["package"], r["topic"]], "attach" if r["refused"] == [1] else "later"):
+            d = out.setdefault(k, Counter())
+            g = lines_(r, c) - base_(r)
+            d.update(n=1, gain=g * w, ext=g > 0, false=false_(r, c))
+    return out
+
+
+OG = {s_: origin(s_) for s_ in "BCD"}
+for s_, k_, n_ in (("B", "one", "yon"), ("C", "two", "ytw"), ("D", "three", "yth")):
+    o, q = OG[s_], PO["islands"][k_]
+    assert abs(o["all"]["gain"] - 100 * q["gain"][0]) < 1e-9 and o["all"]["false"] == q["wrong"] and o["all"]["ext"] == q["extended"] and sum(o[k]["n"] for k in ("altered", "fails", "same")) == q["scripts"], s_
+assert sum(OG[s_]["fails"]["false"] for s_ in "BCD") == 12, "the text says so"
+o = OG["D"]
+for k_, n_ in (("altered", "Alt"), ("fails", "Err"), ("same", "Same"), ("attach", "Att")):
+    put("og" + n_, f"{o[k_]['gain']:.1f}"); put("og" + n_ + "N", o[k_]["n"]); put("og" + n_ + "Ext", o[k_]["ext"])
+assert o["altered"]["ext"] == o["altered"]["false"] == 1, "the text says so"
+L = [r"\setlength{\tabcolsep}{3.2pt}\begin{tabular}{@{}l*{9}{r}@{}}", r"\toprule", r"Default run of & \multicolumn{3}{c}{Scripts} & \multicolumn{3}{c}{Gain (points)} & \multicolumn{3}{c}{False} \\", r"the script & 1 & 2 & 3 & 1 & 2 & 3 & 1 & 2 & 3 \\", r"\midrule"]
+for k_, lab in (("altered", "Output altered"), ("fails", "Error"), ("same", "Output unaltered"), ("all", "All"), ("attach", "Only at attachment")):
+    c_ = [OG[s_][k_] for s_ in "BCD"]
+    L += [r"\addlinespace"] * (k_ in ("all", "attach"))
+    L.append(" & ".join([lab, *(str(d["n"]) for d in c_), *(f"{d['gain']:.1f}" for d in c_), *(str(d["false"]) for d in c_)]) + r" \\")
+(M / "tab_origin.tex").write_text("\n".join(L) + "\n\\bottomrule\n\\end{tabular}\n")
+# what a user can see: scripts that end normally by default, every line that the monitored run prints is certified
+nor = [r for r in ST if r["sample"] in "BCD" and dflt[r["package"], r["topic"]] != "fails"]
+cov = [r for r in nor if any(r["monitored"]) and all(c == "1" for m, c in zip(r["monitored"], r["certified"]) if m)]
+al_ = lambda q: [r for r in q if dflt[r["package"], r["topic"]] == "altered"]  # noqa: E731
+wr_ = [r for r in al_(cov) if false_(r, r["certified"])]
+for r in al_(cov):
+    if r not in wr_:
+        assert r["differs"] and all(r["certified"][i - 1] == "0" and not r["monitored"][i - 1] and r["reference"][i - 1] for i in r["differs"]), "only missing lines, in steps on which the analysis abstains"
+assert len(wr_) == 1
+put("cvN", len(nor)); put("cvAlt", len(al_(nor))); put("cvAltPct", pct(len(al_(nor)) / len(nor))); put("cvCov", len(cov)); put("cvCovAlt", len(al_(cov))); put("cvOmit", len(al_(cov)) - 1)
+put("cvCovPct", pct(len(al_(cov)) / len(cov), 1)); put("cvLo", pct(cpi(len(al_(cov)), len(cov))[0], 1)); put("cvHi", pct(cpi(len(al_(cov)), len(cov))[1], 1))
+
+
+def rule(s, f):
+    """Coverage, pooled share and errors of a rule; f gives the certified steps of a script."""
+    q = [r for r in ST if r["sample"] == s]
+    per = {}
+    for r in q:
+        per.setdefault(r["package"], []).append((lines_(r, f(r)) / sum(r["reference"]), lines_(r, r["certified"]) / sum(r["reference"])))
+    v = np.array([np.mean(x, 0) for x in per.values()])
+    d = (v[:, 1] - v[:, 0])[np.random.default_rng(153).integers(0, len(v), (10000, len(v)))].mean(1)
+    g = [r for r in q if lines_(r, f(r)) > base_(r)]
+    return {"mean": v[:, 0].mean(), "pooled": sum(lines_(r, f(r)) for r in q) / sum(sum(r["reference"]) for r in q), "ext": len(g), "extp": len({r["package"] for r in g}), "false": sum(false_(r, f(r)) for r in q),
+            "diff": (v[:, 1] - v[:, 0]).mean(), "lo": np.quantile(d, .025), "hi": np.quantile(d, .975)}
+
+
+FL = {s_: rule(s_, lambda r: FR[r["package"], r["topic"]]) for s_ in "BCD"}
+assert all(FL[s_]["lo"] < 0 < FL[s_]["hi"] and FL[s_]["diff"] > 0 and FL[s_]["false"] > OG[s_]["all"]["false"] for s_ in "BCD"), "the text says so"
+for s_ in "BCD":
+    put("fl" + s_, pct(FL[s_]["mean"], 1)); put("fl" + s_ + "W", FL[s_]["false"])
+Z2 = A2["D"]["rules"]
+L = [r"\setlength{\tabcolsep}{3pt}\begin{tabular}{@{}lrrrr@{}}", r"\toprule", r"Rule & Coverage & Pooled & Scripts/packages & False \\", r" & (\%) & (\%) & with a gain & scripts \\", r"\midrule"]
+for k_, lab in (("completed steps", "Completed-step baseline"), ("base", "Base R only after a refusal"), ("strict", "Strict print rule"), ("flowr", "Slices of flowR"), ("frozen", "Frozen analysis of test 3")):
+    x = {"mean": [FL["D"]["mean"]], "pooled": FL["D"]["pooled"], "gain_scripts": FL["D"]["ext"], "gain_packages": FL["D"]["extp"], "false_scripts": FL["D"]["false"]} if k_ == "flowr" else Z2[k_]
+    L.append(f"{lab} & {pct(x['mean'][0], 1)} & {pct(x['pooled'], 1)} & " + ("--" if k_ == "completed steps" else f"{x['gain_scripts']}/{x['gain_packages']}") + f" & {x['false_scripts']} \\\\")
+(M / "tab_rules.tex").write_text("\n".join(L) + "\n\\bottomrule\n\\end{tabular}\n")
+AG = json.loads((A3 / "adversarial.json").read_text()); ID = json.loads((A3 / "idioms.json").read_text())
+assert all(c["as_recorded"] for k in ("against", "controls", "prefix") for c in AG[k]) and AG["session"]["certified"] and not AG["session"]["equal"]
+put("agN", len(AG["against"])); put("agFalse", sum("x" in c["status"] for c in AG["against"])); put("cdSteps", num(sum(r["conditional"] for r in ST))); assert not any(r["lists_loaded"] for r in ST), "the text says so"
+FA = json.loads((A3 / "flowr_against.json").read_text()); assert [c["ours"] for c in FA] == [c["status"] for c in AG["against"]]; put("agFlowr", sum("x" in c["flowr"] for c in FA))
+put("idN", ID["parsed"]); put("idScreened", ID["screened"]); put("idSess", len(ID["articles"]["sessionInfo"])); put("idForm", len(ID["articles"]["stored formula"]))
+ms_ = {r["package"] for r in usedc if r.get("missing_suggests")}; put("misPk", len(ms_))
 (M / "numbers.tex").write_text("% generated by experiments/macros.py; do not edit\n" +
                                "".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in sorted(N.items())))
 
