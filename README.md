@@ -2,7 +2,7 @@
 
 Research software is often taken over without some of the packages, files or data of its original environment. It may still run, end normally and print different results. `outassure` answers one question about such a run: **which of its outputs can be certified to equal those of the complete environment?**
 
-This package accompanies the manuscript *Silent output changes from missing dependencies: Prevalence in R software and limits of certification* (S. Gontara; earlier title: *Certifying Research Software Outputs with Missing Dependencies*). It contains the implementation, machine-checked proofs, protocols, the records of all runs, and scripts that recompute every number, table and figure.
+This package accompanies the manuscript *Silent output changes from missing dependencies: Prevalence in R software and limits of certification* (S. Gontara). It contains the implementation, machine-checked proofs, protocols, the records of all runs, and scripts that recompute every number, table and figure.
 
 ## How it works
 1. Every missing file is represented by a *placeholder* with the original name, size and time that refuses to be read. A system-call trace records each refused read.
@@ -38,7 +38,7 @@ The article and the code use different names:
 | printed lines of the monitored runs in the final test | 4,756 of 13,179 lie in certified steps, 3,363 of these in the one step with a false certificate; mean over packages 48 % certified, 0.2 % falsely |
 | scripts of the three tests that end normally by default | 24 % (106 of 443) have altered output; 5.6 % (11 of 197) if every line that the monitored run prints is certified, 10 of them because further lines are missing |
 | scripts with an incorrect dependency-aware certificate in the final test | 1 of 240; 1 of the 70 that gained certificates |
-| the same analysis, unchanged, on the 38 replication scripts that request missing content and print something | certified share of lines 21 % / 38 %; incorrect certificates in 4 scripts, each for a final call of `sessionInfo()` |
+| the same analysis, unchanged, on the 38 replication scripts that request missing content and print something | certified share of lines 21 % / 38 %; incorrect certificates in 4 scripts, each for a final call of `sessionInfo()`; without articles that lack a suggested package 19 % / 36 % and 1 script |
 
 ## Quick start
 ```bash

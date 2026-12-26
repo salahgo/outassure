@@ -13,6 +13,12 @@
    "time limit": 53,
    "error": 55,
    "named package not available": 61
+  },
+  "observed": {
+   "time limit in some script": 59,
+   "of these also with a named package not available": 6,
+   "only time limits although a named package is not available": 3,
+   "eligible with a named package not available": 15
   }
  },
  "all": {
@@ -398,5 +404,95 @@
    "scripts": 31
   },
   "conditional_steps": 647
+ },
+ "sensitivity": {
+  "without D141": {
+   "articles": 89,
+   "scripts": 31,
+   "packages": 31,
+   "baseline": 22.52370756165929,
+   "coverage": 41.09113731424891,
+   "gain": 18.567429752589625,
+   "gain_ci": [
+    10.290141870456466,
+    27.852086689688438
+   ],
+   "gain_scripts": 17,
+   "gain_packages": 17,
+   "false_scripts": 4,
+   "false_packages": 4,
+   "recovered": [
+    7,
+    13
+   ],
+   "fails": 8,
+   "altered": 6
+  },
+  "without incomplete": {
+   "articles": 72,
+   "scripts": 23,
+   "packages": 23,
+   "baseline": 19.12392345388106,
+   "coverage": 35.76155490755486,
+   "gain": 16.637631453673805,
+   "gain_ci": [
+    8.08355074126019,
+    27.05894481453166
+   ],
+   "gain_scripts": 13,
+   "gain_packages": 13,
+   "false_scripts": 1,
+   "false_packages": 1,
+   "recovered": [
+    5,
+    8
+   ],
+   "fails": 3,
+   "altered": 5
+  },
+  "without incomplete or unnamed": {
+   "articles": 64,
+   "scripts": 20,
+   "packages": 20,
+   "baseline": 21.992511971963218,
+   "coverage": 41.1257881436881,
+   "gain": 19.133276171724876,
+   "gain_ci": [
+    9.602414454189061,
+    30.736041042324317
+   ],
+   "gain_scripts": 13,
+   "gain_packages": 13,
+   "false_scripts": 1,
+   "false_packages": 1,
+   "recovered": [
+    5,
+    8
+   ],
+   "fails": 3,
+   "altered": 5
+  },
+  "without sessionInfo": {
+   "articles": 103,
+   "scripts": 38,
+   "packages": 38,
+   "baseline": 21.2819291239239,
+   "coverage": 36.56550528500071,
+   "gain": 15.283576161076814,
+   "gain_ci": [
+    8.39220009859443,
+    22.88785863877777
+   ],
+   "gain_scripts": 19,
+   "gain_packages": 19,
+   "false_scripts": 0,
+   "false_packages": 0,
+   "recovered": [
+    8,
+    12
+   ],
+   "fails": 9,
+   "altered": 8
+  }
  }
 }

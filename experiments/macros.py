@@ -531,6 +531,18 @@ put("arCk", f1(kv_[1])); put("arCkPre", f1(kv_[0])); put("arCkGain", f1(kv_[1] -
 si_ = [c for c in FC["calls"] if c["after_refusal"]]
 put("arSi", W_[len(si_)]); put("arSiUp", W_[len(si_)].capitalize()); put("arSiDiff", W_[sum(c["differs"] for c in si_)]); put("arSiFro", W_[sum(c["frozen"] and c["differs"] for c in si_)]); put("arSiFlo", W_[sum(c["flowr"] and c["differs"] for c in si_)])
 assert sum(c["frozen"] and c["differs"] for c in si_) == cv_["false_scripts"] and sum(c["flowr"] and c["differs"] for c in si_) == at["flowr"]["false_scripts"], "all false certificates of both rules concern sessionInfo()"
+# D156: counts of altered packages, exclusions, sensitivity of the fourth test
+us_ = [json.loads(x) for x in open(R / "results/audit149/unscreened.jsonl")]; ud_ = {r["package"] for r in us_ if r["n_differ"]}
+aa_ = {r["package"] for r in usedc if (r.get("default") or {}).get("status") == "ok" and r["default"].get("n_differ")}
+assert len(aa_) == int(N["poInc"]) and ud_ == {"peakRAM", "PPforest", "idem"} and not ud_ & aa_ and all(r["status"] == "ok" for r in us_), "the text says so"
+put("anyAlt", len(aa_ | ud_)); put("anyAltPct", pct(len(aa_ | ud_) / len({r["package"] for r in usedc}), 1)); put("ctlN", len(ct_))
+ob_ = fw["observed"]; put("arObsTime", ob_["time limit in some script"]); put("arOnlyTime", W_[ob_["only time limits although a named package is not available"]]); put("arNamedEl", ob_["eligible with a named package not available"])
+se_ = AR["sensitivity"]
+for k_, n_ in (("without D141", "New"), ("without incomplete", "Full"), ("without sessionInfo", "NoSi")):
+    x = se_[k_]; put("se" + n_ + "Art", x["articles"]); put("se" + n_ + "Scr", x["scripts"]); put("se" + n_ + "Base", f1(x["baseline"])); put("se" + n_ + "Cov", f1(x["coverage"])); put("se" + n_ + "Gain", f1(x["gain"])); put("se" + n_ + "Lo", f1(x["gain_ci"][0])); put("se" + n_ + "Hi", f1(x["gain_ci"][1])); put("se" + n_ + "False", W_[x["false_scripts"]])
+assert se_["without D141"]["false_scripts"] == 4 and se_["without incomplete"]["false_scripts"] == 1 and se_["without sessionInfo"]["false_scripts"] == 0, "the text says so"
+put("seFullFail", se_["without incomplete"]["fails"]); put("seFullAlt", se_["without incomplete"]["altered"])
+dt_ = sorted(r["date"] for r in map(json.loads, open(R / "results/jss/frame.jsonl"))); assert dt_[0].startswith("2019/01") and dt_[-1].startswith("2025/04"), "the text says so"
 # rules on sample D and on the replication scripts
 L = [r"\setlength{\tabcolsep}{2.6pt}\begin{tabular}{@{}l*{6}{r}@{}}", r"\toprule", r" & \multicolumn{3}{c}{CRAN, sample D} & \multicolumn{3}{c}{Replication scripts} \\", r"Rule & Cover- & Reco- & False & Cover- & Reco- & False \\", r" & age (\%) & very & & age (\%) & very & \\", r"\midrule"]
 for k_, lab in (("completed steps", "Completed steps"), ("strict", "Strict print rule"), ("flowr", "flowR-based rule"), ("frozen", "Frozen analysis")):

@@ -93,6 +93,24 @@ def test(rows, steps):
     return out
 
 
+def sensitivity(rows, steps, old):
+    """D156: the fourth test on parts of its population, and without the steps that call sessionInfo()."""
+    u = [r for r in rows if r["used"]]
+    short, named = ({r["article"] for r in u if r[k]} for k in ("missing_suggests", "missing_named"))
+    calls = {(c["article"], c["script"], c["step"]) for c in json.loads((R / "articles/false.json").read_text())["calls"]}
+
+    def without(r):
+        out = {i for i in range(1, len(r["certified"]) + 1) if (r["article"], r["script"], i) in calls}
+        z = lambda v: [0 if i in out else x for i, x in enumerate(v, 1)]  # noqa: E731
+        return {**r, "reference": z(r["reference"]), "monitored": z(r["monitored"]), "differs": [i for i in r["differs"] if i not in out]}
+    res = {}
+    for k, gone in (("without D141", old), ("without incomplete", short), ("without incomplete or unnamed", short | named), ("without sessionInfo", set())):
+        x = test(rows, [without(r) if k == "without sessionInfo" else r for r in steps if r["article"] not in gone])
+        n = {r["article"] for r in u} - gone
+        res[k] = {"articles": len(n), **x["coverage"], "recovered": [x["recovery"]["frozen"]["recovered_scripts"], x["recovery"]["with_opportunity"]], **{e: len({r["article"] for r in u if outcome(r) == e} & n) for e in ("fails", "altered")}}
+    return res
+
+
 def summary():
     sel, rows = read("articles/scripts.jsonl"), read("articles/rows.jsonl")
     old = {r["id"] for r in read("jss/enrol.jsonl") if r["enrolled"]}
@@ -102,12 +120,16 @@ def summary():
         if a["scripts"] and a["id"] not in used:
             q = [r for r in rows if r["article"] == a["id"]]
             lost["named package not available" if any(r["missing_named"] for r in q) else "time limit" if any(r["complete"] == "timeout" for r in q) else "error"] += 1
-    out = {"flow": {"frame": len(sel), "status": dict(Counter(a["status"] for a in sel)), "with_script": sum(bool(a["scripts"]) for a in sel), "scripts": sum(len(a["scripts"]) for a in sel), "not_chosen": sum(a["not_chosen"] for a in sel), "lost": dict(lost)},
+    ex = [[r for r in rows if r["article"] == a["id"]] for a in sel if a["scripts"] and a["id"] not in used]
+    seen = {"time limit in some script": sum(any(r["complete"] == "timeout" for r in q) for q in ex), "of these also with a named package not available": sum(any(r["complete"] == "timeout" for r in q) and any(r["missing_named"] for r in q) for q in ex),
+            "only time limits although a named package is not available": sum(all(r["complete"] == "timeout" for r in q) and any(r["missing_named"] for r in q) for q in ex), "eligible with a named package not available": len({r["article"] for r in rows if r["used"] and r["missing_named"]})}
+    out = {"flow": {"frame": len(sel), "status": dict(Counter(a["status"] for a in sel)), "with_script": sum(bool(a["scripts"]) for a in sel), "scripts": sum(len(a["scripts"]) for a in sel), "not_chosen": sum(a["not_chosen"] for a in sel), "lost": dict(lost), "observed": seen},
            "all": prevalence(rows), "without D141": prevalence([r for r in rows if r["article"] not in old])}
     if (R / "articles/steps.jsonl").exists():
         st = read("articles/steps.jsonl")
         out["test"] = test(rows, st)
         out["test without D141"] = test(rows, [r for r in st if r["article"] not in old])
+        out["sensitivity"] = sensitivity(rows, st, old)
     return out
 
 
