@@ -53,27 +53,32 @@ def main():
     pc = lambda q, d=1: f"{100 * q:.{d}f}"  # noqa: E731
     num = lambda q: f"{q:,}".replace(",", "{,}")  # noqa: E731
     # --- outcomes: 180 x 58 mm, two panels --------------------------------------------------------
-    fig, (a, b) = plt.subplots(1, 2, figsize=(180 * MM, 58 * MM), gridspec_kw={"width_ratios": [1.25, 1], "wspace": .43, "left": .2, "right": .985, "top": .772, "bottom": .205})
-    for y, k, c, mk, fl, lab in ((3, t["packages_beyond"], UNCE, "D", True, "reference requests\noptional content"), (2, t["failed_packages"], UNCE, "s", True, "default run fails"),
-                                 (1, t["silent_packages"], CONS, "o", True, "altered output,\nnormal exit"), (0, t["no_notice"], VIOL, "o", False, "of these, no missing-\npackage message")):
-        forest(a, y, k, n, c, mk, f"{k}  ({100 * k / n:.1f}%)", fl, .7)
+    ar = json.loads((R / "results/articles/summary.json").read_text())
+    ap = ar["all"]
+    fig, (a, b) = plt.subplots(1, 2, figsize=(180 * MM, 58 * MM), gridspec_kw={"width_ratios": [1.45, 1], "wspace": .36, "left": .18, "right": .985, "top": .772, "bottom": .205})
+    for y, k, r, lab in ((3, t["packages_beyond"], ap["requesting"], "reference requests\noptional content"), (2, t["failed_packages"], ap["fails"], "default run fails"),
+                         (1, t["silent_packages"], ap["altered"], "altered output,\nnormal exit"), (0, t["no_notice"], ap["no message"], "of these, no missing-\npackage message")):
+        forest(a, y + .19, k, n, CONS, "o", f"{k}  ({100 * k / n:.1f}%)", True, .8)
+        forest(a, y - .19, r["articles"], ap["articles"], VIOL, "s", f"{r['articles']}  ({100 * r['articles'] / ap['articles']:.1f}%)", False, .8)
         a.text(-.02, y, lab, transform=a.get_yaxis_transform(), ha="right", va="center", fontsize=8, linespacing=1.0)
     a.set_yticks([])
     a.set_ylim(-.6, 3.6)
-    a.set_xlim(0, 33)
-    a.set_xlabel("packages with at least one such script (%)")
-    a.set_title(f"(a) Samples A\u2013D pooled, {n:,} packages", loc="left", fontweight="bold", pad=17)
+    a.set_xlim(0, 60)
+    a.set_xlabel("packages or articles with at least one such script (%)")
+    a.set_title("(a) Packages and articles", loc="left", fontweight="bold", pad=17)
+    a.legend([Line2D([], [], color=CONS, marker="o", ms=5, lw=1.3), Line2D([], [], color=VIOL, marker="s", mfc="white", ms=5, lw=1.3)], [f"{n:,} CRAN packages (samples A\u2013D)", f"{ap['articles']} published articles"], frameon=False, fontsize=8, loc="lower left",
+             bbox_to_anchor=(-.02, .97), ncol=2, handlelength=1.6, columnspacing=1.2, borderpad=0)
     clean(a)
     for i, q in enumerate(S):
         y = 3 - i
-        forest(b, y + .16, q["silent_packages"], q["packages"], CONS, "o", f"{q['silent_packages']}/{q['packages']}", True, .15)
-        forest(b, y - .18, q["no_notice"], q["packages"], VIOL, "o", f"{q['no_notice']}/{q['packages']}", False, .15)
-    b.set_yticks(range(4), ["D", "C", "B", "A (message\nrule set)"])
+        forest(b, y + .19, q["silent_packages"], q["packages"], CONS, "o", f"{q['silent_packages']}/{q['packages']}", True, .15)
+        forest(b, y - .19, q["no_notice"], q["packages"], CONS, "o", f"{q['no_notice']}/{q['packages']}", False, .15)
+    b.set_yticks(range(4), ["D", "C", "B", "A (message\nrule set)"], linespacing=1.0)
     b.set_ylim(-.6, 3.6)
     b.set_xlim(0, 10)
     b.set_xlabel("packages (%)")
-    b.set_title("(b) By sample", loc="left", fontweight="bold", pad=17)
-    b.legend([Line2D([], [], color=CONS, marker="o", ms=5, lw=1.3), Line2D([], [], color=VIOL, marker="o", mfc="white", ms=5, lw=1.3)], ["altered output", "no such message"], frameon=False, fontsize=8, loc="lower left",
+    b.set_title("(b) CRAN packages by sample", loc="left", fontweight="bold", pad=17)
+    b.legend([Line2D([], [], color=CONS, marker="o", ms=5, lw=1.3), Line2D([], [], color=CONS, marker="o", mfc="white", ms=5, lw=1.3)], ["altered output", "no such message"], frameon=False, fontsize=8, loc="lower left",
              bbox_to_anchor=(-.03, .97), ncol=2, handlelength=1.6, columnspacing=1.2, borderpad=0)
     clean(b)
     save(fig, "fig_prevalence")
@@ -119,10 +124,11 @@ def main():
     jr = [r for f in sorted((R / "results/jss/rows").glob("*.jsonl")) if "v087" not in f.name for r in map(json.loads, open(f))]
     jm = [r for r in jr if r["mode"] in ("shadow", "guarded") and r.get("status")]
     fl = lambda T, k: sum(T[m][k] for m in ("shadow", "guarded"))  # noqa: E731
-    L = [r"\setlength{\tabcolsep}{2.6pt}\begin{tabular}{@{}llrrrr@{}}", r"\toprule", r"CRAN sample & Role & Packages & Scripts & Requesting & With output \\", r"\midrule"]
+    L = [r"\setlength{\tabcolsep}{2.4pt}\begin{tabular}{@{}llrrrr@{}}", r"\toprule", r"Subjects & Role & Units & Scripts & Request- & With \\", r" & & & & ing & output \\", r"\midrule"]
     for c, q, w, r in zip("ABCD", S, so, ("development", "test 1", "test 2", "test 3")):
-        L.append(f"{c} & {r} & {q['packages']} & {num(q['examples'])} & {q['reads_beyond']} & {w} \\\\")
-    L += [r"\addlinespace[4pt]", r"Other subjects & & Projects & Experiments & Monitored & With refusal \\", r" & & & & runs & \\", r"\addlinespace",
+        L.append(f"CRAN, sample {c} & {r} & {q['packages']} & {num(q['examples'])} & {q['reads_beyond']} & {w} \\\\")
+    L += [f"Published articles & test 4 & {ar['all']['articles']} & {ar['all']['scripts']} & {ar['all']['requesting']['scripts']} & {ar['test']['scripts']} \\\\",
+          r"\addlinespace[4pt]", r" & & & Experi- & Monitored & With \\", r" & & & ments & runs & refusal \\", r"\addlinespace",
           f"Python projects & later versions & {len(s0['sizes'])} & {sum(z['tasks'] for z in s0['sizes'].values())} & {num(fl(s0['all'], 'n'))} & {num(fl(s0['all'], 'flagged'))} \\\\",
           f"R projects & later versions & {J['analysed']} & {len({(r['case'], r['exp']) for r in jm})} & {num(fl(J['table']['all'], 'n'))} & {num(fl(J['table']['all'], 'flagged'))} \\\\",
           f"Generated programs & check & -- & {s0['generated']['n']} & {s0['generated']['n']} & {s0['generated']['shadow_flagged']} \\\\", r"\bottomrule", r"\end{tabular}"]
@@ -136,6 +142,12 @@ def main():
         lo, hi = cp(q["wrong_packages"], q["extended_packages"])
         L.append(f"{i} & {c} & {pc(y['observation'][0])} & {pc(y['issued'][0])} & {pc(g[0])} ({pc(g[1])}--{pc(g[2])}) & {pc(y['correct'][0])} & {pc(y['unchanged'][0])} & {q['wrong']}/{q['scripts']} & {q['wrong_packages']}/{q['packages']} & "
                  f"{q['extended_wrong']}/{q['extended']} & {q['extended_wrong_packages']}/{q['extended_packages']} ({pc(lo)}--{pc(hi)}) \\\\")
+    x = ar["test"]
+    cv, (ws, wp) = x["coverage"], x["false_with_gain"]
+    lo, hi = cp(wp, cv["gain_packages"])
+    pc1 = lambda v: f"{v:.1f}"  # noqa: E731  (these values are percentages already)
+    L += [r"\addlinespace", f"4 & Articles & {pc1(cv['baseline'])} & {pc1(cv['coverage'])} & {pc1(cv['gain'])} ({pc1(cv['gain_ci'][0])}--{pc1(cv['gain_ci'][1])}) & {pc1(x['correct'])} & {pc1(x['unchanged'])} & {cv['false_scripts']}/{cv['scripts']} & {cv['false_packages']}/{cv['packages']} & "
+          f"{ws}/{cv['gain_scripts']} & {wp}/{cv['gain_packages']} ({pc(lo)}--{pc(hi)}) \\\\"]
     (M / "tab_tests.tex").write_text("\n".join(L) + "\n\\bottomrule\n\\end{tabular}\n")
     L = []
     for c, q in [*zip("ABCD", S), ("All", t)]:

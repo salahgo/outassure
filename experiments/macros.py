@@ -435,11 +435,6 @@ put("flBoth", RV["flowr_overlap"]["D"]["both"])
 Z2 = A2["D"]["rules"]
 NE = RV["recovery"]["D"]["not equal"]
 assert Z2["base"]["gain_scripts"] == 0  # this rule certifies nothing beyond the baseline on sample D, hence recovers nothing
-L = [r"\setlength{\tabcolsep}{3pt}\begin{tabular}{@{}lrrrrr@{}}", r"\toprule", r"Rule & Coverage & Pooled & Scripts/ & Partial & False \\", r" & (\%) & (\%) & packages & recovery & certifi- \\", r" & & & with gain & & cates \\", r"\midrule"]
-for k_, lab in (("completed steps", "Completed-step baseline"), ("base", "Base R only after a refusal"), ("strict", "Strict print rule"), ("flowr", "flowR-based rule"), ("frozen", "Frozen analysis")):
-    x = {"mean": [FL["D"]["mean"]], "pooled": FL["D"]["pooled"], "gain_scripts": FL["D"]["ext"], "gain_packages": FL["D"]["extp"], "false_scripts": FL["D"]["false"]} if k_ == "flowr" else Z2[k_]
-    L.append(f"{lab} & {pct(x['mean'][0], 1)} & {pct(x['pooled'], 1)} & " + ("--" if k_ == "completed steps" else f"{x['gain_scripts']}/{x['gain_packages']}") + " & " + ("--" if k_ == "completed steps" else str(NE[k_]["recovered_scripts"] if k_ in NE else 0)) + f" & {x['false_scripts']} \\\\")
-(M / "tab_rules.tex").write_text("\n".join(L) + "\n\\bottomrule\n\\end{tabular}\n")
 AG = json.loads((A3 / "adversarial.json").read_text()); ID = json.loads((A3 / "idioms.json").read_text())
 assert all(c["as_recorded"] for k in ("against", "controls", "prefix") for c in AG[k]) and AG["session"]["certified"] and not AG["session"]["equal"]
 put("agN", len(AG["against"])); put("agFalse", sum("x" in c["status"] for c in AG["against"])); put("cdSteps", num(sum(r["conditional"] for r in ST))); assert not any(r["lists_loaded"] for r in ST), "the text says so"
@@ -474,6 +469,78 @@ put("cdOut", sum(r["certified"][i] == "1" and bool(r["reference"][i] or r["monit
 EN = {e["id"] for e in map(json.loads, open(R / "results/jss/enrol.jsonl")) if e["enrolled"]}
 put("idSessProj", len(EN & set(ID["articles"]["sessionInfo"]))); put("idFormProj", len(EN & set(ID["articles"]["stored formula"])))
 ms_ = {r["package"] for r in usedc if r.get("missing_suggests")}; put("misPk", len(ms_))
+# what the altered scripts without a message do (D155 A3)
+g1_ = json.loads((R / "results/cran/guards155.json").read_text()); g2_ = json.loads((R / "results/cran/guards155_manual.json").read_text())["scripts"]
+kd_ = {x["script"]: "time" if x["script"].startswith("bmstdr::") else "else" if x["with_else"] else "if" if x["examplesIf"] else "skip" if x["guards"] else {"examplesIf": "if", "skips": "skip"}.get(g2_[x["script"]]["kind"], "fun") for x in g1_["rows"]}
+gp_ = lambda k: {s.split("::")[0] for s, v in kd_.items() if v == k}  # noqa: E731
+assert len(kd_) == int(N["guScripts"]) and len({s.split("::")[0] for s in kd_}) == int(N["poSil"]) and gp_("else") == {"wsyn"} and sum(v == "time" for v in kd_.values()) == 1, "the text says so"
+for k_, n_ in (("if", "If"), ("skip", "Skip"), ("else", "Else"), ("fun", "Fun")):
+    put("gk" + n_, sum(v == k_ for v in kd_.values())); put("gk" + n_ + "Pk", len(gp_(k_)))
+put("gkFunPct", pct(len(gp_("fun")) / int(str(N["poPackages"]).replace("{,}", "")), 1)); put("gkLost", len({s.split("::")[0] for s, v in g2_.items() if v["kind"] == "function" and not v["layout_only"]}))
+# refusals as an alarm; scripts that need no missing content (D155)
+put("crAll", num(json.loads((R / "results/cran/sample.json").read_text())["packages"])); put("mcMonPct", f"{100 * (float(N['mcMon']) - 1):.0f}")
+rq_ = [r for r in usedc if r["beyond"]]; cl_ = [r for r in usedc if not r["beyond"]]; ds_ = lambda r: "fail" if r["default"]["status"] != "ok" else "alt" if r["default"].get("n_differ") else "same"  # noqa: E731
+al_ = Counter(ds_(r) for r in rq_)
+assert all(r["guarded"]["n_flags"] for r in rq_) and all(r["default"].get("n_differ") is not None for r in rq_ if r["default"]["status"] == "ok"), "the text says so"
+ct_ = [r for r in cl_ if r.get("control")]
+assert all(r["guarded"]["n_flags"] == 0 and r["guarded"]["status"] == r["default"]["status"] == "ok" and not r["guarded"].get("n_differ") for r in ct_ if r["package"] != "bmstdr") and sum(ds_(r) == "alt" for r in ct_) == 1, "the text says so"
+put("amClean", num(len(cl_))); put("amCleanPct", pct(len(cl_) / len(usedc))); put("amCleanDiff", int(N["unAlt"]) + sum(ds_(r) == "alt" for r in ct_))
+put("amHarm", al_["fail"] + al_["alt"]); put("amFail", al_["fail"]); put("amAlt", al_["alt"]); put("amSame", al_["same"]); put("amSamePct", pct(al_["same"] / len(rq_))); put("amNorm", num(al_["alt"] + al_["same"])); put("amAltPct", pct(al_["alt"] / (al_["alt"] + al_["same"])))
+# replication scripts of published articles (D155)
+sys.path.insert(0, str(Path(__file__).parent / "articles"))
+import summary155  # noqa: E402
+AR = json.loads(json.dumps(summary155.summary())); KI = json.loads((R / "results/articles/kinds.json").read_text())
+assert AR == json.loads((R / "results/articles/summary.json").read_text())
+fw, al = AR["flow"], AR["all"]
+put("arFrame", fw["frame"]); put("arWith", fw["with_script"]); put("arSelected", fw["scripts"]); put("arNotChosen", fw["not_chosen"]); put("arEl", al["articles"]); put("arElScr", al["scripts"])
+put("arLostNamed", fw["lost"]["named package not available"]); put("arLostErr", fw["lost"]["error"]); put("arLostTime", fw["lost"]["time limit"]); assert sum(fw["lost"].values()) + al["articles"] == fw["with_script"]
+for k_, n_ in (("requesting", "Req"), ("fails", "Fail"), ("altered", "Alt"), ("no message", "Sil"), ("not comparable", "Nc")):
+    x = al[k_]; put("ar" + n_, x["articles"]); put("ar" + n_ + "Scr", x["scripts"]); put("ar" + n_ + "Pct", f"{x['ci'][0]:.{0 if k_ == 'requesting' else 1}f}"); put("ar" + n_ + "Lo", f"{x['ci'][1]:.1f}"); put("ar" + n_ + "Hi", f"{x['ci'][2]:.1f}")
+am_ = al["alarm"]
+assert al["both"] == 0 and am_["refusal in all requesting"] and list(am_["others"]) == ["same"] and al["prefix"]["wrong"] == 0 and al["fails"]["scripts"] == al["fails"]["articles"] and al["altered"]["scripts"] == al["altered"]["articles"], "the text says so"
+put("arClean", am_["others"]["same"]); put("arCleanPct", pct(am_["others"]["same"] / al["scripts"])); put("arHarm", am_["requesting"]["fails"] + am_["requesting"]["altered"]); put("arSame", am_["requesting"]["same"]); put("arReqScrPct", pct(al["requesting"]["scripts"] / al["scripts"]))
+put("arPre", al["prefix"]["runs"]); put("arPreNon", al["prefix"]["nonempty"])
+kf_, KI = [x for x in KI if x["status"] != "ok"], [x for x in KI if x["status"] == "ok"]
+assert len(kf_) == al["fails"]["scripts"] and all(x["error names"] for x in kf_), "the text says so"
+ki_ = lambda k: {x["article"] for x in KI if x["comparable"] and k in x["removing leaves no difference"]}  # noqa: E731
+assert sorted(len(ki_(k)) for k in ("cld", "session", "spaces")) == [1, 3, 4] and len(ki_("cld") | ki_("session") | ki_("spaces")) == al["altered"]["articles"] and [x["article"] for x in KI if not x["comparable"] and x["columns cld"][0] > x["columns cld"][1]] == ["v091i04"], "the text says so"
+put("arCld", len(ki_("cld"))); put("arCldPct", pct(len(ki_("cld")) / al["articles"], 1)); put("arSess", len(ki_("session"))); put("arSpace", len(ki_("spaces")))
+W_ = "zero one two three four five six seven eight nine ten".split()
+put("arCldW", W_[len(ki_("cld"))]); put("arSessW", W_[len(ki_("session"))]); lo_, hi_ = summary155.exact(len(ki_("cld")), al["articles"])[1:]; put("arCldLo", f"{lo_:.1f}"); put("arCldHi", f"{hi_:.1f}")
+CL = json.loads((R / "results/articles/cld.json").read_text())
+assert {x["article"] for x in CL["found"]} == ki_("cld") and all(t_["rows"] > 1 and t_["neval"] for x in CL["found"] for t_ in x["tables"]) and all(len({t_["cld"] for t_ in x["tables"]}) == 1 for x in CL["found"]), "the text says so"
+put("cldPdf", CL["searched"]); put("cldTab", W_[len(CL["found"])]); put("cldWith", W_[sum(x["tables"][0]["cld"] for x in CL["found"])]); put("cldNone", W_[sum(not x["tables"][0]["cld"] for x in CL["found"])])
+put("prInfAll", int(N["prInf"]) + al["prefix"]["nonempty"]); put("prOutAll", int(N["prOut"]) + al["prefix"]["nonempty"])
+ro_ = [json.loads(x) for x in open(R / "results/articles/rows.jsonl")]
+put("arNoR", fw["status"]["no R file"]); put("arNoMat", fw["status"]["no replication material"]); put("arShort", len({r["article"] for r in ro_ if r["used"] and r["missing_suggests"]})); assert fw["status"]["ok"] == fw["with_script"], "the text says so"
+# fourth test
+at, FC = AR["test"], json.loads((R / "results/articles/false.json").read_text())
+cv_, og_, rc4 = at["coverage"], at["origin"], at["recovery"]
+f1 = lambda x: f"{x:.1f}"  # noqa: E731
+assert at["with_request"] == at["judged"] == al["requesting"]["scripts"] and at["early"] == 0 and cv_["scripts"] == cv_["packages"] == at["scripts"] and at["false_steps"] == cv_["false_scripts"] == len(FC["false"]) == at["false_with_gain"][0], "the text says so"
+assert all(x["session"] and x["step"] == x["steps"] and x["names"] == ["sessionInfo"] for x in FC["false"]), "all false certificates concern a final sessionInfo()"
+put("arTst", at["scripts"]); put("arBase", f1(cv_["baseline"])); put("arCov", f1(cv_["coverage"])); put("arGain", f1(cv_["gain"])); put("arGainLo", f1(cv_["gain_ci"][0])); put("arGainHi", f1(cv_["gain_ci"][1])); put("arGainScr", cv_["gain_scripts"])
+put("arFalse", W_[cv_["false_scripts"]]); put("arFalseN", cv_["false_scripts"]); put("arStr", f1(at["strict"]["coverage"])); put("arFlo", f1(at["flowr"]["coverage"])); put("arFloW", W_[at["flowr"]["false_scripts"]]); assert at["strict"]["false_scripts"] == 0, "the text says so"
+fd_ = at["flowr_minus_frozen"]; put("arFloDiff", f1(fd_[0])); put("arFloLo", f1(fd_[1])); put("arFloHi", f1(fd_[2])); assert fd_[1] > 0, "the text says so"
+put("arOgHarm", f1(og_["altered"]["gain"] + og_["fails"]["gain"])); put("arOgSame", f1(og_["same"]["gain"])); assert og_["altered"]["gain"] + og_["fails"]["gain"] > og_["same"]["gain"] and abs(sum(x["gain"] for x in og_.values()) - cv_["gain"]) < 1e-9, "the text says so"
+fr_ = [json.loads(x) for x in open(R / "results/articles/flowr.jsonl")]; assert all(x["slices"] == len(x["certified"]) for x in fr_), "the text says so"; put("arFlSteps", num(sum(x["slices"] for x in fr_)))
+put("arRecOpp", rc4["with_opportunity"]); put("arRec", W_[rc4["frozen"]["recovered_scripts"]]); put("arRecPts", f1(rc4["frozen"]["recovered_points"])); put("arRecOppPts", f1(rc4["opportunity_points"]))
+ck_ = [x for x in FC["checked"] if x["lines"]]; assert len(ck_) == len({x["article"] for x in ck_}) == at["scripts"] and sum(x["certified"] for x in ck_) == round(sum(sum(n for n, c in zip(r["reference"], r["certified"]) if c == "1") for r in map(json.loads, open(R / "results/articles/steps.jsonl"))))
+kv_ = 100 * np.array([[x["checked_before"] / x["lines"], x["checked"] / x["lines"]] for x in ck_]).mean(0)
+put("arCk", f1(kv_[1])); put("arCkPre", f1(kv_[0])); put("arCkGain", f1(kv_[1] - kv_[0])); put("arCert", num(sum(x["certified"] for x in ck_))); put("arOpen", sum(x["unstable"] for x in ck_))
+si_ = [c for c in FC["calls"] if c["after_refusal"]]
+put("arSi", W_[len(si_)]); put("arSiUp", W_[len(si_)].capitalize()); put("arSiDiff", W_[sum(c["differs"] for c in si_)]); put("arSiFro", W_[sum(c["frozen"] and c["differs"] for c in si_)]); put("arSiFlo", W_[sum(c["flowr"] and c["differs"] for c in si_)])
+assert sum(c["frozen"] and c["differs"] for c in si_) == cv_["false_scripts"] and sum(c["flowr"] and c["differs"] for c in si_) == at["flowr"]["false_scripts"], "all false certificates of both rules concern sessionInfo()"
+# rules on sample D and on the replication scripts
+L = [r"\setlength{\tabcolsep}{2.6pt}\begin{tabular}{@{}l*{6}{r}@{}}", r"\toprule", r" & \multicolumn{3}{c}{CRAN, sample D} & \multicolumn{3}{c}{Replication scripts} \\", r"Rule & Cover- & Reco- & False & Cover- & Reco- & False \\", r" & age (\%) & very & & age (\%) & very & \\", r"\midrule"]
+for k_, lab in (("completed steps", "Completed steps"), ("strict", "Strict print rule"), ("flowr", "flowR-based rule"), ("frozen", "Frozen analysis")):
+    x = {"mean": [FL["D"]["mean"]], "false_scripts": FL["D"]["false"]} if k_ == "flowr" else Z2[k_]
+    y = {"completed steps": {"coverage": cv_["baseline"], "false_scripts": 0}, "frozen": cv_}.get(k_) or at[k_]
+    rec_ = lambda d: "--" if k_ == "completed steps" else str(d[k_]["recovered_scripts"])  # noqa: E731
+    L.append(f"{lab} & {pct(x['mean'][0], 1)} & {rec_(NE)} & {x['false_scripts']} & {f1(y['coverage'])} & {rec_(rc4)} & {y['false_scripts']} \\\\")
+(M / "tab_rules.tex").write_text("\n".join(L) + "\n\\bottomrule\n\\end{tabular}\n")
+wo = AR["without D141"]
+put("arOld", al["articles"] - wo["articles"]); put("arNewEl", wo["articles"]); put("arNewFail", wo["fails"]["articles"]); put("arNewAlt", wo["altered"]["articles"])
 (M / "numbers.tex").write_text("% generated by experiments/macros.py; do not edit\n" +
                                "".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in sorted(N.items())))
 

@@ -262,3 +262,35 @@ def test_partial_recovery_counts_unchanged_output_from_the_first_refusal_on():
     x = rv.received([r], "frozen")
     assert (x["lines"], x["certified"], x["false"]) == (98, 96, 90)
     assert rv.classify({**r, "differs": []})["group"] == "equal" and rv.classify({**r, "differs": [1, 3, 4, 6, 7]})["group"] == "all changed"
+
+
+def test_replication_scripts_are_counted_per_article_and_scored_like_the_earlier_tests():
+    """D155 on hand-made records: article a fails and alters, b alters without a message, c is unharmed, d is not eligible."""
+    sys.path[:0] = [str(Path(__file__).resolve().parents[1] / "experiments" / x) for x in ("articles", ".")]
+    import summary155 as s
+    d = lambda status, n=0, notice=(): {"status": status, "n_differ": None if status != "ok" else n, "notice": list(notice)}  # noqa: E731
+    g = {"n_flags": 1, "certified_lines": 2, "certified_wrong": 0}
+    rows = [{"article": "a", "script": "1", "used": True, "beyond": 3, "default": d("error"), "guarded": g}, {"article": "a", "script": "2", "used": True, "beyond": 1, "default": d("ok", 2, ["x"]), "guarded": g},
+            {"article": "b", "script": "1", "used": True, "beyond": 1, "default": d("ok", 1), "guarded": g}, {"article": "c", "script": "1", "used": True, "beyond": 0, "default": d("ok")}, {"article": "d", "script": "1", "used": False}]
+    p = s.prevalence(rows)
+    assert (p["articles"], p["scripts"], p["requesting"]["articles"], p["fails"]["articles"], p["altered"]["articles"], p["no message"]["articles"], p["both"]) == (3, 4, 2, 1, 2, 1, 1)
+    assert p["alarm"] == {"requesting": {"fails": 1, "altered": 2}, "others": {"same": 1}, "refusal in all requesting": True} and p["prefix"] == {"runs": 3, "nonempty": 3, "wrong": 0}
+    # three steps: printed before the refusal, refused, certified afterwards although the output differs
+    st = [{"article": "b", "script": "1", "judged": True, "early": False, "refused_steps": [2], "certified": "101", "strict": "100", "reference": [2, 0, 2], "monitored": [2, 0, 1], "differs": [3]}]
+    s.R = Path("/nonexistent")
+    t = s.test(rows, st)
+    assert (t["scripts"], t["coverage"]["baseline"], t["coverage"]["coverage"], t["coverage"]["false_scripts"], t["strict"]["coverage"], t["strict"]["false_scripts"]) == (1, 50, 100, 1, 50, 0)
+    assert t["origin"]["altered"] == {"scripts": 1, "gain": 50, "gained": 1, "false": 1} and t["received"]["false"] == 1 and t["conditional_steps"] == 1
+
+
+def test_causes_of_altered_replication_output_are_found_by_removing_parts_of_it():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/articles"))
+    import kinds155 as K
+    full = ["x", " expr min lq mean median uq max neval cld", "  f() 1 2 3.5 4 5 6 10  a ", "  g() 1 2 3.5 4 5 6 10   b", "y"]
+    less = ["x", " expr min lq mean median uq max neval", "  f() 2 3 4.5 5 6 7 10", "  g() 2 3 4.5 5 6 7 10", "y"]
+    wide = ["x", " expr min lq mean median uq max", "  f() 1 2 3.5 4 5 6", "  g() 1 2 3.5 4 5 6", " neval cld", "   10  a ", "   10   b", "y"]
+    assert K.tables(full) == K.tables(less) == K.tables(wide) == ["x", "y"]
+    info = lambda q: ["R version", "", "other attached packages:", "[1] a_1", "", "loaded via a namespace (and not attached):", *q, "", "z"]  # noqa: E731
+    a, b = info(["[1] b_1 c_1", "[3] d_1"]), info(["[1] b_1 d_1"])
+    assert K.session(a) == K.session(b) == ["R version", "", "", "", "z"]
+    assert K.differ([a, a, a], b) == ["length"] and K.differ([full, full], less) == [1, 2, 3] and K.differ([full, less], full) == [] and K.differ([full, wide], less) is None

@@ -1,0 +1,402 @@
+{
+ "flow": {
+  "frame": 301,
+  "status": {
+   "ok": 272,
+   "no R file": 25,
+   "no replication material": 4
+  },
+  "with_script": 272,
+  "scripts": 364,
+  "not_chosen": 98,
+  "lost": {
+   "time limit": 53,
+   "error": 55,
+   "named package not available": 61
+  }
+ },
+ "all": {
+  "articles": 103,
+  "scripts": 124,
+  "requesting": {
+   "articles": 39,
+   "scripts": 40,
+   "ci": [
+    37.86407766990291,
+    28.48896918802368,
+    47.95631773152492
+   ]
+  },
+  "fails": {
+   "articles": 9,
+   "scripts": 9,
+   "ci": [
+    8.737864077669903,
+    4.0736426646704595,
+    15.939919045550537
+   ]
+  },
+  "altered": {
+   "articles": 8,
+   "scripts": 8,
+   "ci": [
+    7.766990291262136,
+    3.4128644498251344,
+    14.73139422310497
+   ]
+  },
+  "no message": {
+   "articles": 7,
+   "scripts": 7,
+   "ci": [
+    6.796116504854369,
+    2.7758689442317217,
+    13.502237890852511
+   ]
+  },
+  "not comparable": {
+   "articles": 2,
+   "scripts": 2,
+   "ci": [
+    1.941747572815534,
+    0.23602579371086346,
+    6.838593190038086
+   ]
+  },
+  "both": 0,
+  "alarm": {
+   "requesting": {
+    "same": 21,
+    "fails": 9,
+    "not comparable": 2,
+    "altered": 8
+   },
+   "others": {
+    "same": 84
+   },
+   "refusal in all requesting": true
+  },
+  "prefix": {
+   "runs": 38,
+   "nonempty": 19,
+   "wrong": 0
+  }
+ },
+ "without D141": {
+  "articles": 89,
+  "scripts": 110,
+  "requesting": {
+   "articles": 32,
+   "scripts": 33,
+   "ci": [
+    35.95505617977528,
+    26.05164271968296,
+    46.82178005672181
+   ]
+  },
+  "fails": {
+   "articles": 8,
+   "scripts": 8,
+   "ci": [
+    8.98876404494382,
+    3.9609964075096116,
+    16.94524811925847
+   ]
+  },
+  "altered": {
+   "articles": 6,
+   "scripts": 6,
+   "ci": [
+    6.741573033707865,
+    2.5140528568394847,
+    14.09795646912205
+   ]
+  },
+  "no message": {
+   "articles": 5,
+   "scripts": 5,
+   "ci": [
+    5.617977528089888,
+    1.8490804666485516,
+    12.625279604972839
+   ]
+  },
+  "not comparable": {
+   "articles": 2,
+   "scripts": 2,
+   "ci": [
+    2.247191011235955,
+    0.2733133384090607,
+    7.882812431832606
+   ]
+  },
+  "both": 0,
+  "alarm": {
+   "requesting": {
+    "same": 17,
+    "fails": 8,
+    "not comparable": 2,
+    "altered": 6
+   },
+   "others": {
+    "same": 77
+   },
+   "refusal in all requesting": true
+  },
+  "prefix": {
+   "runs": 31,
+   "nonempty": 17,
+   "wrong": 0
+  }
+ },
+ "test": {
+  "with_request": 40,
+  "judged": 40,
+  "early": 0,
+  "scripts": 38,
+  "coverage": {
+   "scripts": 38,
+   "packages": 38,
+   "baseline": 20.9616732205309,
+   "coverage": 37.85108969243085,
+   "gain": 16.889416471899942,
+   "gain_ci": [
+    9.870016045543418,
+    24.5377113880409
+   ],
+   "gain_scripts": 21,
+   "gain_packages": 21,
+   "false_scripts": 4,
+   "false_packages": 4
+  },
+  "unchanged": 88.40405617971166,
+  "false_with_gain": [
+   4,
+   4
+  ],
+  "false_steps": 4,
+  "correct": 35.33863772817632,
+  "pooled": {
+   "baseline": 30.076932470387106,
+   "coverage": 44.40102576627183
+  },
+  "strict": {
+   "scripts": 38,
+   "packages": 38,
+   "baseline": 20.9616732205309,
+   "coverage": 21.608417199121448,
+   "gain": 0.6467439785905441,
+   "gain_ci": [
+    0.0,
+    1.940231935771635
+   ],
+   "gain_scripts": 1,
+   "gain_packages": 1,
+   "false_scripts": 0,
+   "false_packages": 0
+  },
+  "flowr": {
+   "scripts": 38,
+   "packages": 38,
+   "baseline": 20.9616732205309,
+   "coverage": 53.49882904038746,
+   "gain": 32.53715581985656,
+   "gain_ci": [
+    21.956870504222945,
+    43.43290976933047
+   ],
+   "gain_scripts": 24,
+   "gain_packages": 24,
+   "false_scripts": 6,
+   "false_packages": 6
+  },
+  "flowr_minus_frozen": [
+   15.647739347956618,
+   5.635869118501308,
+   26.218958896393747
+  ],
+  "origin": {
+   "altered": {
+    "scripts": 8,
+    "gain": 3.492812680239934,
+    "gained": 5,
+    "false": 2
+   },
+   "fails": {
+    "scripts": 9,
+    "gain": 6.587308910855185,
+    "gained": 7,
+    "false": 2
+   },
+   "same": {
+    "scripts": 21,
+    "gain": 6.809294880804827,
+    "gained": 9,
+    "false": 0
+   }
+  },
+  "recovery": {
+   "scripts": 17,
+   "packages": 17,
+   "with_opportunity": 16,
+   "opportunity_steps": 570,
+   "opportunity_points": 26.828245522258733,
+   "frozen": {
+    "recovered_scripts": 9,
+    "recovered_packages": 9,
+    "recovered_steps": 169,
+    "recovered_points": 6.881170771005357,
+    "false_scripts": 4
+   },
+   "strict": {
+    "recovered_scripts": 0,
+    "recovered_packages": 0,
+    "recovered_steps": 0,
+    "recovered_points": 0.0,
+    "false_scripts": 0
+   },
+   "flowr": {
+    "recovered_scripts": 10,
+    "recovered_packages": 10,
+    "recovered_steps": 287,
+    "recovered_points": 12.506515911763858,
+    "false_scripts": 6
+   }
+  },
+  "received": {
+   "lines": 7969,
+   "certified": 3628,
+   "false": 156,
+   "false_share": 0.04299889746416759,
+   "mean_certified": 41.55128043918193,
+   "mean_false": 2.852595672552742,
+   "scripts": 38
+  },
+  "conditional_steps": 864
+ },
+ "test without D141": {
+  "with_request": 33,
+  "judged": 33,
+  "early": 0,
+  "scripts": 31,
+  "coverage": {
+   "scripts": 31,
+   "packages": 31,
+   "baseline": 22.52370756165929,
+   "coverage": 41.09113731424891,
+   "gain": 18.567429752589625,
+   "gain_ci": [
+    10.290141870456466,
+    27.852086689688438
+   ],
+   "gain_scripts": 17,
+   "gain_packages": 17,
+   "false_scripts": 4,
+   "false_packages": 4
+  },
+  "unchanged": 87.30951732262747,
+  "false_with_gain": [
+   4,
+   4
+  ],
+  "false_steps": 4,
+  "correct": 38.01135748709821,
+  "pooled": {
+   "baseline": 32.0523438794103,
+   "coverage": 46.148749378830544
+  },
+  "strict": {
+   "scripts": 31,
+   "packages": 31,
+   "baseline": 22.52370756165929,
+   "coverage": 22.52370756165929,
+   "gain": 0.0,
+   "gain_ci": [
+    0.0,
+    0.0
+   ],
+   "gain_scripts": 0,
+   "gain_packages": 0,
+   "false_scripts": 0,
+   "false_packages": 0
+  },
+  "flowr": {
+   "scripts": 31,
+   "packages": 31,
+   "baseline": 22.52370756165929,
+   "coverage": 56.82810048171813,
+   "gain": 34.304392920058824,
+   "gain_ci": [
+    21.948767013254134,
+    47.03777012262056
+   ],
+   "gain_scripts": 19,
+   "gain_packages": 19,
+   "false_scripts": 5,
+   "false_packages": 5
+  },
+  "flowr_minus_frozen": [
+   15.736963167469215,
+   3.9582834167617027,
+   28.801132739517286
+  ],
+  "origin": {
+   "altered": {
+    "scripts": 6,
+    "gain": 3.3304967860527745,
+    "gained": 4,
+    "false": 2
+   },
+   "fails": {
+    "scripts": 8,
+    "gain": 7.701166757957463,
+    "gained": 6,
+    "false": 2
+   },
+   "same": {
+    "scripts": 17,
+    "gain": 7.535766208579384,
+    "gained": 7,
+    "false": 0
+   }
+  },
+  "recovery": {
+   "scripts": 14,
+   "packages": 14,
+   "with_opportunity": 13,
+   "opportunity_steps": 350,
+   "opportunity_points": 26.673783444085103,
+   "frozen": {
+    "recovered_scripts": 7,
+    "recovered_packages": 7,
+    "recovered_steps": 72,
+    "recovered_points": 7.1103689903518195,
+    "false_scripts": 4
+   },
+   "strict": {
+    "recovered_scripts": 0,
+    "recovered_packages": 0,
+    "recovered_steps": 0,
+    "recovered_points": 0.0,
+    "false_scripts": 0
+   },
+   "flowr": {
+    "recovered_scripts": 8,
+    "recovered_packages": 8,
+    "recovered_steps": 131,
+    "recovered_points": 12.481859865933131,
+    "false_scripts": 5
+   }
+  },
+  "received": {
+   "lines": 5825,
+   "certified": 2778,
+   "false": 156,
+   "false_share": 0.056155507559395246,
+   "mean_certified": 45.6168391931422,
+   "mean_false": 3.4967301792581997,
+   "scripts": 31
+  },
+  "conditional_steps": 647
+ }
+}

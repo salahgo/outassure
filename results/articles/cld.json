@@ -1,0 +1,107 @@
+{
+ "articles": 301,
+ "searched": 300,
+ "lost": [
+  [
+   "v103i12",
+   "AssertionError(('v103i12', b'\\n\\n[RETRACTED ARTICLE] irtplay: An R Pack'))"
+  ]
+ ],
+ "found": [
+  {
+   "article": "v103i02",
+   "tables": [
+    {
+     "page": 15,
+     "header": "expr min lq mean median uq max neval",
+     "rows": 4,
+     "cld": false,
+     "neval": true,
+     "first": "join2  34.781  35.590  46.661  36.331  49.479  86.658   100"
+    },
+    {
+     "page": 15,
+     "header": "expr min lq mean median uq max neval",
+     "rows": 6,
+     "cld": false,
+     "neval": true,
+     "first": "fixed   4.8497   5.0323   5.1104   5.112   5.1947   5.6201   100"
+    }
+   ]
+  },
+  {
+   "article": "v104i05",
+   "tables": [
+    {
+     "page": 8,
+     "header": "expr min lq mean median uq max neval",
+     "rows": 2,
+     "cld": false,
+     "neval": true,
+     "first": "numeric 314.3092 326.0248 345.3065 345.1600 354.4539 411.874   100"
+    },
+    {
+     "page": 9,
+     "header": "expr min lq mean median uq max neval",
+     "rows": 2,
+     "cld": false,
+     "neval": true,
+     "first": "numeric 577.56 609.486 635.178 630.98 653.74 727.72   100"
+    },
+    {
+     "page": 15,
+     "header": "expr min lq mean median uq max neval",
+     "rows": 2,
+     "cld": false,
+     "neval": true,
+     "first": "calculus  39.078  39.644  41.976  40.189  41.476  66.10   100"
+    },
+    {
+     "page": 20,
+     "header": "expr min lq mean median uq max neval",
+     "rows": 5,
+     "cld": false,
+     "neval": true,
+     "first": "calculus O(2) 11.883 12.628 14.415 13.102 16.066  43.296   100"
+    }
+   ]
+  },
+  {
+   "article": "v104i06",
+   "tables": [
+    {
+     "page": 9,
+     "header": "expr min lq mean median uq max neval cld",
+     "rows": 2,
+     "cld": true,
+     "neval": true,
+     "first": "oem[lasso] 2.38 2.39 2.41   2.42 2.44 2.46    10  a"
+    },
+    {
+     "page": 10,
+     "header": "expr min lq mean median uq max neval cld",
+     "rows": 2,
+     "cld": true,
+     "neval": true,
+     "first": "oem 4.80 4.85 4.93   4.93 5.00 5.07    10   b"
+    },
+    {
+     "page": 14,
+     "header": "expr min lq mean median uq max neval cld",
+     "rows": 2,
+     "cld": true,
+     "neval": true,
+     "first": "big.oem 8.46 8.51  8.73   8.57  8.69  9.73    10  a"
+    },
+    {
+     "page": 15,
+     "header": "expr min lq mean median uq max neval cld",
+     "rows": 2,
+     "cld": true,
+     "neval": true,
+     "first": "fit 669.9 672.5 679.3  680.3 682.2 690.6    10   b"
+    }
+   ]
+  }
+ ]
+}

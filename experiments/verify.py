@@ -16,7 +16,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parents[1]
 E = R / "experiments"
 OUT = [R / "paper" / f for f in ("numbers.tex", "tab_corpora.tex", "tab_tests.tex", "tab_origin.tex", "tab_rules.tex", "tab_samples.tex", "tab_ablation.tex", "tab_boundary.tex", "tab_cases.tex")]
-SUM = [R / "results" / f for f in ("cran/summary.json", "cran/skip400/summary.json", "cran/skip800/summary.json", "cran/skip1200/summary.json", "cran/pooled.json")]
+SUM = [R / "results" / f for f in ("cran/summary.json", "cran/skip400/summary.json", "cran/skip800/summary.json", "cran/skip1200/summary.json", "cran/pooled.json", "articles/summary.json")]
 
 
 def run(*a):
@@ -39,6 +39,7 @@ with tempfile.TemporaryDirectory() as td:
         for s in ("", "skip400", "skip800", "skip1200"):
             run(E / "cran/analyse.py", *([s] if s else []))
         run(E / "cran/pool.py")
+        run(E / "articles/summary155.py")
         run(E / "analyse.py", "--skip-inherit")
         run(E / "macros.py")
         run(E / "figures.py")
@@ -52,5 +53,6 @@ data_only = "--data-only" in sys.argv
 print(f"{len(n)} numbers, {len(OUT) - 1} tables, {len(SUM)} summaries recomputed; {'DIFFERENT: ' + ', '.join(bad) if bad else 'all identical'}")
 print("figures:", "not compared" if data_only else f"{len(figs)} files identical" if not fig else "DIFFERENT: " + ", ".join(fig) + "  (check the versions in requirements.txt)")
 print("headline:", f"altered output {n['poIncPct']}% ({n['poInc']} of {n['poPackages']} packages), without notice {n['poSilPct']}%; final test {n['isThreeIsl']}% against {n['isThreePre']}%, "
-      f"incorrect {n['isThreeWrong']}/{n['isThreeScripts']}; informative observational runs {n['prInf']}, incorrect {n['poPreWrong']}")
+      f"incorrect {n['isThreeWrong']}/{n['isThreeScripts']}; informative observational runs {n['prInf']}, incorrect {n['poPreWrong']}; "
+      f"replication scripts: altered output in {n['arAlt']} of {n['arEl']} articles, coverage {n['arCov']}% against {n['arBase']}%, incorrect {n['arFalseN']}/{n['arTst']}")
 sys.exit(bool(bad or fig and not data_only))

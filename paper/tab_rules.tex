@@ -1,13 +1,12 @@
-\setlength{\tabcolsep}{3pt}\begin{tabular}{@{}lrrrrr@{}}
+\setlength{\tabcolsep}{2.6pt}\begin{tabular}{@{}l*{6}{r}@{}}
 \toprule
-Rule & Coverage & Pooled & Scripts/ & Partial & False \\
- & (\%) & (\%) & packages & recovery & certifi- \\
- & & & with gain & & cates \\
+ & \multicolumn{3}{c}{CRAN, sample D} & \multicolumn{3}{c}{Replication scripts} \\
+Rule & Cover- & Reco- & False & Cover- & Reco- & False \\
+ & age (\%) & very & & age (\%) & very & \\
 \midrule
-Completed-step baseline & 11.3 & 2.2 & -- & -- & 0 \\
-Base R only after a refusal & 11.3 & 2.2 & 0/0 & 0 & 0 \\
-Strict print rule & 15.9 & 3.7 & 18/4 & 2 & 0 \\
-flowR-based rule & 23.2 & 6.0 & 31/16 & 5 & 2 \\
-Frozen analysis & 26.6 & 7.9 & 70/16 & 5 & 1 \\
+Completed steps & 11.3 & -- & 0 & 21.0 & -- & 0 \\
+Strict print rule & 15.9 & 2 & 0 & 21.6 & 0 & 0 \\
+flowR-based rule & 23.2 & 5 & 2 & 53.5 & 10 & 6 \\
+Frozen analysis & 26.6 & 5 & 1 & 37.9 & 9 & 4 \\
 \bottomrule
 \end{tabular}

@@ -1,0 +1,287 @@
+[
+ {
+  "article": "v106i08",
+  "script": "v106i08-toy.R",
+  "status": "error",
+  "error names": "ggplot2",
+  "line": "Error in loadNamespace(x) : there is no package called \u2018ggplot2\u2019"
+ },
+ {
+  "article": "v108i03",
+  "script": "sim_plivX.R",
+  "status": "error",
+  "error names": "glmnet",
+  "line": "task 1 failed - \"The following packages could not be loaded: glmnet\""
+ },
+ {
+  "article": "v111i07",
+  "script": "v111i07.R",
+  "status": "error",
+  "error names": "CAST",
+  "line": "Error in loadNamespace(x) : there is no package called \u2018CAST\u2019"
+ },
+ {
+  "article": "v091i04",
+  "script": "v91i04-timing.R",
+  "status": "ok",
+  "comparable": false,
+  "removing leaves no difference": [
+   "cld",
+   "session and cld"
+  ],
+  "columns cld": [
+   2,
+   0
+  ],
+  "message": [],
+  "wanted": [
+   "TH.data",
+   "multcomp",
+   "sandwich"
+  ]
+ },
+ {
+  "article": "v095i08",
+  "script": "code.R",
+  "status": "error",
+  "error names": "R.utils",
+  "line": "To read bz2 files directly, fread() requires 'R.utils' package which cannot be found. Please install 'R.utils' using 'install.packages('R.utils')'."
+ },
+ {
+  "article": "v089i10",
+  "script": "v89i10.R",
+  "status": "ok",
+  "comparable": false,
+  "removing leaves no difference": [],
+  "columns cld": [
+   0,
+   0
+  ],
+  "message": [],
+  "wanted": [
+   "dplyr",
+   "generics",
+   "tidyselect"
+  ]
+ },
+ {
+  "article": "v112i07",
+  "script": "v112i07.R",
+  "status": "error",
+  "error names": "HSAUR2",
+  "line": "there is no package called \u2018HSAUR2\u2019"
+ },
+ {
+  "article": "v099i12",
+  "script": "v99i12.R",
+  "status": "ok",
+  "comparable": true,
+  "removing leaves no difference": [
+   "spaces"
+  ],
+  "columns cld": [
+   0,
+   0
+  ],
+  "message": [],
+  "wanted": [
+   "dplyr",
+   "generics",
+   "tidyselect"
+  ]
+ },
+ {
+  "article": "v092i01",
+  "script": "v92i01.R",
+  "status": "error",
+  "error names": "mlbench",
+  "line": "there is no package called \u2018mlbench\u2019"
+ },
+ {
+  "article": "v106i02",
+  "script": "v106i02.R",
+  "status": "error",
+  "error names": "mvtnorm",
+  "line": "Error: Please install library 'mvtnorm'"
+ },
+ {
+  "article": "v103i08",
+  "script": "v103i08.R",
+  "status": "error",
+  "error names": "flextable",
+  "line": "The package \"flextable\" (>= 0.8.1) is required."
+ },
+ {
+  "article": "v105i06",
+  "script": "v105i06.R",
+  "status": "ok",
+  "comparable": true,
+  "removing leaves no difference": [
+   "session",
+   "session and cld"
+  ],
+  "columns cld": [
+   0,
+   0
+  ],
+  "message": [
+   [
+    "stderr",
+    "Warning: \u2018glpk\u2019 selected as the solver, but package \u2018Rglpk\u2019 is not available; falling back to \u2018lpSolveAPI\u2019. This should be fine unless the sample size and/or th"
+   ]
+  ],
+  "wanted": [
+   "Rglpk",
+   "slam"
+  ]
+ },
+ {
+  "article": "v104i03",
+  "script": "v104i03.R",
+  "status": "error",
+  "error names": "curl",
+  "line": "Error: This requires the \"curl\" package."
+ },
+ {
+  "article": "v104i11",
+  "script": "v104i11.R",
+  "status": "ok",
+  "comparable": true,
+  "removing leaves no difference": [
+   "session",
+   "session and cld"
+  ],
+  "columns cld": [
+   0,
+   0
+  ],
+  "message": [],
+  "wanted": [
+   "igraph"
+  ]
+ },
+ {
+  "article": "v103i02",
+  "script": "v103i02.R",
+  "status": "ok",
+  "comparable": true,
+  "removing leaves no difference": [
+   "cld",
+   "session and cld"
+  ],
+  "columns cld": [
+   2,
+   0
+  ],
+  "message": [],
+  "wanted": [
+   "Rcpp",
+   "TH.data",
+   "chromote",
+   "fastmap",
+   "later",
+   "multcomp",
+   "mvtnorm",
+   "processx",
+   "promises",
+   "ps",
+   "sandwich",
+   "websocket",
+   "zoo"
+  ]
+ },
+ {
+  "article": "v112i05",
+  "script": "v112i05.R",
+  "status": "ok",
+  "comparable": true,
+  "removing leaves no difference": [
+   "session",
+   "session and cld"
+  ],
+  "columns cld": [
+   0,
+   0
+  ],
+  "message": [],
+  "wanted": [
+   "R6",
+   "Rtsne",
+   "V8",
+   "colorspace",
+   "curl",
+   "jsonlite",
+   "munsell",
+   "randomcoloR",
+   "scales",
+   "stringi",
+   "stringr"
+  ]
+ },
+ {
+  "article": "v104i06",
+  "script": "code-section-5.R",
+  "status": "ok",
+  "comparable": true,
+  "removing leaves no difference": [
+   "cld",
+   "session and cld"
+  ],
+  "columns cld": [
+   5,
+   0
+  ],
+  "message": [],
+  "wanted": [
+   "TH.data",
+   "multcomp",
+   "sandwich",
+   "zoo"
+  ]
+ },
+ {
+  "article": "v104i05",
+  "script": "v104i05.R",
+  "status": "ok",
+  "comparable": true,
+  "removing leaves no difference": [
+   "cld",
+   "session and cld"
+  ],
+  "columns cld": [
+   4,
+   0
+  ],
+  "message": [],
+  "wanted": [
+   "TH.data",
+   "multcomp",
+   "mvtnorm",
+   "sandwich",
+   "zoo"
+  ]
+ },
+ {
+  "article": "v099i05",
+  "script": "replication.R",
+  "status": "ok",
+  "comparable": true,
+  "removing leaves no difference": [
+   "session",
+   "session and cld"
+  ],
+  "columns cld": [
+   0,
+   0
+  ],
+  "message": [],
+  "wanted": [
+   "dplyr",
+   "generics",
+   "ragg",
+   "systemfonts",
+   "textshaping",
+   "tidyselect"
+  ]
+ }
+]

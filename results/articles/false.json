@@ -1,0 +1,566 @@
+{
+ "false": [
+  {
+   "article": "v112i07",
+   "script": "v112i07.R",
+   "step": 96,
+   "steps": 96,
+   "names": [
+    "sessionInfo"
+   ],
+   "lines": [
+    38,
+    38
+   ],
+   "errors": [
+    false,
+    false
+   ],
+   "session": true,
+   "differ": [
+    29
+   ]
+  },
+  {
+   "article": "v105i06",
+   "script": "v105i06.R",
+   "step": 115,
+   "steps": 115,
+   "names": [
+    "sessionInfo"
+   ],
+   "lines": [
+    37,
+    37
+   ],
+   "errors": [
+    false,
+    false
+   ],
+   "session": true,
+   "differ": [
+    27,
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "article": "v106i02",
+   "script": "v106i02.R",
+   "step": 61,
+   "steps": 61,
+   "names": [
+    "sessionInfo"
+   ],
+   "lines": [
+    47,
+    43
+   ],
+   "errors": [
+    false,
+    false
+   ],
+   "session": true,
+   "differ": [
+    "length"
+   ]
+  },
+  {
+   "article": "v112i05",
+   "script": "v112i05.R",
+   "step": 127,
+   "steps": 127,
+   "names": [
+    "sessionInfo"
+   ],
+   "lines": [
+    42,
+    38
+   ],
+   "errors": [
+    false,
+    false
+   ],
+   "session": true,
+   "differ": [
+    "length"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "article": "v099i05",
+   "script": "replication.R",
+   "step": 105,
+   "steps": 105,
+   "after_refusal": true,
+   "differs": true,
+   "frozen": false,
+   "strict": false,
+   "flowr": false
+  },
+  {
+   "article": "v099i02",
+   "script": "v99i02.R",
+   "step": 165,
+   "steps": 174,
+   "after_refusal": false,
+   "differs": false,
+   "frozen": true,
+   "strict": true,
+   "flowr": true
+  },
+  {
+   "article": "v104i11",
+   "script": "v104i11.R",
+   "step": 129,
+   "steps": 129,
+   "after_refusal": true,
+   "differs": true,
+   "frozen": false,
+   "strict": false,
+   "flowr": true
+  },
+  {
+   "article": "v111i07",
+   "script": "v111i07.R",
+   "step": 91,
+   "steps": 91,
+   "after_refusal": true,
+   "differs": true,
+   "frozen": false,
+   "strict": false,
+   "flowr": false
+  },
+  {
+   "article": "v112i07",
+   "script": "v112i07.R",
+   "step": 96,
+   "steps": 96,
+   "after_refusal": true,
+   "differs": true,
+   "frozen": true,
+   "strict": false,
+   "flowr": true
+  },
+  {
+   "article": "v105i06",
+   "script": "v105i06.R",
+   "step": 115,
+   "steps": 115,
+   "after_refusal": true,
+   "differs": true,
+   "frozen": true,
+   "strict": false,
+   "flowr": true
+  },
+  {
+   "article": "v092i01",
+   "script": "v92i01.R",
+   "step": 493,
+   "steps": 493,
+   "after_refusal": true,
+   "differs": false,
+   "frozen": false,
+   "strict": false,
+   "flowr": false
+  },
+  {
+   "article": "v106i02",
+   "script": "v106i02.R",
+   "step": 61,
+   "steps": 61,
+   "after_refusal": true,
+   "differs": true,
+   "frozen": true,
+   "strict": false,
+   "flowr": true
+  },
+  {
+   "article": "v112i05",
+   "script": "v112i05.R",
+   "step": 127,
+   "steps": 127,
+   "after_refusal": true,
+   "differs": true,
+   "frozen": true,
+   "strict": false,
+   "flowr": true
+  },
+  {
+   "article": "v106i08",
+   "script": "v106i08-toy.R",
+   "step": 63,
+   "steps": 63,
+   "after_refusal": true,
+   "differs": true,
+   "frozen": false,
+   "strict": false,
+   "flowr": true
+  }
+ ],
+ "checked": [
+  {
+   "article": "v101i02",
+   "script": "v101i02.R",
+   "lines": 176,
+   "certified": 1,
+   "unstable": 0,
+   "checked": 1,
+   "checked_before": 0
+  },
+  {
+   "article": "v099i05",
+   "script": "replication.R",
+   "lines": 88,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v091i08",
+   "script": "v91i08.R",
+   "lines": 205,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v099i02",
+   "script": "v99i02.R",
+   "lines": 552,
+   "certified": 552,
+   "unstable": 0,
+   "checked": 552,
+   "checked_before": 552
+  },
+  {
+   "article": "v095i07",
+   "script": "ehealth_timings_figure.R",
+   "lines": 4,
+   "certified": 4,
+   "unstable": 0,
+   "checked": 4,
+   "checked_before": 3
+  },
+  {
+   "article": "v104i11",
+   "script": "v104i11.R",
+   "lines": 506,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v091i04",
+   "script": "v91i04-timing.R",
+   "lines": 18,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v095i08",
+   "script": "code.R",
+   "lines": 129,
+   "certified": 31,
+   "unstable": 0,
+   "checked": 31,
+   "checked_before": 0
+  },
+  {
+   "article": "v090i07",
+   "script": "v90i07.R",
+   "lines": 293,
+   "certified": 21,
+   "unstable": 0,
+   "checked": 21,
+   "checked_before": 0
+  },
+  {
+   "article": "v103i02",
+   "script": "v103i02.R",
+   "lines": 675,
+   "certified": 200,
+   "unstable": 2,
+   "checked": 197,
+   "checked_before": 1
+  },
+  {
+   "article": "v096i04",
+   "script": "v96i04.R",
+   "lines": 124,
+   "certified": 11,
+   "unstable": 1,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v111i07",
+   "script": "v111i07.R",
+   "lines": 86,
+   "certified": 8,
+   "unstable": 0,
+   "checked": 8,
+   "checked_before": 0
+  },
+  {
+   "article": "v104i05",
+   "script": "v104i05.R",
+   "lines": 229,
+   "certified": 22,
+   "unstable": 0,
+   "checked": 22,
+   "checked_before": 13
+  },
+  {
+   "article": "v112i06",
+   "script": "Code/TrueSkillThroughTime.R/example.R",
+   "lines": 44,
+   "certified": 24,
+   "unstable": 0,
+   "checked": 24,
+   "checked_before": 9
+  },
+  {
+   "article": "v094i12",
+   "script": "v94i12.R",
+   "lines": 177,
+   "certified": 16,
+   "unstable": 0,
+   "checked": 16,
+   "checked_before": 14
+  },
+  {
+   "article": "v095i01",
+   "script": "v95i01.R",
+   "lines": 42,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v103i07",
+   "script": "v103i07.R",
+   "lines": 186,
+   "certified": 183,
+   "unstable": 0,
+   "checked": 183,
+   "checked_before": 183
+  },
+  {
+   "article": "v108i07",
+   "script": "v108i07.R",
+   "lines": 325,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v104i06",
+   "script": "code-section-5.R",
+   "lines": 54,
+   "certified": 1,
+   "unstable": 0,
+   "checked": 1,
+   "checked_before": 1
+  },
+  {
+   "article": "v099i12",
+   "script": "v99i12.R",
+   "lines": 207,
+   "certified": 204,
+   "unstable": 6,
+   "checked": 150,
+   "checked_before": 150
+  },
+  {
+   "article": "v089i10",
+   "script": "v89i10.R",
+   "lines": 156,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v112i07",
+   "script": "v112i07.R",
+   "lines": 102,
+   "certified": 38,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v094i11",
+   "script": "v94i11.R",
+   "lines": 196,
+   "certified": 130,
+   "unstable": 0,
+   "checked": 130,
+   "checked_before": 7
+  },
+  {
+   "article": "v105i06",
+   "script": "v105i06.R",
+   "lines": 384,
+   "certified": 222,
+   "unstable": 1,
+   "checked": 183,
+   "checked_before": 73
+  },
+  {
+   "article": "v092i01",
+   "script": "v92i01.R",
+   "lines": 995,
+   "certified": 449,
+   "unstable": 2,
+   "checked": 244,
+   "checked_before": 244
+  },
+  {
+   "article": "v110i07",
+   "script": "v110i07.R",
+   "lines": 331,
+   "certified": 331,
+   "unstable": 0,
+   "checked": 331,
+   "checked_before": 331
+  },
+  {
+   "article": "v096i01",
+   "script": "v96i01.R",
+   "lines": 74,
+   "certified": 70,
+   "unstable": 0,
+   "checked": 70,
+   "checked_before": 0
+  },
+  {
+   "article": "v103i08",
+   "script": "v103i08.R",
+   "lines": 103,
+   "certified": 91,
+   "unstable": 0,
+   "checked": 91,
+   "checked_before": 91
+  },
+  {
+   "article": "v106i02",
+   "script": "v106i02.R",
+   "lines": 332,
+   "certified": 188,
+   "unstable": 0,
+   "checked": 141,
+   "checked_before": 33
+  },
+  {
+   "article": "v111i03",
+   "script": "v111i03.R",
+   "lines": 3,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v091i05",
+   "script": "code.R",
+   "lines": 27,
+   "certified": 11,
+   "unstable": 0,
+   "checked": 11,
+   "checked_before": 11
+  },
+  {
+   "article": "v091i05",
+   "script": "depths_max_short.R",
+   "lines": 0,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v104i03",
+   "script": "v104i03.R",
+   "lines": 219,
+   "certified": 127,
+   "unstable": 0,
+   "checked": 127,
+   "checked_before": 7
+  },
+  {
+   "article": "v094i09",
+   "script": "sec_4.1-OnlineMarketing/code.R",
+   "lines": 14,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v112i05",
+   "script": "v112i05.R",
+   "lines": 122,
+   "certified": 50,
+   "unstable": 0,
+   "checked": 8,
+   "checked_before": 8
+  },
+  {
+   "article": "v098i16",
+   "script": "Distributions.jl-0.25.10/test/ref/matrixvariates/get_stan_output.R",
+   "lines": 0,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v101i11",
+   "script": "v101i11.R",
+   "lines": 87,
+   "certified": 0,
+   "unstable": 0,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v106i08",
+   "script": "v106i08-toy.R",
+   "lines": 803,
+   "certified": 575,
+   "unstable": 33,
+   "checked": 510,
+   "checked_before": 417
+  },
+  {
+   "article": "v108i03",
+   "script": "sim_plivX.R",
+   "lines": 3,
+   "certified": 2,
+   "unstable": 2,
+   "checked": 0,
+   "checked_before": 0
+  },
+  {
+   "article": "v102i05",
+   "script": "v102i05.R",
+   "lines": 118,
+   "certified": 74,
+   "unstable": 0,
+   "checked": 74,
+   "checked_before": 45
+  }
+ ]
+}

@@ -6,7 +6,7 @@ All commands run from the root of this package. Downloads, libraries and raw tra
 `make verify`. `experiments/verify.py` recomputes the summaries of the CRAN samples (`cran/analyse.py`, `cran/pool.py`), the study of projects (`analyse.py --skip-inherit`), the numbers (`macros.py`) and tables and figures (`figures.py`), and compares them with `paper/`. Figures are compared byte by byte.
 Other versions of matplotlib, fonttools or pillow than those in `requirements.txt` can write other bytes for the same figure; `--data-only` leaves the figures out. The checked files are never changed. `make checksums` compares all files with `SHA256SUMS`.
 
-`summary.json` also holds the results of `analyse.py` without `--skip-inherit`. This part reads the third-party projects, see 8.
+`summary.json` also holds the results of `analyse.py` without `--skip-inherit`. This part reads the third-party projects, see 9.
 
 ## 2. Proofs
 `make proofs` downloads Lean 4.35.0 and a compiled Mathlib (`v4.35.0`), builds the development and fails if a reported theorem depends on an axiom other than `propext`, `Classical.choice` and `Quot.sound`.
@@ -71,7 +71,25 @@ R projects (Journal of Statistical Software): `frame.py`, `enrol.py 20`, `run.py
 
 Dates printed by some scripts differ between runs of different days, so counts of agreeing scripts can differ slightly.
 
-## 8. What cannot be repeated from this package
+## 8. Replication scripts of published articles (version 1.4.0)
+All articles of the *Journal of Statistical Software*, volumes 88 to 112. The replication material belongs to its authors and is not included; the scripts download it from the journal, at most one request every four seconds. In `experiments/articles/`, in this order:
+
+| Command | What it does | Result in `results/articles/` |
+|---|---|---|
+| `python collect.py` | downloads and unpacks the material of the articles in `results/jss/frame.jsonl` | `collected.jsonl` |
+| `python prepare.py` | selects the scripts and finds the packages they name with R's parser (`scan.R`) | `scripts.jsonl` |
+| `python study155.py install` | library of these packages, what they suggest and what they require; about 10 GB | work directory |
+| `python study155.py run --jobs 8` | reference, default and monitored runs; hours | `rows.jsonl` |
+| `python study155.py steps --jobs 8` | the step analysis of test 3, unchanged, on the scripts that request optional content; hours | `steps.jsonl` |
+| `python flowr155.py` | the flowR-based rule on the same scripts | `flowr.jsonl` |
+| `python false155.py` | the false certificates, all steps that call `sessionInfo()`, and certified lines that can be assessed; needs the recorded step runs in the work directory | `false.json` |
+| `python kinds155.py` | what differs in the altered outputs, and which package the errors name; needs the recorded outputs in the work directory | `kinds.json` |
+| `python cld155.py` | downloads the PDF files of the articles and looks for tables printed by `microbenchmark` | `cld.json` |
+| `python summary155.py` | all numbers of this study from the records; part of `make verify` | `summary.json` |
+
+`experiments/cran/guards155.py` counts the guards in the altered CRAN scripts without a message; `results/cran/guards155_manual.json` holds the classification by hand of the scripts in which the parser finds none.
+
+## 9. What cannot be repeated from this package
 The runs of the Python projects (`run.py`, `restricted.py`, `fine_inherit.py`, `overhead.py`, `hazards.py`, `listing_order.py`, `reprozip_check.py`) need the projects at up to 40 versions each, their data and interpreters, and for some a graphics processor. They are not included, because several projects have no licence
 that permits redistribution. The package contains the sources and commits (`experiments/projects/*/case.yaml`), the adapters, the scripts and the records of every run. These scripts are provided for inspection.
 

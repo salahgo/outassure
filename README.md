@@ -2,7 +2,7 @@
 
 Research software is often taken over without some of the packages, files or data of its original environment. It may still run, end normally and print different results. `outassure` answers one question about such a run: **which of its outputs can be certified to equal those of the complete environment?**
 
-This package accompanies the article *Certifying Research Software Outputs with Missing Dependencies* (S. Gontara). It contains the implementation, machine-checked proofs, protocols, the records of all runs, and scripts that recompute every number, table and figure.
+This package accompanies the manuscript *Silent output changes from missing dependencies: Prevalence in R software and limits of certification* (S. Gontara; earlier title: *Certifying Research Software Outputs with Missing Dependencies*). It contains the implementation, machine-checked proofs, protocols, the records of all runs, and scripts that recompute every number, table and figure.
 
 ## How it works
 1. Every missing file is represented by a *placeholder* with the original name, size and time that refuses to be read. A system-call trace records each refused read.
@@ -24,7 +24,10 @@ The article and the code use different names:
 | | |
 |---|---|
 | CRAN packages with usable examples whose output changed although the script ended normally, when optional packages were absent | 67 of 1,478 (4.5 %) |
-| the same without any notice | 36 of 1,478 (2.4 %) |
+| the same without any notice | 36 of 1,478 (2.4 %); in 8 of these packages a function of the package behaves differently, in most others the example skips code |
+| replication scripts of 103 published articles, default run | stops with an error in 9 articles (8.7 %), ends normally with altered output in 8 (7.8 %): in 4 of these only the list of loaded packages differs, in 1 the width of a table of running times, in 3 a column of a table is missing |
+| scripts that never request missing content, so that a run with placeholders certifies all their output | 12,997 of 14,500 examples (90 %), 84 of 124 replication scripts (68 %) |
+| scripts that a default installation harms (417 fail, 175 altered with normal exit) and for which the monitor records a refused read | 592 of 592; 911 further scripts have a refused read and unaltered output |
 | false certificates for output before the first refusal | 0 in 880 runs with such output; only 156 of these contain program output other than echoed source code |
 | certified share of printed lines in the final test, observational / dependency-aware, **mean over packages** | 11 % / 27 % |
 | the same, **pooled over all lines** (a few scripts with very long output dominate) | 2 % / 8 % |
@@ -35,6 +38,7 @@ The article and the code use different names:
 | printed lines of the monitored runs in the final test | 4,756 of 13,179 lie in certified steps, 3,363 of these in the one step with a false certificate; mean over packages 48 % certified, 0.2 % falsely |
 | scripts of the three tests that end normally by default | 24 % (106 of 443) have altered output; 5.6 % (11 of 197) if every line that the monitored run prints is certified, 10 of them because further lines are missing |
 | scripts with an incorrect dependency-aware certificate in the final test | 1 of 240; 1 of the 70 that gained certificates |
+| the same analysis, unchanged, on the 38 replication scripts that request missing content and print something | certified share of lines 21 % / 38 %; incorrect certificates in 4 scripts, each for a final call of `sessionInfo()` |
 
 ## Quick start
 ```bash
@@ -61,7 +65,7 @@ make verify
 |---|---|
 | `src/outassure/` | the method: monitor (`record.py`), placeholders (`package.py`), containers (`sandbox.py`), dependency-aware level (`islands.py`, `runner.R`), inheritance and planning; `tracing/` runs the Python projects |
 | `proofs/` | Lean 4 development; `Theorems.lean` lists what the article reports |
-| `experiments/` | experiments and analyses: `cran/` (samples), `islands/` (dependency-aware level), `jss/` (R projects), top level (Python projects, generated programs, `verify.py`, `macros.py`, `figures.py`) |
+| `experiments/` | experiments and analyses: `cran/` (samples), `islands/` (dependency-aware level), `articles/` (replication scripts of published articles), `jss/` (R projects), top level (Python projects, generated programs, `verify.py`, `macros.py`, `figures.py`) |
 | `experiments/projects/` | sources, versions, licences and adapters of the Python projects |
 | `results/` | records of all runs, including superseded and failed ones ([docs/DATA.md](docs/DATA.md)) |
 | `paper/` | generated numbers, tables and figures |
@@ -70,7 +74,7 @@ make verify
 | `docker/`, `tests/` | container images; unit tests |
 
 ## Limitations
-- The dependency-aware level can be wrong: its premises failed for some scripts in each of three tests, mostly because a read was missed. Use the observational level where a guarantee is needed.
+- The dependency-aware level can be wrong: its premises failed for some scripts in each of four tests, mostly because a read was missed. Use the observational level where a guarantee is needed.
 - Certificates presuppose a deterministic program that does not inspect attributes of missing files other than name, kind, size and time. Permission bits are not reproduced.
 - **The dependency-aware level is unsound for R, and ordinary code can defeat it without any sign.** 20 of 22 scripts written against its rules receive a false certificate (`experiments/islands/adversarial153.py`, `make limits-check`). After a package was refused, do not trust a certificate for a step that
   - lists loaded or attached packages, for example `sessionInfo()` as last line, or asks for registered methods;
@@ -79,8 +83,8 @@ make verify
   - depends on options, on a state inside a package, on a present package that is attached only in the complete environment, or on S4 methods of the missing package;
   - prints an object of a class that the script never shows, reads a mutable object under another name, or follows a step that ends the interpreter in the complete environment only (`results/audit149/boundary.json`).
 
-  The list is not complete. The samples contain no certified step that lists loaded packages, so the measured error rates do not cover such code.
-- The dependency-aware level was tested on documentation examples and for missing packages only, not for missing data files. Whether its certificates help people who take over software was not studied.
+  The list is not complete. The CRAN samples contain no certified step that lists loaded packages, so their error rates do not cover such code; in the replication scripts all four incorrect certificates are of this kind.
+- The dependency-aware level was tested on documentation examples and replication scripts and for missing packages only, not for missing data files. Whether its certificates help people who take over software was not studied.
 - For 51 of the 1,478 CRAN packages the complete environment lacks a suggested or required package that could not be installed; "complete" means as complete as the installation.
 - A step on which the analysis abstains can have printed output in the complete environment even if it prints nothing here.
 - A program that prints the resolved path of a missing package prints another path without a refusal, because placeholders are mounted in another directory. Do not mount a project below the system directories listed as `BASE_IMAGE` in `src/outassure/record.py`: refusals there are ignored.

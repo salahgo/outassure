@@ -1,0 +1,693 @@
+{
+ "scripts": 110,
+ "guarded": 91,
+ "with_else": 1,
+ "examplesIf": 71,
+ "packages": 36,
+ "packages_with_else": [
+  "wsyn"
+ ],
+ "unguarded": [
+  "checkglobals::check_source",
+  "checkglobals::print.checkglobals",
+  "checkglobals::print.checkglobalsg",
+  "raster::projection",
+  "formatBibtex::format_bibtex_entry",
+  "datamods::list_pkg_data",
+  "cli::ansi_html",
+  "gamclass::gamRF",
+  "repsd::plot_repsd",
+  "move2::mt_interpolate",
+  "move2::mt_as_track_attribute",
+  "move2::mt_track_data",
+  "move2::mt_as_move2",
+  "TaxicabCA::SearchGeneticAlgoritm",
+  "arrow::to_duckdb",
+  "pkgcache::ppm_snapshots",
+  "pkgcache::ppm_platforms",
+  "tmle::tmle",
+  "tmle::summary.tmle"
+ ],
+ "rows": [
+  {
+   "script": "cvar::VaR",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "FastKM::KITkernel",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "FastKM::KITdesign",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "sfdep::as_spacetime",
+   "guards": 2,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "sfdep::is_spacetime_cube",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "sfdep::local_jc_uni",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "edina::edina",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "checkglobals::check_source",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "checkglobals::print.checkglobals",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "checkglobals::print.checkglobalsg",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "cardx::ard_continuous_ci.survey.design",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_categorical_ci",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_stats_aov",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_stats_prop_test",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::construction_helpers",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_survival_survdiff",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_regression_basic",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_stats_anova",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_stats_fisher_test",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_stats_wilcox_test_onesample",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_emmeans_mean_difference",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_regression",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_dichotomous.survey.design",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "cardx::ard_stats_mood_test",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "UBL::TomekClassif",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "gtsummary::add_ci",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::add_vif",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::add_q",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::add_significance_stars",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::add_nevent_regression",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::add_n_summary",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::add_p.tbl_continuous",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::as_hux_table",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::add_global_p",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::as_flex_table",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::add_nevent.tbl_survfit",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gtsummary::add_p.tbl_survfit",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "raster::projection",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "SpaDES.core::moduleVersion",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "projpred::as_draws_matrix.projection",
+   "guards": 2,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::summary.vsel",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::as.matrix.projection",
+   "guards": 3,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::plot.cv_proportions",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::project",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::plot.vsel",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::performances",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::pred-projection",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::suggest_size",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::refmodel-init-get",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::force_search_terms",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::predictor_terms",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::run_cvfun",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::varsel",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "projpred::cv_varsel",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "formatBibtex::format_bibtex_entry",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "wsyn::clust_methods",
+   "guards": 1,
+   "with_else": 1,
+   "examplesIf": 0
+  },
+  {
+   "script": "workflowsets::workflow_set",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "datamods::list_pkg_data",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "cli::ansi_html",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "gamclass::gamRF",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "vetiver::vetiver_api",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "vetiver::vetiver_deploy_rsconnect",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "vetiver::vetiver_plot_metrics",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "vetiver::vetiver_write_plumber",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "vetiver::vetiver_compute_metrics",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "stars::dplyr",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "stars::read_ncdf",
+   "guards": 3,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "butcher::axe-train",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-rpart",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-survreg.penal",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-kproto",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-model_fit",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-multnet",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-randomForest",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-recipe",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-NaiveBayes",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-ksvm",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-function",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-C5.0",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-KMeansCluster",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-mda",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-ranger",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "butcher::axe-flexsurvreg",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "repsd::plot_repsd",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "move2::mt_interpolate",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "move2::mt_as_track_attribute",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "move2::mt_stack",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "move2::mt_track_data",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "move2::mt_as_move2",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "bmstdr::Bspatial",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "TaxicabCA::SearchGeneticAlgoritm",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "nofrills::fn",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "arrow::to_duckdb",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "arrow::write_dataset",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "photobiologyInOut::hyperSpec2mspct",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "photobiologyInOut::mspct2fdata",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "fMRItools::despike_3D",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "WeightIt::method_gbm",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "WeightIt::method_npcbps",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "WeightIt::method_ipt",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "WeightIt::calibrate",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "gginnards::geom_debug_panel",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "pkgcache::ppm_snapshots",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "pkgcache::ppm_platforms",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "stats19::format_ppp",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "contrastable::use_contrasts.hypr",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "tidybayes::emmeans_comparison",
+   "guards": 1,
+   "with_else": 0,
+   "examplesIf": 1
+  },
+  {
+   "script": "tmle::tmle",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "tmle::summary.tmle",
+   "guards": 0,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "sfnetworks::as_sfnetwork",
+   "guards": 2,
+   "with_else": 0,
+   "examplesIf": 0
+  }
+ ]
+}

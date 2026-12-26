@@ -1,0 +1,301 @@
+{"id": "v093i07", "date": "2020/04/27", "status": "ok", "mb": 0.0, "r_files": ["v93i07-comparison.R", "v93i07.R"]}
+{"id": "v100i16", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i16.R"]}
+{"id": "v092i03", "date": "2020/02/18", "status": "ok", "mb": 0.0, "r_files": ["v92i03-section-5-7.R", "v92i03-section-6.R"]}
+{"id": "v092i06", "date": "2020/02/23", "status": "ok", "mb": 1.9, "r_files": ["code.R"]}
+{"id": "v090i13", "date": "2019/08/21", "status": "ok", "mb": 0.0, "r_files": ["v90i13.R"]}
+{"id": "v088i03", "date": "2019/01/29", "status": "ok", "mb": 0.0, "r_files": ["v88i03.R"]}
+{"id": "v111i05", "date": "2024/11/30", "status": "no R file", "mb": 0.0, "r_files": []}
+{"id": "v111i02", "date": "2024/11/30", "status": "ok", "mb": 0.0, "r_files": ["v111i02.R"]}
+{"id": "v101i08", "date": "2022/02/07", "status": "ok", "mb": 0.0, "r_files": ["v101i08.R"]}
+{"id": "v097i08", "date": "2021/03/19", "status": "ok", "mb": 0.0, "r_files": ["WBS2_SDLL_github_v5.R", "v97i08.R"]}
+{"id": "v102i06", "date": "2022/04/30", "status": "ok", "mb": 3.2, "r_files": ["v102i06.R"]}
+{"id": "v089i05", "date": "2019/05/10", "status": "ok", "mb": 0.1, "r_files": ["blspl.R", "makedelta.R", "v89i05.R"]}
+{"id": "v099i02", "date": "2021/08/18", "status": "ok", "mb": 0.0, "r_files": ["v99i02.R"]}
+{"id": "v102i05", "date": "2022/04/30", "status": "ok", "mb": 0.0, "r_files": ["v102i05.R"]}
+{"id": "v103i14", "date": "2022/08/15", "status": "no R file", "mb": 171.7, "r_files": []}
+{"id": "v098i04", "date": "2021/05/31", "status": "ok", "mb": 23.0, "r_files": ["Scripts_and_Data/FRK_Common_code.R", "Scripts_and_Data/FRK_Section3.2.R", "Scripts_and_Data/FRK_Section3.3.R", "Scripts_and_Data/FRK_Section4.1_Part1.R", "Scripts_and_Data/FRK_Section4.1_Part2.R", "Scripts_and_Data/FRK_Section4.2.R", "Scripts_and_Data/FRK_Section5.1.R", "Scripts_and_Data/FRK_Section5.2.R", "Scripts_and_Data/FRK_Section6.1.R", "Scripts_and_Data/FRK_Section6.2.R", "Scripts_and_Data/OCO2data_about.R", "v98i04.R"]}
+{"id": "v106i10", "date": "2023/04/16", "status": "ok", "mb": 0.2, "r_files": ["v106i10.R"]}
+{"id": "v094i10", "date": "2020/09/08", "status": "ok", "mb": 0.3, "r_files": ["sim_study_computation_time.R", "v94i10.R"]}
+{"id": "v100i01", "date": "2021/11/30", "status": "no replication material"}
+{"id": "v111i09", "date": "2024/11/30", "status": "ok", "mb": 0.0, "r_files": ["v111i09.R"]}
+{"id": "v095i05", "date": "2020/10/07", "status": "ok", "mb": 0.0, "r_files": ["R/airport.R", "R/call_centre.R", "R/code.R", "R/generate_data_for_simpy.R", "R/usage.R"]}
+{"id": "v094i07", "date": "2020/09/02", "status": "ok", "mb": 1.8, "r_files": ["v94i07.R"]}
+{"id": "v091i03", "date": "2019/10/31", "status": "ok", "mb": 33.2, "r_files": ["Code/gaussMix.R", "Code/logReg.R", "Code/nn.R", "Code/plots.R", "Code/sgmcmcVStan.R", "Code/tfDemo.R", "Code/usage.R", "code.R"]}
+{"id": "v104i07", "date": "2022/10/26", "status": "ok", "mb": 0.0, "r_files": ["v104i07.R"]}
+{"id": "v088i05", "date": "2019/01/29", "status": "ok", "mb": 0.0, "r_files": ["v88i05.R"]}
+{"id": "v093i01", "date": "2020/04/18", "status": "ok", "mb": 0.0, "r_files": ["brockett/RProblem.R", "brockett/RcppProblem.R", "constrained-mle/RProblem.R", "constrained-mle/RcppProblem.R", "envelope/driver.R", "envelope/envelope.R", "made/driver.R", "made/made.R", "pfc/driver.R", "pfc/pfc.R", "pfc/pfc_delta_gamma.R", "pfc/pfc_envelope.R"]}
+{"id": "v090i14", "date": "2019/08/22", "status": "ok", "mb": 0.0, "r_files": ["v90i14.R"]}
+{"id": "v107i04", "date": "2023/09/23", "status": "ok", "mb": 0.1, "r_files": ["arrow_bench.r", "datatable_bench.r"]}
+{"id": "v099i06", "date": "2021/09/08", "status": "ok", "mb": 0.0, "r_files": ["analysis-liver-fig.R", "analysis-liver.R", "example-liver.R", "sim-fig.R", "sim.R", "v99i06.R"]}
+{"id": "v109i09", "date": "2024/06/03", "status": "ok", "mb": 0.0, "r_files": ["v109i09.R"]}
+{"id": "v091i08", "date": "2019/10/31", "status": "ok", "mb": 0.0, "r_files": ["v91i08-simulation.R", "v91i08.R"]}
+{"id": "v097i05", "date": "2021/03/19", "status": "ok", "mb": 0.0, "r_files": ["v97i05.R"]}
+{"id": "v097i03", "date": "2021/01/14", "status": "ok", "mb": 0.0, "r_files": ["v97i03.R"]}
+{"id": "v094i04", "date": "2020/06/30", "status": "ok", "mb": 96.2, "r_files": ["code-figure-1.R", "code-section-4-1-coxph.R", "code-section-4-1-linear.R", "code-section-4-1-logistic.R", "code-section-4-2.R", "code-section-4-3.R"]}
+{"id": "v110i03", "date": "2024/08/29", "status": "ok", "mb": 0.0, "r_files": ["v110i03.R"]}
+{"id": "v108i02", "date": "2024/02/18", "status": "ok", "mb": 0.1, "r_files": ["benchmark/benchmark.R", "v108i02.R"]}
+{"id": "v094i13", "date": "2020/09/08", "status": "ok", "mb": 0.0, "r_files": ["v94i13.R"]}
+{"id": "v101i02", "date": "2022/01/31", "status": "ok", "mb": 4.6, "r_files": ["v101i02.R"]}
+{"id": "v095i11", "date": "2020/10/07", "status": "ok", "mb": 0.0, "r_files": ["v95i11.R"]}
+{"id": "v089i03", "date": "2019/05/09", "status": "ok", "mb": 0.0, "r_files": ["v89i03.R"]}
+{"id": "v090i06", "date": "2019/07/31", "status": "ok", "mb": 0.0, "r_files": ["v90i06.R"]}
+{"id": "v098i02", "date": "2021/06/05", "status": "ok", "mb": 0.0, "r_files": ["v98i02.R"]}
+{"id": "v106i08", "date": "2023/03/26", "status": "ok", "mb": 0.0, "r_files": ["v106i08-toy.R", "v106i08.R"]}
+{"id": "v106i07", "date": "2023/03/23", "status": "ok", "mb": 0.0, "r_files": ["v106i07.R"]}
+{"id": "v103i15", "date": "2022/08/15", "status": "no R file", "mb": 40.9, "r_files": []}
+{"id": "v089i11", "date": "2019/06/04", "status": "ok", "mb": 0.1, "r_files": ["v89i11.R"]}
+{"id": "v106i12", "date": "2023/05/08", "status": "ok", "mb": 0.5, "r_files": ["v106i12-appendix.R", "v106i12.R"]}
+{"id": "v110i08", "date": "2024/09/07", "status": "ok", "mb": 0.0, "r_files": ["v110i08.R"]}
+{"id": "v108i08", "date": "2024/03/28", "status": "no R file", "mb": 1.0, "r_files": []}
+{"id": "v093i09", "date": "2020/05/29", "status": "ok", "mb": 0.0, "r_files": ["v93i09.R"]}
+{"id": "v099i05", "date": "2021/08/21", "status": "ok", "mb": 1.8, "r_files": ["replication.R", "simulation_large.R", "simulation_small.R"]}
+{"id": "v104i11", "date": "2022/10/30", "status": "ok", "mb": 0.0, "r_files": ["v104i11.R"]}
+{"id": "v094i02", "date": "2020/06/30", "status": "ok", "mb": 0.0, "r_files": ["v94i02.R"]}
+{"id": "v107i02", "date": "2023/09/09", "status": "ok", "mb": 0.2, "r_files": ["S3_carat-CLI.R", "reproducibility-material.R"]}
+{"id": "v112i04", "date": "2025/03/29", "status": "ok", "mb": 0.0, "r_files": ["v112i04.R"]}
+{"id": "v108i03", "date": "2024/02/18", "status": "ok", "mb": 0.2, "r_files": ["doubleml_codechunks.R", "examples_failure_n_500_p_20.R", "merge_plots.R", "sim_iivm.R", "sim_irm.R", "sim_plivX.R", "sim_plr.R", "sim_siminf.R"]}
+{"id": "v101i03", "date": "2022/01/31", "status": "ok", "mb": 0.0, "r_files": ["v101i03.R"]}
+{"id": "v105i09", "date": "2023/01/28", "status": "ok", "mb": 0.0, "r_files": ["v105i09.R"]}
+{"id": "v110i02", "date": "2024/08/29", "status": "no R file", "mb": 2.2, "r_files": []}
+{"id": "v101i11", "date": "2022/02/07", "status": "ok", "mb": 10.5, "r_files": ["v101i11.R"]}
+{"id": "v105i03", "date": "2023/01/18", "status": "ok", "mb": 0.3, "r_files": ["v105i03.R"]}
+{"id": "v105i04", "date": "2023/01/18", "status": "no R file", "mb": 0.0, "r_files": []}
+{"id": "v108i06", "date": "2024/03/18", "status": "ok", "mb": 0.4, "r_files": ["v108i06.R"]}
+{"id": "v107i05", "date": "2023/09/23", "status": "ok", "mb": 1.6, "r_files": ["r/replication_script.R"]}
+{"id": "v100i04", "date": "2021/11/30", "status": "ok", "mb": 1.7, "r_files": ["v100i04.R"]}
+{"id": "v100i19", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i19.R"]}
+{"id": "v090i01", "date": "2019/08/09", "status": "ok", "mb": 5.6, "r_files": ["v90i01.R"]}
+{"id": "v100i05", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i05.R"]}
+{"id": "v102i08", "date": "2022/04/30", "status": "ok", "mb": 0.0, "r_files": ["v102i08.R"]}
+{"id": "v101i07", "date": "2022/02/24", "status": "ok", "mb": 0.0, "r_files": ["v101i07.R"]}
+{"id": "v110i01", "date": "2024/08/29", "status": "ok", "mb": 0.0, "r_files": ["v110i01.R"]}
+{"id": "v091i06", "date": "2019/10/31", "status": "no R file", "mb": 2.5, "r_files": []}
+{"id": "v102i07", "date": "2022/04/30", "status": "ok", "mb": 175.6, "r_files": ["v102i07.R"]}
+{"id": "v098i11", "date": "2021/06/30", "status": "ok", "mb": 0.0, "r_files": ["v98i11.R"]}
+{"id": "v091i09", "date": "2019/10/31", "status": "ok", "mb": 7.4, "r_files": ["LiverAnalysis/Step_1_Impute_Liver_Expr.R", "LiverAnalysis/Step_2_Liver_Expr_analysis.R", "ResponderVsControllerAnalysis/ff_analysis_final.R", "SimulationStudy/LinearModelSims/conditional_vim_sims/code.R", "SimulationStudy/LinearModelSims/conditional_vim_sims/recombine.R", "SimulationStudy/LinearModelSims/fuzzyforest_sims/code.R", "SimulationStudy/LinearModelSims/fuzzyforest_sims/recombine.R", "SimulationStudy/LinearModelSims/randomforest_sims/code.R", "SimulationStudy/LinearModelSims/randomforest_sims/recombine.R", "SimulationStudy/NonLinearModelSims/nl_simspaper/code.R", "SimulationStudy/NonLinearModelSims/nl_simspaper/recombine.R", "SimulationStudy/VimSimulations/vim_simulations.R", "SimulationStudy/plot_sim_results.R"]}
+{"id": "v091i11", "date": "2019/11/07", "status": "ok", "mb": 21.8, "r_files": ["v91i11.R"]}
+{"id": "v096i03", "date": "2020/11/29", "status": "ok", "mb": 0.0, "r_files": ["v96i03-figures1_2.R", "v96i03.R"]}
+{"id": "v111i07", "date": "2024/11/30", "status": "ok", "mb": 0.0, "r_files": ["v111i07.R"]}
+{"id": "v103i01", "date": "2022/07/11", "status": "ok", "mb": 0.0, "r_files": ["v103i01.R"]}
+{"id": "v095i07", "date": "2020/10/07", "status": "ok", "mb": 72.5, "r_files": ["ehealth_timings_figure.R", "ehealth_timings_rjags.R"]}
+{"id": "v088i06", "date": "2019/01/29", "status": "ok", "mb": 0.0, "r_files": ["v88i06.R"]}
+{"id": "v105i10", "date": "2023/02/07", "status": "ok", "mb": 0.0, "r_files": ["v105i10.R"]}
+{"id": "v109i03", "date": "2024/05/08", "status": "ok", "mb": 18.0, "r_files": ["benchmarks/benchmark.r", "benchmarks/convert_csv_to_rds.r"]}
+{"id": "v098i07", "date": "2021/05/31", "status": "no R file", "mb": 5.3, "r_files": []}
+{"id": "v091i04", "date": "2019/10/31", "status": "ok", "mb": 0.1, "r_files": ["v91i04-timing.R", "v91i04.R"]}
+{"id": "v109i04", "date": "2024/05/08", "status": "ok", "mb": 0.1, "r_files": ["AppendixE_autograd_demo/autograd.R", "Figure9_replication/HIV-random-phi.R", "Figure9_replication/replicate_Figure9.R", "Section5_benchmark_replication/MAGI-hes1.R", "Section5_benchmark_replication/collocInfer-hes1.R", "Section5_benchmark_replication/deBInfer-hes1.R", "Section5_benchmark_replication/run-all.R", "Section5_benchmark_replication/setup-sim.R", "replication.R"]}
+{"id": "v090i12", "date": "2019/08/21", "status": "ok", "mb": 0.0, "r_files": ["v90i12.R"]}
+{"id": "v111i06", "date": "2024/11/30", "status": "ok", "mb": 0.0, "r_files": ["v111i06.R"]}
+{"id": "v095i08", "date": "2020/10/07", "status": "ok", "mb": 76.4, "r_files": ["code.R", "comet/benchmark.R", "comet/textmetrics.R"]}
+{"id": "v100i03", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["IF2example/IF2example_process_results.R", "IF2example/IF2example_run_all_cases.R", "IF2example/IF2example_run_one_case.R", "IF2example/IF2example_setup_and_run_one_case.R", "PMCMCexample/SVexample_make_traceplot.R", "PMCMCexample/SVexample_process_results.R", "PMCMCexample/SVexample_run_all_replicates.R", "PMCMCexample/SVexample_run_one_case.R", "PMCMCexample/SVexample_run_replicate.R", "PMCMCexample/SVexample_setup_and_run_one_case.R", "v100i03.R"]}
+{"id": "v106i05", "date": "2023/03/23", "status": "ok", "mb": 0.0, "r_files": ["v106i05.R"]}
+{"id": "v099i08", "date": "2021/09/22", "status": "ok", "mb": 0.0, "r_files": ["v99i08.R"]}
+{"id": "v106i06", "date": "2023/03/27", "status": "ok", "mb": 0.0, "r_files": ["v106i06.R"]}
+{"id": "v093i13", "date": "2020/05/29", "status": "ok", "mb": 0.0, "r_files": ["v93i13.R"]}
+{"id": "v095i02", "date": "2020/10/07", "status": "ok", "mb": 0.0, "r_files": ["v95i02.R"]}
+{"id": "v100i12", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i12.R"]}
+{"id": "v099i13", "date": "2021/10/22", "status": "ok", "mb": 0.0, "r_files": ["v99i13.R"]}
+{"id": "v092i12", "date": "2020/03/16", "status": "ok", "mb": 0.1, "r_files": ["benchmark_functions.R", "v92i12.R"]}
+{"id": "v095i04", "date": "2020/10/07", "status": "ok", "mb": 0.0, "r_files": ["v95i04.R"]}
+{"id": "v090i07", "date": "2019/07/31", "status": "ok", "mb": 0.0, "r_files": ["v90i07.R"]}
+{"id": "v093i04", "date": "2020/04/18", "status": "ok", "mb": 0.0, "r_files": ["v93i04.R"]}
+{"id": "v103i04", "date": "2022/07/11", "status": "no R file", "mb": 2.0, "r_files": []}
+{"id": "v100i14", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i14.R"]}
+{"id": "v111i01", "date": "2024/12/02", "status": "ok", "mb": 0.0, "r_files": ["v111i01.R"]}
+{"id": "v102i01", "date": "2022/04/30", "status": "no R file", "mb": 0.0, "r_files": []}
+{"id": "v092i09", "date": "2020/02/27", "status": "ok", "mb": 0.0, "r_files": ["v92i09.R"]}
+{"id": "v095i09", "date": "2020/10/07", "status": "ok", "mb": 0.0, "r_files": ["v95i09.R"]}
+{"id": "v105i05", "date": "2023/01/28", "status": "ok", "mb": 0.0, "r_files": ["v105i05.R"]}
+{"id": "v103i02", "date": "2022/07/11", "status": "ok", "mb": 0.7, "r_files": ["v103i02.R"]}
+{"id": "v099i11", "date": "2021/10/18", "status": "ok", "mb": 0.0, "r_files": ["v99i11.R"]}
+{"id": "v088i01", "date": "2019/01/29", "status": "ok", "mb": 0.1, "r_files": ["v88i01.R"]}
+{"id": "v109i07", "date": "2024/05/29", "status": "ok", "mb": 0.0, "r_files": ["v109i07.R"]}
+{"id": "v101i06", "date": "2022/01/31", "status": "ok", "mb": 0.1, "r_files": ["SmallExamples/SmallExamples.R", "SpiralExample/SpiralExample.R"]}
+{"id": "v111i10", "date": "2024/12/04", "status": "ok", "mb": 5.8, "r_files": ["dependencies.R", "movies.R", "v111i10.R"]}
+{"id": "v091i10", "date": "2019/10/31", "status": "ok", "mb": 0.0, "r_files": ["v91i10.R"]}
+{"id": "v100i20", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i20.R"]}
+{"id": "v109i10", "date": "2024/06/03", "status": "ok", "mb": 0.0, "r_files": ["v109i10-fig2.R", "v109i10.R"]}
+{"id": "v092i02", "date": "2020/02/18", "status": "ok", "mb": 0.0, "r_files": ["v92i02.R"]}
+{"id": "v094i05", "date": "2020/06/30", "status": "ok", "mb": 0.0, "r_files": ["v94i05.R"]}
+{"id": "v104i02", "date": "2022/09/29", "status": "no R file", "mb": 0.0, "r_files": []}
+{"id": "v096i02", "date": "2020/11/29", "status": "ok", "mb": 0.1, "r_files": ["v96i02-supplements-utf8.R", "v96i02-supplements.R", "v96i02.R"]}
+{"id": "v112i03", "date": "2025/03/29", "status": "ok", "mb": 0.0, "r_files": ["v112i03.R"]}
+{"id": "v110i04", "date": "2024/09/07", "status": "ok", "mb": 0.0, "r_files": ["v110i04.R"]}
+{"id": "v099i15", "date": "2021/10/22", "status": "ok", "mb": 0.0, "r_files": ["v99i15.R"]}
+{"id": "v092i10", "date": "2020/02/27", "status": "ok", "mb": 0.0, "r_files": ["v92i10.R"]}
+{"id": "v089i09", "date": "2019/05/27", "status": "ok", "mb": 0.0, "r_files": ["v89i09.R"]}
+{"id": "v098i15", "date": "2021/07/12", "status": "ok", "mb": 2.0, "r_files": ["v98i15.R"]}
+{"id": "v093i11", "date": "2020/05/29", "status": "ok", "mb": 0.3, "r_files": ["v93i11.R"]}
+{"id": "v088i07", "date": "2019/03/26", "status": "no R file", "mb": 34.2, "r_files": []}
+{"id": "v098i13", "date": "2021/07/08", "status": "ok", "mb": 0.0, "r_files": ["v98i13.R"]}
+{"id": "v109i02", "date": "2024/05/08", "status": "no R file", "mb": 0.0, "r_files": []}
+{"id": "v108i04", "date": "2024/02/18", "status": "no R file", "mb": 10.9, "r_files": []}
+{"id": "v107i06", "date": "2023/09/24", "status": "ok", "mb": 0.0, "r_files": ["v107i06.R"]}
+{"id": "v105i01", "date": "2023/01/18", "status": "ok", "mb": 0.0, "r_files": ["v105i01.R"]}
+{"id": "v103i09", "date": "2022/08/17", "status": "ok", "mb": 0.1, "r_files": ["v103i09.R"]}
+{"id": "v103i13", "date": "2022/08/17", "status": "ok", "mb": 0.0, "r_files": ["v103i13.R"]}
+{"id": "v094i03", "date": "2020/06/30", "status": "ok", "mb": 4.2, "r_files": ["v94i03.R"]}
+{"id": "v094i08", "date": "2020/09/08", "status": "ok", "mb": 0.1, "r_files": ["v94i08.R"]}
+{"id": "v090i04", "date": "2019/07/31", "status": "no R file", "mb": 46.3, "r_files": []}
+{"id": "v100i15", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i15.R"]}
+{"id": "v096i04", "date": "2020/11/29", "status": "ok", "mb": 0.8, "r_files": ["v96i04.R"]}
+{"id": "v095i06", "date": "2020/10/07", "status": "ok", "mb": 11.7, "r_files": ["v95i06.R"]}
+{"id": "v106i03", "date": "2023/03/23", "status": "ok", "mb": 0.1, "r_files": ["Application/avg.R", "Application/code.R", "Application/crl.R", "Simulation/alpha/compAlpha.R", "Simulation/alpha/run/rep.R", "Simulation/alpha/run/run.R", "Simulation/alpha/run/simuCadre1.R", "Simulation/compGlasso/run.R", "Simulation/compGlasso/run/rep.R", "Simulation/compGlasso/run/run.R", "Simulation/compGlasso/run/simu.R", "Simulation/compGlasso/run/tf.R", "Simulation/methodComparison/methode/SGL.R", "Simulation/methodComparison/methode/SGL2.R", "Simulation/methodComparison/methode/avg.R", "Simulation/methodComparison/methode/crl.R", "Simulation/methodComparison/run/5fcv.R", "Simulation/methodComparison/run/comptf.R", "Simulation/methodComparison/run/comptflambda.R", "Simulation/methodComparison/run/dossier.R", "Simulation/methodComparison/run/kappa.R", "Simulation/methodComparison/run/plotTf.R", "Simulation/methodComparison/run/printResult.R", "Simulation/methodComparison/run/printResult2.R", "Simulation/methodComparison/run/printTableResult.R", "Simulation/methodComparison/run/rep.R", "Simulation/methodComparison/run/runCAH.R", "Simulation/methodComparison/run/runHMT.R", "Simulation/methodComparison/run/runMLGL.R", "Simulation/methodComparison/run/runMLGL2.R", "Simulation/methodComparison/run/runavg.R", "Simulation/methodComparison/run/runcgl.R", "Simulation/methodComparison/run/runcrl.R", "Simulation/methodComparison/run/rungl.R", "Simulation/methodComparison/run/runsgl.R", "Simulation/methodComparison/run/runtfavg.R", "Simulation/methodComparison/run/runtfcgl.R", "Simulation/methodComparison/run/runtfcrl.R", "Simulation/methodComparison/run/runtfgl.R", "Simulation/methodComparison/run/runtfmlgl.R", "Simulation/methodComparison/run/runtfmlgl2.R", "Simulation/methodComparison/run/runtfsgl.R", "Simulation/methodComparison/run/simuCadre1.R", "Simulation/methodComparison/run/simuCadre2.R", "Simulation/methodComparison/run/simuCadre3.R", "Simulation/methodComparison/run/simuCadre4.R", "Simulation/methodComparison/run/stab.R", "Simulation/methodComparison/runall.R", "Simulation/methodComparison/runallCompSel.R", "Simulation/run.R"]}
+{"id": "v102i02", "date": "2022/04/30", "status": "ok", "mb": 0.0, "r_files": ["v102i02.R"]}
+{"id": "v090i02", "date": "2019/07/31", "status": "ok", "mb": 0.0, "r_files": ["v90i02-julia.R", "v90i02.R"]}
+{"id": "v090i03", "date": "2019/07/31", "status": "ok", "mb": 0.0, "r_files": ["v90i03.R"]}
+{"id": "v100i08", "date": "2021/11/30", "status": "ok", "mb": 0.3, "r_files": ["simulation.R", "v100i08.R"]}
+{"id": "v107i07", "date": "2023/09/25", "status": "ok", "mb": 0.0, "r_files": ["v107i07.R"]}
+{"id": "v094i14", "date": "2020/09/13", "status": "ok", "mb": 0.2, "r_files": ["ex00_reqs.R", "ex01_intro.R", "ex02_huber.R", "ex03_quantile_regression.R", "ex04_elasticreg.R", "ex05_logistic.R", "ex06_sparse_inverse_covariance.R", "ex07_saturating_hinges.R", "ex08_logconcave.R", "ex09_survey_calibration.R", "ex10_neariso.R", "ex11_worst_case_cov.R", "ex12_catenary.R", "ex13_portfolio.R", "ex13_portfolio_leverage_constraint.R", "ex14_kelly_strategy.R", "ex15_channel_capacity.R", "ex16_fastest_mixing_mc.R", "ex17_lasso_warm_start.R", "plotutils.R"]}
+{"id": "v107i01", "date": "2023/09/09", "status": "ok", "mb": 0.0, "r_files": ["v107i01.R"]}
+{"id": "v093i03", "date": "2020/04/28", "status": "ok", "mb": 0.5, "r_files": ["benchmark.R", "bm-01.R", "bm-02.R", "bm-03.R", "bm-04.R", "bm-05.R", "bm-lasso.R", "code-section-4.R", "code-section-5.R"]}
+{"id": "v091i01", "date": "2019/10/31", "status": "ok", "mb": 39.7, "r_files": ["ELKI/process_elki_timing.R", "FPC/FPC.R", "aggregate_benchmark.R", "dbscan/dbscan.R", "synthetic.R", "v91i01.R"]}
+{"id": "v106i04", "date": "2023/03/23", "status": "ok", "mb": 0.0, "r_files": ["v106i04-benchmark.R", "v106i04.R"]}
+{"id": "v098i05", "date": "2021/05/31", "status": "ok", "mb": 0.5, "r_files": ["v98i05-simulation.R", "v98i05.R"]}
+{"id": "v101i04", "date": "2022/01/31", "status": "ok", "mb": 0.1, "r_files": ["simulation.R", "v101i04.R"]}
+{"id": "v093i12", "date": "2020/05/29", "status": "ok", "mb": 0.0, "r_files": ["v93i12.R"]}
+{"id": "v104i05", "date": "2022/09/29", "status": "ok", "mb": 0.0, "r_files": ["v104i05.R"]}
+{"id": "v105i02", "date": "2023/01/18", "status": "ok", "mb": 32.2, "r_files": ["v105i02.R"]}
+{"id": "v094i12", "date": "2020/09/03", "status": "ok", "mb": 0.0, "r_files": ["v94i12.R"]}
+{"id": "v098i01", "date": "2021/05/31", "status": "ok", "mb": 0.0, "r_files": ["supermarkets.R", "supermarkets_logged_1.R", "supermarkets_logged_2.R", "trivial.R", "v98i01.R"]}
+{"id": "v103i07", "date": "2022/09/04", "status": "ok", "mb": 0.0, "r_files": ["v103i07-auxiliary.R", "v103i07.R"]}
+{"id": "v100i13", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i13.R"]}
+{"id": "v112i06", "date": "2025/04/11", "status": "ok", "mb": 102.9, "r_files": ["Code/TrueSkillThroughTime.R/example.R", "Code/atp.R", "Code/atp_ground.R", "Code/logistic.R", "Code/main.R"]}
+{"id": "v095i01", "date": "2020/10/07", "status": "ok", "mb": 0.1, "r_files": ["simulation.R", "v95i01.R"]}
+{"id": "v090i10", "date": "2019/07/31", "status": "ok", "mb": 0.0, "r_files": ["v90i10.R"]}
+{"id": "v098i12", "date": "2021/07/10", "status": "ok", "mb": 97.7, "r_files": ["helper.R", "install_packages.R", "methods/run_aracne.R", "methods/run_bc3net.R", "methods/run_c3net.R", "methods/run_clr.R", "methods/run_corr.R", "methods/run_dwlasso.R", "methods/run_genie3.R", "methods/run_glasso.R", "methods/run_mrnet.R", "methods/run_pcor.R", "methods/run_silence.R", "scripts/section_3_2/main_3_2.R", "scripts/section_3_2/script_topology_all_connections.R", "scripts/section_3_2/script_topology_strong_connections.R", "scripts/section_3_3/main_3_3.R", "scripts/section_3_3/validate_using_estimated_pcor.R", "scripts/section_4/main_4.R", "scripts/section_5/main_5.R", "scripts/section_5/script_1_run_simulation.R", "scripts/section_5/script_2_get_simulation_results.R", "scripts/section_5/script_3_make_figures.R", "scripts/section_6/script_runtime.R", "v98i12.R"]}
+{"id": "v107i10", "date": "2023/10/16", "status": "ok", "mb": 0.0, "r_files": ["v107i10-performance.R", "v107i10.R"]}
+{"id": "v099i01", "date": "2021/08/18", "status": "ok", "mb": 0.0, "r_files": ["v99i01.R"]}
+{"id": "v098i08", "date": "2021/06/02", "status": "ok", "mb": 0.0, "r_files": ["v98i08.R"]}
+{"id": "v100i02", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i02.R"]}
+{"id": "v091i12", "date": "2019/11/12", "status": "ok", "mb": 0.0, "r_files": ["v91i12.R"]}
+{"id": "v101i09", "date": "2022/02/07", "status": "ok", "mb": 0.0, "r_files": ["v101i09.R"]}
+{"id": "v093i14", "date": "2020/05/29", "status": "ok", "mb": 1.4, "r_files": ["code-for-extracting-results-in-Tables-1-and-3-from-flexMIRT-and-Mplus.R", "code.R"]}
+{"id": "v088i09", "date": "2019/03/26", "status": "ok", "mb": 0.0, "r_files": ["v88i09.R"]}
+{"id": "v097i01", "date": "2021/01/14", "status": "ok", "mb": 0.1, "r_files": ["v97i01.R"]}
+{"id": "v099i14", "date": "2021/10/25", "status": "ok", "mb": 0.0, "r_files": ["v99i14.R"]}
+{"id": "v097i06", "date": "2021/03/19", "status": "ok", "mb": 6.1, "r_files": ["pre-process.R", "v97i06.R", "visualize-utilize.R"]}
+{"id": "v100i09", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i09.R"]}
+{"id": "v095i12", "date": "2020/10/12", "status": "ok", "mb": 0.0, "r_files": ["v95i12.R"]}
+{"id": "v101i12", "date": "2022/02/07", "status": "ok", "mb": 10.9, "r_files": ["main_analysis.R", "timings.R", "v101i12.R"]}
+{"id": "v103i12", "date": "2022/08/16", "status": "no R file", "mb": 0.0, "r_files": []}
+{"id": "v096i06", "date": "2020/12/11", "status": "ok", "mb": 0.1, "r_files": ["v96i06-simulation.R", "v96i06.R"]}
+{"id": "v111i08", "date": "2024/11/30", "status": "ok", "mb": 15.2, "r_files": ["utils/create_condaenvs.R", "utils/utils_melanoma.R", "utils/utils_validation/methods/benchmark.R", "utils/utils_validation/methods/methods_innsight.R", "utils/utils_validation/preprocess/models_keras.R", "utils/utils_validation/preprocess/models_torch.R", "utils/utils_validation/preprocess/preprocess.R", "utils/utils_validation/preprocess/preprocess_time.R", "utils/utils_validation/utils.R", "utils/utils_validation/utils_time.R", "v111i08.R"]}
+{"id": "v090i08", "date": "2019/07/31", "status": "ok", "mb": 0.0, "r_files": ["v90i08-supplemental-examples.R", "v90i08.R"]}
+{"id": "v099i03", "date": "2021/08/18", "status": "ok", "mb": 0.0, "r_files": ["v99i03.R"]}
+{"id": "v089i10", "date": "2019/06/13", "status": "ok", "mb": 0.0, "r_files": ["v89i10.R"]}
+{"id": "v092i11", "date": "2020/03/01", "status": "ok", "mb": 0.0, "r_files": ["v92i11.R"]}
+{"id": "v101i10", "date": "2022/02/07", "status": "ok", "mb": 58.4, "r_files": ["v101i10.R"]}
+{"id": "v092i08", "date": "2020/02/23", "status": "ok", "mb": 0.1, "r_files": ["figure11.R", "figure7-results.R", "figure7.R", "v92i08.R"]}
+{"id": "v102i04", "date": "2022/05/02", "status": "ok", "mb": 0.0, "r_files": ["v102i04.R"]}
+{"id": "v100i07", "date": "2021/11/30", "status": "no R file", "mb": 14.9, "r_files": []}
+{"id": "v099i10", "date": "2021/09/24", "status": "no R file", "mb": 4.2, "r_files": []}
+{"id": "v092i04", "date": "2020/02/18", "status": "ok", "mb": 0.0, "r_files": ["v92i04.R"]}
+{"id": "v093i02", "date": "2020/04/18", "status": "ok", "mb": 0.0, "r_files": ["v93i02.R"]}
+{"id": "v106i01", "date": "2023/03/23", "status": "ok", "mb": 0.7, "r_files": ["v106i01.R"]}
+{"id": "v108i01", "date": "2024/03/27", "status": "ok", "mb": 0.0, "r_files": ["v108i01.R"]}
+{"id": "v104i01", "date": "2022/09/29", "status": "ok", "mb": 0.0, "r_files": ["v104i01.R"]}
+{"id": "v089i13", "date": "2019/05/29", "status": "ok", "mb": 15.2, "r_files": ["v89i13.R"]}
+{"id": "v094i06", "date": "2020/06/30", "status": "ok", "mb": 0.3, "r_files": ["v94i06.R"]}
+{"id": "v098i09", "date": "2021/06/28", "status": "ok", "mb": 0.0, "r_files": ["v98i09.R"]}
+{"id": "v098i16", "date": "2021/07/25", "status": "ok", "mb": 1.2, "r_files": ["Distributions.jl-0.25.10/test/ref/continuous/arcsine.R", "Distributions.jl-0.25.10/test/ref/continuous/beta.R", "Distributions.jl-0.25.10/test/ref/continuous/betaprime.R", "Distributions.jl-0.25.10/test/ref/continuous/cauchy.R", "Distributions.jl-0.25.10/test/ref/continuous/chi.R", "Distributions.jl-0.25.10/test/ref/continuous/chisq.R", "Distributions.jl-0.25.10/test/ref/continuous/cosine.R", "Distributions.jl-0.25.10/test/ref/continuous/exponential.R", "Distributions.jl-0.25.10/test/ref/continuous/fdist.R", "Distributions.jl-0.25.10/test/ref/continuous/frechet.R", "Distributions.jl-0.25.10/test/ref/continuous/gamma.R", "Distributions.jl-0.25.10/test/ref/continuous/generalizedextremevalue.R", "Distributions.jl-0.25.10/test/ref/continuous/generalizedpareto.R", "Distributions.jl-0.25.10/test/ref/continuous/gumbel.R", "Distributions.jl-0.25.10/test/ref/continuous/inversegamma.R", "Distributions.jl-0.25.10/test/ref/continuous/inversegaussian.R", "Distributions.jl-0.25.10/test/ref/continuous/laplace.R", "Distributions.jl-0.25.10/test/ref/continuous/levy.R", "Distributions.jl-0.25.10/test/ref/continuous/logistic.R", "Distributions.jl-0.25.10/test/ref/continuous/lognormal.R", "Distributions.jl-0.25.10/test/ref/continuous/noncentralbeta.R", "Distributions.jl-0.25.10/test/ref/continuous/noncentralchisq.R", "Distributions.jl-0.25.10/test/ref/continuous/noncentralf.R", "Distributions.jl-0.25.10/test/ref/continuous/noncentralt.R", "Distributions.jl-0.25.10/test/ref/continuous/normal.R", "Distributions.jl-0.25.10/test/ref/continuous/normalinversegaussian.R", "Distributions.jl-0.25.10/test/ref/continuous/pareto.R", "Distributions.jl-0.25.10/test/ref/continuous/rayleigh.R", "Distributions.jl-0.25.10/test/ref/continuous/studentizedrange.R", "Distributions.jl-0.25.10/test/ref/continuous/tdist.R", "Distributions.jl-0.25.10/test/ref/continuous/triangulardist.R", "Distributions.jl-0.25.10/test/ref/continuous/truncatednormal.R", "Distributions.jl-0.25.10/test/ref/continuous/uniform.R", "Distributions.jl-0.25.10/test/ref/continuous/vonmises.R", "Distributions.jl-0.25.10/test/ref/continuous/weibull.R", "Distributions.jl-0.25.10/test/ref/discrete/bernoulli.R", "Distributions.jl-0.25.10/test/ref/discrete/betabinomial.R", "Distributions.jl-0.25.10/test/ref/discrete/binomial.R", "Distributions.jl-0.25.10/test/ref/discrete/discreteuniform.R", "Distributions.jl-0.25.10/test/ref/discrete/geometric.R", "Distributions.jl-0.25.10/test/ref/discrete/hypergeometric.R", "Distributions.jl-0.25.10/test/ref/discrete/negativebinomial.R", "Distributions.jl-0.25.10/test/ref/discrete/noncentralhypergeometric.R", "Distributions.jl-0.25.10/test/ref/discrete/poisson.R", "Distributions.jl-0.25.10/test/ref/discrete/skellam.R", "Distributions.jl-0.25.10/test/ref/gendref.R", "Distributions.jl-0.25.10/test/ref/matrixvariates/get_stan_output.R", "Distributions.jl-0.25.10/test/ref/matrixvariates/scripts/inversewishart.R", "Distributions.jl-0.25.10/test/ref/matrixvariates/scripts/lkj.R", "Distributions.jl-0.25.10/test/ref/matrixvariates/scripts/wishart.R", "Distributions.jl-0.25.10/test/ref/rdistributions.R"]}
+{"id": "v101i05", "date": "2022/01/31", "status": "ok", "mb": 5.8, "r_files": ["table1-data/binarize.R", "v101i05.R"]}
+{"id": "v094i01", "date": "2020/06/30", "status": "ok", "mb": 0.0, "r_files": ["v94i01.R"]}
+{"id": "v094i15", "date": "2020/09/02", "status": "ok", "mb": 0.0, "r_files": ["v94i15-supplements.R", "v94i15.R"]}
+{"id": "v088i02", "date": "2019/01/29", "status": "no replication material"}
+{"id": "v099i09", "date": "2021/09/24", "status": "ok", "mb": 18.0, "r_files": ["Repr_Exp_runtime_RPy_1_datasimulation.R", "Repr_Exp_runtime_RPy_2.R", "Repr_Exp_runtime_RPy_4_consolidate.R", "Reproduction_Experiments_Script.R", "code.R", "help_functions.R"]}
+{"id": "v102i03", "date": "2022/05/02", "status": "ok", "mb": 0.0, "r_files": ["v102i03.R"]}
+{"id": "v097i02", "date": "2021/01/14", "status": "ok", "mb": 0.0, "r_files": ["v97i02.R"]}
+{"id": "v110i06", "date": "2024/08/29", "status": "ok", "mb": 0.0, "r_files": ["v110i06.R"]}
+{"id": "v104i08", "date": "2022/10/27", "status": "ok", "mb": 0.0, "r_files": ["v104i08.R"]}
+{"id": "v095i03", "date": "2020/10/07", "status": "no R file", "mb": 0.2, "r_files": []}
+{"id": "v105i07", "date": "2023/02/03", "status": "ok", "mb": 4.4, "r_files": ["v105i07.R"]}
+{"id": "v088i10", "date": "2019/04/30", "status": "ok", "mb": 0.0, "r_files": ["v88i10.R"]}
+{"id": "v109i01", "date": "2024/05/08", "status": "ok", "mb": 2.4, "r_files": ["empirical_replication.R", "install_dependencies.R", "montes_small.R", "plots.R", "plots_small.R", "v109i01-replication.R"]}
+{"id": "v107i08", "date": "2023/10/12", "status": "ok", "mb": 0.0, "r_files": ["v107i08-fig3.R", "v107i08.R"]}
+{"id": "v108i07", "date": "2024/02/18", "status": "ok", "mb": 0.1, "r_files": ["install_packages.R", "run.R", "simulations/eval.R", "simulations/generate.R", "simulations/sim_bss.R", "simulations/sim_linCon.R", "simulations/sim_modelSize.R", "v108i07.R"]}
+{"id": "v108i09", "date": "2024/04/08", "status": "ok", "mb": 0.0, "r_files": ["v108i09.R"]}
+{"id": "v089i06", "date": "2019/05/13", "status": "ok", "mb": 0.2, "r_files": ["simulations.R", "v89i06.R"]}
+{"id": "v090i05", "date": "2019/07/31", "status": "ok", "mb": 0.0, "r_files": ["helping_functions.R", "v90i05.R"]}
+{"id": "v100i21", "date": "2021/11/30", "status": "ok", "mb": 0.6, "r_files": ["v100i21.R"]}
+{"id": "v104i06", "date": "2022/10/24", "status": "ok", "mb": 0.1, "r_files": ["code-section-5.R", "code-section-6A.R", "code-section-6C.R"]}
+{"id": "v112i07", "date": "2025/03/29", "status": "ok", "mb": 0.0, "r_files": ["v112i07-sec3.R", "v112i07.R"]}
+{"id": "v109i08", "date": "2024/06/03", "status": "ok", "mb": 0.0, "r_files": ["v109i08.R"]}
+{"id": "v112i08", "date": "2025/03/29", "status": "ok", "mb": 0.0, "r_files": ["aux.R"]}
+{"id": "v095i14", "date": "2020/10/07", "status": "ok", "mb": 0.0, "r_files": ["v95i14.R"]}
+{"id": "v108i10", "date": "2024/04/08", "status": "ok", "mb": 5.5, "r_files": ["Code/Am.R", "Code/Chicago.R", "Code/Heaton.R", "Code/MODIS.R", "Code/MODIS_modelling_fns/FRK.R", "Code/MODIS_modelling_fns/INLA.R", "Code/MODIS_modelling_fns/mgcv.R", "Code/MODIS_modelling_fns/spBayes.R", "Code/MODIS_modelling_fns/spNNGP.R", "Code/Poisson_sim.R", "Code/Sydney.R", "Code/Utility_fns.R", "Code/setup.R"]}
+{"id": "v092i07", "date": "2020/02/23", "status": "ok", "mb": 0.1, "r_files": ["v92i07.R"]}
+{"id": "v089i02", "date": "2019/05/09", "status": "no R file", "mb": 0.0, "r_files": []}
+{"id": "v099i07", "date": "2021/09/08", "status": "ok", "mb": 0.0, "r_files": ["v99i07.R"]}
+{"id": "v100i10", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i10.R"]}
+{"id": "v106i09", "date": "2023/04/06", "status": "ok", "mb": 14.4, "r_files": ["v106i09.R"]}
+{"id": "v099i12", "date": "2021/10/22", "status": "ok", "mb": 0.0, "r_files": ["v99i12.R"]}
+{"id": "v089i01", "date": "2019/05/09", "status": "ok", "mb": 0.0, "r_files": ["v89i01.R"]}
+{"id": "v089i07", "date": "2019/05/13", "status": "ok", "mb": 0.0, "r_files": ["v89i07.R"]}
+{"id": "v103i03", "date": "2022/07/11", "status": "ok", "mb": 0.0, "r_files": ["v103i03.R"]}
+{"id": "v105i06", "date": "2023/01/27", "status": "ok", "mb": 0.0, "r_files": ["v105i06.R"]}
+{"id": "v096i07", "date": "2020/12/05", "status": "ok", "mb": 8.4, "r_files": ["v96i07.R"]}
+{"id": "v112i09", "date": "2025/03/29", "status": "ok", "mb": 1.3, "r_files": ["R/bayesmixr/R/build_bayesmix.R", "R/bayesmixr/R/decoder.R", "R/bayesmixr/R/run_mcmc.R", "R/bayesmixr/R/utils.R", "R/bayesmixr/R/zzz.R", "R/bayesmixr/tests/testthat.R", "R/bayesmixr/tests/testthat/test_build.R", "R/bayesmixr/tests/testthat/test_run.R", "run_bnpmix.R"]}
+{"id": "v103i05", "date": "2022/07/11", "status": "ok", "mb": 220.6, "r_files": ["v103i05.R"]}
+{"id": "v089i04", "date": "2019/05/09", "status": "no R file", "mb": 0.0, "r_files": []}
+{"id": "v090i11", "date": "2019/08/09", "status": "ok", "mb": 0.0, "r_files": ["v90i11.R"]}
+{"id": "v094i11", "date": "2020/09/02", "status": "ok", "mb": 0.0, "r_files": ["v94i11.R"]}
+{"id": "v092i05", "date": "2020/03/02", "status": "ok", "mb": 0.0, "r_files": ["v92i05.R"]}
+{"id": "v092i01", "date": "2020/02/18", "status": "ok", "mb": 0.9, "r_files": ["v92i01.R"]}
+{"id": "v098i10", "date": "2021/06/30", "status": "ok", "mb": 0.0, "r_files": ["v98i10.R"]}
+{"id": "v100i11", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i11.R"]}
+{"id": "v097i07", "date": "2021/03/19", "status": "ok", "mb": 0.0, "r_files": ["v97i07.R"]}
+{"id": "v110i07", "date": "2024/08/29", "status": "ok", "mb": 13.9, "r_files": ["installation.R", "v110i07.R"]}
+{"id": "v109i06", "date": "2024/06/04", "status": "no R file", "mb": 0.0, "r_files": []}
+{"id": "v098i14", "date": "2021/07/12", "status": "ok", "mb": 0.0, "r_files": ["v98i14.R"]}
+{"id": "v089i08", "date": "2019/05/13", "status": "ok", "mb": 0.2, "r_files": ["v89i08.R"]}
+{"id": "v097i04", "date": "2021/01/14", "status": "ok", "mb": 0.0, "r_files": ["v97i04-section5.R", "v97i04.R"]}
+{"id": "v109i05", "date": "2024/05/11", "status": "ok", "mb": 0.2, "r_files": ["v109i05.R"]}
+{"id": "v093i05", "date": "2020/04/27", "status": "ok", "mb": 0.0, "r_files": ["v93i05.R"]}
+{"id": "v103i10", "date": "2022/08/19", "status": "ok", "mb": 0.1, "r_files": ["R/benchmark-R.R", "v103i10.R"]}
+{"id": "v107i03", "date": "2023/09/09", "status": "ok", "mb": 0.0, "r_files": ["v107i03.R"]}
+{"id": "v106i02", "date": "2023/03/23", "status": "ok", "mb": 0.0, "r_files": ["v106i02.R"]}
+{"id": "v093i10", "date": "2020/05/29", "status": "ok", "mb": 2.5, "r_files": ["HACopula/Demos/highdimex.R", "highdimex.R"]}
+{"id": "v108i05", "date": "2024/02/18", "status": "ok", "mb": 0.0, "r_files": ["v108i05.R"]}
+{"id": "v102i10", "date": "2022/05/13", "status": "ok", "mb": 0.0, "r_files": ["v102i10.R"]}
+{"id": "v111i04", "date": "2024/11/30", "status": "ok", "mb": 0.0, "r_files": ["v111i04.R"]}
+{"id": "v105i08", "date": "2023/01/28", "status": "ok", "mb": 0.2, "r_files": ["v105i08.R"]}
+{"id": "v095i13", "date": "2020/10/07", "status": "ok", "mb": 0.0, "r_files": ["v95i13.R"]}
+{"id": "v107i09", "date": "2023/10/17", "status": "ok", "mb": 50.3, "r_files": ["code.R", "full_code.R"]}
+{"id": "v088i08", "date": "2019/03/26", "status": "no R file", "mb": 0.8, "r_files": []}
+{"id": "v097i09", "date": "2021/03/22", "status": "ok", "mb": 0.0, "r_files": ["v97i09.R"]}
+{"id": "v104i10", "date": "2022/10/31", "status": "no replication material"}
+{"id": "v096i01", "date": "2020/11/29", "status": "ok", "mb": 0.0, "r_files": ["v96i01.R"]}
+{"id": "v091i02", "date": "2019/10/31", "status": "ok", "mb": 89.9, "r_files": ["v91i02-table1.R", "v91i02.R"]}
+{"id": "v099i04", "date": "2021/08/21", "status": "ok", "mb": 0.0, "r_files": ["v99i04-simulation.R", "v99i04.R"]}
+{"id": "v103i08", "date": "2022/07/20", "status": "ok", "mb": 0.0, "r_files": ["v103i08.R"]}
+{"id": "v112i05", "date": "2025/04/12", "status": "ok", "mb": 3.4, "r_files": ["v112i05.R"]}
+{"id": "v101i01", "date": "2022/01/31", "status": "ok", "mb": 0.0, "r_files": ["v101i01.R"]}
+{"id": "v102i09", "date": "2022/05/02", "status": "ok", "mb": 0.0, "r_files": ["appendix-functions.R", "appendix-simulation-study.R", "v102i09.R"]}
+{"id": "v111i03", "date": "2024/12/02", "status": "ok", "mb": 0.0, "r_files": ["v111i03.R"]}
+{"id": "v093i08", "date": "2020/04/27", "status": "ok", "mb": 0.1, "r_files": ["examples_mgm.R", "examples_mvar.R", "examples_tvmgm.R", "examples_tvmvar.R"]}
+{"id": "v106i11", "date": "2023/05/01", "status": "ok", "mb": 170.9, "r_files": ["v106i11.R"]}
+{"id": "v097i10", "date": "2021/03/31", "status": "ok", "mb": 0.0, "r_files": ["v97i10.R"]}
+{"id": "v100i17", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i17.R"]}
+{"id": "v110i05", "date": "2024/08/29", "status": "ok", "mb": 0.0, "r_files": ["v110i05.R"]}
+{"id": "v093i06", "date": "2020/04/27", "status": "ok", "mb": 0.0, "r_files": ["v93i06.R"]}
+{"id": "v091i05", "date": "2019/10/31", "status": "ok", "mb": 0.2, "r_files": ["code.R", "collect.R", "depths_max.R", "depths_max_outsiders.R", "depths_max_outsiders_short.R", "depths_max_short.R", "depths_time.R", "depths_time_short.R", "example_functional.R", "example_multivariate.R", "functional_data.R", "sim_results/_depths_alpha_outs.R", "sim_results/_depths_max.R", "sim_results/_depths_time_res.R"]}
+{"id": "v103i06", "date": "2022/07/16", "status": "ok", "mb": 0.0, "r_files": ["v103i06.R"]}
+{"id": "v096i08", "date": "2020/12/05", "status": "ok", "mb": 62.9, "r_files": ["v96i08-simulation.R", "v96i08.R"]}
+{"id": "v103i11", "date": "2022/08/23", "status": "no R file", "mb": 4.1, "r_files": []}
+{"id": "v104i09", "date": "2022/10/26", "status": "ok", "mb": 0.0, "r_files": ["v104i09.R"]}
+{"id": "v090i09", "date": "2019/07/31", "status": "ok", "mb": 26.0, "r_files": ["Scripts/slfmR_MDN.R", "Scripts/slfmR_MNN.R", "v90i09.R"]}
+{"id": "v098i06", "date": "2021/05/31", "status": "ok", "mb": 0.0, "r_files": ["ShellScriptForMultiThreading/mpleIP.R", "ShellScriptForMultiThreading/mpleTypeB.R", "v98i06.R"]}
+{"id": "v088i04", "date": "2019/01/29", "status": "ok", "mb": 0.0, "r_files": ["v88i04.R"]}
+{"id": "v100i06", "date": "2021/11/30", "status": "ok", "mb": 70.4, "r_files": ["v100i06.R"]}
+{"id": "v104i03", "date": "2022/09/29", "status": "ok", "mb": 0.0, "r_files": ["v104i03.R"]}
+{"id": "v112i01", "date": "2025/04/11", "status": "no replication material"}
+{"id": "v104i04", "date": "2022/09/29", "status": "no R file", "mb": 0.3, "r_files": []}
+{"id": "v095i10", "date": "2020/10/07", "status": "ok", "mb": 21.5, "r_files": ["code-tables.R", "code.R"]}
+{"id": "v094i09", "date": "2020/08/31", "status": "ok", "mb": 97.2, "r_files": ["sec_4.1-OnlineMarketing/code.R"]}
+{"id": "v089i12", "date": "2019/05/27", "status": "ok", "mb": 0.1, "r_files": ["v89i12.R"]}
+{"id": "v096i05", "date": "2020/11/29", "status": "ok", "mb": 0.0, "r_files": ["v96i05.R"]}
+{"id": "v112i02", "date": "2025/03/29", "status": "ok", "mb": 0.8, "r_files": ["setup.R"]}
+{"id": "v091i07", "date": "2019/10/31", "status": "ok", "mb": 0.0, "r_files": ["v91i07.R"]}
+{"id": "v100i18", "date": "2021/11/30", "status": "ok", "mb": 0.0, "r_files": ["v100i18.R"]}
+{"id": "v098i03", "date": "2021/05/31", "status": "ok", "mb": 0.0, "r_files": ["v98i03.R"]}
