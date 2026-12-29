@@ -190,6 +190,8 @@ def main():
     (cran.ROOT / a.out).write_text("".join(json.dumps(r) + "\n" for r in out))
     j = [r for r in out if r["judged"] and r["lines"]]
     print("examples", len(todo), "judged", len(j), "wrong", sum(r["n_wrong"] > 0 for r in j), "of", len({r["package"] for r in j}), "packages", round(time.time() - t0), "s")
+    if not j:
+        return
     import collections
     import statistics as S
     for k in ("prefix_lines", "ok_lines", "same_lines"):

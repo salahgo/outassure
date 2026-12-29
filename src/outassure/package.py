@@ -100,6 +100,10 @@ def build(src: str | Path, dst: str | Path, keep, mode: str, entries: dict | Non
                     os.link(os.path.join(shadow_root, rel), t)
                 else:
                     make_shadow(t, e[1], e[2])
+    for rel in sorted((r for r, e in entries.items() if e[0] == "d"), key=len, reverse=True) + [""]:  # creating files changed the times of directories
+        if os.path.isdir(os.path.join(tmp, rel)) and os.path.isdir(os.path.join(src, rel)):
+            s = os.stat(os.path.join(src, rel))
+            os.utime(os.path.join(tmp, rel), ns=(s.st_mtime_ns, s.st_mtime_ns))
     if os.path.exists(dst):
         shutil.rmtree(tmp)
     else:

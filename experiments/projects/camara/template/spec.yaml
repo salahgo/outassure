@@ -1,4 +1,4 @@
-# Claims extracted from the article's Tables 1-4 before any claim run (D114; extract_claims.py, claims_source.json).
+# Claims extracted from the article's Tables 1-4 before any claim run.
 project: camara
 title: '[Re] DialSummEval (ReScience C 9.2 #14), Tables 1-4'
 domain: NLP / evaluation of summarization metrics

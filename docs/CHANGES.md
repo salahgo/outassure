@@ -1,6 +1,6 @@
 # Changes after protocols had been fixed
 
-The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Identifiers run from D140 to D155; the article refers to D143 A3. *A1, A2, ...* are amendments.
+The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Entries are numbered from D140 to D163; missing numbers concern only the text of the article or the documentation of this package; the article refers to D143 A3. *A1, A2, ...* are amendments.
 Terms of these notes: *shadow* = placeholder; *flag* = missing-dependency event; *guarded* = monitored incomplete environment; *island* = step certified by the dependency-aware level only; *round* = stage of the study.
 The dates come from the development repository, whose history is not part of this package.
 
@@ -190,3 +190,28 @@ The dates come from the development repository, whose history is not part of thi
 - **Altered CRAN packages.** The planned count is 67 of 1,478 (4.5 %; scripts with a request and controls). Without the control `bmstdr`, which differs only in a running time, it is 66 (4.5 %), 35 of them without a message. All recorded default runs, with the 12,347 of D149, give 70 (4.7 %); the three more are running times (`peakRAM`, `idem`) and a random forest that varies by itself (`PPforest`).
 - **Excluded articles.** The classes 61, 53 and 55 (named package not served, time limit, error) are assigned in this order and are not observed causes. In 59 excluded articles some script reached the time limit; in 3 of the 61 all did. Names found by the parser may include strings that are no package; 15 eligible articles name an unavailable one, too.
 - **Fourth test on parts of its population.** Without the articles of D141: 31 scripts, coverage 41.1 % against 22.5 %, gain 18.6 points (10.3-27.9), 4 false certificates. Without articles that lack a suggested package: 23 scripts, 35.8 % against 19.1 %, gain 16.6 (8.1-27.1), 1 false certificate. Without the steps that call `sessionInfo()`: 36.6 % against 21.3 %, gain 15.3 (8.4-22.9), none. The last is a diagnosis, not a result of a corrected analysis; the four false certificates stay in the main result.
+
+## D157 (2026-12-26) Causes, isolation, cost, a missing primary estimate, for version 1.5.0 (protocol written before the runs; no earlier record changed)
+- **Errors corrected.** (1) The protocol of the CRAN study names two primary estimates; only the share of packages had been reported. The share of altered examples, averaged over packages, is 1.1 % (0.7-1.5), 0.6 % (0.3-0.9) without a message. It equals the expected share of packages with a change if one example is run; with 3, 5 and 10 examples it is 2.0, 2.7 and 3.6 %, with up to 20 the published 4.5 %. (2) Directories of placeholders had other modification times than the originals. `package.build` restores them now. (3) The cost had been measured with the complete installation, so it was the cost of tracing alone.
+- **Causes.** All 175 altered CRAN scripts with a request change again when repeated, and restoring packages brings the reference output back in all of them: one suggested package suffices in 140, several are needed in 35. The same holds for seven of the eight articles; `multcomp` alone restores the lost column. The change of `TRES` (v099i12), a table of running times, came and went by chance.
+- **Isolation.** The full library had been visible in the containers under another path. Repeated without it, and with the original times of directories, all 1,503 requesting CRAN scripts and 39 of 40 replication scripts have the same outcome and refusals (exception: v099i12).
+- **Cost.** 39 scripts, relative to an ordinary run in the default installation: tracing 1.14, placeholders 1.01, both 1.18, step by step 1.21 (medians).
+- **Two rules together.** Certifying only what both the analysis and the flowR-based rule certify removes the false certificates of test 3, but seven of eight in test 1 and all four on the replication scripts remain.
+- Four requesting scripts that end normally by default end with an error when a placeholder refuses to be read.
+
+## D158 (2026-12-27) Harmed scripts, restoration by category, for version 1.5.0 (retrospective; no earlier record changed)
+- **Harmed scripts** (failing or altered by default, comparable) that gain certified output without a detected false certificate: 5 of 123, 6 of 90 and 7 of 83 in tests 1 to 3, 8 of 17 among the replication scripts. In test 3 none of the 34 scripts with altered output and a normal exit is among them.
+- **Restoration.** Of the 175 scripts, exactly one single package restores the output in 123, each of several does in 16, one script was compared with a reference of the same day (amendment A1 of D157), and 35 need several packages together. No smallest set was searched, and a package that suffices need not be the only cause.
+- **Checks for errors miss most changes.** In 52 of the 67 packages with altered output no example ends with an error; in 25 of the 36 without a message.
+- Added: protocol of D157, `environment.json`, `columns.json` with the column `cld` in all four articles, among them v091i04, whose whole output cannot be compared.
+
+## D160–D161 (2026-12-27) Reporting and record checks for version 1.5.0
+
+- Use the recorded difference flags for the retrospective benchmark across all held-out tests. Retain the exact-text benchmark separately. This reduces the estimated fraction of the available coverage gain recovered in the last CRAN test. Frozen decisions are unchanged.
+- Check selected estimates independently against the individual records, including paired addition and removal of dependencies. Regenerate the overview from step decisions and distinguish the two benchmarks in the figure documentation.
+
+## D163 (2026-12-29) Checks from raw outputs and repairs before version 1.5.0 (no record or estimate changed)
+- **Recomputed from the raw outputs, with separate code.** The status and the number of requests of 14,855 CRAN runs, 2,153 default and monitored comparisons, the 12,347 later default runs of D149 and the step verdicts of the 926 CRAN scripts. No difference from the records.
+- **Repaired.** `jss/enrol.py` could not start in an empty work directory, which also stopped the study of replication scripts. `islands/island_study.py` ended with an error if no script requested missing content. The runs of the CRAN sample and of the replication scripts do not start after a failed download; before, a lost package made scripts fail. The library of the study was complete: the 77 packages that it lacks are served as source code only.
+- **Added.** The package versions of the Python environments (`experiments/projects/environments/`).
+- **Removed.** A figure that the article does not use (`fig_outcomes`), and references to notes that are not part of this package.

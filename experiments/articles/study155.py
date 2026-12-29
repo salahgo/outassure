@@ -221,6 +221,7 @@ def main():
         names = sorted({p for x in A for p in x["named"]} & set(ix))
         lost = cran.install(ix, names)
         sys.exit(f"{len(lost)} downloads failed; run the command again: {lost[:20]}" if lost else 0)
+    cran.complete_library()
     P = [Art(ix, x, inst) for x in A]
     todo = [(p, s) for p in P for s in p.scripts][: a.limit or None]
     if a.what == "run":

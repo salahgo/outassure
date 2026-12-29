@@ -2,11 +2,17 @@
 
 Research software is often taken over without some of the packages, files or data of its original environment. It may still run, end normally and print different results. `outassure` answers one question about such a run: **which of its outputs can be certified to equal those of the complete environment?**
 
-This package accompanies the manuscript *Silent output changes from missing dependencies: Prevalence in R software and limits of certification* (S. Gontara). It contains the implementation, machine-checked proofs, protocols, the records of all runs, and scripts that recompute every number, table and figure.
+This package accompanies the manuscript *Silent output changes from missing dependencies: Prevalence in R software and limits of certification* (S. Gontara). It contains the implementation, machine-checked proofs, protocols, run records and scripts for regenerating the quantitative results. The Lean proofs concern the model. The R step analysis issued false certificates in every held-out test.
+
+## Which result is being checked?
+
+- **Reference** runs include optional dependencies where available.
+- **Default** runs omit optional packages. Comparing them with the reference measures the prevalence of changed output.
+- **Monitored** runs retain metadata for missing files. A package can appear present and a later read can fail. A certificate concerns this execution only. It cannot establish what the default installation prints or whether a scientific conclusion is correct.
 
 ## How it works
 1. Every missing file is represented by a *placeholder* with the original name, size and time that refuses to be read. A system-call trace records each refused read.
-2. **Observational level.** Everything printed before the first refused read is certified. No method that only observes executions can certify more for every program, unless one of its runs receives the true content of the first refused file.
+2. **Observational level.** For deterministic executions satisfying the metadata assumptions below, the output before the first refusal matches the start of the reference output. No method that only observes executions can certify more for every program, unless one of its runs receives the true content of the first refused file.
 3. **Dependency-aware level** (R scripts). Later steps that the missing content cannot have influenced are certified as well. This is sound if the reads and writes of the steps are bounded correctly. **For R they often are not, so these certificates can be wrong; see [Limitations](#limitations).**
 
 The article and the code use different names:
@@ -24,10 +30,11 @@ The article and the code use different names:
 | | |
 |---|---|
 | CRAN packages with usable examples whose output changed although the script ended normally, when optional packages were absent | 67 of 1,478 (4.5 %) |
-| the same without any notice | 36 of 1,478 (2.4 %); in 8 of these packages a function of the package behaves differently, in most others the example skips code |
+| the same without a missing-package message | 36 of 1,478 (2.4 %); in 8 of these packages a function of the package behaves differently, in most others the example skips code |
+| altered examples per package, averaged over packages (second planned estimate; also the expected share of packages with a change if one example is run) | 1.1 %, 0.6 % without any notice; the 4.5 % above are for up to 20 examples per package |
 | replication scripts of 103 published articles, default run | stops with an error in 9 articles (8.7 %), ends normally with altered output in 8 (7.8 %): in 4 of these only the list of loaded packages differs, in 1 the width of a table of running times, in 3 a column of a table is missing |
-| scripts that never request missing content, so that a run with placeholders certifies all their output | 12,997 of 14,500 examples (90 %), 84 of 124 replication scripts (68 %) |
-| scripts that a default installation harms (417 fail, 175 altered with normal exit) and for which the monitor records a refused read | 592 of 592; 911 further scripts have a refused read and unaltered output |
+| reference traces predicting full coverage under the model | 12,997 of 14,500 examples (90 %), 84 of 124 replication scripts (68 %) |
+| requesting CRAN examples harmed in the planned comparison (417 fail, 175 altered with normal exit) and for which the monitor records a refused read | 592 of 592; 911 further scripts have a refused read and unaltered output |
 | false certificates for output before the first refusal | 0 in 880 runs with such output; only 156 of these contain program output other than echoed source code |
 | certified share of printed lines in the final test, observational / dependency-aware, **mean over packages** | 11 % / 27 % |
 | the same, **pooled over all lines** (a few scripts with very long output dominate) | 2 % / 8 % |
@@ -40,13 +47,17 @@ The article and the code use different names:
 | scripts with an incorrect dependency-aware certificate in the final test | 1 of 240; 1 of the 70 that gained certificates |
 | the same analysis, unchanged, on the 38 replication scripts that request missing content and print something | certified share of lines 21 % / 38 %; incorrect certificates in 4 scripts, each for a final call of `sessionInfo()`; without articles that lack a suggested package 19 % / 36 % and 1 script |
 
+The refusal count for default failures and changes is restricted to scripts that requested missing content. The planned control `bmstdr::Bspatial` printed a different elapsed time by default. Its monitored run matched the compared reference output and recorded no refusal. The estimate of full coverage comes from reference traces. Only sampled controls among non-requesting CRAN examples ran under the monitor.
+
 ## Quick start
 ```bash
 python3.12 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 make verify
 ```
-`make verify` runs the unit tests, recomputes all numbers, tables and figures of the article from the recorded runs, and fails if any number, table, summary or figure file differs. Figures are compared byte by byte, which needs the versions in `requirements.txt`; with others use `python experiments/verify.py --data-only`. `make checksums` checks all files of the package. It takes about a minute and needs no container.
+Run `make checksums` on a fresh copy. `make verify` runs the unit tests, regenerates the reported values, tables and empirical plots and independently cross-checks selected estimates from individual records. It does not download software, rerun study subjects or rebuild the Lean proofs. Work in a disposable copy because verification temporarily regenerates files.
+
+For byte-identical plots use the pinned dependencies. With other versions, `python experiments/verify.py --data-only` skips the plot comparison. The TikZ overview has a separate [build procedure](docs/REPRODUCING.md). See the [record guide](docs/DATA.md) for the comparison rules and limitations.
 
 ## Reproduction
 | Command | What it does | Needs | Time |
@@ -66,7 +77,7 @@ make verify
 | `src/outassure/` | the method: monitor (`record.py`), placeholders (`package.py`), containers (`sandbox.py`), dependency-aware level (`islands.py`, `runner.R`), inheritance and planning; `tracing/` runs the Python projects |
 | `proofs/` | Lean 4 development; `Theorems.lean` lists what the article reports |
 | `experiments/` | experiments and analyses: `cran/` (samples), `islands/` (dependency-aware level), `articles/` (replication scripts of published articles), `jss/` (R projects), top level (Python projects, generated programs, `verify.py`, `macros.py`, `figures.py`) |
-| `experiments/projects/` | sources, versions, licences and adapters of the Python projects |
+| `experiments/projects/` | sources, versions, licences and adapters of the Python projects; package versions of their environments |
 | `results/` | records of all runs, including superseded and failed ones ([docs/DATA.md](docs/DATA.md)) |
 | `paper/` | generated numbers, tables and figures |
 | `docs/` | reproduction, data dictionary, protocols, changes after protocols were fixed |
@@ -75,7 +86,7 @@ make verify
 
 ## Limitations
 - The dependency-aware level can be wrong: its premises failed for some scripts in each of four tests, mostly because a read was missed. Use the observational level where a guarantee is needed.
-- Certificates presuppose a deterministic program that does not inspect attributes of missing files other than name, kind, size and time. Permission bits are not reproduced.
+- Certificates presuppose a deterministic program that does not inspect attributes of missing files other than name, kind, size and time. Permission bits, resolved paths and sizes of directories are not reproduced; times of directories are since version 1.5.0.
 - **The dependency-aware level is unsound for R, and ordinary code can defeat it without any sign.** 20 of 22 scripts written against its rules receive a false certificate (`experiments/islands/adversarial153.py`, `make limits-check`). After a package was refused, do not trust a certificate for a step that
   - lists loaded or attached packages, for example `sessionInfo()` as last line, or asks for registered methods;
   - uses a formula, expression, connection or function that was stored earlier, or calls a function of the script by its name in a string;

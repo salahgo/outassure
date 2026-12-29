@@ -252,7 +252,7 @@ def install(ix, names):
     def get(p):
         for k in range(4):
             try:
-                b = urllib.request.urlopen(urllib.request.Request(f"{REPO}/src/contrib/{p}_{ix[p]['version']}.tar.gz", headers=ua), timeout=300).read()
+                b = urllib.request.urlopen(urllib.request.Request(f"{REPO}/src/contrib/{p}_{ix[p]['version']}.tar.gz", headers=ua), timeout=60).read()
                 t = lib / f".{p}.tmp"
                 shutil.rmtree(t, ignore_errors=True)
                 with tarfile.open(fileobj=io.BytesIO(b)) as z:
@@ -289,7 +289,15 @@ def install(ix, names):
     with ThreadPoolExecutor(8) as ex:
         list(ex.map(shadow, need))
     print("installed", sum((lib / p / "DESCRIPTION").exists() for p in need), "of", len(need), "shadows", len(list(sh.iterdir())))
+    (W / "lost.json").write_text(json.dumps(sorted(lost)))
     return sorted(lost)
+
+
+def complete_library():
+    """Stop if the last installation lost a download: a script would then fail, or change its output, because of the network."""
+    f = W / "lost.json"
+    if f.exists() and (lost := json.loads(f.read_text())):
+        sys.exit(f"{len(lost)} downloads failed ({', '.join(lost[:10])}); repeat install before the runs")
 
 
 def main():
@@ -313,6 +321,7 @@ def main():
     if a.what == "install":
         lost = install(ix, names)
         sys.exit(f"{len(lost)} downloads failed; run the command again" if lost else 0)
+    complete_library()
     lib = W / "lib"
     inst = {p.name for p in lib.iterdir() if (p / "DESCRIPTION").exists()}
     if a.what == "run":

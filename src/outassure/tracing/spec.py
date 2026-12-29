@@ -85,7 +85,7 @@ class ClaimSpec(BaseModel):
     reference: Reference = Field(default_factory=Reference)
     expect: Expectation = "equivalent"
     direction: Literal["higher", "lower"] = "higher"
-    margin: float = 0.0  # delta in metric units; threshold/holds with delta > 0 means noninferiority (D50)
+    margin: float = 0.0  # delta in metric units; threshold/holds with delta > 0 means noninferiority
     abs_tol: float = 0.0
     rel_tol: float = 0.0
     alpha: float = 0.05

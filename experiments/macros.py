@@ -347,7 +347,12 @@ put("ythReach", pct(Y["D"]["gain_correct"][0] / (Y["D"]["unchanged"][0] - Y["D"]
 pr_ = [json.loads(l) for l in open(AD / "prefix_rows.jsonl")]
 no_ = sum(bool(r["step_lines"]) and not r["ref_noecho"] for r in pr_); put("maOnlyEcho", no_); put("maBoth", no_ + PX["steps"]["with_code_that_example_skips"] - (AB["scripts"] - m_["scripts"])); put("maOut", AB["scripts"] - m_["scripts"])
 put("poIncNoTime", t["silent_packages"] - 1); put("poIncNoTimePct", pct((t["silent_packages"] - 1) / t["packages"], 1)); put("poSilNoTime", t["no_notice"] - 1); put("bcdSilNoTime", bs - 1); assert "bmstdr" in non_
-# the counts of Table 7 are written in the text of s6_results.tex; they have to agree with the recorded causes
+# Failure table and example outputs, from the case records.
+causes_ = Counter((r["sample"], r["missed"]) for r in json.loads((AD / "causes.json").read_text()))
+put("causeDev", AU["wrong"])
+put("causeMethods", causes_["C", "read"])
+put("causeAttach", causes_["C", "change"])
+put("causeClass", causes_["D", "read"])
 assert Counter((r["sample"], r["missed"]) for r in json.loads((AD / "causes.json").read_text())) == {("B", "read"): 8, ("C", "read"): 3, ("C", "change"): 1, ("D", "read"): 1}, "Table 7"
 put("causeTemp", sum("temporary directory" in r["witness"] for r in json.loads((AD / "causes.json").read_text())))
 pp_ = [r["plain"] for r in CO["rows"]]; put("mcPlain", f"{CO['plain_s']:.2f}"); put("mcPlainLo", f"{min(pp_):.1f}"); put("mcPlainHi", f"{max(pp_):.1f}")
@@ -356,6 +361,18 @@ A3 = R / "results/audit153"
 ST = [json.loads(l) for l in open(A3 / "steps.jsonl")]
 FR = {(r["package"], r["topic"]): r["certified"] for r in map(json.loads, open(A3 / "flowr.jsonl"))}
 assert len(ST) == len(FR) == AB["scripts"]
+# Retain the archived first-reference text comparison separately. For the
+# cross-corpus benchmark count steps with no difference flag, including
+# steps with unstable reference output. This does not establish equality.
+for sample_ in "BCD":
+    subset_ = [r for r in ST if r["sample"] == sample_]
+    freq_ = Counter(r["package"] for r in subset_)
+    rate_ = sum(sum(n for i, n in enumerate(r["reference"], 1) if i not in r["differs"]) /
+                sum(r["reference"]) / freq_[r["package"]] for r in subset_) / len(freq_)
+    put("unflagged" + sample_, pct(rate_, 1))
+    put("exactText" + sample_, pct(Y[sample_]["unchanged"][0], 1))
+    if sample_ == "D":
+        put("matchedReach", pct(Y["D"]["gain_correct"][0] / (rate_ - Y["D"]["observation"][0])))
 dflt = {(r["package"], r["topic"]): "fails" if err_(r) else "altered" if alt_(r) else "same" for r in usedc if "default" in r}
 first_no = lambda c: c.index("0") if "0" in c else len(c)  # noqa: E731
 lines_ = lambda r, c: sum(n for n, x in zip(r["reference"], c) if x == "1")  # noqa: E731
@@ -474,7 +491,7 @@ g1_ = json.loads((R / "results/cran/guards155.json").read_text()); g2_ = json.lo
 kd_ = {x["script"]: "time" if x["script"].startswith("bmstdr::") else "else" if x["with_else"] else "if" if x["examplesIf"] else "skip" if x["guards"] else {"examplesIf": "if", "skips": "skip"}.get(g2_[x["script"]]["kind"], "fun") for x in g1_["rows"]}
 gp_ = lambda k: {s.split("::")[0] for s, v in kd_.items() if v == k}  # noqa: E731
 assert len(kd_) == int(N["guScripts"]) and len({s.split("::")[0] for s in kd_}) == int(N["poSil"]) and gp_("else") == {"wsyn"} and sum(v == "time" for v in kd_.values()) == 1, "the text says so"
-for k_, n_ in (("if", "If"), ("skip", "Skip"), ("else", "Else"), ("fun", "Fun")):
+for k_, n_ in (("if", "If"), ("skip", "Skip"), ("else", "Else"), ("fun", "Fun"), ("time", "Time")):
     put("gk" + n_, sum(v == k_ for v in kd_.values())); put("gk" + n_ + "Pk", len(gp_(k_)))
 put("gkFunPct", pct(len(gp_("fun")) / int(str(N["poPackages"]).replace("{,}", "")), 1)); put("gkLost", len({s.split("::")[0] for s, v in g2_.items() if v["kind"] == "function" and not v["layout_only"]}))
 # refusals as an alarm; scripts that need no missing content (D155)
@@ -483,7 +500,7 @@ rq_ = [r for r in usedc if r["beyond"]]; cl_ = [r for r in usedc if not r["beyon
 al_ = Counter(ds_(r) for r in rq_)
 assert all(r["guarded"]["n_flags"] for r in rq_) and all(r["default"].get("n_differ") is not None for r in rq_ if r["default"]["status"] == "ok"), "the text says so"
 ct_ = [r for r in cl_ if r.get("control")]
-assert all(r["guarded"]["n_flags"] == 0 and r["guarded"]["status"] == r["default"]["status"] == "ok" and not r["guarded"].get("n_differ") for r in ct_ if r["package"] != "bmstdr") and sum(ds_(r) == "alt" for r in ct_) == 1, "the text says so"
+assert all(r["guarded"]["n_flags"] == 0 and r["guarded"]["status"] == r["default"]["status"] == "ok" and not r["guarded"].get("n_differ") for r in ct_) and sum(ds_(r) == "alt" for r in ct_) == 1, "the text says so"
 put("amClean", num(len(cl_))); put("amCleanPct", pct(len(cl_) / len(usedc))); put("amCleanDiff", int(N["unAlt"]) + sum(ds_(r) == "alt" for r in ct_))
 put("amHarm", al_["fail"] + al_["alt"]); put("amFail", al_["fail"]); put("amAlt", al_["alt"]); put("amSame", al_["same"]); put("amSamePct", pct(al_["same"] / len(rq_))); put("amNorm", num(al_["alt"] + al_["same"])); put("amAltPct", pct(al_["alt"] / (al_["alt"] + al_["same"])))
 # replication scripts of published articles (D155)
@@ -543,6 +560,55 @@ for k_, n_ in (("without D141", "New"), ("without incomplete", "Full"), ("withou
 assert se_["without D141"]["false_scripts"] == 4 and se_["without incomplete"]["false_scripts"] == 1 and se_["without sessionInfo"]["false_scripts"] == 0, "the text says so"
 put("seFullFail", se_["without incomplete"]["fails"]); put("seFullAlt", se_["without incomplete"]["altered"])
 dt_ = sorted(r["date"] for r in map(json.loads, open(R / "results/jss/frame.jsonl"))); assert dt_[0].startswith("2019/01") and dt_[-1].startswith("2025/04"), "the text says so"
+# D157: causes, isolation, cost, second primary estimate, agreement of two rules
+sys.path.insert(0, str(Path(__file__).parent / "cran"))
+import budget157  # noqa: E402
+A7 = R / "results/audit157"; B7 = json.loads(json.dumps(budget157.summary())); assert B7 == json.loads((A7 / "records.json").read_text())
+for k_, n_ in (("altered", "Alt"), ("no message", "Sil")):
+    x = B7["mean_share"][k_]; put("ms" + n_, f1(x[0])); put("ms" + n_ + "Lo", f1(x[1])); put("ms" + n_ + "Hi", f1(x[2]))
+put("bgFive", f1(B7["budget"]["5"]["altered"][0])); assert abs(B7["budget"]["1"]["altered"][0] - B7["mean_share"]["altered"][0]) < 1e-9 and f1(B7["budget"]["20"]["altered"][0]) == N["poIncPct"], "the text says so"
+dm_ = B7["default_monitored"]; put("dmErr", W_[dm_["altered, fails"] + dm_["same, fails"]]); assert set(dm_) == {"altered, altered", "altered, fails", "fails, fails", "same, fails", "same, same"}, "the text says so"
+cb_ = B7["combined"]; put("cbBothD", f1(cb_["D"]["both"]["coverage"])); put("cbBothBFalse", cb_["B"]["both"]["false_scripts"]); assert cb_["D"]["both"]["false_scripts"] == 0 and cb_["articles"]["both"]["false_scripts"] == cv_["false_scripts"], "the text says so"
+rs_, ra_ = ([json.loads(x) for x in open(A7 / f)] for f in ("restore.jsonl", "restore_articles.jsonl"))
+one_ = lambda x: "same" in x["restore"].values() or any((x.get("same day") or {}).values())  # noqa: E731
+assert len(rs_) == al_["alt"] and all(x["repeats"] == ["altered", "altered"] and (one_(x) or x["all candidates"] == "same") for x in rs_), "the text says so"
+paired_ = [x for x in rs_ if any(x["restore"][c] == "same" and x["remove"][c] == "altered" for c in x["candidates"])]
+put("rePair", len(paired_))
+put("rePairPk", len({x["unit"] for x in paired_}))
+put("reN", len(rs_)); put("reOne", sum(map(one_, rs_))); put("reSev", sum(not one_(x) for x in rs_))
+ra_ = {x["unit"]: x for x in ra_}; back_ = lambda x: "same" in x["restore"].values() or x.get("all candidates") == "same"  # noqa: E731
+assert len(ra_) == 10 and all(back_(x) == (x["default"] == "altered") for x in ra_.values()) and all(ra_[a_]["restore"]["multcomp"] == "same" and ra_[a_]["remove"]["multcomp"] == "altered" for a_ in ki_("cld")), "the text says so"
+put("reArt", W_[al["altered"]["articles"] - 1])  # v099i12, a table of running times, was equal in the isolated default run
+n1_ = [sum(v == "same" for v in x["restore"].values()) for x in rs_]; put("reAlter", sum(k > 1 for k in n1_)); assert sum(bool(x.get("same day")) for x in rs_) == 1 and sum(k > 0 for k in n1_) == int(N["reOne"]) - 1, "the text says so"
+cl_157 = json.loads((A7 / "columns.json").read_text()); assert len(cl_157) == 4 and all(v["reference"] == v["default and multcomp"] > 0 == v["default"] == v["reference without multcomp"] for v in (x["headers with cld"] for x in cl_157)), "the text says so"
+hm_ = B7["harmed"]
+for s_, n_ in (("D", "D"), ("articles", "R")):
+    put("ha" + n_, W_[hm_[s_]["altered"][2] + hm_[s_]["fails"][2]]); put("ha" + n_ + "N", hm_[s_]["altered"][0] + hm_[s_]["fails"][0])
+assert hm_["D"]["altered"][2] == 0 and hm_["D"]["altered"][0] == int(N["ogAltN"]), "the text says so"
+ne_ = B7["no error in any example"]; put("neAlt", ne_["altered"][0]); assert ne_["altered"][1] == int(N["poInc"]), "the text says so"
+is_, ia_ = ([json.loads(x) for x in open(A7 / f)] for f in ("isolated.jsonl", "isolated_articles.jsonl"))
+assert len(is_) == len(rq_) and all(x["recorded"] == x["isolated"] and x["refused"] == [True, True] and x["trace_complete"] is True and x["default_flags"] == 0 for x in is_), "the text says so"
+assert len(ia_) == len({x["unit"] + x["script"] for x in ia_}) == 40 and [x["unit"] for x in ia_ if x["recorded"] != x["isolated"]] == ["v099i12"] and all(x["refused"] == [True, True] and x["trace_complete"] is True for x in ia_), "the text says so"
+put("isoN", num(len(is_)))
+sd_ = json.loads((A7 / "seeds.json").read_text()); v_ = [(float(x["reference"][-1]), float(x["default"][-1])) for x in sd_]; assert len(v_) == 10 and all(a_ != b_ for a_, b_ in v_) and v_[0] == (.0491, .0063)
+assert sd_[0]["seed"] == 1
+put("wsRef", sd_[0]["reference"][-1])
+put("wsDefault", sd_[0]["default"][-1])
+ws_, = [r for r in ST if (r["package"], r["topic"]) == ("wsyn", "clust_methods")]
+assert not ws_["early"] and len(ws_["reference"]) == len(ws_["certified"])
+ws_out_ = [i for i, n in enumerate(ws_["reference"], 1) if n]
+assert all(ws_["certified"][i-1] == "0" for i in ws_out_) and ws_["differs"] == ws_out_[1:]
+# Printed steps and grouped statuses in the labelled overview.
+assert ws_out_ == [14, 15, 16] and ws_["refused"] == [7]
+assert ws_["certified"] == "1111110010110000"
+put("wsPrint", len(ws_out_))
+put("wsStatuses", ",".join("R" if i in ws_["refused"] else "P" if i < min(ws_["refused"])
+                           else "C" if bit == "1" else "A" for i, bit in enumerate(ws_["certified"], 1)))
+put("wsUp", W_[sum(b_ > a_ for a_, b_ in v_)]); put("wsDown", W_[sum(b_ < a_ for a_, b_ in v_)])
+c7 = json.loads((A7 / "cost.json").read_text()); put("cpUsed", c7["used"]); put("cpAsked", c7["scripts"]); put("coPlain", f"{c7['plain_default_s']:.2f}")
+for k_, n_ in (("guarded traced / default plain", "coAll"), ("guarded steps / default plain", "coStep"), ("guarded plain / default plain", "coHold"), ("guarded traced / guarded plain", "coTrace")):
+    x = c7["ratios"][k_]; put(n_, f"{x[0]:.2f}"); put(n_ + "Lo", f"{x[1]:.2f}"); put(n_ + "Hi", f"{x[2]:.2f}")
+put("coAllPct", f"{100 * (c7['ratios']['guarded traced / default plain'][0] - 1):.0f}")
 # rules on sample D and on the replication scripts
 L = [r"\setlength{\tabcolsep}{2.6pt}\begin{tabular}{@{}l*{6}{r}@{}}", r"\toprule", r" & \multicolumn{3}{c}{CRAN, sample D} & \multicolumn{3}{c}{Replication scripts} \\", r"Rule & Cover- & Reco- & False & Cover- & Reco- & False \\", r" & age (\%) & very & & age (\%) & very & \\", r"\midrule"]
 for k_, lab in (("completed steps", "Completed steps"), ("strict", "Strict print rule"), ("flowr", "flowR-based rule"), ("frozen", "Frozen analysis")):
@@ -570,39 +636,4 @@ for c in used:
              pct(h["inherited"] / h["tasks"]) if h and "inherited" in h else ("0" if h else "--")]) + r" \\")
 (M / "tab_cases.tex").write_text("\n".join(L) + "\n\\bottomrule\n")
 
-# figure: outcomes by package kind and scenario
-COL = {"served": "#2a78d6", "flagged": "#e3a008", "failed": "#9a9a94", "masked": "#d9534f"}
-fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.2), sharey=True)
-for a, (st, title) in zip(ax, (("continue", "Continuation (real later versions)"), ("leave-one-out", "All experiments but one"),
-                               ("one-to-one", "One experiment only"))):
-    T = s["continue"] if st == "continue" else s["extend"][st]
-    for y, (m, lab) in enumerate((("guarded", "guarded"), ("dist", "pinned"), ("bare", "bare"), ("shadow", "shadow"))):
-        P = T[m]["per_case"]
-        x = 0
-        k = len(P)
-        mk = sum(p["masked"] for p in P.values()) / k
-        parts = [("served", sum(p["served"] + p["silent"] for p in P.values()) / k - mk), ("masked", mk),
-                 ("flagged", sum(p["flagged"] for p in P.values()) / k), ("failed", sum(p["failed"] for p in P.values()) / k)]
-        for q, w in parts:
-            if w > 0:
-                a.barh(y, 100 * w, left=x, color=COL[q], height=.62, edgecolor="white", linewidth=1.2,
-                       label=q)
-                if w > .07:
-                    a.text(x + 50 * w, y, f"{100 * w:.0f}", ha="center", va="center", fontsize=7,
-                           color="white" if q != "flagged" else "black")
-                x += 100 * w
-    a.set_title(title, fontsize=8)
-    a.set_xlim(0, 100)
-    a.set_yticks(range(4), ("guarded", "pinned", "bare", "shadow"), fontsize=8)
-    a.tick_params(axis="x", labelsize=7)
-    a.set_xlabel("% of runs, mean over artifacts", fontsize=7)
-    for sp in ("top", "right"):
-        a.spines[sp].set_visible(False)
-h = [plt.Rectangle((0, 0), 1, 1, color=COL[k]) for k in ("served", "masked", "flagged", "failed")]
-fig.legend(h, ["served", "masked: ends without warning, complete run reads a missing file", "flagged", "failed with an error"],
-           ncol=4, fontsize=7, frameon=False, loc="lower center", bbox_to_anchor=(.5, -.09))
-fig.tight_layout(pad=.4)
-(M / "figures").mkdir(exist_ok=True)
-fig.savefig(M / "figures/fig_outcomes.pdf", bbox_inches="tight")
-fig.savefig(M / "figures/fig_outcomes.png", dpi=200, bbox_inches="tight")
 print(len(N), "macros")

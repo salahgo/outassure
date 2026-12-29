@@ -9,7 +9,7 @@ Calls whatever VADER implementation the research state contains:
 Metrics: Pearson r between compound score and ground-truth mean rating; 3-class
 (positive/neutral/negative) classification with thresholds +-0.05 on the compound score.
 The paper does not state how ground-truth classes or "overall" P/R/F1 were derived; several
-reasonable variants are computed and reported (protocol ambiguity, see E1).
+reasonable variants are computed and reported (protocol ambiguity).
 """
 from __future__ import annotations
 

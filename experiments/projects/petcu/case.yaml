@@ -7,8 +7,8 @@ repository: https://github.com/pimpraat/FACT-Ai
 upstream_dir: pimpraat_FACT-Ai
 reference_commit: a66be75
 license: no licence file; executed, not redistributed (as for casco)
-sampling: independent corpus (E1') - ReScience C frame, screening order 58 (D111)
-environment: work/envs/petcu (Python 3.9.25; numpy 1.21.6, scipy 1.7.3, pandas 1.3.5, tqdm 4.62.3; configs/env-petcu.txt)
+sampling: independent corpus - ReScience C frame, screening order 58
+environment: work/envs/petcu (Python 3.9.25; numpy 1.21.6, scipy 1.7.3, pandas 1.3.5, tqdm 4.62.3; experiments/projects/environments/env-petcu.txt)
 changes:
   history_paths:
   - python implementation/secretary

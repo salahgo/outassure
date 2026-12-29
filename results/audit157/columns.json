@@ -1,0 +1,42 @@
+[
+ {
+  "article": "v091i04",
+  "script": "v91i04-timing.R",
+  "headers with cld": {
+   "reference": 2,
+   "default": 0,
+   "default and multcomp": 2,
+   "reference without multcomp": 0
+  }
+ },
+ {
+  "article": "v103i02",
+  "script": "v103i02.R",
+  "headers with cld": {
+   "reference": 2,
+   "default": 0,
+   "default and multcomp": 2,
+   "reference without multcomp": 0
+  }
+ },
+ {
+  "article": "v104i06",
+  "script": "code-section-5.R",
+  "headers with cld": {
+   "reference": 5,
+   "default": 0,
+   "default and multcomp": 5,
+   "reference without multcomp": 0
+  }
+ },
+ {
+  "article": "v104i05",
+  "script": "v104i05.R",
+  "headers with cld": {
+   "reference": 4,
+   "default": 0,
+   "default and multcomp": 4,
+   "reference without multcomp": 0
+  }
+ }
+]

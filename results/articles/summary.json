@@ -235,9 +235,15 @@
     "false": 2
    },
    "same": {
-    "scripts": 21,
+    "scripts": 19,
     "gain": 6.809294880804827,
     "gained": 9,
+    "false": 0
+   },
+   "not comparable": {
+    "scripts": 2,
+    "gain": 0.0,
+    "gained": 0,
     "false": 0
    }
   },
@@ -360,9 +366,15 @@
     "false": 2
    },
    "same": {
-    "scripts": 17,
+    "scripts": 15,
     "gain": 7.535766208579384,
     "gained": 7,
+    "false": 0
+   },
+   "not comparable": {
+    "scripts": 2,
+    "gain": 0.0,
+    "gained": 0,
     "false": 0
    }
   },

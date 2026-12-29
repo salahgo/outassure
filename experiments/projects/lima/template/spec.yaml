@@ -1,4 +1,4 @@
-# Claims encoded from the article's Table 4 before any claim run (D113); margin = half a unit of the printed digit.
+# Claims encoded from the article's Table 4 before any claim run; margin = half a unit of the printed digit.
 project: lima
 title: '[Re] Inter-areal balanced amplification (ReScience C 9.1 #3), Table 4'
 domain: computational neuroscience / large-scale spiking network

@@ -1,5 +1,5 @@
 # Claims encoded by encode_claims.py from the article's Table 2 before any run; margin = half a unit of the
-# printed precision; point references (precision: 0, as in the other corpus cases, D37).
+# printed precision; point references (precision: 0, as in the other corpus cases).
 project: bardi
 title: '[Re] Learning Neural PDE Solvers with Convergence Guarantees (ReScience C 5.2 #3), Table 2'
 domain: scientific machine learning / numerical PDE solvers

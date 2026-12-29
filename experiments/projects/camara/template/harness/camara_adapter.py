@@ -1,10 +1,10 @@
 """Harness for ReScience C 9.2 #14 (Camara et al. 2023, reproduction of DialSummEval; repository
 tricodex/Reproducing_DialSummEval). Runs the authors' scripts unmodified through runpy and parses what they print
-(D114).
+.
 
 The scripts use Windows-style relative paths ('Annotations and Correlations\\data\\saved_df_ann1.csv'). Each task
 runs in a temporary working directory whose entries are symlinks into the state, including links named with those
-paths; the tracer records the resolved real files (D31).
+paths; the tracer records the resolved real files.
 """
 from __future__ import annotations
 
@@ -72,7 +72,7 @@ def analysis(cfg, ctx):
 def iaa(cfg, ctx):
     """Table 3: Annotations and Correlations/iaa_calculation.py. The script calls no_noise_lists on the
     reproduction's annotations first (printed under the label 'Original Paper:') and on the original annotations
-    second; the counts are mapped by that call order, not by the labels (D114)."""
+    second; the counts are mapped by that call order, not by the labels."""
     up = Path(ctx.root("src"))
     with _workdir({"data": up / ANN / "data"}, path_entry=up / ANN):
         text = _run(up / ANN / "iaa_calculation.py")

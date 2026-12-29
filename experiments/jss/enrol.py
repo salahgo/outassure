@@ -39,6 +39,7 @@ class Exclude(Exception):
 def fetch(url, dst: Path):
     if not dst.exists():
         import fcntl
+        W.mkdir(parents=True, exist_ok=True)
         with open(W / "fetch.lock", "w") as lk:  # one request at a time over all workers, at most one every four seconds
             fcntl.flock(lk, fcntl.LOCK_EX)
             for i in range(8):

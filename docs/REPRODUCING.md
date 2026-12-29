@@ -3,13 +3,17 @@
 All commands run from the root of this package. Downloads, libraries and raw traces go to `work/`; set `OUTASSURE_WORK=/some/large/disk` to put them elsewhere. Containers run without network unless they install packages.
 
 ## 1. Numbers, tables and figures
-`make verify`. `experiments/verify.py` recomputes the summaries of the CRAN samples (`cran/analyse.py`, `cran/pool.py`), the study of projects (`analyse.py --skip-inherit`), the numbers (`macros.py`) and tables and figures (`figures.py`), and compares them with `paper/`. Figures are compared byte by byte.
-Other versions of matplotlib, fonttools or pillow than those in `requirements.txt` can write other bytes for the same figure; `--data-only` leaves the figures out. The checked files are never changed. `make checksums` compares all files with `SHA256SUMS`.
+`make verify`. `experiments/verify.py` recomputes the summaries of the CRAN samples (`cran/analyse.py`, `cran/pool.py`), the study of projects (`analyse.py --skip-inherit`), the numbers (`macros.py`) and tables and figures (`figures.py`), and compares them with `paper/`. Empirical plot files are compared byte by byte.
+Other versions of matplotlib, fonttools or pillow than those in `requirements.txt` can write other bytes for the same figure; `--data-only` leaves the figures out. Run in a disposable copy. The verifier temporarily replaces generated files and restores them on normal exit. `make checksums` compares all files with `SHA256SUMS`.
 
-`summary.json` also holds the results of `analyse.py` without `--skip-inherit`. This part reads the third-party projects, see 9.
+The last command in `make verify`, `python experiments/check_estimates.py`, reads individual records without importing the primary analysis code. It checks prevalence, exact intervals, overlap with failures, coverage and error counts, paired restoration and removal, and timing summaries. It does not estimate a new error rate on unseen packages.
+
+For the overview run `cd paper && pdflatex -halt-on-error figure1.tex` in a disposable copy with TikZ, standalone and newtx installed. Compare `figure1.pdf` visually with `drawn/fig_overview.pdf`. Its values and step sequence come from `numbers.tex`. The binary PDF also depends on the TeX environment.
+
+`summary.json` also holds the results of `analyse.py` without `--skip-inherit`. This part reads the third-party projects, see 10.
 
 ## 2. Proofs
-`make proofs` downloads Lean 4.35.0 and a compiled Mathlib (`v4.35.0`), builds the development and fails if a reported theorem depends on an axiom other than `propext`, `Classical.choice` and `Quot.sound`.
+`make proofs` downloads Lean 4.35.0 and a compiled Mathlib (`v4.35.0`), builds the development and fails if a reported theorem depends on an axiom other than `propext`, `Classical.choice` and `Quot.sound`. Mathlib and its dependencies come from GitHub; repeat the command if a download breaks off.
 
 | Article | Lean |
 |---|---|
@@ -18,7 +22,8 @@ Other versions of matplotlib, fonttools or pillow than those in `requirements.tx
 | Theorem 3, Corollary 1 | `Model.optimal_transcript`, `Model.claim_limit`, `Model.adaptive` (`Transcript.lean`); `Model.prefix_optimal`, `Model.clearing_needs_all` are weaker earlier forms |
 | Theorem 4 | `Model.islands` (`Dependence.lean`), `Model.analysis_sound` (`Hierarchy.lean`) |
 | Theorem 5 | `Model.mono`, `Model.prefix_always` (`Hierarchy.lean`), `Model.absorbing` (`Transcript.lean`); the recovery example is `Model.recovery` |
-| Theorem 6, Theorem 7 | `Model.metadata_necessary`; `Model.firstRefused_eq`, `Model.complete_sound`, `Model.complete_total` |
+| Theorem 6 | `Model.metadata_necessary` |
+| not in the article since version 1.5.0 | exact completion: `Model.firstRefused_eq`, `Model.complete_sound`, `Model.complete_total` |
 | not in the article | `Model.universal_frame`, `Model.edit_shadow`, `Model.flag_unavoidable`, `Model.inheritance_sound` |
 
 ## 3. Method on generated programs
@@ -26,7 +31,7 @@ Other versions of matplotlib, fonttools or pillow than those in `requirements.tx
 
 ## 4. Six CRAN packages from download to certificate
 `make cran-check`. The packages come from all four samples. They include `wsyn` (Fig. 1 of the article) and `pkgcache` (the incorrect certificate of the final test). The script compares outcomes, refusals, altered lines and certified lines with the records. Totals of lines are not compared where complete runs differ among
-themselves, for example because a package prints progress and times. Other sampled packages can be given: `python experiments/cran/check.py PACKAGE...`.
+themselves, for example because a package prints progress and times. In rare runs `pkgcache::package_cache` is reported as different: it prints random names of temporary files, and a shorter name changes the width of five header lines. Repeat the check in this case. Other sampled packages can be given: `python experiments/cran/check.py PACKAGE...`.
 
 ## 5. Complete CRAN samples and R projects
 | Sample | Arguments | Records | Dependency-aware level |
@@ -36,7 +41,7 @@ themselves, for example because a package prints progress and times. Other sampl
 | C | `--skip 800` | `results/cran/skip800/` | test 2: `test2_v2.jsonl`, code `history/dependence_analysis_test2.py`; final version: `test2_v3.jsonl` |
 | D | `--skip 1200` | `results/cran/skip1200/` | test 3: `test3.jsonl`, code `src/outassure/islands.py` |
 
-Move the recorded files of a sample away first; the scripts continue existing files. Then
+Move the recorded files of a sample away first; the scripts continue existing files. Repeat `install` until it reports no failed download; `run` refuses to start before. Then
 ```bash
 python experiments/cran/study.py frame   --skip 1200
 python experiments/cran/study.py install --skip 1200     # about 8 GB for all four samples
@@ -72,7 +77,7 @@ R projects (Journal of Statistical Software): `frame.py`, `enrol.py 20`, `run.py
 Dates printed by some scripts differ between runs of different days, so counts of agreeing scripts can differ slightly.
 
 ## 8. Replication scripts of published articles (version 1.4.0)
-All articles of the *Journal of Statistical Software*, volumes 88 to 112. The replication material belongs to its authors and is not included; the scripts download it from the journal, at most one request every four seconds. In `experiments/articles/`, in this order:
+All articles of the *Journal of Statistical Software*, volumes 88 to 112. The replication material belongs to its authors and is not included; the scripts download it from the journal, at most one request every four seconds. Repeat `collect.py` and `install` until they report no failure. Move the recorded files away first. In `experiments/articles/`, in this order:
 
 | Command | What it does | Result in `results/articles/` |
 |---|---|---|
@@ -89,9 +94,33 @@ All articles of the *Journal of Statistical Software*, volumes 88 to 112. The re
 
 `experiments/cran/guards155.py` counts the guards in the altered CRAN scripts without a message; `results/cran/guards155_manual.json` holds the classification by hand of the scripts in which the parser finds none.
 
-## 9. What cannot be repeated from this package
+## 9. Causes, isolation and cost (version 1.5.0)
+Results in `results/audit157/`. The first three need the work directories of the CRAN samples and of the replication scripts.
+
+| Command, in `experiments/` | What it does | Result |
+|---|---|---|
+| `python cran/cause157.py restore [--corpus articles]` | requesting scripts with altered or unassessable output, repeated default runs and additions and removals with dependencies | `restore*.jsonl` |
+| `python cran/cause157.py isolated [--corpus articles]` | default and monitored runs of all requesting scripts in containers that mount nothing but their environment; directories of placeholders with their original times | `isolated*.jsonl` |
+| `python cran/cause157.py seeds` | the example of Fig. 1 with seeds 1 to 10 | `seeds.json` |
+| `python cran/cause157.py columns --corpus articles` | tables of `microbenchmark` with the column `cld` in the reference, by default, with `multcomp` restored and removed | `columns.json` |
+| `python islands/cost157.py` | cost of tracing, placeholders and the step runner; needs an idle machine | `cost.json` |
+| `python cran/budget157.py` | second primary estimate, estimates by number of examples, agreement of two rules; from the records, part of `make verify` | `records.json` |
+
+The older `results/islands/cost.json` was measured with the complete installation. It is the cost of tracing only and is no longer used.
+
+## 10. What cannot be repeated from this package
 The runs of the Python projects (`run.py`, `restricted.py`, `fine_inherit.py`, `overhead.py`, `hazards.py`, `listing_order.py`, `reprozip_check.py`) need the projects at up to 40 versions each, their data and interpreters, and for some a graphics processor. They are not included, because several projects have no licence
 that permits redistribution. The package contains the sources and commits (`experiments/projects/*/case.yaml`), the adapters, the scripts and the records of every run. These scripts are provided for inspection.
 
-## What was tested
-Steps 1 to 4 and `make limits-check` were run from a fresh copy of this package, step 1 also in a clean container. Of step 7, `origin153.py`, `strict154.py`, `adversarial153.py`, `flowr153.py` and `idioms153.py` were repeated from a copy with the work directory of the study. The rest of steps 5 to 7 was run for the study but not repeated for the release.
+## What was repeated for version 1.5.0
+With the files of this version, except for later corrections of texts, of a time limit for downloads and of the display of a number, on the machine of the study:
+
+| Step | Scope | Result |
+|---|---|---|
+| 1 | complete, also in a container with only Python 3.12 and `requirements.txt` | identical, including the plots |
+| 2 | complete, from a fresh copy | 24 theorems, standard axioms only |
+| 3, 4 and `make limits-check` | complete, with container images built anew | as recorded |
+| 5 | the first five packages of sample D (32 scripts, none of which requests missing content), from an empty work directory | same outcomes, refusals and numbers of lines |
+| 8 | three articles (v096i01, v103i08, v112i07) from the download to the certificates, from an empty work directory | same records except for times, with the false certificate of v112i07 |
+
+The other runs of steps 5 to 9 were made once for the study and not repeated. In place of a repetition, the comparisons of all CRAN runs and the step verdicts were computed again from the stored raw outputs with separate code, without a difference. The raw outputs are not part of this package because of their size.

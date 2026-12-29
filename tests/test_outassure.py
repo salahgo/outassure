@@ -39,11 +39,13 @@ def test_shadow_keeps_metadata_and_refuses_content(tmp_path):
     (s / "d/a").write_text("hello")
     (s / "d/b").write_text("secret!")
     (s / "l").symlink_to("d/a")
+    os.utime(s / "d", (946684800, 946684800))
     package.build(s, tmp_path / "sh", {"d/a"}, "shadow", link=False)
     package.build(s, tmp_path / "ba", {"d/a"}, "bare", link=False)
     a, b = os.stat(s / "d/b"), os.stat(tmp_path / "sh/d/b")
     assert (a.st_size, a.st_mtime_ns) == (b.st_size, b.st_mtime_ns) and b.st_blocks == 0
     assert sorted(os.listdir(tmp_path / "sh/d")) == ["a", "b"] and os.listdir(tmp_path / "ba/d") == ["a"]
+    assert os.stat(s / "d").st_mtime_ns == os.stat(tmp_path / "sh/d").st_mtime_ns == os.stat(tmp_path / "ba/d").st_mtime_ns and os.stat(s).st_mtime_ns == os.stat(tmp_path / "sh").st_mtime_ns
     with pytest.raises(PermissionError):
         open(tmp_path / "sh/d/b")
     assert (tmp_path / "sh/l").read_text() == "hello"
@@ -294,3 +296,28 @@ def test_causes_of_altered_replication_output_are_found_by_removing_parts_of_it(
     a, b = info(["[1] b_1 c_1", "[3] d_1"]), info(["[1] b_1 d_1"])
     assert K.session(a) == K.session(b) == ["R version", "", "", "", "z"]
     assert K.differ([a, a, a], b) == ["length"] and K.differ([full, full], less) == [1, 2, 3] and K.differ([full, less], full) == [] and K.differ([full, wide], less) is None
+
+
+def test_downloads_start_in_an_empty_work_directory_and_a_lost_one_stops_the_runs(tmp_path, monkeypatch):
+    sys.path[:0] = [str(Path(__file__).resolve().parents[1] / "experiments" / x) for x in ("cran", "jss")]
+    import email.message
+    import io
+
+    import enrol
+    import study
+    h = email.message.Message()
+    h["Content-Disposition"] = 'attachment; filename="a.R"'
+
+    class Reply(io.BytesIO):
+        headers = h
+    monkeypatch.setattr(enrol, "W", tmp_path / "new")
+    monkeypatch.setattr(enrol.time, "sleep", lambda s: None)
+    monkeypatch.setattr(enrol.urllib.request, "urlopen", lambda *a, **k: Reply(b"x <- 1"))
+    assert enrol.fetch("https://example.org/a", tmp_path / "new/cases/1/a") == "a.R" and (tmp_path / "new/cases/1/a").read_bytes() == b"x <- 1"
+    monkeypatch.setattr(study, "W", tmp_path)
+    study.complete_library()  # nothing recorded: older work directories
+    (tmp_path / "lost.json").write_text('["pkgconfig"]')
+    with pytest.raises(SystemExit, match="pkgconfig"):
+        study.complete_library()
+    (tmp_path / "lost.json").write_text("[]")
+    study.complete_library()

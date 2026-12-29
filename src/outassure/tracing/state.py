@@ -58,7 +58,7 @@ def value_digest(v) -> str:
 
 
 MISSING = "missing"  # value bottom of an atom that does not exist in a state
-# Hermetic worker environment (D39): tasks see only these variables of the invoking process, plus runner controls and
+# Hermetic worker environment: tasks see only these variables of the invoking process, plus runner controls and
 # the variables a state declares (env_vars). Everything else (shell and session variables) is not part of a research
 # state and is unset for the task.
 HERMETIC_BASE = ("PATH", "HOME", "LANG", "LANGUAGE", "LC_ALL", "LC_CTYPE", "TMPDIR", "TZ", "USER", "LOGNAME",
@@ -78,7 +78,7 @@ _TMP = os.path.realpath(tempfile.gettempdir()) + os.sep
 class DigestCache:
     """Content digests computed from current bytes; records are safe across threads.
 
-    D76: size, mtime, ctime and inode can all collide after a replacement on tmpfs.
+    Size, mtime, ctime and inode can all collide after a replacement on tmpfs.
     Retain metadata and digest records for compatibility, but never infer byte
     equality from those metadata alone. Files must remain immutable during hashing.
     """
@@ -165,7 +165,7 @@ class ResearchState:
         return env
 
     def reflective_tiers(self) -> set[str]:
-        """Union of reflective tiers over all code roots of the state (workplan T2)."""
+        """Union of reflective tiers over all code roots of the state."""
         if "_tiers" not in self._index:
             tiers: dict[str, dict] = {}
             for lab, root in self.roots.items():
@@ -281,13 +281,13 @@ def normalise_footprint(state: ResearchState, task_id: str, fp: dict, digests: D
             continue  # files shipped inside installed distributions are covered by env:dist atoms
         loc = state.locate(p)
         if loc is None and p in real and state.locate(real[p]) is not None:
-            p = real[p]  # read through a symlink outside the roots (e.g. a temporary working directory; D31)
+            p = real[p]  # read through a symlink outside the roots (e.g. a temporary working directory)
             loc = state.locate(p)
         key = f"data:{loc[0]}:{loc[1]}" if loc else f"data:abs:{p}"
         d = digests.file(p)
         if d is None and loc is None and p.startswith(_TMP):
             continue  # a temporary file or directory created and removed during the run is not an input
-        # a read of a path that does not exist (failed open) is a dependency on its absence: value bottom (D32)
+        # a read of a path that does not exist (failed open) is a dependency on its absence: value bottom
         atoms[key] = d or MISSING
     for p in fp["listings"]:
         if state.locate(p) is None and p in real and state.locate(real[p]) is not None:
@@ -301,7 +301,7 @@ def normalise_footprint(state: ResearchState, task_id: str, fp: dict, digests: D
         d = DigestCache.listing(p)
         if d is None and loc is None and p.startswith(_TMP):
             continue
-        atoms[key] = d or MISSING  # listing of a missing directory: absence (D32)
+        atoms[key] = d or MISSING  # listing of a missing directory: absence
     cfg = flatten_config(state.task_config(task_id))
     for k in fp["config_keys"]:
         if k.endswith("*"):
@@ -320,7 +320,7 @@ def normalise_footprint(state: ResearchState, task_id: str, fp: dict, digests: D
         atoms[f"art:{t}"] = d
     from .tracer import is_probe_event
     if [e for e in fp.get("opaque") or [] if not is_probe_event(e)] or fp.get("compiled_project_modules"):
-        atoms["opaque:"] = "1"  # (system-introspection probes such as lscpu do not count; D42)
+        atoms["opaque:"] = "1"  # (system-introspection probes such as lscpu do not count)
     for so in fp.get("compiled_project_modules", []):
         loc = state.locate(so)
         if loc:

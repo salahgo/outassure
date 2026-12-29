@@ -53,7 +53,7 @@ def test(rows, steps):
     for r in steps:
         if r["judged"] and sum(r["reference"]) and r["refused_steps"]:
             k = (r["article"], r["script"])
-            x = {"package": k[0], "topic": k[1], "refused": r["refused_steps"], "certified": r["certified"], "reference": r["reference"], "monitored": r["monitored"], "differs": r["differs"], "default": {"not comparable": "same"}.get(dflt[k], dflt[k])}
+            x = {"package": k[0], "topic": k[1], "refused": r["refused_steps"], "certified": r["certified"], "reference": r["reference"], "monitored": r["monitored"], "differs": r["differs"], "default": dflt[k]}
             x["rules"] = {"frozen": r["certified"], "strict": r["strict"], "flowr": fl.get(k) or "0" * len(r["certified"])}
             recovery.classify(x)
             if r["early"]:
@@ -83,7 +83,7 @@ def test(rows, steps):
     b = d[np.random.default_rng(153).integers(0, len(d), (10000, len(d)))].mean(1)
     out["flowr_minus_frozen"] = [float(d.mean()), float(np.quantile(b, .025)), float(np.quantile(b, .975))]
     out["origin"] = {}
-    for k in ("altered", "fails", "same"):
+    for k in ("altered", "fails", "same", "not comparable"):
         s = [r for r in q if r["default"] == k]
         g = lambda r: sum(x for i, x in enumerate(r["reference"]) if i >= r["first"] and r["certified"][i] == "1")  # noqa: E731
         out["origin"][k] = {"scripts": len(s), "gain": sum(w[r["package"], r["topic"]] * g(r) for r in s), "gained": sum(g(r) > 0 for r in s), "false": sum(any(r["certified"][i - 1] == "1" for i in r["differs"]) for r in s)}

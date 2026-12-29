@@ -4,7 +4,7 @@ domain: natural language processing / evaluation metrics
 roots: {src: upstream}
 harness: harness
 # declared_inputs: inputs a user of Snakemake/DVC would declare for `python <script>` (the script and the data
-# directory); used only by the dvc/make baselines (decision log D33)
+# directory); used only by the dvc/make baselines
 config: {}
 tasks:
   - {id: sys_nmt, fn: "evalsub_adapter:system", config: {system: nmt.fr}, timeout: 1800, declared_inputs: ["src:evalsub_main.py", "src:data"]}

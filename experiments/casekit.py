@@ -5,7 +5,7 @@ A case study lives in ``experiments/projects/<case>/`` with
     case.yaml            upstream repository, pinned reference commit, licence, paper DOI
     template/spec.yaml   tasks + claims (harness written by us; upstream code untouched)
     template/harness/       adapter functions that call the upstream code
-    mutations.yaml       controlled modifications for E2/E3 (optional)
+    mutations.yaml       controlled modifications (optional)
     forks/<name>/        fork patches + delta contracts (optional)
 
 A state directory ``work/states/<case>/<state>/`` contains ``upstream/`` (``git archive``

@@ -1,6 +1,6 @@
 # Claims encoded from the ReScience article text only (Tables 2-3), before any run of the harness on the
-# reference state; margin = half a unit of the printed precision (protocol), point references (D37 rule).
-# declared_inputs: what a Snakemake/DVC user would declare (used only by the dvc/make baselines, D33).
+# reference state; margin = half a unit of the printed precision (protocol), point references.
+# declared_inputs: what a Snakemake/DVC user would declare (used only by the dvc/make baselines).
 project: verma
 title: '[Re] Explaining Groups of Points in Low-Dimensional Representations (ReScience C 7.2 #24), synthetic-data experiments'
 domain: machine learning / explainability

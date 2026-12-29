@@ -1,5 +1,5 @@
 """Harness for ReScience C 8.2 #32 (Petcu et al. 2022, replication of "Fairness and Bias in Online Selection";
-repository pimpraat/FACT-Ai). Calls the authors' functions unmodified (D111).
+repository pimpraat/FACT-Ai). Calls the authors' functions unmodified.
 
 * secretary: `secretary_experiments.synthetic_experiment` / `unbalanced_synthetic_experiment` (20,000 repetitions
   each), then Table 1's two ratios exactly as `secretary_experiments_results.ipynb` computes them:
@@ -56,7 +56,7 @@ IMAGE = "outassure/petcu-py39:1"
 
 
 def prophet_uniform(cfg, ctx):
-    """Runs in the pinned container (D112): prophet.py imports only with numpy < 1.23. Opaque to the tracer."""
+    """Runs in the pinned container: prophet.py imports only with numpy < 1.23. Opaque to the tracer."""
     import json
     import subprocess
     src = Path(ctx.root("src")).resolve()

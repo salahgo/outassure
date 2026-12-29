@@ -4,8 +4,9 @@ export OUTASSURE_WORK ?= $(CURDIR)/work
 .PHONY: help checksums verify test images sample-check limits-check cran-check proofs
 help: ## list targets
 	@grep -E '^[a-z-]+:.*##' Makefile | awk -F':.*##' '{printf "  %-14s %s\n", $$1, $$2}'
-verify: test ## recompute every number, table and figure from the records and compare
+verify: test ## regenerate results and plots, then cross-check estimates from individual records
 	$(PY) experiments/verify.py
+	$(PY) experiments/check_estimates.py
 checksums: ## compare all files with SHA256SUMS
 	sha256sum --quiet -c SHA256SUMS && echo "all files unchanged"
 test: ## unit tests

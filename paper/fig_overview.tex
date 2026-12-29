@@ -1,0 +1,38 @@
+% wsyn::clust_methods. The arrows are data dependencies, not a time axis.
+\begin{tikzpicture}[x=1mm,y=1mm,font=\footnotesize,text=ink,
+  block/.style={draw=ink!65,rounded corners=1mm,line width=.5pt,fill=white,align=center,inner sep=1mm},
+  change/.style={block,draw=viol!85!black,fill=viol!6},
+  wire/.style={-{Stealth[length=1.9mm]},draw=ink!75,line width=.65pt},
+  pathchange/.style={wire,draw=viol!85!black,line width=1pt},
+  heading/.style={anchor=west,font=\footnotesize\bfseries,inner sep=0pt}]
+\node[heading] at (0,51) {Monitored run};
+\node[heading,text=viol!80!black] at (36,51) {Refused read};
+\node[heading] at (131,51) {Printed output};
+\node[block,draw=cons,fill=cons!6,text width=28mm,minimum height=21mm] (start) at (15.5,33)
+  {\textbf{1--6\quad Set up}\\Load \code{wsyn}, set\\options and seed,\\build covariance\\and set length};
+\node[change,text width=29mm,minimum height=21mm] (guard) at (51,33)
+  {\textbf{7\quad Simulate}\\Read of \code{mvtnorm}\\fails. The guard\\selects repeated\\random series.};
+\node[change,text width=21mm,minimum height=21mm] (combine) at (83,33)
+  {\textbf{8\quad Combine}\\\code{rbind}\\[1mm]\textbf{10\quad Clean}\\\code{cleandat}};
+\node[change,text width=21mm,minimum height=15mm] (cluster) at (111,33)
+  {\textbf{13\quad Cluster}\\\code{h = clust(...)}};
+\node[block,draw=depa,dashed,text width=21mm] (times) at (83,14) {\textbf{9\quad Time index}};
+\node[block,draw=depa,dashed,text width=21mm] (attrs) at (111,14)
+  {\textbf{11--12}\\Coordinates\\and method};
+\node[block,text width=42mm] (outa) at (153.5,43) {\textbf{14}\quad\code{get\_times(h)}\\Time index unchanged};
+\node[change,text width=42mm] (outb) at (153.5,29) {\textbf{15}\quad\code{summary(h)}\\Final modularity \textbf{\wsDefault}};
+\node[change,text width=42mm] (outc) at (153.5,15) {\textbf{16}\quad\code{print(h)}\\Modularity ends at \textbf{\wsDefault}};
+\draw[wire] (start)--(guard);
+\draw[pathchange] (guard)--(combine);
+\draw[pathchange] (combine)--(cluster);
+\draw[wire] (times)--(combine);
+\draw[wire] (times.north east) -- (cluster.south west);
+\draw[wire] (attrs)--(cluster);
+\draw[wire] (cluster.north east) -- (outa.west);
+\draw[pathchange] (cluster.east) -- (outb.west);
+\draw[pathchange] (cluster.south east) -- (outc.west);
+\node[align=left,anchor=west,inner sep=0pt] at (0,13.5)
+  {\textbf{Reference run}\\With \code{mvtnorm}, step 7 simulates correlated series.\\The final modularity is \textbf{\wsRef}.};
+\node[anchor=west,inner sep=0pt] at (0,2)
+  {\textbf{Step decisions}\qquad 1--6: prefix\qquad 9, 11, 12: conditional certificates (dashed)\qquad All other steps: abstain};
+\end{tikzpicture}

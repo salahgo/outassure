@@ -7,7 +7,7 @@ repository: https://github.com/sdwagner/re-labelsmoothing
 upstream_dir: sdwagner_re-labelsmoothing
 reference_commit: 03c69df
 license: BSD-3-Clause (repository LICENSE); executed, not redistributed
-sampling: independent corpus (E1') - ReScience C frame, screening order 16
+sampling: independent corpus - ReScience C frame, screening order 16
 environment: work/envs/wagner (Python 3.12, torch 2.5.1+cu124, torchvision 0.20.1; the repository pins torch 2.0.1/cu118, which has no Python 3.12 build); MNIST from a shared torchvision cache (data/raw/torchvision/data)
 changes:
   history_paths:

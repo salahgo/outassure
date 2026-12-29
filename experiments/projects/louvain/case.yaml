@@ -17,7 +17,7 @@ changes:
     - {id: c-lfr-deg, desc: "LFR average degree 10->12", semantic: true, spec_edits: [{file: spec.yaml, old: "avg_degree: 10", new: "avg_degree: 12"}]}
     - {id: c-res, desc: "lesmis_res05 resolution 0.5->0.6", semantic: true, spec_edits: [{file: spec.yaml, old: "resolution: 0.5}", new: "resolution: 0.6}"}]}
     - {id: c-unused, desc: "add an unused configuration key", semantic: false, spec_edits: [{file: spec.yaml, old: "  lfr: {n: 1000", new: "  unused_note: 1\n  lfr: {n: 1000"}]}
-# Smallest effect sizes of interest (declared before analysing change-corpus results; D10)
+# Smallest effect sizes of interest (declared before analysing change-corpus results)
 sesoi:
   karate.q: 0.005
   karate_w.q: 0.005

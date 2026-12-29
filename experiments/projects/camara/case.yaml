@@ -7,8 +7,8 @@ repository: https://github.com/tricodex/Reproducing_DialSummEval
 upstream_dir: tricodex_Reproducing_DialSummEval
 reference_commit: 4df4821
 license: no licence file; executed, not redistributed (as for casco and petcu)
-sampling: independent corpus (E1') - ReScience C frame, screening order 66 (D114)
-environment: work/envs/camara (Python 3.12; numpy, pandas, scipy, matplotlib, seaborn, krippendorff, openpyxl, torch 2.5.1+cpu, transformers; configs/env-camara.txt)
+sampling: independent corpus - ReScience C frame, screening order 66
+environment: work/envs/camara (Python 3.12; numpy, pandas, scipy, matplotlib, seaborn, krippendorff, openpyxl, torch 2.5.1+cpu, transformers; experiments/projects/environments/env-camara.txt)
 changes:
   history_paths:
   - reproduce/analysis
@@ -19,7 +19,7 @@ changes:
   - Annotations and Correlations/originalVpresent_corr.py
   - Annotations and Correlations/ablation_corr.py
   - Annotations and Correlations/utils/iaa_util.py
-sesoi:  # = each claim's margin (D114)
+sesoi:  # = each claim's margin
   'analysis.sys_Coherence_rouge-1': 0.005
   'analysis.sum_Coherence_rouge-1': 0.005
   'analysis.sys_Consistency_rouge-1': 0.005

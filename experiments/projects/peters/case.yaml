@@ -7,9 +7,9 @@ repository: https://github.com/MLRC2022FSCS/FSCS
 upstream_dir: MLRC2022FSCS_FSCS
 reference_commit: 24ddffa
 license: Apache-2.0 (repository LICENSE); executed, not redistributed
-sampling: independent corpus (E1') - ReScience C frame, screening order 53 (amendment 2, from deposited evaluation results)
-environment: work/envs/peters (Python 3.12, numpy 1.26.4, scikit-learn 1.5.2, matplotlib 3.8.4; configs/env-peters.txt);
-  matplotlib's font cache was built before the reference run (D45/D46). The deposited Results/*.pkl were checked to
+sampling: independent corpus - ReScience C frame, screening order 53 (from deposited evaluation results)
+environment: work/envs/peters (Python 3.12, numpy 1.26.4, scikit-learn 1.5.2, matplotlib 3.8.4; experiments/projects/environments/env-peters.txt);
+  matplotlib's font cache was built before the reference run. The deposited Results/*.pkl were checked to
   contain no pickle globals before loading.
 changes:
   history_paths:

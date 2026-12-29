@@ -7,8 +7,8 @@ repository: https://github.com/eomeragic1/g-mixup-reproducibility
 upstream_dir: eomeragic1_g-mixup-reproducibility
 reference_commit: e9641b3
 license: no licence file in the repository; executed, not redistributed
-sampling: independent corpus (E1') - ReScience C frame, screening order 51 (amendment 2, from deposited training logs)
-environment: work/envs/omeragic (Python 3.12, pandas 2.1.4, numpy 1.26.4, matplotlib 3.8.4; configs/env-omeragic.txt). The
+sampling: independent corpus - ReScience C frame, screening order 51 (from deposited training logs)
+environment: work/envs/omeragic (Python 3.12, pandas 2.1.4, numpy 1.26.4, matplotlib 3.8.4; experiments/projects/environments/env-omeragic.txt). The
   repository declares pandas 1.5 era packages (requirements.txt) that have no Python 3.12 build.
 encoding_notes: (1) the captions call the +- value a standard error; the analysis notebooks compute only the standard
   deviation over the ten runs, and the claims are mapped to it. (2) Tables 3-4 print one average runtime per row; the

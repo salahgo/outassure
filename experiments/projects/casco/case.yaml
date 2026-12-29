@@ -7,8 +7,8 @@ repository: https://github.com/Josuelmet/Discriminative-Kalman-Filter-4.5-Python
 upstream_dir: Josuelmet_DKF45
 reference_commit: 55ea9ba
 license: no licence file in the repository; executed, not redistributed
-sampling: independent corpus (E1') - ReScience C frame, screening order 11
-environment: work/envs/casco (Python 3.12; torch 2.5.1+cpu, scikit-learn 1.5.1, pandas 2.2, numpy 1.26; configs/env-casco.txt). requirements.txt is unpinned; scikit-learn 1.9 changes the GP results (DKF-GP
+sampling: independent corpus - ReScience C frame, screening order 11
+environment: work/envs/casco (Python 3.12; torch 2.5.1+cpu, scikit-learn 1.5.1, pandas 2.2, numpy 1.26; experiments/projects/environments/env-casco.txt). requirements.txt is unpinned; scikit-learn 1.9 changes the GP results (DKF-GP
   +31% instead of -7% on trial 1), 1.5.1 (current at the repository's last commit) reproduces them.
 changes:
   history_paths:

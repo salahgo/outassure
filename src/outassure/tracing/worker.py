@@ -46,11 +46,11 @@ _ENV_ACTIVE = [True]
 
 
 def _install_env_recorder(log: dict):
-    """Record environment variables read by Python code during the task (workplan T3)."""
+    """Record environment variables read by Python code during the task."""
     cls = type(os.environ)
     orig_get, orig_contains = cls.__getitem__, cls.__contains__
     orig_set, orig_del = cls.__setitem__, cls.__delitem__
-    written: set[str] = set()  # set by the task before it read them: not inputs of the research state (D34)
+    written: set[str] = set()  # set by the task before it read them: not inputs of the research state
 
     def watched(key):
         return _ENV_ACTIVE[0] and isinstance(key, str) and not key.startswith("OUTASSURE") and key not in written
@@ -104,7 +104,7 @@ def main(job_path: str):
     cfg = TrackedConfig(job.get("config", {}), cfg_log)
     ctx = Context(job)
     status, error, outputs = "ok", None, {}
-    trace = os.environ.get("OUTASSURE_NO_TRACE") != "1"  # E7 overhead measurement only
+    trace = os.environ.get("OUTASSURE_NO_TRACE") != "1"  # overhead measurement only
     if trace:
         tracer.start()
     t0 = time.perf_counter()
@@ -137,7 +137,7 @@ def main(job_path: str):
         "footprint": {
             "code_objects": sorted([f, q] for f, q in tracer.code),
             "module_lines": sorted([f, l] for f, l in tracer.module_lines),
-            "reads": sorted(tracer.reads),  # reads of files this task had not written before (D124)
+            "reads": sorted(tracer.reads),  # reads of files this task had not written before
             "imported_sources": sorted(tracer.imported_sources),
             "writes": sorted(tracer.writes),
             "listings": sorted(tracer.listings),

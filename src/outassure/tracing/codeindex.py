@@ -64,7 +64,7 @@ class CodeIndex:
 
 
 # --------------------------------------------------------------------------------------------------------------
-# Normalisation soundness (workplan T2).  Normalisation discards docstrings, comments/formatting/line positions and,
+# Normalisation soundness.  Normalisation discards docstrings, comments/formatting/line positions and,
 # with the fresh-name refinement, fresh top-level functions.  Python code can observe each of these:
 #   doc        __doc__, inspect.getdoc, CLI libraries that build help/parsers from docstrings
 #   source     inspect.getsource & co., frame/line-number introspection, TorchScript (compiles from source)
@@ -344,7 +344,7 @@ def build_index(root: str | Path, fresh_name_refinement: bool = True, reflective
                 continue
             for tier, ev in reflective_features(trees[str(p)]).items():
                 idx.reflective.setdefault(tier, {})[str(p.relative_to(root))] = ev
-    if reflective_checks is None:  # ablation switch for experiments (R4): OUTASSURE_REFLECTIVE_CHECKS=0
+    if reflective_checks is None:  # ablation switch for experiments: OUTASSURE_REFLECTIVE_CHECKS=0
         reflective_checks = os.environ.get("OUTASSURE_REFLECTIVE_CHECKS", "1") != "0"
     if not reflective_checks:
         idx.reflective = {}

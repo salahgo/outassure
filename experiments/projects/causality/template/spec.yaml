@@ -5,7 +5,7 @@ roots:
   src: upstream
 harness: harness
 # declared_inputs: the analysis script and the deposited data a Snakemake/DVC user would declare; used only by the
-# dvc/make baselines (decision log D33)
+# dvc/make baselines
 config: {}
 tasks:
 - id: tab_ul_transforms

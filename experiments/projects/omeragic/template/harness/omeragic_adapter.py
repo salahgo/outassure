@@ -5,7 +5,7 @@ Tables 1-4 of the article are aggregates of the deposited training logs, compute
 notebooks: experiment_3_analysis.ipynb (Tables 1-2, from results/train_log_exp3_2nd_file.csv; groupby Dataset, Model,
 Aug), experiment_6-1_analysis.ipynb (Table 3, label corruption, from results/train_log_exp4.csv) and
 experiment_6-2_analysis.ipynb (Table 4, topology corruption, from results/train_log_exp5.csv). The GNN training runs
-that produced the logs (31.7 CPU-h + 157 GPU-h) are out of scope (corpus protocol, amendment 2).
+that produced the logs (31.7 CPU-h + 157 GPU-h) are out of scope (corpus protocol).
 
 One task per notebook. The harness executes the notebook's own code cells 0-4 (imports, dtypes/converters, read_csv,
 head, the groupby/agg cell that yields `grouped`) with the working directory src/ as in the repository, and returns

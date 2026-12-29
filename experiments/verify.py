@@ -45,7 +45,7 @@ with tempfile.TemporaryDirectory() as td:
         run(E / "figures.py")
         bad = [str(p.relative_to(R)) for p, v in old.items() if norm(p) != v]
         fig = [p.name for p in figs if not p.exists() or p.read_bytes() != Path(keep[p]).read_bytes()]
-        n = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", (R / "paper/numbers.tex").read_text()))
+        n = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", (R / "paper/numbers.tex").read_text().replace("{,}", ",")))
     finally:
         for p, k in keep.items():
             shutil.copy(k, p)

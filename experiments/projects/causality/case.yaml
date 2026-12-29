@@ -8,9 +8,9 @@ repository: https://github.com/codecheckers/causality-review   # fork of tedinbu
 upstream_dir: codecheckers_causality-review
 reference_commit: 7db8658
 license: "MIT (LICENSE file in repository); code executed, not redistributed"
-sampling: "independent corpus (E1') - pre-registered protocol benchmarks/corpus2/PROTOCOL.md, screening order 16"
+sampling: "independent corpus - protocol fixed in advance, screening order 16"
 scope: "analysis stage only (misc_ci.py from the deposited simulation data, ~15 min); regenerating the simulations takes ~3-60 h and exceeds the 2 CPU-hour criterion"
-environment: "work/envs/causality (Python 3.12; configs/env-causality.txt)"
+environment: "work/envs/causality (Python 3.12; experiments/projects/environments/env-causality.txt)"
 changes:
   history_paths: ["causality-review-code/"]
   mutate_paths: ["causality-review-code/misc_ci.py"]

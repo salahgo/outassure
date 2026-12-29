@@ -6,7 +6,7 @@ reproduced baseline and sufficiency models on Adult, CelebA and Civil Comments) 
 plot.ipynb from the deposited evaluation results Results/<dataset>.pkl and Results/<dataset>_base.pkl (the README:
 "To recreate the plots and tables, open plot.ipynb, fill in the name of the desired dataset in the designated cell and
 run the notebook"). Model training/evaluation (main.py, needs the datasets and the pretrained models from Google
-Drive) is out of scope (corpus protocol, amendment 2).
+Drive) is out of scope (corpus protocol).
 
 One task per dataset. The harness executes the notebook's own code cells 0 and 2-4 and 8 (imports; the designated
 dataset cell, with dataset_name set to the task's dataset as the README instructs; metrics; the area computations),

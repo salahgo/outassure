@@ -1,5 +1,5 @@
 """Harness for ReScience C 9.1 #3 (Lima et al. 2023, replication of Joglekar et al. 2018; repository
-ViniciusLima94/ReScience-Joglekar). Runs the authors' code unmodified (D113).
+ViniciusLima94/ReScience-Joglekar). Runs the authors' code unmodified.
 
 Table 4 (average firing rates) is printed by `main.py` protocol 4, which calls `fig4_5_6.simulate` four times:
 weak/async, strong/async, weak/sync, strong/sync. A task executes `main.py 4 <threads>` through runpy, with

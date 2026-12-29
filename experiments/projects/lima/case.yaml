@@ -7,8 +7,8 @@ repository: https://github.com/ViniciusLima94/ReScience-Joglekar
 upstream_dir: ViniciusLima94_ReScience-Joglekar
 reference_commit: 213b611
 license: GPL-3.0 (COPYING); executed, not redistributed
-sampling: independent corpus (E1') - ReScience C frame, screening order 64 (D113)
-environment: work/envs/lima (Python 3.12, nest-simulator 3.10.0 from PyPI, numpy 2.3.5, scipy, matplotlib; configs/env-lima.txt); the authors used NEST 3.4 on Python 3.11
+sampling: independent corpus - ReScience C frame, screening order 64
+environment: work/envs/lima (Python 3.12, nest-simulator 3.10.0 from PyPI, numpy 2.3.5, scipy, matplotlib; experiments/projects/environments/env-lima.txt); the authors used NEST 3.4 on Python 3.11
 changes:
   history_paths:
   - code

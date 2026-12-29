@@ -10,7 +10,7 @@ Captured footprint (the set phi(t) of the formal model):
 * opacity signals                           (subprocess / os.system / ctypes.dlopen / compiled
                                               extensions inside the project) -> conservative fallback
 
-Not captured (explicitly unsupported, D124): metadata probes that open no file, such as ``os.path.exists``,
+Not captured (explicitly unsupported): metadata probes that open no file, such as ``os.path.exists``,
 ``os.stat`` or ``os.access``; Python raises no audit event for them. A task whose behaviour depends on the
 existence or metadata of a file it never opens or lists violates trace completeness (A2) and is outside the
 guarantee.
@@ -101,7 +101,7 @@ def flatten_config(d: Mapping, prefix: str = "") -> dict[str, object]:
 
 _RUNPY = os.sep + "runpy.py"
 
-# System-introspection tools that read only /proc, /sys or the driver (D42). A subprocess running one of them, with no
+# System-introspection tools that read only /proc, /sys or the driver. A subprocess running one of them, with no
 # argument that is a path, cannot read project or data files, so it does not make a task opaque. Libraries call them
 # routinely (joblib/loky counts physical cores with `lscpu`); any other command keeps the conservative rule.
 PROBE_COMMANDS = {"lscpu", "nproc", "uname", "nvidia-smi", "getconf", "hostname"}
@@ -124,7 +124,7 @@ def is_probe_event(event: str) -> bool:
 
 def _from_importer(depth: int = 12) -> bool:
     """True if the read is the import system (or runpy executing a script) loading source to execute it; the
-    executed code is tracked at unit level, so such reads are not data dependencies (D31)."""
+    executed code is tracked at unit level, so such reads are not data dependencies."""
     f = sys._getframe(2)
     for _ in range(depth):
         if f is None:
@@ -148,7 +148,7 @@ class Tracer:
         self.writes: set[str] = set()
         self.listings: set[str] = set()
         self.imported_sources: set[str] = set()  # project .py files read by the import system
-        self.real: dict[str, str] = {}  # read/listed path -> resolved real path when different (symlinks; D31)
+        self.real: dict[str, str] = {}  # read/listed path -> resolved real path when different (symlinks)
         self.opaque_events: list[str] = []
         self._active = False
 
@@ -191,7 +191,7 @@ class Tracer:
                     if _from_importer():
                         self.imported_sources.add(p)
                         return
-                # an open can both read and write (D124): "r+" and "a+" read the existing contents, "w"/"w+"/"x"
+                # an open can both read and write: "r+" and "a+" read the existing contents, "w"/"w+"/"x"
                 # truncate or create and do not. A read counts as a dependency unless this task wrote the file first.
                 writing = reading = False
                 if isinstance(mode, str):
@@ -217,11 +217,11 @@ class Tracer:
                         self.real[lp] = rlp
             elif event in ("subprocess.Popen", "os.system", "os.exec", "os.posix_spawn", "os.spawn", "os.fork",
                            "os.forkpty"):
-                # reads in child processes are not observed (multiprocessing workers, forked children): R3, D41
+                # reads in child processes are not observed (multiprocessing workers, forked children)
                 self.opaque_events.append(f"{event}:{str(args)[:120]}")
             elif event in ("ctypes.dlopen", "ctypes.call_function"):
                 # a project library, or any foreign call made *from project code* (e.g. libc fopen), can read
-                # files the audit hook does not see: the task becomes opaque (workplan R4, decision log D26)
+                # files the audit hook does not see: the task becomes opaque
                 name = str(args[0]) if args else ""
                 if any(name.startswith(r) for r in self.project_roots) or self._called_from_project():
                     self.opaque_events.append(f"{event}:{name[:80]}")
@@ -257,7 +257,7 @@ class Tracer:
 
     def _watch_spawn(self):
         """multiprocessing's spawn/forkserver start methods create interpreters through _posixsubprocess without an
-        audit event: wrap the helper so that such a task is marked opaque (D41)."""
+        audit event: wrap the helper so that such a task is marked opaque."""
         try:
             import multiprocessing.util as mpu
         except Exception:
