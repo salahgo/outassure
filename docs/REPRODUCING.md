@@ -2,13 +2,39 @@
 
 All commands run from the root of this package. Downloads, libraries and raw traces go to `work/`; set `OUTASSURE_WORK=/some/large/disk` to put them elsewhere. Containers run without network unless they install packages.
 
+## A. Census of functions and stable installations (version 2.0.0)
+Three levels:
+
+| Level | Command | What it shows |
+|---|---|---|
+| Records | `make verify` | the evaluation follows from the recorded runs |
+| Replay of five packages | `make census-check` | all steps from the download to the final verdict, with six controls and the package really absent, give the recorded units and verdicts |
+| Complete census | `python experiments/census/replay.py --all` | everything again; results in the work directory, to be compared with `results/census/` |
+
+`replay.py` is the recipe: it runs the commands of the study in their order, and `replay.py --list --all` prints them. Each can be run by hand from `experiments/census/` with `PYTHONPATH` set to `src`, `CENSUS_WORK` to a work directory and `CENSUS_RESULTS` to a directory for the results. The complete census needs 90 GB for the library, 20 GB for the rest and about 12 hours on 24 threads. We did not run `--all` as a whole;
+the study ran the same commands one by one, and the repetitions A5, A7 and D168 of `CHANGES.md` in further arms (`amend7.py` merges A7). Results can differ in units whose examples depend on time, chance or the load of the machine; a second run of the first 1,000 packages agreed in 247 of 254 units.
+
+`make stable-check` repeats the experiment on stable installations for six packages and compares with the records. To repeat all of it, make the reference runs of sections 5 and 8 below first. Finished scripts are skipped, and the package contains the finished records: **set `STABLE_RESULTS` to a new directory**, otherwise nothing runs. Runs are also kept in `OUTASSURE_WORK` and used again: for independent runs this has to be a new directory, too; with the old one only the evaluation is repeated. Then, in `experiments/census/`:
+
+| Command | What it does | Time |
+|---|---|---|
+| `python stable.py cran` and `python stable.py articles` | least stable installations of all scripts | 3 hours |
+| `python superset.py cran` and `python superset.py articles` | all suggested packages added | 1 hour |
+| `python counter.py cran` and `python counter.py articles` | repeated runs of scripts that differ | 10 min |
+| `python default_check.py cran` and `python default_check.py articles` | default runs judged by the command `stable` | 1 hour |
+| `python stable_summary.py` | summary in `STABLE_RESULTS`, to be compared with `results/stable/summary.json` | 1 min |
+
+The theorems of the article are `Model.stable_output` and `Model.open_prefix` (Theorem 1), `Model.open_tight_all` (Theorem 2), `Model.grow_least`, `Model.grow_stops` and `Model.least_output` (Theorem 3) in `proofs/OutputAssurance/Stable.lean`.
+
+The sections below belong to the earlier parts of the study. "The article" there means the manuscript of versions 1.4 and 1.5.
+
 ## 1. Numbers, tables and figures
 `make verify`. `experiments/verify.py` recomputes the summaries of the CRAN samples (`cran/analyse.py`, `cran/pool.py`), the study of projects (`analyse.py --skip-inherit`), the numbers (`macros.py`) and tables and figures (`figures.py`), and compares them with `paper/`. Empirical plot files are compared byte by byte.
 Other versions of matplotlib, fonttools or pillow than those in `requirements.txt` can write other bytes for the same figure; `--data-only` leaves the figures out. Run in a disposable copy. The verifier temporarily replaces generated files and restores them on normal exit. `make checksums` compares all files with `SHA256SUMS`.
 
 The last command in `make verify`, `python experiments/check_estimates.py`, reads individual records without importing the primary analysis code. It checks prevalence, exact intervals, overlap with failures, coverage and error counts, paired restoration and removal, and timing summaries. It does not estimate a new error rate on unseen packages.
 
-For the overview run `cd paper && pdflatex -halt-on-error figure1.tex` in a disposable copy with TikZ, standalone and newtx installed. Compare `figure1.pdf` visually with `drawn/fig_overview.pdf`. Its values and step sequence come from `numbers.tex`. The binary PDF also depends on the TeX environment.
+For the overview figure of versions 1.4 and 1.5 run `cd paper/printed_output && pdflatex -halt-on-error figure1.tex` in a disposable copy with TikZ, standalone and newtx installed. Compare `figure1.pdf` visually with `drawn/fig_overview.pdf`. Fig. 1 of the present article is `paper/figure1.tex`. Its values and step sequence come from `numbers.tex`. The binary PDF also depends on the TeX environment.
 
 `summary.json` also holds the results of `analyse.py` without `--skip-inherit`. This part reads the third-party projects, see 10.
 
@@ -31,7 +57,7 @@ For the overview run `cd paper && pdflatex -halt-on-error figure1.tex` in a disp
 
 ## 4. Six CRAN packages from download to certificate
 `make cran-check`. The packages come from all four samples. They include `wsyn` (Fig. 1 of the article) and `pkgcache` (the incorrect certificate of the final test). The script compares outcomes, refusals, altered lines and certified lines with the records. Totals of lines are not compared where complete runs differ among
-themselves, for example because a package prints progress and times. In rare runs `pkgcache::package_cache` is reported as different: it prints random names of temporary files, and a shorter name changes the width of five header lines. Repeat the check in this case. Other sampled packages can be given: `python experiments/cran/check.py PACKAGE...`.
+themselves, for example because a package prints progress and times. `pkgcache::package_cache` prints random names of temporary files, and a shorter name changes the width of five header lines. If the number of differing lines is not that of the records, the check repeats the script six times and accepts the difference only if these runs differ among themselves. Other sampled packages can be given: `python experiments/cran/check.py PACKAGE...`.
 
 ## 5. Complete CRAN samples and R projects
 | Sample | Arguments | Records | Dependency-aware level |
@@ -112,15 +138,17 @@ The older `results/islands/cost.json` was measured with the complete installatio
 The runs of the Python projects (`run.py`, `restricted.py`, `fine_inherit.py`, `overhead.py`, `hazards.py`, `listing_order.py`, `reprozip_check.py`) need the projects at up to 40 versions each, their data and interpreters, and for some a graphics processor. They are not included, because several projects have no licence
 that permits redistribution. The package contains the sources and commits (`experiments/projects/*/case.yaml`), the adapters, the scripts and the records of every run. These scripts are provided for inspection.
 
-## What was repeated for version 1.5.0
-With the files of this version, except for later corrections of texts, of a time limit for downloads and of the display of a number, on the machine of the study:
+## 11. What was tested for version 2.0.0
+On 1 January 2027, on Linux with Docker, from a copy of this package outside the development directory and with an empty work directory:
 
-| Step | Scope | Result |
-|---|---|---|
-| 1 | complete, also in a container with only Python 3.12 and `requirements.txt` | identical, including the plots |
-| 2 | complete, from a fresh copy | 24 theorems, standard axioms only |
-| 3, 4 and `make limits-check` | complete, with container images built anew | as recorded |
-| 5 | the first five packages of sample D (32 scripts, none of which requests missing content), from an empty work directory | same outcomes, refusals and numbers of lines |
-| 8 | three articles (v096i01, v103i08, v112i07) from the download to the certificates, from an empty work directory | same records except for times, with the false certificate of v112i07 |
+| Command | Result |
+|---|---|
+| `make checksums`, `make verify`, `pip install .`, `python -m outassure.stable --help` in a new `python:3.12-bookworm` container | pass; all recomputed files identical |
+| `make census-check` | the three tests pass; from the download on, 26 of 26 recorded units and 7 of 7 final verdicts of five packages are the same. One unit is additional (`ghypernet::nrm_selection`, no difference): its example exceeded the time limit in the study |
+| `make stable-check` | 58 scripts of six packages: order and choice of the packages equal the records, and no difference in the number of differing lines is unexplained. numbers of differing lines can vary in two scripts of `pkgcache`; the check reports them separately |
+| `make stable-fuzz` | 6,600 random cases, no false certificate. The 32,000 cases of the article: `python experiments/census/fuzz_stable.py --cases 30000 --r-cases 2000 --seed 2028`, for the former command with `--code history/command_before_D170` (this one must fail) |
+| `make attack-check` | 43 programs, no false certificate; the 4 known limits behave as documented |
+| `make sample-check`, `make limits-check`, `make cran-check` | pass |
+| `make proofs` | builds; 32 theorems use only standard axioms |
 
-The other runs of steps 5 to 9 were made once for the study and not repeated. In place of a repetition, the comparisons of all CRAN runs and the step verdicts were computed again from the stored raw outputs with separate code, without a difference. The raw outputs are not part of this package because of their size.
+The images were those of the study; `make images` was last run with cached layers. `replay.py --all`, the complete experiment on stable installations and the runs of earlier versions were not repeated from this copy.

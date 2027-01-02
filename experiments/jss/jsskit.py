@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT / "src"), str(ROOT / "experiments")]
 from outassure import package, sandbox, user, workdir  # noqa: E402
-from outassure.record import STRACE, Trace, parse  # noqa: E402
+from outassure.record import STRACE, Trace, parse_file  # noqa: E402
 
 W = workdir("jss")
 RES = ROOT / "results/jss"
@@ -34,7 +34,7 @@ def lock(k):
         return _locks.setdefault(k, threading.Lock())
 
 
-def run(argv: list[str], state: Path, lib: Path, out: Path, timeout=LIMIT * 3) -> dict:
+def run(argv: list[str], state: Path, lib: Path, out: Path, timeout=LIMIT * 3, keep=False) -> dict:
     """Run argv with ``state`` (writable private copy) and ``lib`` (read-only); returns status, output lines, trace."""
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
@@ -54,15 +54,13 @@ def run(argv: list[str], state: Path, lib: Path, out: Path, timeout=LIMIT * 3) -
         subprocess.run(["docker", "kill", name], capture_output=True)
         status, so, se = "timeout", "", ""
     wall = time.perf_counter() - t0
-    tr = Trace()
-    if (out / "strace.txt").exists():
-        with open(out / "strace.txt", errors="surrogateescape") as f:
-            tr = parse(f, STATE)
-        (out / "strace.txt").unlink()
+    tr = parse_file(out / "strace.txt", STATE, keep)
     return {"status": status, "stdout": so, "stderr": se[-1500:], "wall_s": round(wall, 2), "trace": tr}
 
 
 class JCase:
+    runs_in, keep = "runs", False  # directory of new runs; whether raw traces are kept (D164)
+
     def __init__(self, rec: dict):
         self.r, self.id, self.pkg = rec, rec["id"], rec["package"]
         self.d = W / "cases" / rec["id"]
@@ -110,12 +108,12 @@ class JCase:
             if key in self.done:
                 return self.done[key]
             lib = self.lib_tree(version, keep_lib, fm if keep_lib is not None else "full", dirs[0])
-            out = self.d / "runs" / key
+            out = self.d / self.runs_in / key
             st = self.d / "tmp" / key
             shutil.rmtree(st, ignore_errors=True)
             st.parent.mkdir(exist_ok=True)
             package.build(self.d / "state", st, keep_state, fm if keep_state is not None else "full", self.state_entries, link=False, dirs_seen=set(dirs[1]))
-            r = run(self.argv(exp), st, lib, out)
+            r = run(self.argv(exp), st, lib, out, keep=self.keep)
             subprocess.run(["chmod", "-R", "u+rwX", str(st)])
             shutil.rmtree(st, ignore_errors=True)
             tr = r["trace"]
@@ -124,7 +122,7 @@ class JCase:
                            for k, v in tr.to_json().items()}, f)
             with gzip.open(out / "stdout.gz", "wt") as f:
                 f.write(r["stdout"])
-            rec = {"key": key, "version": version, "exp": exp, "mode": fm if part else "full", "rep": rep, "status": r["status"], "lines": r["stdout"].count("\n"),
+            rec = {"key": key, "version": version, "exp": exp, "mode": fm if part else "full", "rep": rep, "in": self.runs_in, "status": r["status"], "lines": r["stdout"].count("\n"),
                    "sha": hashlib.sha256(r["stdout"].encode()).hexdigest()[:20], "wall_s": r["wall_s"], "flags": sandbox.flagged(tr), "network": sorted(tr.network)[:3],
                    "stderr": r["stderr"][-400:] if r["status"] != "ok" else None}
             with _lk:
@@ -134,12 +132,12 @@ class JCase:
             return rec
 
     def stdout(self, rec) -> list[str]:
-        with gzip.open(self.d / "runs" / rec["key"] / "stdout.gz", "rt") as f:
+        with gzip.open(self.d / rec.get("in", "runs") / rec["key"] / "stdout.gz", "rt") as f:
             return f.read().split("\n")
 
     def trace(self, rec) -> Trace:
         if rec["key"] not in self._tr:
-            with gzip.open(self.d / "runs" / rec["key"] / "trace.json.gz", "rt") as f:
+            with gzip.open(self.d / rec.get("in", "runs") / rec["key"] / "trace.json.gz", "rt") as f:
                 self._tr[rec["key"]] = Trace.from_json(json.load(f))
         return self._tr[rec["key"]]
 

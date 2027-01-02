@@ -1,0 +1,1344 @@
+{
+ "protocol, first party": {
+  "silent units": 354,
+  "outcome": [
+   [
+    "availability",
+    "persists",
+    91
+   ],
+   [
+    "graphic",
+    "not run",
+    1
+   ],
+   [
+    "graphic",
+    "persists",
+    25
+   ],
+   [
+    "random stream",
+    "persists",
+    11
+   ],
+   [
+    "result",
+    "announced content",
+    7
+   ],
+   [
+    "result",
+    "persists",
+    217
+   ],
+   [
+    "result",
+    "same",
+    2
+   ]
+  ],
+  "result units that persist": 217,
+  "packages": 70,
+  "gone": [
+   [
+    "PheCAP",
+    "PheCAP::phecap_plot_roc_curves",
+    "ggplot2",
+    "graphic",
+    "not run",
+    "data.frame component "
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "generics",
+    "result",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "nlmixr2extra",
+    "result",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "nlmixr2",
+    "result",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "monolix2rx",
+    "result",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "babelmixr2",
+    "result",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "PopED",
+    "result",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "PKNCA",
+    "result",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "datetimeoffset",
+    "datetimeoffset::as_datetimeoffset",
+    "pillar",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 29 -> 30"
+   ],
+   [
+    "datetimeoffset",
+    "datetimeoffset::datetimeoffset_now",
+    "pillar",
+    "result",
+    "same",
+    "2 of 2 numbers differ, most 21 -> 22"
+   ]
+  ]
+ },
+ "protocol, inherited": {
+  "silent units": 346,
+  "outcome": [
+   [
+    "availability",
+    "persists",
+    25
+   ],
+   [
+    "graphic",
+    "not run",
+    1
+   ],
+   [
+    "graphic",
+    "persists",
+    76
+   ],
+   [
+    "graphic",
+    "same",
+    1
+   ],
+   [
+    "random stream",
+    "persists",
+    1
+   ],
+   [
+    "result",
+    "cosmetic",
+    1
+   ],
+   [
+    "result",
+    "not run",
+    1
+   ],
+   [
+    "result",
+    "opaque",
+    2
+   ],
+   [
+    "result",
+    "persists",
+    183
+   ],
+   [
+    "result",
+    "same",
+    55
+   ]
+  ],
+  "result units that persist": 183,
+  "packages": 85,
+  "gone": [
+   [
+    "performance",
+    "performance::plot.check_outliers",
+    "ggrepel",
+    "graphic",
+    "not run",
+    "simpleUnit component 0.25lines"
+   ],
+   [
+    "getDTeval",
+    "data.table::print.data.table",
+    "bit64",
+    "result",
+    "cosmetic",
+    "3 strings differ: getDTeval statement -> original coding statement"
+   ],
+   [
+    "mlr3fselect",
+    "mlr3::?",
+    "progressr",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.003 -> 0.006"
+   ],
+   [
+    "actel",
+    "actel::transitionLayer",
+    "sf",
+    "result",
+    "not run",
+    "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"W"
+   ],
+   [
+    "bayestestR",
+    "bayestestR::describe_posterior",
+    "poorman",
+    "result",
+    "opaque",
+    "1 strings differ: Wed Dec 30 03:43:20 2026 -> Wed Dec 30 03:43:22 2026"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineConst",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineConst",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineConst",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineConst",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineExp",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineExp",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineExp",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineExp",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineLin",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineLin",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineLin",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineLin",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLag",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLag",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLag",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLag",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDur",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addRate",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addRate",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addRate",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addRate",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDepot",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDepot",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDepot",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDepot",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDirectLin",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertEmax",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertEmax",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertEmax",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertEmax",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addIndirect",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addIndirect",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addIndirect",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addIndirect",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addIndirectLin",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLogEstimates",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLogEstimates",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addWeibullAbs",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addWeibullAbs",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addWeibullAbs",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addWeibullAbs",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertKinR0",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertKinR0",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertKinR0",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertKinR0",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "mlr3mbo",
+    "data.table::print.data.table",
+    "bit64",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.032 -> 0.012"
+   ],
+   [
+    "mlr3mbo",
+    "bbotk::?",
+    "progressr",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.002 -> 0.003"
+   ],
+   [
+    "mlr3tuning",
+    "mlr3::?",
+    "bit64",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.004 -> 0.018"
+   ],
+   [
+    "nonmem2rx",
+    "nonmem2rx::as.nonmem2rx",
+    "knitr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nonmem2rx",
+    "nonmem2rx::as.nonmem2rx",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nonmem2rx",
+    "nonmem2rx::as.nonmem2rx",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nonmem2rx",
+    "nonmem2rx::as.nonmem2rx",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "mlr3learners",
+    "data.table::print.data.table",
+    "bit64",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.022 -> 0.043"
+   ],
+   [
+    "mlr3filters",
+    "mlr3pipelines::?",
+    "progressr",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.003 -> 0.002"
+   ],
+   [
+    "see",
+    "bayestestR::hdi",
+    "poorman",
+    "result",
+    "opaque",
+    "2 of 2 numbers differ, most 0.006 -> 0.005"
+   ],
+   [
+    "mlr3viz",
+    "mlr3::resample",
+    "progressr",
+    "graphic",
+    "same",
+    "1 of 1 numbers differ, most 0.003 -> 0.005"
+   ]
+  ]
+ },
+ "amended, first party": {
+  "silent units": 241,
+  "outcome": [
+   [
+    "availability",
+    "announced content",
+    7
+   ],
+   [
+    "availability",
+    "persists",
+    100
+   ],
+   [
+    "graphic",
+    "not run",
+    1
+   ],
+   [
+    "graphic",
+    "persists",
+    24
+   ],
+   [
+    "random stream",
+    "persists",
+    11
+   ],
+   [
+    "result",
+    "persists",
+    96
+   ],
+   [
+    "result",
+    "same",
+    2
+   ]
+  ],
+  "result units that persist": 96,
+  "packages": 61,
+  "gone": [
+   [
+    "PheCAP",
+    "PheCAP::phecap_plot_roc_curves",
+    "ggplot2",
+    "graphic",
+    "not run",
+    "data.frame component "
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "generics",
+    "availability",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "nlmixr2extra",
+    "availability",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "nlmixr2",
+    "availability",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "monolix2rx",
+    "availability",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "babelmixr2",
+    "availability",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "PopED",
+    "availability",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "nlmixr2est",
+    "nlmixr2est::nlmixr2",
+    "PKNCA",
+    "availability",
+    "announced content",
+    "1 of 1 strings become NA"
+   ],
+   [
+    "datetimeoffset",
+    "datetimeoffset::as_datetimeoffset",
+    "pillar",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 29 -> 30"
+   ],
+   [
+    "datetimeoffset",
+    "datetimeoffset::datetimeoffset_now",
+    "pillar",
+    "result",
+    "same",
+    "2 of 2 numbers differ, most 21 -> 22"
+   ]
+  ]
+ },
+ "amended, inherited": {
+  "silent units": 329,
+  "outcome": [
+   [
+    "availability",
+    "persists",
+    23
+   ],
+   [
+    "graphic",
+    "not run",
+    1
+   ],
+   [
+    "graphic",
+    "persists",
+    76
+   ],
+   [
+    "graphic",
+    "same",
+    1
+   ],
+   [
+    "random stream",
+    "persists",
+    1
+   ],
+   [
+    "result",
+    "cosmetic",
+    1
+   ],
+   [
+    "result",
+    "not run",
+    1
+   ],
+   [
+    "result",
+    "opaque",
+    2
+   ],
+   [
+    "result",
+    "persists",
+    168
+   ],
+   [
+    "result",
+    "same",
+    55
+   ]
+  ],
+  "result units that persist": 168,
+  "packages": 80,
+  "gone": [
+   [
+    "performance",
+    "performance::plot.check_outliers",
+    "ggrepel",
+    "graphic",
+    "not run",
+    "simpleUnit component 0.25lines"
+   ],
+   [
+    "getDTeval",
+    "data.table::print.data.table",
+    "bit64",
+    "result",
+    "cosmetic",
+    "3 strings differ: getDTeval statement -> original coding statement"
+   ],
+   [
+    "mlr3fselect",
+    "mlr3::?",
+    "progressr",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.003 -> 0.006"
+   ],
+   [
+    "actel",
+    "actel::transitionLayer",
+    "sf",
+    "result",
+    "not run",
+    "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"W"
+   ],
+   [
+    "bayestestR",
+    "bayestestR::describe_posterior",
+    "poorman",
+    "result",
+    "opaque",
+    "1 strings differ: Wed Dec 30 03:43:20 2026 -> Wed Dec 30 03:43:22 2026"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineConst",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineConst",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineConst",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineConst",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineExp",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineExp",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineExp",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineExp",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineLin",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineLin",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineLin",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addBaselineLin",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLag",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLag",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLag",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLag",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDur",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addRate",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addRate",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addRate",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addRate",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDepot",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDepot",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDepot",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDepot",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addDirectLin",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertEmax",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertEmax",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertEmax",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertEmax",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addIndirect",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addIndirect",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addIndirect",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addIndirect",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addIndirectLin",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLogEstimates",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addLogEstimates",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addWeibullAbs",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addWeibullAbs",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addWeibullAbs",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::addWeibullAbs",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertKinR0",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertKinR0",
+    "tidyselect",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertKinR0",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nlmixr2lib",
+    "nlmixr2lib::convertKinR0",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "mlr3mbo",
+    "data.table::print.data.table",
+    "bit64",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.032 -> 0.012"
+   ],
+   [
+    "mlr3mbo",
+    "bbotk::?",
+    "progressr",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.002 -> 0.003"
+   ],
+   [
+    "mlr3tuning",
+    "mlr3::?",
+    "bit64",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.004 -> 0.018"
+   ],
+   [
+    "nonmem2rx",
+    "nonmem2rx::as.nonmem2rx",
+    "knitr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nonmem2rx",
+    "nonmem2rx::as.nonmem2rx",
+    "dplyr",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nonmem2rx",
+    "nonmem2rx::as.nonmem2rx",
+    "generics",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "nonmem2rx",
+    "nonmem2rx::as.nonmem2rx",
+    "units",
+    "result",
+    "same",
+    "bytes differ"
+   ],
+   [
+    "mlr3learners",
+    "data.table::print.data.table",
+    "bit64",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.022 -> 0.043"
+   ],
+   [
+    "mlr3filters",
+    "mlr3pipelines::?",
+    "progressr",
+    "result",
+    "same",
+    "1 of 1 numbers differ, most 0.003 -> 0.002"
+   ],
+   [
+    "see",
+    "bayestestR::hdi",
+    "poorman",
+    "result",
+    "opaque",
+    "2 of 2 numbers differ, most 0.006 -> 0.005"
+   ],
+   [
+    "mlr3viz",
+    "mlr3::resample",
+    "progressr",
+    "graphic",
+    "same",
+    "1 of 1 numbers differ, most 0.003 -> 0.005"
+   ]
+  ]
+ }
+}

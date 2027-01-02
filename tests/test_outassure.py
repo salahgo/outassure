@@ -321,3 +321,117 @@ def test_downloads_start_in_an_empty_work_directory_and_a_lost_one_stops_the_run
         study.complete_library()
     (tmp_path / "lost.json").write_text("[]")
     study.complete_library()
+
+
+def test_monitor_2_counts_unlocking_links_in_writable_system_directories_and_empty_traces():
+    """D164: two ways to read a placeholder without a refusal, and a trace that says nothing."""
+    w = '1 write(1<pipe:[7]>, "ab", 2) = 2\n'
+    f = lambda *l: parse(list(l), "/w")  # noqa: E731
+    for call in ('chmod("/w/a", 0644) = 0', 'fchmodat(AT_FDCWD</w>, "a", 0644) = 0', 'fchmodat2(AT_FDCWD</w>, "a", 0644, 0) = 0', 'fchmodat(AT_FDCWD</w>, "/proc/self/fd/3", 0644) = 0',
+                 'lsetxattr("/w/a", "system.posix_acl_access", "x", 28, 0) = 0'):
+        t = f(w, f"1 {call}\n", w)
+        assert t.unlocked and sandbox.flagged(t) and t.certified == 2, call
+    own = '1 openat(AT_FDCWD</w>, "n", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 5</w/n>\n'
+    assert not sandbox.flagged(f(own, '1 chmod("/w/n", 0755) = 0\n')) and not sandbox.flagged(f('1 mkdir("/w/d", 0777) = 0\n', '1 chmod("d", 0755) = 0\n'))
+    assert not sandbox.flagged(f('1 chmod("/w/a", 0644) = -1 EROFS (Read-only file system)\n', w))       # read-only mounts: nothing was unlocked
+    assert not sandbox.flagged(f(own, '1 rename("/w/n", "/w/m") = 0\n', '1 chmod("/w/m", 0755) = 0\n'))    # an own file under a new name
+    assert sandbox.flagged(f(own, '1 rename("/w/a", "/w/n") = 0\n', '1 chmod("/w/n", 0755) = 0\n'))        # a placeholder under the name of an own file
+    assert sandbox.flagged(f('1 linkat(AT_FDCWD</w>, "a", AT_FDCWD</w>, "b", 0) = 0\n', '1 chmod("/w/b", 0755) = 0\n'))
+    for d, n in (("/dev/shm/s", 1), ("/var/tmp/s", 1), ("/dev/mqueue/s", 1), ("/var/lock/s", 1), ("/run/lock/s", 1), ("/dev/nvidia-uvm", 0), ("/var/lib/s", 0)):
+        assert len(sandbox.flagged(f(w, f'1 openat(AT_FDCWD</w>, "{d}", O_RDONLY) = -1 EACCES (Permission denied)\n'))) == n, d
+    assert sandbox.flagged(f()) == ["<empty trace>"] and not sandbox.flagged(f(w))
+    with pytest.raises(ValueError):
+        sandbox.container([("/x", "/usr/local/lib/R/site-library", "ro")], "n", {})
+
+
+def test_failed_lookups_in_the_library_are_open_questions_in_their_order():
+    """D166"""
+    t = lambda *l: parse(list(l), "/w", "/lib/R")  # noqa: E731
+    miss = lambda p: f'1 newfstatat(AT_FDCWD</w>, "{p}", 0x7f, 0) = -1 ENOENT (No such file or directory)\n'  # noqa: E731
+    r = t(miss("/lib/R/b/DESCRIPTION"), miss("/lib/R/a"), miss("/lib/R/b/Meta"), miss("/lib/Rx/c"), miss("/w/lib/R/d"))
+    assert r.asked == ["b", "a"] and not r.listed
+    assert t('1 openat(AT_FDCWD</w>, "/lib/R", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</lib/R>\n').listed
+    assert not t('1 openat(AT_FDCWD</w>, "/lib/R/a", O_RDONLY|O_DIRECTORY) = 3</lib/R/a>\n').listed and parse([miss("/lib/R/b")], "/w").asked == []
+
+
+def test_least_stable_installation_on_models():
+    """D166: the procedure against exhaustive search over all installations, for random adaptive programs on five packages with requirements."""
+    rnd = random.Random(166)
+    for _ in range(300):
+        P = range(5)
+        req = {p: {q for q in range(p) if rnd.random() < .2} for p in P}
+
+        def cl(s):
+            s = set(s)
+            while (n := set().union(*(req[p] for p in s), s)) != s:
+                s = n
+            return frozenset(s)
+
+        def prog(d):
+            return ("out", rnd.randrange(3)) if d == 0 or rnd.random() < .15 else (rnd.choice(P), prog(d - 1), prog(d - 1))
+        g = prog(5)
+
+        def run(s):  # (output, first open question)
+            x, first = g, None
+            while x[0] != "out":
+                first = x[0] if first is None and x[0] not in s else first
+                x = x[1] if x[0] in s else x[2]
+            return x[1], first
+        s = cl(set())
+        while (q := run(s)[1]) is not None:
+            s = cl(s | {q})
+        every = {cl(c) for k in range(6) for c in itertools.combinations(P, k)}
+        stable = [t for t in every if run(t)[1] is None]
+        assert s in stable and all(s <= t for t in stable) and all(run(t)[0] == run(s)[0] for t in every if s <= t)
+
+
+def test_stable_command_judges_traces(tmp_path):
+    """Verdicts of the command `stable` from short traces: a name that no library holds is open wherever and under whatever path it was looked up (D168, D169)."""
+    from outassure.stable import judge
+    for d in ("l1/aa", "l2/bb", "other", "w"):
+        (tmp_path / d).mkdir(parents=True)
+    (tmp_path / "alias").symlink_to("l1")
+    t, libs = str(tmp_path), [str(tmp_path / "l1"), str(tmp_path / "l2")]
+    line = lambda p, r="-1 ENOENT (No such file or directory)": f'7 newfstatat(AT_FDCWD<{t}/w>, "{p if p.startswith("/proc") or p[:1] != "/" else t + p}", 0x1, 0) = {r}\n'  # noqa: E731
+    have = {libs[0]: {"aa"}, libs[1]: {"bb"}}
+    run = lambda *x: judge([*x, line("/w/x", "0")], f"{t}/w", libs, have)  # noqa: E731
+    assert run()["verdict"] == "stable"
+    assert run(line("/l1/oo/DESCRIPTION"))["verdict"] == "not stable"                                    # only the first library
+    assert run(line("/l2/oo"), line("/l1/pp"))["asked"] == ["oo", "pp"]                                  # in the order of the lookups, not of the libraries
+    assert run(line("/alias/oo"))["asked"] == run(line("../alias/oo"))["asked"] == ["oo"]                # another name of the library
+    assert run(f'7 symlink("{t}/l1", "{t}/w/k") = 0\n', line("/w/k/oo"), '7 openat(AT_FDCWD</w>, "", O_RDONLY) = 3<pipe:[1]>\n')["asked"] == ["oo"]  # a link that the script makes and may remove
+    assert run(line("/l1/bb/DESCRIPTION"), line("/l2/bb/DESCRIPTION", "0"))["verdict"] == "stable"       # found in the second
+    assert run(line("/l1/bb/DESCRIPTION"))["verdict"] == "undecided"                                     # installed, but looked for elsewhere only
+    assert run(line("/other/oo/DESCRIPTION"))["verdict"] == "undecided"                                  # not a library of the session
+    assert run(line("/proc/self/cwd/oo"))["verdict"] == "undecided"
+    assert run(line("/w/DESCRIPTION", "0"))["verdict"] == "stable"                                       # the project around the script
+    for flags in ("O_RDONLY|O_DIRECTORY", "O_RDONLY|O_NONBLOCK"):                                        # tar opens directories without O_DIRECTORY
+        assert run(f'7 openat(AT_FDCWD<{t}/w>, "{t}/alias", {flags}) = 3<{t}/l1>\n')["verdict"] == "undecided"
+    assert judge([], f"{t}/w", libs, have)["verdict"] == "no trace"
+
+
+def test_stable_command_replaced_places_and_damaged_packages(tmp_path):
+    """A link that was used and then replaced leaves no certificate; a damaged directory is no package (D171)."""
+    from outassure.stable import installed, judge
+    for d in ("l1", "p/sub"):
+        (tmp_path / d).mkdir(parents=True)
+    (tmp_path / "p/current").write_text("")  # as after the run: a file has replaced the link
+    t, libs = str(tmp_path), [str(tmp_path / "l1")]
+    look = f'7 newfstatat(AT_FDCWD<{t}/p>, "current", 0x1, 0) = -1 ENOENT (No such file or directory)\n'
+    move = f'7 rename("pending", "{t}/p/current") = 0\n'
+    run = lambda *x: judge([f'7 newfstatat(AT_FDCWD<{t}/p>, "sub", 0x1, 0) = 0\n', *x], f"{t}/p", libs, {libs[0]: set()})["verdict"]  # noqa: E731
+    assert run(look, move) == "undecided" and run(move) == "stable" and run(f'7 mount("x", "{t}/p", 0, 0, 0) = 0\n') == "undecided"
+    probe = f'7 newfstatat(AT_FDCWD<{t}/p>, "{t}/l1/translations/DESCRIPTION", 0x1, 0) = -1 ENOENT (No such file or directory)\n'
+    start = '7 execve("/usr/lib/R/bin/exec/R", ["R"], 0x1) = 0\n'
+    assert run(start, probe) == "stable" and run(start, probe, probe) == "not stable" and run(probe) == "not stable"
+    import gzip
+    for n, text, rds in (("good", "Package: good\nVersion: 1.0\nBuilt: R 4.4\n", gzip.compress(b"X good")), ("empty", "", b""), ("source", "Package: source\nVersion: 1.0\n", gzip.compress(b"source")), ("other", "Package: good\nVersion: 1\nBuilt: R\n", gzip.compress(b"good"))):
+        (tmp_path / "l1" / n / "Meta").mkdir(parents=True)
+        (tmp_path / "l1" / n / "DESCRIPTION").write_text(text)
+        (tmp_path / "l1" / n / "Meta/package.rds").write_bytes(rds)
+    assert installed(libs) == {libs[0]: {"good"}}
+
+
+def test_original_path_ends_for_relative_names():
+    from outassure.record import Trace
+    assert Trace(links={"/a": "/b"}).original("pipe:[1]") == "pipe:[1]" and Trace(links={"/a": "/b"}).original("/a/c") == "/b/c"

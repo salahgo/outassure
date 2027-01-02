@@ -1,0 +1,470 @@
+[
+ {
+  "package": "TaxicabCA",
+  "topic": "SearchGeneticAlgoritm",
+  "status": "ok",
+  "fewer_lines": 6,
+  "lost": 5,
+  "lost_sample": [
+   "$L1Max",
+   "[1] 42",
+   "$uMax"
+  ],
+  "notice": []
+ },
+ {
+  "package": "nofrills",
+  "topic": "fn",
+  "status": "ok",
+  "fewer_lines": 5,
+  "lost": 5,
+  "lost_sample": [
+   "function (df, ...) ",
+   "{",
+   "    group_by <- quos(...)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "fableCount",
+  "topic": "GLARMA",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 3,
+  "lost_sample": [
+   "      auto_gla",
+   "       <model>",
+   "1 <NULL model>"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "[1] The `feasts` package must be installed to use this functionality. It can be installed with install.packages(\"feasts\")"
+   ]
+  ]
+ },
+ {
+  "package": "arrow",
+  "topic": "to_duckdb",
+  "status": "ok",
+  "fewer_lines": 17,
+  "lost": 17,
+  "lost_sample": [
+   "> library(dplyr)",
+   "> ds <- InMemoryDataset$create(mtcars)",
+   "> ds %>%"
+  ],
+  "notice": []
+ },
+ {
+  "package": "arrow",
+  "topic": "write_dataset",
+  "status": "ok",
+  "fewer_lines": 44,
+  "lost": 44,
+  "lost_sample": [
+   "> one_level_tree <- tempfile()",
+   "> write_dataset(mtcars, one_level_tree, partitioning = \"cyl\")",
+   "> list.files(one_level_tree, recursive = TRUE)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "chouca",
+  "topic": "camodel",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 10,
+  "lost_sample": [
+   "iter =   0 (  0 %) r:0.335 p:0.332 c:0.334 ",
+   "iter =  32 ( 25 %) r:0.341 p:0.312 c:0.347 [711.11 iter/s]",
+   "iter =  64 ( 50 %) r:0.350 p:0.315 c:0.336 [780.49 iter/s]"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  Package igraph was not found, but is required to plot the model structure"
+   ],
+   [
+    "stderr",
+    "  Package igraph was not found, but is required to plot the model structure"
+   ]
+  ]
+ },
+ {
+  "package": "chouca",
+  "topic": "chouca",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 4,
+  "lost_sample": [
+   "iter =   0 (  0 %) bare:0.401 plant:0.599 ",
+   "iter =  64 ( 50 %) bare:0.245 plant:0.755 [1391.30 iter/s]",
+   "iter =  96 ( 75 %) bare:0.251 plant:0.749 [1777.78 iter/s]"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  Package igraph was not found, but is required to plot the model structure"
+   ]
+  ]
+ },
+ {
+  "package": "photobiologyInOut",
+  "topic": "hyperSpec2mspct",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 1,
+  "lost_sample": [
+   "[1] \"source_mspct\"  \"generic_mspct\" \"list\"         "
+  ],
+  "notice": []
+ },
+ {
+  "package": "photobiologyInOut",
+  "topic": "spct_CCT",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 2,
+  "lost_sample": [
+   "[1] 2716.4",
+   "[1] 6109.408"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  Package 'spacesXYZ' needs to be installed to compute CCT."
+   ],
+   [
+    "stderr",
+    "  Package 'spacesXYZ' needs to be installed to compute CCT."
+   ]
+  ]
+ },
+ {
+  "package": "photobiologyInOut",
+  "topic": "spct_SSI",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 1,
+  "lost_sample": [
+   "[1] 37"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  Package 'spacesXYZ' needs to be installed to compute SSI."
+   ]
+  ]
+ },
+ {
+  "package": "photobiologyInOut",
+  "topic": "mspct2fdata",
+  "status": "ok",
+  "fewer_lines": 46,
+  "lost": 46,
+  "lost_sample": [
+   "Class 'fdata'  hidden list of 4",
+   " $ data    : num [1, 1:522] 0 0 0 0 0 0 0 0 0 0 ...",
+   "  ..- attr(*, \"dimnames\")=List of 2"
+  ],
+  "notice": []
+ },
+ {
+  "package": "fMRItools",
+  "topic": "despike_3D",
+  "status": "ok",
+  "fewer_lines": 34,
+  "lost": 34,
+  "lost_sample": [
+   "          1           2           3           4           5           6 ",
+   " 2.36688199  3.15701614  2.10457112  4.48924474  3.16437861  1.94271460 ",
+   "          7           8           9          10          11          12 "
+  ],
+  "notice": []
+ },
+ {
+  "package": "textplot",
+  "topic": "example_btm",
+  "status": "ok",
+  "fewer_lines": 20,
+  "lost": 20,
+  "lost_sample": [
+   "List of 10",
+   " $ model     :<externalptr> ",
+   " $ K         : int 20"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018BTM\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "ncvreg",
+  "topic": "summary.ncvreg",
+  "status": "ok",
+  "fewer_lines": -3,
+  "lost": 80,
+  "lost_sample": [
+   "  Expected nonzero coefficients:   1.90",
+   "  Average mfdr (5 features)    :   0.381",
+   "          Estimate      z     mfdr Selected"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Using a basic kernel estimate for local fdr; consider installing the ashr package for more accurate estimation.  See ?local_mfdr"
+   ]
+  ]
+ },
+ {
+  "package": "ncvreg",
+  "topic": "cv.ncvreg",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 15,
+  "lost_sample": [
+   "  Expected nonzero coefficients:   4.06",
+   "  Average mfdr (8 features)    :   0.507",
+   "         Estimate       z     mfdr Selected"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Using a basic kernel estimate for local fdr; consider installing the ashr package for more accurate estimation.  See ?local_mfdr"
+   ]
+  ]
+ },
+ {
+  "package": "ncvreg",
+  "topic": "local_mfdr",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 31,
+  "lost_sample": [
+   "lcavol  0.5387509  8.8807209 4.956187e-16        *",
+   "lweight 0.6382717  3.9554154 1.172927e-02        *",
+   "age     0.0000000 -1.0067558 9.454421e-01         "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Using a basic kernel estimate for local fdr; consider installing the ashr package for more accurate estimation.  See ?local_mfdr"
+   ]
+  ]
+ },
+ {
+  "package": "ncvreg",
+  "topic": "summary.cv.ncvreg",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 23,
+  "lost_sample": [
+   "  Expected nonzero coefficients:   4.06",
+   "  Average mfdr (8 features)    :   0.507",
+   "         Estimate       z     mfdr Selected"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Using a basic kernel estimate for local fdr; consider installing the ashr package for more accurate estimation.  See ?local_mfdr"
+   ]
+  ]
+ },
+ {
+  "package": "tm",
+  "topic": "termFreq",
+  "status": "ok",
+  "fewer_lines": 16,
+  "lost": 14,
+  "lost_sample": [
+   " 13-nation     948000       abov      after al-khalifa    al-qaba   al-sabah ",
+   "         1          1          1          1          1          1          1 ",
+   "      also    analyst     barrel      crude      daili       deni      emerg "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018SnowballC\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "ergmito",
+  "topic": "ergmito",
+  "status": "ok",
+  "fewer_lines": 16,
+  "lost": 12,
+  "lost_sample": [
+   "Likelihood ratio test",
+   "Model 1: fivenets ~ edges + nodematch(\"female\")",
+   "Model 2: fivenets ~ edges + nodematch(\"female\") + mutual"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018lmtest\u2019"
+   ],
+   [
+    "stderr",
+    "  there is no package called \u2018lmtest\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "ergmito",
+  "topic": "geodesic",
+  "status": "ok",
+  "fewer_lines": 12,
+  "lost": 10,
+  "lost_sample": [
+   "call:",
+   "  benchmarkito(ergmito = ergmito::geodesic(net0), sna = sna::geodist(net), ",
+   "    times = 1000)"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018sna\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "WeightIt",
+  "topic": "method_gbm",
+  "status": "ok",
+  "fewer_lines": 61,
+  "lost": 52,
+  "lost_sample": [
+   "> library(\"cobalt\")",
+   "> data(\"lalonde\", package = \"cobalt\")",
+   "> #Balancing covariates between treatment groups (binary)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "WeightIt",
+  "topic": "method_npcbps",
+  "status": "ok",
+  "fewer_lines": 2,
+  "lost": 2,
+  "lost_sample": [
+   "> library(\"cobalt\")",
+   "> data(\"lalonde\", package = \"cobalt\")"
+  ],
+  "notice": []
+ },
+ {
+  "package": "WeightIt",
+  "topic": "method_ipt",
+  "status": "ok",
+  "fewer_lines": 108,
+  "lost": 90,
+  "lost_sample": [
+   "> data(\"lalonde\", package = \"cobalt\")",
+   "> #Balancing covariates between treatment groups (binary)",
+   "> (W1 <- weightit(treat ~ age + educ + married +"
+  ],
+  "notice": []
+ },
+ {
+  "package": "WeightIt",
+  "topic": "calibrate",
+  "status": "ok",
+  "fewer_lines": 45,
+  "lost": 37,
+  "lost_sample": [
+   "> library(\"cobalt\")",
+   "> data(\"lalonde\", package = \"cobalt\")",
+   "> #Using GBM to estimate weights"
+  ],
+  "notice": []
+ },
+ {
+  "package": "mmcif",
+  "topic": "mmcif_pd_cond",
+  "status": "ok",
+  "fewer_lines": 6,
+  "lost": 6,
+  "lost_sample": [
+   "[1] 0.001612735",
+   "[1] 0.0001313238",
+   "[1] 0.7330706"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018mets\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "mmcif",
+  "topic": "mmcif_start_values",
+  "status": "ok",
+  "fewer_lines": 96,
+  "lost": 94,
+  "lost_sample": [
+   "$full",
+   "   cause1:risk:countryDenmark    cause1:risk:countryFinland ",
+   "                    0.4330722                     0.2337035 "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018mets\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "mmcif",
+  "topic": "mmcif_pd_univariate",
+  "status": "ok",
+  "fewer_lines": 3,
+  "lost": 3,
+  "lost_sample": [
+   "[1] 0.02997393",
+   "[1] 0.003755655",
+   "[1] 0.7761846"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018mets\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "mmcif",
+  "topic": "mmcif_logLik",
+  "status": "ok",
+  "fewer_lines": 10,
+  "lost": 10,
+  "lost_sample": [
+   "[1] -2389.424",
+   " [1]    1.30358965    0.50547729   -0.25755475   -1.82504720   -4.35048394",
+   " [6]   -2.70522339   -1.54715979   -5.24656495    0.08484507  -10.21019022"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018mets\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "gginnards",
+  "topic": "geom_debug_panel",
+  "status": "ok",
+  "fewer_lines": 20,
+  "lost": 20,
+  "lost_sample": [
+   "[1] \"PANEL 1; group(s) -1; 'draw_panel()' input 'data' (head):\"",
+   "  PANEL group",
+   "1     1    -1"
+  ],
+  "notice": []
+ }
+]

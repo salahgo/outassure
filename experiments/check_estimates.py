@@ -10,7 +10,7 @@ from scipy.stats import binomtest
 
 ROOT = Path(__file__).resolve().parents[1]
 R = ROOT / "results"
-M = ROOT / "paper"
+M = ROOT / "paper/printed_output"
 numbers = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", (M / "numbers.tex").read_text()))
 checked = set()
 
@@ -20,6 +20,12 @@ def check(**estimates):
         expected = numbers[name].replace("{,}", "")
         assert str(value) == expected, (name, value, expected)
         checked.add(name)
+
+
+def quantile(v, q):
+    """Linear interpolation between order statistics."""
+    i, f = divmod(q * (len(v) - 1), 1)
+    return v[int(i)] + (f * (v[int(i) + 1] - v[int(i)]) if f else 0)
 
 
 def rows(name):
@@ -160,5 +166,5 @@ check(cpUsed=len(valid), cpAsked=len(timings), coPlain=f"{median(r['default plai
 for mode, name in (("guarded traced", "coAll"), ("guarded steps", "coStep")):
     ratios = sorted(r[mode] / r["default plain"] for r in valid)
     check(**{name + k: f"{x:.2f}" for k, x in zip(("", "Lo", "Hi"),
-             (median(ratios), ratios[len(valid)//20], ratios[19*len(valid)//20]))})
+             (median(ratios), quantile(ratios, .05), quantile(ratios, .95)))})
 print("Matched macro values", len(checked))

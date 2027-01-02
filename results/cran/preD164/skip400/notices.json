@@ -1,0 +1,605 @@
+[
+ {
+  "package": "formatBibtex",
+  "topic": "format_bibtex_entry",
+  "status": "ok",
+  "fewer_lines": 52,
+  "lost": 50,
+  "lost_sample": [
+   "@article{andersen1982cox,",
+   "  title = {{Cox's} Regression Model for Counting Processes: {A} Large Sample Study},",
+   "  author = {Andersen, Per Kragh and Gill, Richard D.},"
+  ],
+  "notice": []
+ },
+ {
+  "package": "mstherm",
+  "topic": "write.sqlite",
+  "status": "ok",
+  "fewer_lines": -1,
+  "lost": 0,
+  "lost_sample": [],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018RSQLite\u2019\u2019"
+   ],
+   [
+    "stderr",
+    "RSQLite not installed so this functionality is unavailable "
+   ]
+  ]
+ },
+ {
+  "package": "overlap",
+  "topic": "sunTime",
+  "status": "ok",
+  "fewer_lines": 3,
+  "lost": 3,
+  "lost_sample": [
+   "'data.frame':\t100 obs. of  2 variables:",
+   " $ time : num  2.38 4.07 1.17 2.26 1.86 ...",
+   " $ dates: chr  \"2017-01-05\" \"2017-01-09\" \"2017-01-13\" \"2017-01-14\" ..."
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018sp\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "wsyn",
+  "topic": "clust_methods",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 3,
+  "lost_sample": [
+   "final_modularity: 0.04914882",
+   "adj has 90 of 90 off-diagonal entries differing from 0; values range from 0.2745098 to 0.9803922 ",
+   "Modularity values for each step: 0 0.0491 "
+  ],
+  "notice": []
+ },
+ {
+  "package": "workflowsets",
+  "topic": "workflow_set",
+  "status": "ok",
+  "fewer_lines": 129,
+  "lost": 116,
+  "lost_sample": [
+   "> library(workflowsets)",
+   "> library(workflows)",
+   "> library(modeldata)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "datamods",
+  "topic": "list_pkg_data",
+  "status": "ok",
+  "fewer_lines": 4,
+  "lost": 5,
+  "lost_sample": [
+   " [1] \"diamonds\"       \"economics\"      \"economics_long\" \"faithfuld\"     ",
+   " [5] \"luv_colours\"    \"midwest\"        \"mpg\"            \"msleep\"        ",
+   " [9] \"presidential\"   \"seals\"          \"txhousing\"     "
+  ],
+  "notice": []
+ },
+ {
+  "package": "cli",
+  "topic": "ansi_html",
+  "status": "ok",
+  "fewer_lines": 11,
+  "lost": 11,
+  "lost_sample": [
+   "> code <- withr::with_options(",
+   "+   list(ansi.num_colors = 256),",
+   "+   code_highlight(format(ansi_html))"
+  ],
+  "notice": []
+ },
+ {
+  "package": "gamclass",
+  "topic": "gamRF",
+  "status": "ok",
+  "fewer_lines": 2,
+  "lost": 2,
+  "lost_sample": [
+   "    lm rfTest  rfOOB ",
+   "0.1557 0.1881 0.1093 "
+  ],
+  "notice": []
+ },
+ {
+  "package": "gamclass",
+  "topic": "CVcluster",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 1,
+  "lost_sample": [
+   "CV accuracy = 0.47 "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018mlbench\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "gamclass",
+  "topic": "CVgam",
+  "status": "ok",
+  "fewer_lines": 2,
+  "lost": 2,
+  "lost_sample": [
+   "   GAMscale CV-mse-GAM  ",
+   "     0.1151      0.1317 "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018sp\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "fixest",
+  "topic": "emmeans_support",
+  "status": "ok",
+  "fewer_lines": 8,
+  "lost": 6,
+  "lost_sample": [
+   "breath = no:",
+   " contrast estimate     SE  df t.ratio p.value",
+   " yes - no    0.118 0.0610 274   1.937  0.0538"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Loading required namespace: emmeans"
+   ],
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018emmeans\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "vetiver",
+  "topic": "vetiver_api",
+  "status": "ok",
+  "fewer_lines": 30,
+  "lost": 30,
+  "lost_sample": [
+   "> cars_lm <- lm(mpg ~ ., data = mtcars)",
+   "> v <- vetiver_model(cars_lm, \"cars_linear\")",
+   "> library(plumber)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "vetiver",
+  "topic": "vetiver_deploy_rsconnect",
+  "status": "ok",
+  "fewer_lines": 20,
+  "lost": 20,
+  "lost_sample": [
+   "> library(pins)",
+   "> b <- board_temp(versioned = TRUE)",
+   "> cars_lm <- lm(mpg ~ ., data = mtcars)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "vetiver",
+  "topic": "vetiver_plot_metrics",
+  "status": "ok",
+  "fewer_lines": 38,
+  "lost": 38,
+  "lost_sample": [
+   "> library(dplyr)",
+   "> library(parsnip)",
+   "> data(Chicago, package = \"modeldata\")"
+  ],
+  "notice": []
+ },
+ {
+  "package": "vetiver",
+  "topic": "vetiver_write_plumber",
+  "status": "ok",
+  "fewer_lines": 7,
+  "lost": 7,
+  "lost_sample": [
+   "> library(pins)",
+   "> tmp <- tempfile()",
+   "> b <- board_temp(versioned = TRUE)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "vetiver",
+  "topic": "vetiver_compute_metrics",
+  "status": "ok",
+  "fewer_lines": 16,
+  "lost": 16,
+  "lost_sample": [
+   "> library(dplyr)",
+   "> library(parsnip)",
+   "> data(Chicago, package = \"modeldata\")"
+  ],
+  "notice": []
+ },
+ {
+  "package": "semhelpinghands",
+  "topic": "vector_from_lavaan",
+  "status": "ok",
+  "fewer_lines": 2,
+  "lost": 2,
+  "lost_sample": [
+   " visual_rel textual_rel   speed_rel ",
+   "      0.612       0.885       0.686 "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018semTools\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "stars",
+  "topic": "dplyr",
+  "status": "ok",
+  "fewer_lines": 9,
+  "lost": 9,
+  "lost_sample": [
+   "stars object with 3 dimensions and 1 attribute",
+   "attribute(s):",
+   "             Min. 1st Qu. Median     Mean 3rd Qu. Max."
+  ],
+  "notice": []
+ },
+ {
+  "package": "stars",
+  "topic": "read_ncdf",
+  "status": "ok",
+  "fewer_lines": 13,
+  "lost": 13,
+  "lost_sample": [
+   "stars object with 4 dimensions and 4 attributes",
+   "attribute(s):",
+   "               Min. 1st Qu. Median        Mean 3rd Qu. Max. NA's"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-train",
+  "status": "ok",
+  "fewer_lines": 10,
+  "lost": 10,
+  "lost_sample": [
+   "> library(caret)",
+   "> data(iris)",
+   "> train_data <- iris[, 1:4]"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-rpart",
+  "status": "ok",
+  "fewer_lines": 25,
+  "lost": 25,
+  "lost_sample": [
+   "> library(parsnip)",
+   "> library(rsample)",
+   "> library(rpart)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-survreg.penal",
+  "status": "ok",
+  "fewer_lines": 19,
+  "lost": 19,
+  "lost_sample": [
+   "> library(parsnip)",
+   "> library(survival)",
+   "> # Create model and fit"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-kproto",
+  "status": "ok",
+  "fewer_lines": 20,
+  "lost": 17,
+  "lost_sample": [
+   "> library(clustMixType)",
+   "> kproto_fit <- kproto(",
+   "+   ToothGrowth,"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-model_fit",
+  "status": "ok",
+  "fewer_lines": 12,
+  "lost": 12,
+  "lost_sample": [
+   "> library(parsnip)",
+   "> library(rpart)",
+   "> # Create model and fit"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-multnet",
+  "status": "ok",
+  "fewer_lines": 11,
+  "lost": 11,
+  "lost_sample": [
+   "> library(parsnip)",
+   "> # Load data",
+   "> set.seed(1234)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-randomForest",
+  "status": "ok",
+  "fewer_lines": 27,
+  "lost": 27,
+  "lost_sample": [
+   "> library(parsnip)",
+   "> library(rsample)",
+   "> library(randomForest)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-recipe",
+  "status": "ok",
+  "fewer_lines": 28,
+  "lost": 28,
+  "lost_sample": [
+   "> library(recipes)",
+   "> data(biomass, package = \"modeldata\")",
+   "> biomass_tr <- biomass[biomass$dataset == \"Training\",]"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-NaiveBayes",
+  "status": "ok",
+  "fewer_lines": 31,
+  "lost": 31,
+  "lost_sample": [
+   "> library(klaR)",
+   "> fit_mod <- function() {",
+   "+   boop <- runif(1e6)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-ksvm",
+  "status": "ok",
+  "fewer_lines": 10,
+  "lost": 10,
+  "lost_sample": [
+   "> library(parsnip)",
+   "> library(kernlab)",
+   "> # Load data"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-function",
+  "status": "ok",
+  "fewer_lines": 12,
+  "lost": 12,
+  "lost_sample": [
+   "> library(caret)",
+   "> data(iris)",
+   "> train_data <- iris[, 1:4]"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-C5.0",
+  "status": "ok",
+  "fewer_lines": 23,
+  "lost": 23,
+  "lost_sample": [
+   "> library(parsnip)",
+   "> library(rsample)",
+   "> library(rpart)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-KMeansCluster",
+  "status": "ok",
+  "fewer_lines": 5,
+  "lost": 5,
+  "lost_sample": [
+   "> library(ClusterR)",
+   "> data(dietary_survey_IBS)",
+   "> dat <- scale(dietary_survey_IBS[, -ncol(dietary_survey_IBS)])"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-mda",
+  "status": "ok",
+  "fewer_lines": 21,
+  "lost": 21,
+  "lost_sample": [
+   "> library(mda)",
+   "> mtcars$cyl <- as.factor(mtcars$cyl)",
+   "> fit <- mda(cyl ~ ., data = mtcars)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-ranger",
+  "status": "ok",
+  "fewer_lines": 24,
+  "lost": 24,
+  "lost_sample": [
+   "> library(parsnip)",
+   "> library(rsample)",
+   "> library(ranger)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "butcher",
+  "topic": "axe-flexsurvreg",
+  "status": "ok",
+  "fewer_lines": 15,
+  "lost": 15,
+  "lost_sample": [
+   "> library(parsnip)",
+   "> library(flexsurv)",
+   "> # Create model and fit"
+  ],
+  "notice": []
+ },
+ {
+  "package": "ggstats",
+  "topic": "ggsurvey",
+  "status": "ok",
+  "fewer_lines": 14,
+  "lost": 14,
+  "lost_sample": [
+   "> data(api, package = \"survey\")",
+   "> dstrat <- survey::svydesign(",
+   "+   id = ~1, strata = ~stype,"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018survey\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "ggstats",
+  "topic": "geom_stripped_rows",
+  "status": "ok",
+  "fewer_lines": 10,
+  "lost": 10,
+  "lost_sample": [
+   "> data(tips, package = \"reshape\")",
+   "> library(ggplot2)",
+   "> p <- ggplot(tips) +"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018reshape\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "repsd",
+  "topic": "plot_repsd",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 22,
+  "lost_sample": [
+   "# Color data frame (class colorDF) 4 x 20:",
+   "  \u2502items   \u2502repsd\u2502p.value\u2502sig  ",
+   " 1\u2502MA13011 \u25020.076\u25020.3861 \u2502    0"
+  ],
+  "notice": []
+ },
+ {
+  "package": "move2",
+  "topic": "mt_interpolate",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 2,
+  "lost_sample": [
+   "Containing 2 tracks lasting on average 3.5 secs in a",
+   "Containing 2 tracks lasting on average 3.5 secs in a"
+  ],
+  "notice": []
+ },
+ {
+  "package": "move2",
+  "topic": "mt_as_track_attribute",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 3,
+  "lost_sample": [
+   "Containing 2 tracks lasting on average 9 secs in a",
+   "Containing 2 tracks lasting on average 9 secs in a",
+   "Containing 2 tracks lasting on average 9 secs in a"
+  ],
+  "notice": []
+ },
+ {
+  "package": "move2",
+  "topic": "mt_stack",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 2,
+  "lost_sample": [
+   "Containing 4 tracks lasting on average 1 secs in a",
+   "Containing 4 tracks lasting on average 1 secs in a"
+  ],
+  "notice": []
+ },
+ {
+  "package": "move2",
+  "topic": "mt_track_data",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 1,
+  "lost_sample": [
+   "Containing 4 tracks lasting on average 1 secs in a"
+  ],
+  "notice": []
+ },
+ {
+  "package": "move2",
+  "topic": "mt_as_move2",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 3,
+  "lost_sample": [
+   "Containing 1 track lasting 4 secs in a",
+   "Containing 1 track lasting 7 secs in a",
+   "Containing 1 track lasting 7 secs in a"
+  ],
+  "notice": []
+ },
+ {
+  "package": "bmstdr",
+  "topic": "Bspatial",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 0,
+  "lost_sample": [],
+  "notice": []
+ }
+]

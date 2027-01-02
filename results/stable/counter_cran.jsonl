@@ -1,0 +1,5 @@
+{"unit": "arules", "script": "rules-class", "kind": "complete", "verdict": "varies by itself", "lines": []}
+{"unit": "BNPdensity", "script": "as.mcmc.multNRMI", "kind": "complete", "verdict": "varies by itself", "lines": []}
+{"unit": "pkgcache", "script": "ppm_snapshots", "kind": "complete", "verdict": "varies by itself", "lines": []}
+{"unit": "optimx", "script": "opm", "kind": "complete", "verdict": "varies by itself", "lines": []}
+{"unit": "bmstdr", "script": "Bspatial", "kind": "union", "verdict": "varies by itself", "lines": []}

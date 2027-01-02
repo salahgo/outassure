@@ -1,9 +1,9 @@
 {
- "scripts": 110,
+ "scripts": 111,
  "guarded": 91,
  "with_else": 1,
  "examplesIf": 71,
- "packages": 36,
+ "packages": 37,
  "packages_with_else": [
   "wsyn"
  ],
@@ -26,7 +26,8 @@
   "pkgcache::ppm_snapshots",
   "pkgcache::ppm_platforms",
   "tmle::tmle",
-  "tmle::summary.tmle"
+  "tmle::summary.tmle",
+  "optimx::optimx"
  ],
  "rows": [
   {
@@ -686,6 +687,12 @@
   {
    "script": "sfnetworks::as_sfnetwork",
    "guards": 2,
+   "with_else": 0,
+   "examplesIf": 0
+  },
+  {
+   "script": "optimx::optimx",
+   "guards": 0,
    "with_else": 0,
    "examplesIf": 0
   }

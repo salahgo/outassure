@@ -1,0 +1,22 @@
+{
+ "packages scanned": 20313,
+ "with suggestions": 12337,
+ "guards in functions": 8112,
+ "packages with a guard": 2010,
+ "branch without the package": {
+  "silent": 2241,
+  "error": 4606,
+  "message": 1265
+ },
+ "silent guards": 2188,
+ "functions with a silent guard": 1640,
+ "packages with a silent guard": 735,
+ "share of packages": [
+  3.62,
+  3.37,
+  3.88
+ ],
+ "silent guards in exported functions or methods": 1378,
+ "packages with one": 486,
+ "functions with a silent guard that the census reached": 283
+}

@@ -1,0 +1,124 @@
+{"unit": "v092i03", "script": "v92i03-section-5-7.R", "status": "ok", "verdict": "stable"}
+{"unit": "v106i10", "script": "v106i10.R", "status": "ok", "verdict": "stable"}
+{"unit": "v093i07", "script": "v93i07.R", "status": "ok", "verdict": "stable"}
+{"unit": "v088i03", "script": "v88i03.R", "status": "ok", "verdict": "stable"}
+{"unit": "v099i02", "script": "v99i02.R", "status": "ok", "verdict": "not stable", "asked": ["ragg"]}
+{"unit": "v094i04", "script": "code-section-4-3.R", "status": "ok", "verdict": "stable"}
+{"unit": "v097i03", "script": "v97i03.R", "status": "ok", "verdict": "stable"}
+{"unit": "v093i01", "script": "brockett/RProblem.R", "status": "ok", "verdict": "stable"}
+{"unit": "v093i01", "script": "constrained-mle/RcppProblem.R", "status": "ok", "verdict": "undecided", "listed": ["/tk/lib", "/usr/local/lib/R/site-library", "/usr/local/lib/R/library"]}
+{"unit": "v093i01", "script": "brockett/RcppProblem.R", "status": "ok", "verdict": "undecided", "listed": ["/tk/lib", "/usr/local/lib/R/site-library", "/usr/local/lib/R/library"], "other_directories": ["/tmp"]}
+{"unit": "v094i13", "script": "v94i13.R", "status": "ok", "verdict": "stable"}
+{"unit": "v090i14", "script": "v90i14.R", "status": "ok", "verdict": "not stable", "asked": ["spDataLarge"], "network": true}
+{"unit": "v091i08", "script": "v91i08.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr", "ragg"]}
+{"unit": "v095i11", "script": "v95i11.R", "status": "ok", "verdict": "stable"}
+{"unit": "v108i02", "script": "v108i02.R", "status": "ok", "verdict": "stable"}
+{"unit": "v101i02", "script": "v101i02.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v112i04", "script": "v112i04.R", "status": "ok", "verdict": "stable"}
+{"unit": "v090i06", "script": "v90i06.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v094i02", "script": "v94i02.R", "status": "ok", "verdict": "stable"}
+{"unit": "v101i03", "script": "v101i03.R", "status": "ok", "verdict": "stable"}
+{"unit": "v102i05", "script": "v102i05.R", "status": "ok", "verdict": "not stable", "asked": ["hexbin"], "network": true}
+{"unit": "v100i19", "script": "v100i19.R", "status": "ok", "verdict": "not stable", "asked": ["V8"]}
+{"unit": "v106i08", "script": "v106i08-toy.R", "status": "error", "verdict": "not stable", "asked": ["ggplot2"]}
+{"unit": "v110i01", "script": "v110i01.R", "status": "ok", "verdict": "stable"}
+{"unit": "v108i03", "script": "sim_plivX.R", "status": "error", "verdict": "not stable", "asked": ["crayon", "dplyr", "glmnet"], "network": true}
+{"unit": "v111i07", "script": "v111i07.R", "status": "error", "verdict": "undecided", "asked": ["crayon", "CAST"], "listed": ["/tk/lib", "/usr/local/lib/R/site-library", "/usr/local/lib/R/library"]}
+{"unit": "v109i04", "script": "Section5_benchmark_replication/collocInfer-hes1.R", "status": "ok", "verdict": "stable"}
+{"unit": "v101i11", "script": "v101i11.R", "status": "ok", "verdict": "undecided", "asked": ["dplyr"], "listed": ["/tk/lib", "/usr/local/lib/R/site-library", "/usr/local/lib/R/library"], "network": true}
+{"unit": "v095i08", "script": "code.R", "status": "error", "verdict": "not stable", "asked": ["dplyr", "R.utils"]}
+{"unit": "v091i04", "script": "v91i04-timing.R", "status": "ok", "verdict": "not stable", "asked": ["multcomp"]}
+{"unit": "v091i04", "script": "v91i04.R", "status": "ok", "verdict": "stable"}
+{"unit": "v095i07", "script": "ehealth_timings_figure.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v106i05", "script": "v106i05.R", "status": "ok", "verdict": "stable"}
+{"unit": "v093i04", "script": "v93i04.R", "status": "ok", "verdict": "stable"}
+{"unit": "v100i12", "script": "v100i12.R", "status": "ok", "verdict": "stable"}
+{"unit": "v100i14", "script": "v100i14.R", "status": "ok", "verdict": "stable", "network": true}
+{"unit": "v090i07", "script": "v90i07.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr", "ragg"]}
+{"unit": "v109i10", "script": "v109i10.R", "status": "ok", "verdict": "stable"}
+{"unit": "v088i01", "script": "v88i01.R", "status": "ok", "verdict": "stable"}
+{"unit": "v100i15", "script": "v100i15.R", "status": "ok", "verdict": "stable"}
+{"unit": "v103i13", "script": "v103i13.R", "status": "ok", "verdict": "stable"}
+{"unit": "v106i03", "script": "Simulation/methodComparison/methode/SGL.R", "status": "ok", "verdict": "stable"}
+{"unit": "v100i08", "script": "simulation.R", "status": "ok", "verdict": "undecided", "listed": ["/tk/lib", "/usr/local/lib/R/site-library", "/usr/local/lib/R/library"]}
+{"unit": "v100i08", "script": "v100i08.R", "status": "ok", "verdict": "undecided", "listed": ["/tk/lib", "/usr/local/lib/R/site-library", "/usr/local/lib/R/library"]}
+{"unit": "v089i09", "script": "v89i09.R", "status": "ok", "verdict": "undecided", "listed": ["/tk/lib", "/usr/local/lib/R/site-library", "/usr/local/lib/R/library"]}
+{"unit": "v096i04", "script": "v96i04.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v094i14", "script": "ex03_quantile_regression.R", "status": "ok", "verdict": "not stable", "asked": ["rcbc", "Rcplex", "cccp", "Rglpk", "gurobi", "Rmosek"]}
+{"unit": "v094i14", "script": "ex13_portfolio_leverage_constraint.R", "status": "ok", "verdict": "not stable", "asked": ["rcbc", "Rcplex", "cccp", "Rglpk", "gurobi", "Rmosek"]}
+{"unit": "v093i03", "script": "code-section-5.R", "status": "ok", "verdict": "stable"}
+{"unit": "v093i03", "script": "code-section-4.R", "status": "ok", "verdict": "stable"}
+{"unit": "v091i01", "script": "synthetic.R", "status": "ok", "verdict": "stable"}
+{"unit": "v091i01", "script": "dbscan/dbscan.R", "status": "ok", "verdict": "stable"}
+{"unit": "v106i04", "script": "v106i04.R", "status": "ok", "verdict": "stable"}
+{"unit": "v098i01", "script": "supermarkets.R", "status": "ok", "verdict": "stable"}
+{"unit": "v094i12", "script": "v94i12.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v103i07", "script": "v103i07.R", "status": "ok", "verdict": "not stable", "asked": ["spDataLarge", "spatialreg"]}
+{"unit": "v112i06", "script": "Code/atp.R", "status": "ok", "verdict": "stable"}
+{"unit": "v112i06", "script": "Code/logistic.R", "status": "ok", "verdict": "stable"}
+{"unit": "v112i06", "script": "Code/TrueSkillThroughTime.R/example.R", "status": "ok", "verdict": "not stable", "asked": ["multcomp"]}
+{"unit": "v095i01", "script": "v95i01.R", "status": "ok", "verdict": "not stable", "asked": ["fixest", "lfe"]}
+{"unit": "v101i09", "script": "v101i09.R", "status": "ok", "verdict": "stable"}
+{"unit": "v098i12", "script": "methods/run_genie3.R", "status": "ok", "verdict": "stable"}
+{"unit": "v098i12", "script": "methods/run_clr.R", "status": "ok", "verdict": "stable"}
+{"unit": "v100i09", "script": "v100i09.R", "status": "ok", "verdict": "stable"}
+{"unit": "v093i14", "script": "code-for-extracting-results-in-Tables-1-and-3-from-flexMIRT-and-Mplus.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v093i14", "script": "code.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v090i03", "script": "v90i03.R", "status": "ok", "verdict": "stable", "network": true}
+{"unit": "v101i12", "script": "v101i12.R", "status": "ok", "verdict": "not stable", "asked": ["mets"]}
+{"unit": "v096i06", "script": "v96i06.R", "status": "ok", "verdict": "stable"}
+{"unit": "v089i10", "script": "v89i10.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v107i10", "script": "v107i10.R", "status": "ok", "verdict": "not stable", "asked": ["spDataLarge", "Rmpi"]}
+{"unit": "v094i15", "script": "v94i15-supplements.R", "status": "ok", "verdict": "stable"}
+{"unit": "v099i09", "script": "code.R", "status": "ok", "verdict": "stable"}
+{"unit": "v094i01", "script": "v94i01.R", "status": "ok", "verdict": "stable"}
+{"unit": "v089i13", "script": "v89i13.R", "status": "ok", "verdict": "stable"}
+{"unit": "v104i08", "script": "v104i08.R", "status": "ok", "verdict": "stable"}
+{"unit": "v108i09", "script": "v108i09.R", "status": "ok", "verdict": "stable"}
+{"unit": "v109i01", "script": "empirical_replication.R", "status": "ok", "verdict": "stable"}
+{"unit": "v109i01", "script": "plots_small.R", "status": "ok", "verdict": "stable"}
+{"unit": "v109i01", "script": "plots.R", "status": "ok", "verdict": "stable"}
+{"unit": "v109i08", "script": "v109i08.R", "status": "ok", "verdict": "stable"}
+{"unit": "v108i07", "script": "v108i07.R", "status": "ok", "verdict": "undecided", "asked": ["dplyr"], "listed": ["/tk/lib", "/usr/local/lib/R/site-library", "/usr/local/lib/R/library"]}
+{"unit": "v112i07", "script": "v112i07.R", "status": "error", "verdict": "not stable", "asked": ["HSAUR2"]}
+{"unit": "v103i03", "script": "v103i03.R", "status": "ok", "verdict": "stable"}
+{"unit": "v108i10", "script": "Code/MODIS_modelling_fns/mgcv.R", "status": "ok", "verdict": "stable"}
+{"unit": "v108i10", "script": "Code/MODIS_modelling_fns/spBayes.R", "status": "ok", "verdict": "stable"}
+{"unit": "v099i12", "script": "v99i12.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v098i16", "script": "Distributions.jl-0.25.10/test/ref/matrixvariates/get_stan_output.R", "status": "ok", "verdict": "undecided", "asked": ["dplyr", "V8"], "listed": ["/tk/lib", "/usr/local/lib/R/site-library", "/usr/local/lib/R/library"], "other_directories": ["/tmp"]}
+{"unit": "v098i16", "script": "Distributions.jl-0.25.10/test/ref/gendref.R", "status": "ok", "verdict": "stable"}
+{"unit": "v112i09", "script": "R/bayesmixr/R/build_bayesmix.R", "status": "ok", "verdict": "stable"}
+{"unit": "v112i09", "script": "R/bayesmixr/R/utils.R", "status": "ok", "verdict": "stable"}
+{"unit": "v090i11", "script": "v90i11.R", "status": "ok", "verdict": "stable"}
+{"unit": "v094i11", "script": "v94i11.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v092i01", "script": "v92i01.R", "status": "error", "verdict": "not stable", "asked": ["mets", "mlbench"]}
+{"unit": "v097i04", "script": "v97i04.R", "status": "ok", "verdict": "stable"}
+{"unit": "v110i07", "script": "v110i07.R", "status": "ok", "verdict": "not stable", "asked": ["shiny"], "network": true}
+{"unit": "v106i02", "script": "v106i02.R", "status": "error", "verdict": "undecided", "asked": ["rgl", "mvtnorm"], "listed": ["/tk/lib", "/usr/local/lib/R/site-library", "/usr/local/lib/R/library"]}
+{"unit": "v108i05", "script": "v108i05.R", "status": "ok", "verdict": "stable"}
+{"unit": "v096i01", "script": "v96i01.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v102i10", "script": "v102i10.R", "status": "ok", "verdict": "stable"}
+{"unit": "v099i04", "script": "v99i04.R", "status": "ok", "verdict": "stable"}
+{"unit": "v105i06", "script": "v105i06.R", "status": "ok", "verdict": "not stable", "asked": ["Rglpk"]}
+{"unit": "v103i08", "script": "v103i08.R", "status": "error", "verdict": "not stable", "asked": ["flextable"]}
+{"unit": "v111i03", "script": "v111i03.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v093i08", "script": "examples_mvar.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v096i08", "script": "v96i08.R", "status": "ok", "verdict": "stable"}
+{"unit": "v096i08", "script": "v96i08-simulation.R", "status": "ok", "verdict": "stable"}
+{"unit": "v098i06", "script": "ShellScriptForMultiThreading/mpleTypeB.R", "status": "ok", "verdict": "stable"}
+{"unit": "v098i06", "script": "ShellScriptForMultiThreading/mpleIP.R", "status": "ok", "verdict": "stable"}
+{"unit": "v088i04", "script": "v88i04.R", "status": "ok", "verdict": "stable"}
+{"unit": "v091i05", "script": "functional_data.R", "status": "ok", "verdict": "stable"}
+{"unit": "v091i05", "script": "code.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v091i05", "script": "depths_max_short.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v104i03", "script": "v104i03.R", "status": "error", "verdict": "not stable", "asked": ["skimr", "progress", "curl"]}
+{"unit": "v094i09", "script": "sec_4.1-OnlineMarketing/code.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr"]}
+{"unit": "v103i02", "script": "v103i02.R", "status": "ok", "verdict": "not stable", "asked": ["chromote", "multcomp"]}
+{"unit": "v104i11", "script": "v104i11.R", "status": "ok", "verdict": "not stable", "asked": ["spDataLarge", "igraph"]}
+{"unit": "v104i06", "script": "code-section-5.R", "status": "ok", "verdict": "not stable", "asked": ["multcomp"]}
+{"unit": "v112i05", "script": "v112i05.R", "status": "ok", "verdict": "not stable", "asked": ["randomcoloR"], "network": true}
+{"unit": "v104i05", "script": "v104i05.R", "status": "ok", "verdict": "not stable", "asked": ["multcomp"]}
+{"unit": "v099i05", "script": "replication.R", "status": "ok", "verdict": "not stable", "asked": ["dplyr", "ragg"]}
+{"unit": "v096i03", "script": "v96i03-figures1_2.R", "status": "ok", "verdict": "stable", "network": true}
+{"unit": "v096i03", "script": "v96i03.R", "status": "ok", "verdict": "stable", "network": true}
+{"unit": "v093i12", "script": "v93i12.R", "status": "ok", "verdict": "not stable", "asked": ["V8"]}

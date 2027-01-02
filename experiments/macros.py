@@ -1,4 +1,4 @@
-"""Write paper/numbers.tex, tables and figures from results/summary.json."""
+"""Write paper/printed_output/numbers.tex, tables and figures from results/summary.json."""
 import json
 import subprocess
 from collections import Counter
@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
 R = Path(__file__).resolve().parents[1]
-M = R / "paper"
+M = R / "paper/printed_output"
 s = json.loads((R / "results/summary.json").read_text())
 N = {}
 num = lambda n: f"{n:,}".replace(",", "{,}")  # noqa: E731
@@ -37,6 +37,7 @@ put("genAliasSilent", sum(r["shadow_status"] == "ok" and r["shadow"] != r["expec
 two = s["two_run_rule"]
 for m in ("shadow", "bare", "dist"):
     put(f"two{m.capitalize()}", sum(v for k, v in two.items() if k.endswith(m)))
+put("twoMon", sum(v for k, v in two.items() if k.endswith(("shadow", "guarded"))))  # both packings contain placeholders (D164)
 hz = json.loads((R / "results/hazards.json").read_text())
 import sys  # noqa: E402
 sys.path.insert(0, str(Path(__file__).parent))
@@ -488,7 +489,7 @@ put("idSessProj", len(EN & set(ID["articles"]["sessionInfo"]))); put("idFormProj
 ms_ = {r["package"] for r in usedc if r.get("missing_suggests")}; put("misPk", len(ms_))
 # what the altered scripts without a message do (D155 A3)
 g1_ = json.loads((R / "results/cran/guards155.json").read_text()); g2_ = json.loads((R / "results/cran/guards155_manual.json").read_text())["scripts"]
-kd_ = {x["script"]: "time" if x["script"].startswith("bmstdr::") else "else" if x["with_else"] else "if" if x["examplesIf"] else "skip" if x["guards"] else {"examplesIf": "if", "skips": "skip"}.get(g2_[x["script"]]["kind"], "fun") for x in g1_["rows"]}
+kd_ = {x["script"]: "time" if x["script"].startswith("bmstdr::") else {"examplesIf": "if", "skips": "skip"}.get(g2_[x["script"]]["kind"], "fun") if x["script"] in g2_ else "else" if x["with_else"] else "if" if x["examplesIf"] else "skip" for x in g1_["rows"]}
 gp_ = lambda k: {s.split("::")[0] for s, v in kd_.items() if v == k}  # noqa: E731
 assert len(kd_) == int(N["guScripts"]) and len({s.split("::")[0] for s in kd_}) == int(N["poSil"]) and gp_("else") == {"wsyn"} and sum(v == "time" for v in kd_.values()) == 1, "the text says so"
 for k_, n_ in (("if", "If"), ("skip", "Skip"), ("else", "Else"), ("fun", "Fun"), ("time", "Time")):
@@ -607,7 +608,9 @@ put("wsStatuses", ",".join("R" if i in ws_["refused"] else "P" if i < min(ws_["r
 put("wsUp", W_[sum(b_ > a_ for a_, b_ in v_)]); put("wsDown", W_[sum(b_ < a_ for a_, b_ in v_)])
 c7 = json.loads((A7 / "cost.json").read_text()); put("cpUsed", c7["used"]); put("cpAsked", c7["scripts"]); put("coPlain", f"{c7['plain_default_s']:.2f}")
 for k_, n_ in (("guarded traced / default plain", "coAll"), ("guarded steps / default plain", "coStep"), ("guarded plain / default plain", "coHold"), ("guarded traced / guarded plain", "coTrace")):
-    x = c7["ratios"][k_]; put(n_, f"{x[0]:.2f}"); put(n_ + "Lo", f"{x[1]:.2f}"); put(n_ + "Hi", f"{x[2]:.2f}")
+    u_, w_ = k_.split(" / "); x = np.percentile([r[u_] / r[w_] for r in c7["rows"] if not r["nonzero_exit"]], [50, 5, 95])  # linear interpolation (D164)
+    assert abs(x[0] - c7["ratios"][k_][0]) < .006
+    put(n_, f"{x[0]:.2f}"); put(n_ + "Lo", f"{x[1]:.2f}"); put(n_ + "Hi", f"{x[2]:.2f}")
 put("coAllPct", f"{100 * (c7['ratios']['guarded traced / default plain'][0] - 1):.0f}")
 # rules on sample D and on the replication scripts
 L = [r"\setlength{\tabcolsep}{2.6pt}\begin{tabular}{@{}l*{6}{r}@{}}", r"\toprule", r" & \multicolumn{3}{c}{CRAN, sample D} & \multicolumn{3}{c}{Replication scripts} \\", r"Rule & Cover- & Reco- & False & Cover- & Reco- & False \\", r" & age (\%) & very & & age (\%) & very & \\", r"\midrule"]

@@ -41,7 +41,23 @@ def view(r):
 
 with ThreadPoolExecutor(8) as ex:
     new = dict(zip(topics, ex.map(lambda x: cran.one(P[x[0]], x[1]), topics)))
-bad += [(k, view(rec[k]), view(new[k])) for k in topics if k in rec and view(rec[k]) != view(new[k])]
+
+
+def varies(k, mode, a, b):
+    """The records and this run differ only in the number of differing lines, and six runs of the same kind print different text, for example random names of files (D171)."""
+    if not a or not b or a[:2] + a[3:] != b[:2] + b[3:]:
+        return a == b
+    return a == b or len({cran.text(P[k[0]].run(k[1], mode, i)) for i in range(6)}) > 1
+
+
+note = []
+for k in topics:
+    if k in rec and view(rec[k]) != view(new[k]):
+        a, b = view(rec[k]), view(new[k])
+        if a[:4] == b[:4] and varies(k, "default", a[4], b[4]) and varies(k, "guarded", a[5], b[5]):
+            note.append(f"   {'::'.join(k)}: {a[4:]} in the records, {b[4:]} here; repeated runs differ among themselves")
+        else:
+            bad.append((k, a, b))
 M, G, X = steps.meta(inst)
 flagged = [k for k in topics if new[k].get("beyond") and new[k]["used"]]
 for n in {k[0] for k in flagged}:
@@ -57,7 +73,8 @@ alt = [k for k in topics if new[k].get("default", {}).get("n_differ")]
 print(f"{len(names)} packages, {len(topics)} scripts repeated; {len(flagged)} request missing content; altered output with normal exit: {', '.join('::'.join(k) for k in alt)}")
 print(f"certified lines: observational {sum(r.get('prefix_lines', 0) for r in two.values())}, dependency-aware {sum(r.get('ok_lines', 0) for r in two.values())}, all {sum(r.get('lines', 0) for r in two.values())}; "
       f"incorrect certificates: {[k for k in flagged if two[k].get('n_wrong')]}")
-print("agrees with the records" if not bad else "DIFFERENCES")
+print("\n".join(note)) if note else None
+print("agrees with the records" + (", except for lines that vary by themselves" if note else "") if not bad else "DIFFERENCES")
 for b in bad:
     print("  ", b)
 sys.exit(bool(bad))

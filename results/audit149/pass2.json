@@ -2,21 +2,21 @@
  "kinds": {
   "scripts": {
    "omission": 139,
-   "text": 33,
-   "numbers": 3,
+   "text": 32,
+   "numbers": 4,
    "elapsed time": 1
   },
   "without_notice": {
    "omission": 92,
-   "text": 16,
+   "text": 17,
    "numbers": 1,
    "elapsed time": 1
   },
   "packages": {
+   "numbers": 3,
    "text": 17,
-   "numbers": 2,
-   "omission": 49,
-   "elapsed time": 1
+   "elapsed time": 1,
+   "omission": 49
   }
  },
  "unfiltered": {

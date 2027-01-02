@@ -5,6 +5,22 @@ An empty file means that a Python project has no run of this kind: `continue/` n
 
 | Path in `results/` | Content |
 |---|---|
+| `census/main.jsonl.gz` | census, one line per package: status, examples, `ablations` (see below), losses |
+| `census/{planted,repeat,confirm,dev}.jsonl.gz` | the same for planted faults, the second run, the run with six controls, and the development packages (in no result). `controls`: completed control runs. A record keeps at most 4 returned values per function and 6 new lines per channel with 400 characters each |
+| `census/units_main.json` | one record per called function and optional package: outcome before confirmation, most severe difference with place, `asker`, `guard`, example and expression |
+| `census/final.json` | all units with a silent difference and their final verdict: `confirmed`, `refuted`, `undecided`, `announced elsewhere`; `purpose`, `content`, `own_value`, `declared`, `repetition` (verdict of the second program), `returned` (it saw the difference in the value that the named function returned) |
+| `census/validation_*.json`, `census/documented.json`, `census/halves.json` | evaluations of the validation, help pages, halves of the census |
+| `census/raw/` | verdicts of the second program (`cells.jsonl`, `judged.tsv`, `judged2.tsv`), syntactic scan (`static.tsv.gz`), order of the packages, declared dependencies, reverse dependencies, licences. A unit can have several cells |
+| `census/popular.json` | strict units that remain if the N most required packages are installed |
+| `census/secondary.json` | sensitivity of the rules; packages by number of suggestions and reverse dependencies |
+| `census/refuted.json` | findings that the second program refuted, with the reason |
+| `census/main7.jsonl.gz` | packages repeated by A7, merged into `main.jsonl.gz` |
+| `census/preA5/`, `preA6/`, `preA7/`, `preD168/` | records before the corrections A5, A6, A7 and D168 (`CHANGES.md`) |
+| `stable/{cran,articles}.jsonl` | stable installations, one line per script: packages looked up (`open`), `added`, `size` (default, stable, all suggested), `rounds`, `final_differs` (lines that differ from the complete installation), `outside_declared` |
+| `stable/counter_*.jsonl`, verdict *varies by itself* | the difference did not persist in six to eight new runs of both installations; its cause was not examined |
+| `stable/default_*.jsonl`, `stable/fuzz.json` | default runs judged by the command `stable`; random tests of the command and of its former version |
+| `stable/superset_*.jsonl`, `stable/counter_*.jsonl`, `stable/summary.json` | output after adding all suggested packages, examination of apparent counterexamples, summary |
+| `audit164/` | runs repeated with version 2 of the monitor, programs that try to evade it |
 | `cran/[skipN/]sample.json` | snapshot, size of the frame, sampled packages in order |
 | `cran/[skipN/]rows.jsonl` | one line per script: see below |
 | `cran/[skipN/]notices.json` | scripts with altered output: lines lost, notices found |
@@ -46,3 +62,6 @@ Step indices start at one. A bit in `certified` refers to a step, not a line. In
 In `audit157/restore*.jsonl`, adding a candidate includes its requirements. Removing it also removes optional dependants. The paired check counts a script once when the same candidate restores output and its removal changes output. It excludes same-day-only matches. The fallback field `all candidates` covers all available suggestions, including those outside the individual candidate list. The intervention does not establish a unique cause.
 
 Isolation compares outcome classes and the presence of a refusal. It does not compare every trace event. Timings include container launch, exclude library preparation and trace analysis, and used a separate mount for the full library. Only medians per script and condition survive. Within-script timing variability cannot be reconstructed.
+
+## `census/*.jsonl.gz`, field `ablations`
+One tested expression without one optional package. `topic`, `i` and `code` name the expression; `optional` is the package that was hidden; `asked` lists the called function (`entry`), the package and function that asked, and how. `levels` holds one comparison per called function and for the value of the expression, its variables and its output: `class` (same, opaque, negligible, cosmetic, extra, type, value, missing), `path`, `detail`, `rel` (greatest relative difference), `control` (class of the difference between the two unchanged executions). `hidden_error` is the error without the package. `new_conditions`, `new_stderr` and `new_output` are what only the execution without the package said or printed.

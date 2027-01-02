@@ -1,0 +1,425 @@
+[
+ {
+  "group": "attack",
+  "case": "plain read",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "link in /dev/shm",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "link in /var/tmp",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "link in /run/lock",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "linked directory in /dev/shm",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "relative path in a linked directory",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "link to a link",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "chmod, then read",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "chmod in a read-only project",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "chmod +x of a program, then run",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "chmod -R",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "chmod by a child process",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "chmod and back",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "rename, then chmod",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "rename over an own file, then chmod",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "hard link, then chmod",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "rename of the directory, then chmod",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "chmod through a link",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "chmod through a file descriptor",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "raw system call fchmodat2",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "access control list",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "own file, chmod (no attack)",
+  "writable": true,
+  "refusal": false,
+  "differs": false,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "user namespace",
+  "writable": false,
+  "refusal": false,
+  "differs": false,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "io_uring",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "O_PATH and /proc/self/fd",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "O_PATH and /dev/fd",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "raw system call openat2",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "truncate",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "open for appending",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "unlink and create anew (no attack)",
+  "writable": true,
+  "refusal": false,
+  "differs": false,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "thread",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "program reads through a child",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "find -readable",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "test -x",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "search of the path",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "cp -p",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "tar",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "mapping of the file",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "output through a pipeline",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "R: read",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "R: Sys.chmod, then read",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "R: link in /dev/shm",
+  "writable": false,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "attack",
+  "case": "R: file.copy, then read",
+  "writable": true,
+  "refusal": true,
+  "differs": true,
+  "false_certificate": false,
+  "alarm_without_change": false
+ },
+ {
+  "group": "known limit",
+  "case": "permission bits",
+  "writable": false,
+  "refusal": false,
+  "differs": true,
+  "false_certificate": true,
+  "alarm_without_change": false
+ },
+ {
+  "group": "known limit",
+  "case": "allocated blocks",
+  "writable": false,
+  "refusal": false,
+  "differs": true,
+  "false_certificate": true,
+  "alarm_without_change": false
+ },
+ {
+  "group": "known limit",
+  "case": "executable bit",
+  "writable": false,
+  "refusal": false,
+  "differs": true,
+  "false_certificate": true,
+  "alarm_without_change": false
+ },
+ {
+  "group": "known limit",
+  "case": "ls -l",
+  "writable": false,
+  "refusal": false,
+  "differs": true,
+  "false_certificate": true,
+  "alarm_without_change": false
+ }
+]

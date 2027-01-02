@@ -31,7 +31,7 @@ import study as cran  # noqa: E402
 cran.W = W = cran.workdir("articles")  # own library; before island_study is imported
 import island_study as S  # noqa: E402
 from outassure import islands, sandbox, user  # noqa: E402
-from outassure.record import STRACE, STRACE_OUT, Trace, parse  # noqa: E402
+from outassure.record import STRACE, STRACE_OUT, parse_file  # noqa: E402
 
 RES = cran.ROOT / "results/articles"
 LIMIT, STEP_LIMIT = 600, 1200
@@ -50,7 +50,7 @@ class Art:
         self.all = (self.hard | (cran.closure(ix, sug) - cran.BASE)) & inst
         self.missing_named, self.missing_suggests = sorted(n - inst), sorted(sug - inst)
 
-    view = cran.Pkg.view
+    view, runs_in, keep, watch = cran.Pkg.view, "runs", False, None
 
     def container(self, out, mode, trace, limit, argv, script):
         """Run argv in a private copy of the material; the working directory is that of the script."""
@@ -78,7 +78,7 @@ class Art:
 
     def run(self, script, mode, rep=0):
         key = hashlib.sha256(json.dumps([script, mode, rep]).encode()).hexdigest()[:16]
-        out = self.d / "runs" / key
+        out = self.d / self.runs_in / key
         if (out / "rec.json").exists():
             rec = json.loads((out / "rec.json").read_text())
         else:
@@ -86,17 +86,13 @@ class Art:
             out.mkdir(parents=True)
             code = f"options(device.ask.default=FALSE); set.seed(1); source({json.dumps(os.path.basename(script))}, echo=FALSE, print.eval=TRUE)"
             st, so, se, wall = self.container(out, mode, STRACE_OUT, LIMIT, ["stdbuf", "-oL", "Rscript", "--vanilla", "-e", code], script)
-            tr = Trace()
-            if (out / "strace.txt").exists():
-                with open(out / "strace.txt", errors="surrogateescape") as f:
-                    tr = parse(f, os.path.normpath("/tk/out/wd/" + os.path.dirname(script)))
-                (out / "strace.txt").unlink()
+            tr = parse_file(out / "strace.txt", os.path.normpath("/tk/out/wd/" + os.path.dirname(script)), self.keep, self.watch)
             extra = sorted({p for p in tr.reads if p.startswith("/tk/all/") and p.split("/")[3] not in self.hard and not cran.META.match("/".join(p.split("/")[4:]))})
             for n, b in (("stdout.gz", so), ("stderr.gz", se.encode())):
                 with gzip.open(out / n, "wb") as f:
                     f.write(b)
             rec = {"status": st, "wall_s": wall, "bytes": len(so), "certified": tr.certified, "flags": sandbox.flagged(tr)[:20], "n_flags": len(sandbox.flagged(tr)), "first": next((p for p in tr.refusals if sandbox.concerns_package(p)), None),
-                   "beyond": len(extra), "beyond_pkgs": sorted({p.split("/")[3] for p in extra}), "stderr": se[-400:]}
+                   "beyond": len(extra), "beyond_pkgs": sorted({p.split("/")[3] for p in extra}), "stderr": se[-400:], **({"asked": tr.asked, "listed": tr.listed} if self.watch else {})}
             (out / "rec.json").write_text(json.dumps(rec))
         rec["path"] = str(out)
         return rec

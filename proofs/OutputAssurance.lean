@@ -3,3 +3,4 @@ import OutputAssurance.Prefix
 import OutputAssurance.Dependence
 import OutputAssurance.Hierarchy
 import OutputAssurance.Transcript
+import OutputAssurance.Stable

@@ -1,0 +1,100 @@
+{
+ "method": "scripts of guards155.json without a match of the parser, read by hand together with the function of the package (D155 A3)",
+ "scripts": {
+  "TaxicabCA::SearchGeneticAlgoritm": {
+   "kind": "function",
+   "effect": "returns NULL instead of the result if GA is missing",
+   "layout_only": false
+  },
+  "arrow::to_duckdb": {
+   "kind": "examplesIf",
+   "effect": "example skipped",
+   "layout_only": false
+  },
+  "checkglobals::check_source": {
+   "kind": "function",
+   "effect": "other layout without cli",
+   "layout_only": true
+  },
+  "checkglobals::print.checkglobals": {
+   "kind": "function",
+   "effect": "other layout without cli",
+   "layout_only": true
+  },
+  "checkglobals::print.checkglobalsg": {
+   "kind": "function",
+   "effect": "other layout without cli",
+   "layout_only": true
+  },
+  "cli::ansi_html": {
+   "kind": "examplesIf",
+   "effect": "example skipped",
+   "layout_only": false
+  },
+  "datamods::list_pkg_data": {
+   "kind": "function",
+   "effect": "finds no data sets if the named package is missing",
+   "layout_only": false
+  },
+  "formatBibtex::format_bibtex_entry": {
+   "kind": "skips",
+   "effect": "code skipped; guard tests a variable set by requireNamespace",
+   "layout_only": false
+  },
+  "gamclass::gamRF": {
+   "kind": "skips",
+   "effect": "code skipped; guard calls find.package",
+   "layout_only": false
+  },
+  "move2::mt_as_move2": {
+   "kind": "function",
+   "effect": "duration printed without its unit if lubridate is missing",
+   "layout_only": false
+  },
+  "move2::mt_as_track_attribute": {
+   "kind": "function",
+   "effect": "duration printed without its unit if lubridate is missing",
+   "layout_only": false
+  },
+  "move2::mt_interpolate": {
+   "kind": "function",
+   "effect": "duration printed without its unit if lubridate is missing",
+   "layout_only": false
+  },
+  "move2::mt_track_data": {
+   "kind": "function",
+   "effect": "duration printed without its unit if lubridate is missing",
+   "layout_only": false
+  },
+  "pkgcache::ppm_platforms": {
+   "kind": "function",
+   "effect": "other layout without pillar",
+   "layout_only": true
+  },
+  "pkgcache::ppm_snapshots": {
+   "kind": "function",
+   "effect": "other layout without pillar",
+   "layout_only": true
+  },
+  "raster::projection": {
+   "kind": "function",
+   "effect": "coordinate reference system printed without its WKT form if sf is missing",
+   "layout_only": false
+  },
+  "repsd::plot_repsd": {
+   "kind": "function",
+   "effect": "other layout without colorDF",
+   "layout_only": true
+  },
+  "tmle::summary.tmle": {
+   "kind": "function",
+   "effect": "area under the curve left out if WeightedROC is missing",
+   "layout_only": false
+  },
+  "tmle::tmle": {
+   "kind": "function",
+   "effect": "area under the curve left out if WeightedROC is missing",
+   "layout_only": false
+  }
+ }
+}

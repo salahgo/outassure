@@ -95,6 +95,16 @@
    "kind": "function",
    "effect": "area under the curve left out if WeightedROC is missing",
    "layout_only": false
+  },
+  "move2::mt_stack": {
+   "kind": "function",
+   "effect": "duration printed without its unit if lubridate is missing; the guard in the script concerns another package (D164)",
+   "layout_only": false
+  },
+  "optimx::optimx": {
+   "kind": "function",
+   "effect": "results of six optimisers are NA if their packages are missing (D164)",
+   "layout_only": false
   }
  }
 }

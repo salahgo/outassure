@@ -1,0 +1,12 @@
+\begin{tikzpicture}[font=\footnotesize,>={Stealth[length=1.7mm]},x=1mm,y=1mm,
+ box/.style={draw=#1,fill=#1!7,rounded corners=.6mm,align=left,inner sep=1.2mm,text=ink},lab/.style={text=ink,align=center,font=\scriptsize}]
+\node[box=ink,text width=29mm] (s) at (0,0) {\textbf{State before the call}\\variables, loaded\\packages, random\\numbers, files};
+\node[box=cons,text width=43mm] (f) at (53,13) {\textbf{$F$} factual: \code{MBESS} is found\\\code{R2 = .07, 90\% CI [0.00, 0.33]}};
+\node[box=unce,text width=43mm] (c) at (53,0) {\textbf{$C$} control: unchanged\\\code{R2 = .07, 90\% CI [0.00, 0.33]}};
+\node[box=viol,text width=43mm] (h) at (53,-13) {\textbf{$H$} hidden: no package \code{MBESS}\\\code{R2 = .07}};
+\node[box=ink,text width=35mm] (d) at (107,0) {\textbf{Compare} $F$ with $H$ where $F=C$\\value: words missing\\message: none $\to$ \textbf{silent}\\purpose: \textbf{result}};
+\foreach \x in {f,c,h} {\draw[->,ink] (s.east) -- ++(4,0) |- (\x.west); \draw[->,ink] (\x.east) -- ++(4,0) |- (d.west);}
+\node[lab] at (23,19) {\code{fork}};
+\node[box=depa,text width=26mm] (a) at (150,0) {\textbf{Confirm}\\six controls;\\second program in\\a library without\\\code{MBESS}};
+\draw[->,ink] (d) -- (a);
+\end{tikzpicture}

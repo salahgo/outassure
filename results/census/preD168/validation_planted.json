@@ -1,0 +1,977 @@
+{
+ "expressions": 20152,
+ "packages": 2230,
+ "skipped": {
+  "called inside another function": 2497,
+  "error after the planted change": 310,
+  "lost or failing by itself": 34
+ },
+ "matrix": [
+  [
+   "same",
+   "same",
+   4691
+  ],
+  [
+   "same",
+   "opaque",
+   27
+  ],
+  [
+   "same",
+   "cosmetic",
+   3
+  ],
+  [
+   "same",
+   "extra",
+   5
+  ],
+  [
+   "same",
+   "value",
+   7
+  ],
+  [
+   "same",
+   "missing",
+   1
+  ],
+  [
+   "negligible",
+   "same",
+   255
+  ],
+  [
+   "negligible",
+   "negligible",
+   1503
+  ],
+  [
+   "negligible",
+   "value",
+   5
+  ],
+  [
+   "cosmetic",
+   "same",
+   72
+  ],
+  [
+   "cosmetic",
+   "opaque",
+   14
+  ],
+  [
+   "cosmetic",
+   "cosmetic",
+   3136
+  ],
+  [
+   "cosmetic",
+   "extra",
+   9
+  ],
+  [
+   "cosmetic",
+   "value",
+   12
+  ],
+  [
+   "cosmetic",
+   "missing",
+   3
+  ],
+  [
+   "extra",
+   "same",
+   1
+  ],
+  [
+   "extra",
+   "cosmetic",
+   1
+  ],
+  [
+   "extra",
+   "extra",
+   1099
+  ],
+  [
+   "extra",
+   "value",
+   3
+  ],
+  [
+   "extra",
+   "missing",
+   1
+  ],
+  [
+   "value",
+   "same",
+   11
+  ],
+  [
+   "value",
+   "extra",
+   1
+  ],
+  [
+   "value",
+   "value",
+   2432
+  ],
+  [
+   "missing",
+   "same",
+   4
+  ],
+  [
+   "missing",
+   "cosmetic",
+   4
+  ],
+  [
+   "missing",
+   "value",
+   9
+  ],
+  [
+   "missing",
+   "missing",
+   6843
+  ]
+ ],
+ "content_detected": [
+  10388,
+  10409,
+  99.8,
+  99.69,
+  99.88
+ ],
+ "false_content": [
+  42,
+  9743,
+  0.43,
+  0.31,
+  0.58
+ ],
+ "class_agreement": [
+  19704,
+  20152
+ ],
+ "by_kind": {
+  "same": {
+   "same": 4691,
+   "opaque": 27,
+   "extra": 5,
+   "value": 7,
+   "cosmetic": 3,
+   "missing": 1
+  },
+  "component": {
+   "missing": 1513,
+   "same": 2
+  },
+  "word": {
+   "value": 1056,
+   "same": 6,
+   "extra": 1
+  },
+  "tiny": {
+   "negligible": 1503,
+   "same": 255,
+   "value": 5
+  },
+  "extra": {
+   "extra": 1098,
+   "value": 3,
+   "same": 1,
+   "cosmetic": 1,
+   "missing": 1
+  },
+  "class": {
+   "cosmetic": 467,
+   "value": 2,
+   "missing": 1,
+   "opaque": 7,
+   "extra": 1
+  },
+  "logical": {
+   "value": 379
+  },
+  "shorter": {
+   "missing": 235,
+   "value": 9,
+   "cosmetic": 4,
+   "same": 1
+  },
+  "style": {
+   "cosmetic": 424,
+   "extra": 6,
+   "same": 3,
+   "value": 4
+  },
+  "null": {
+   "missing": 4073
+  },
+  "attribute": {
+   "cosmetic": 2244,
+   "same": 69,
+   "value": 6,
+   "opaque": 7,
+   "missing": 2,
+   "extra": 2
+  },
+  "number": {
+   "value": 994,
+   "same": 5
+  },
+  "na": {
+   "missing": 1001,
+   "same": 1
+  }
+ },
+ "message": [
+  [
+   "names",
+   "names",
+   6912
+  ],
+  [
+   "vague",
+   "vague",
+   6516
+  ],
+  [
+   "silent",
+   "silent",
+   6695
+  ],
+  [
+   "silent",
+   "vague",
+   25
+  ],
+  [
+   "vague",
+   "silent",
+   2
+  ],
+  [
+   "names",
+   "silent",
+   1
+  ],
+  [
+   "names",
+   "vague",
+   1
+  ]
+ ],
+ "silent_called_announced": [
+  25,
+  6720
+ ],
+ "announced_called_silent": [
+  3,
+  13432
+ ],
+ "wrong": [
+  [
+   "simsalapar",
+   "doCallWE",
+   3,
+   [
+    "tiny"
+   ],
+   "value",
+   "1 of 1 numbers differ, most 2 -> 1",
+   "same"
+  ],
+  [
+   "CAISEr",
+   "print.CAISEr",
+   3,
+   [
+    "attribute"
+   ],
+   "value",
+   "22 of 73 numbers differ, most 29 -> 23",
+   "missing"
+  ],
+  [
+   "charlatan",
+   "ch_color",
+   18,
+   [
+    "shorter"
+   ],
+   "cosmetic",
+   "text: \u0421\u0438\u043d\u0456\u0439 -> NA",
+   "same"
+  ],
+  [
+   "roptions",
+   "box.spread",
+   1,
+   [
+    "style"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "memoiR",
+   "build_readme",
+   6,
+   [
+    "shorter"
+   ],
+   "cosmetic",
+   "text: \n -> NA",
+   "same"
+  ],
+  [
+   "genepop",
+   "clean_workdir",
+   1,
+   [
+    "word"
+   ],
+   "same",
+   "",
+   "value"
+  ],
+  [
+   "genepop",
+   "genedivFis",
+   3,
+   [
+    "word"
+   ],
+   "same",
+   "",
+   "value"
+  ],
+  [
+   "bpmnR",
+   "calculate_CFC",
+   5,
+   [
+    "word"
+   ],
+   "same",
+   "",
+   "value"
+  ],
+  [
+   "winch",
+   "winch_trace_back",
+   1,
+   [
+    "same",
+    "same"
+   ],
+   "extra",
+   "4 strings more, first: NA",
+   "same"
+  ],
+  [
+   "Numero",
+   "numero.quality",
+   6,
+   [
+    "word"
+   ],
+   "same",
+   "",
+   "value"
+  ],
+  [
+   "dynwrap",
+   "add_end_state_probabilities",
+   1,
+   [
+    "attribute"
+   ],
+   "value",
+   "1 strings differ: 20261230_071300__data_wrapper__4DmAh8WqNR -> 20261230_071301__data_wrapper__4DmAh8WqNR",
+   "same"
+  ],
+  [
+   "dynwrap",
+   "add_linear_trajectory",
+   2,
+   [
+    "same"
+   ],
+   "value",
+   "1 strings differ: 20261230_071303__data_wrapper__4DmAh8WqNR -> 20261230_071304__data_wrapper__4DmAh8WqNR",
+   "same"
+  ],
+  [
+   "prettycode",
+   "highlight",
+   1,
+   [
+    "shorter"
+   ],
+   "cosmetic",
+   "text: } -> NA",
+   "same"
+  ],
+  [
+   "prettycode",
+   "highlight",
+   2,
+   [
+    "shorter"
+   ],
+   "cosmetic",
+   "text: } -> NA",
+   "same"
+  ],
+  [
+   "getDTeval",
+   "benchmark.getDTeval",
+   3,
+   [
+    "class"
+   ],
+   "value",
+   "2 strings differ: original coding statement -> optimized coding statement",
+   "value"
+  ],
+  [
+   "frechet",
+   "LocDenReg",
+   9,
+   [
+    "attribute"
+   ],
+   "value",
+   "1071 of 1071 numbers differ, most -0.000150069 -> 0.000177152",
+   "same"
+  ],
+  [
+   "rassta",
+   "plot3D",
+   8,
+   [
+    "same"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "CNVRG",
+   "diversity_calc",
+   10,
+   [
+    "same"
+   ],
+   "value",
+   "1 strings differ: Wed Dec 30 07:20:46 2026 -> Wed Dec 30 07:20:48 2026",
+   "value"
+  ],
+  [
+   "cmfrec",
+   "imputeX",
+   5,
+   [
+    "class"
+   ],
+   "missing",
+   "1 of 4 values become NA",
+   "same"
+  ],
+  [
+   "rexer",
+   "create_exercise_csv",
+   1,
+   [
+    "word"
+   ],
+   "same",
+   "",
+   "value"
+  ],
+  [
+   "silp",
+   "resilp",
+   8,
+   [
+    "same"
+   ],
+   "value",
+   "1 of 1 numbers differ, most 0.001 -> 0",
+   "value"
+  ],
+  [
+   "ggseg3d",
+   "ggseg3d",
+   1,
+   [
+    "style"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "ggseg3d",
+   "ggseg3d",
+   2,
+   [
+    "style"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "ggseg3d",
+   "ggseg3d",
+   3,
+   [
+    "style"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "ggseg3d",
+   "ggseg3d",
+   4,
+   [
+    "style"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "etree",
+   "eforest",
+   11,
+   [
+    "number"
+   ],
+   "same",
+   "",
+   "same"
+  ],
+  [
+   "etree",
+   "eforest",
+   15,
+   [
+    "number"
+   ],
+   "same",
+   "",
+   "same"
+  ],
+  [
+   "etree",
+   "etree-methods",
+   8,
+   [
+    "na"
+   ],
+   "same",
+   "",
+   "same"
+  ],
+  [
+   "etree",
+   "nodeapply",
+   8,
+   [
+    "extra"
+   ],
+   "same",
+   "",
+   "same"
+  ],
+  [
+   "TAF",
+   "taf.session",
+   2,
+   [
+    "attribute"
+   ],
+   "missing",
+   "1 of 3 strings are absent, first: praise",
+   "same"
+  ],
+  [
+   "TAF",
+   "taf.session",
+   4,
+   [
+    "attribute"
+   ],
+   "missing",
+   "1 of 3 strings are absent, first: praise",
+   "same"
+  ],
+  [
+   "aspace",
+   "calc_box",
+   2,
+   [
+    "attribute"
+   ],
+   "value",
+   "1 strings differ: Wed Dec 30 07:46:08 2026 -> Wed Dec 30 07:46:09 2026",
+   "same"
+  ],
+  [
+   "aspace",
+   "calc_mnc",
+   1,
+   [
+    "same"
+   ],
+   "value",
+   "1 strings differ: Wed Dec 30 07:46:12 2026 -> Wed Dec 30 07:46:13 2026",
+   "same"
+  ],
+  [
+   "DSL",
+   "keyvalue",
+   1,
+   [
+    "extra"
+   ],
+   "cosmetic",
+   "attribute; missing character component DSL-20261230-074620-ydgabwknrs/chunk-162c915b59",
+   "cosmetic"
+  ],
+  [
+   "BNPdensity",
+   "as.mcmc.multNRMI",
+   2,
+   [
+    "tiny"
+   ],
+   "value",
+   "3 of 10 numbers differ, most 10 -> 200",
+   "missing"
+  ],
+  [
+   "BayesianPlatformDesignTimeTrend",
+   "demo_multscenario",
+   1,
+   [
+    "same"
+   ],
+   "missing",
+   "9 of 45 values become NA",
+   "missing"
+  ],
+  [
+   "BayesianPlatformDesignTimeTrend",
+   "Trial.simulation",
+   2,
+   [
+    "attribute"
+   ],
+   "value",
+   "1 of 1 numbers differ, most 74.5 -> 74",
+   "value"
+  ],
+  [
+   "MedianaDesigner",
+   "ADPopSelExample1",
+   19,
+   [
+    "word"
+   ],
+   "same",
+   "",
+   "value"
+  ],
+  [
+   "PKI",
+   "PKI.random",
+   1,
+   [
+    "shorter"
+   ],
+   "same",
+   "",
+   "value"
+  ],
+  [
+   "semnova",
+   "lgc",
+   6,
+   [
+    "same"
+   ],
+   "value",
+   "1 of 1 numbers differ, most 0.001 -> 0",
+   "value"
+  ],
+  [
+   "bench",
+   "bench-package",
+   2,
+   [
+    "same"
+   ],
+   "value",
+   "1 of 3 numbers differ, most 530600 -> 514344",
+   "missing"
+  ],
+  [
+   "bench",
+   "mark",
+   2,
+   [
+    "tiny"
+   ],
+   "value",
+   "1 of 3 numbers differ, most 31256 -> 15000",
+   "missing"
+  ],
+  [
+   "bench",
+   "summary.bench_mark",
+   2,
+   [
+    "style"
+   ],
+   "value",
+   "1 of 3 numbers differ, most 530600 -> 514344",
+   "missing"
+  ],
+  [
+   "drugDemand",
+   "f_dose_draw_t_1",
+   4,
+   [
+    "attribute"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "drugDemand",
+   "f_dose_observed",
+   1,
+   [
+    "attribute"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "drugDemand",
+   "f_fit_di",
+   5,
+   [
+    "same"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "schoenberg",
+   "schoenberg",
+   1,
+   [
+    "same"
+   ],
+   "value",
+   "1 strings differ: C -> A",
+   "value"
+  ],
+  [
+   "aTSA",
+   "expsmooth",
+   2,
+   [
+    "number"
+   ],
+   "same",
+   "",
+   "same"
+  ],
+  [
+   "aTSA",
+   "expsmooth",
+   5,
+   [
+    "number"
+   ],
+   "same",
+   "",
+   "same"
+  ],
+  [
+   "aTSA",
+   "expsmooth",
+   6,
+   [
+    "number"
+   ],
+   "same",
+   "",
+   "same"
+  ],
+  [
+   "corrViz",
+   "corrPairs",
+   1,
+   [
+    "style"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "corrViz",
+   "corrSankey",
+   2,
+   [
+    "same"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "corrViz",
+   "corrSankey",
+   3,
+   [
+    "same"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ],
+  [
+   "grwat",
+   "gr_plot_matrix",
+   3,
+   [
+    "attribute"
+   ],
+   "value",
+   "35 of 23742 numbers differ, most 0 -> 0.897286",
+   "same"
+  ],
+  [
+   "grwat",
+   "gr_plot_ridge",
+   1,
+   [
+    "style"
+   ],
+   "value",
+   "5 of 23728 numbers differ, most 0 -> 2",
+   "value"
+  ],
+  [
+   "grwat",
+   "gr_plot_sep",
+   3,
+   [
+    "tiny"
+   ],
+   "value",
+   "2 of 23742 numbers differ, most 0 -> 0.549971",
+   "value"
+  ],
+  [
+   "grwat",
+   "gr_plot_tests",
+   3,
+   [
+    "class"
+   ],
+   "value",
+   "5 of 23741 numbers differ, most 2 -> 0",
+   "value"
+  ],
+  [
+   "GeRnika",
+   "create_instance",
+   2,
+   [
+    "tiny"
+   ],
+   "value",
+   "230 of 500 numbers differ, most 0.00276243 -> 0",
+   "same"
+  ],
+  [
+   "trtf",
+   "trafotree",
+   8,
+   [
+    "component"
+   ],
+   "same",
+   "",
+   "same"
+  ],
+  [
+   "trtf",
+   "trafotree",
+   14,
+   [
+    "component"
+   ],
+   "same",
+   "",
+   "same"
+  ],
+  [
+   "cookies",
+   "set_cookie_response",
+   1,
+   [
+    "style"
+   ],
+   "value",
+   "1 strings differ: my_cookie=contents%20of%20my%20cookie; Expires=Tue, 30 Mar 2027 08:07:43 GMT -> my_cookie=contents%20of%20my%20cookie; Expires=Tue, 30 Mar 2027 08:07:44 GMT",
+   "same"
+  ],
+  [
+   "cookies",
+   "set_cookie_response",
+   3,
+   [
+    "style"
+   ],
+   "value",
+   "1 strings differ: my_cookie=contents%20of%20my%20cookie; Expires=Tue, 30 Mar 2027 08:07:45 GMT -> my_cookie=contents%20of%20my%20cookie; Expires=Tue, 30 Mar 2027 08:07:46 GMT",
+   "same"
+  ],
+  [
+   "vistime",
+   "vistime",
+   2,
+   [
+    "class"
+   ],
+   "extra",
+   "component",
+   "missing"
+  ]
+ ]
+}

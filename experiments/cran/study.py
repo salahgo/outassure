@@ -30,7 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT / "src"), str(ROOT / "experiments")]
 from outassure import package, sandbox, user, workdir  # noqa: E402
-from outassure.record import STRACE_OUT, Trace, parse  # noqa: E402
+from outassure.record import STRACE_OUT, parse_file  # noqa: E402
 
 W = workdir("cran")
 RES = ROOT / "results/cran"
@@ -74,6 +74,8 @@ def sample(ix, n, dev, skip=0):
 
 
 class Pkg:
+    runs_in, keep, watch = "runs", False, None  # directory of the runs; whether raw traces are kept (D164); library whose failed lookups are recorded (D166)
+
     def __init__(self, ix, name, inst):
         self.name, self.d = name, W / "pkgs" / name
         self.hard = (closure(ix, [name]) - BASE) & inst
@@ -107,7 +109,7 @@ class Pkg:
 
     def run(self, topic, mode, rep=0):
         key = hashlib.sha256(json.dumps([topic, mode, rep]).encode()).hexdigest()[:16]
-        out = self.d / "runs" / key
+        out = self.d / self.runs_in / key
         if (out / "rec.json").exists():
             rec = json.loads((out / "rec.json").read_text())
         else:
@@ -130,11 +132,7 @@ class Pkg:
             except subprocess.TimeoutExpired:
                 subprocess.run(["docker", "kill", name], capture_output=True)
                 st, so, se = "timeout", b"", ""
-            tr = Trace()
-            if (out / "strace.txt").exists():
-                with open(out / "strace.txt", errors="surrogateescape") as f:
-                    tr = parse(f, "/tk/out/wd")
-                (out / "strace.txt").unlink()
+            tr = parse_file(out / "strace.txt", "/tk/out/wd", self.keep, self.watch)
             shutil.rmtree(out / "wd", ignore_errors=True)
             extra = sorted({p for p in tr.reads if p.startswith("/tk/all/") and p.split("/")[3] not in self.hard and not META.match("/".join(p.split("/")[4:]))})
             with gzip.open(out / "stdout.gz", "wb") as f:
@@ -142,7 +140,7 @@ class Pkg:
             with gzip.open(out / "stderr.gz", "wb") as f:
                 f.write(se.encode())
             rec = {"status": st, "wall_s": round(time.time() - t0, 2), "bytes": len(so), "certified": tr.certified, "flags": sandbox.flagged(tr)[:20], "n_flags": len(sandbox.flagged(tr)),
-                   "first": next((p for p in tr.refusals if sandbox.concerns_package(p)), None), "beyond": len(extra), "beyond_pkgs": sorted({p.split("/")[3] for p in extra}), "stderr": se[-300:]}
+                   "first": next((p for p in tr.refusals if sandbox.concerns_package(p)), None), "beyond": len(extra), "beyond_pkgs": sorted({p.split("/")[3] for p in extra}), "stderr": se[-300:], **({"asked": tr.asked, "listed": tr.listed} if self.watch else {})}
             (out / "rec.json").write_text(json.dumps(rec))
         rec["path"] = str(out)
         return rec

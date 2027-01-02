@@ -12,7 +12,7 @@ from matplotlib.lines import Line2D  # noqa: E402
 from scipy.stats import beta  # noqa: E402
 
 R = Path(__file__).resolve().parents[1]
-M = R / "paper"
+M = R / "paper/printed_output"
 F = M / "figures"
 MM = 1 / 25.4
 CONS, DEPA, VIOL, UNCE, INK = "#24557A", "#126E63", "#B24712", "#8A929C", "#263238"

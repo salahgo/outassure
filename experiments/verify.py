@@ -15,7 +15,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parents[1]
 E = R / "experiments"
-OUT = [R / "paper" / f for f in ("numbers.tex", "tab_corpora.tex", "tab_tests.tex", "tab_origin.tex", "tab_rules.tex", "tab_samples.tex", "tab_ablation.tex", "tab_boundary.tex", "tab_cases.tex")]
+OUT = [R / "paper/printed_output" / f for f in ("numbers.tex", "tab_corpora.tex", "tab_tests.tex", "tab_origin.tex", "tab_rules.tex", "tab_samples.tex", "tab_ablation.tex", "tab_boundary.tex", "tab_cases.tex")]
 SUM = [R / "results" / f for f in ("cran/summary.json", "cran/skip400/summary.json", "cran/skip800/summary.json", "cran/skip1200/summary.json", "cran/pooled.json", "articles/summary.json")]
 
 
@@ -31,7 +31,7 @@ def norm(p):
 
 with tempfile.TemporaryDirectory() as td:
     old = {p: norm(p) for p in OUT + SUM}
-    figs = sorted(p for p in (R / "paper/figures").iterdir() if p.suffix in (".pdf", ".eps", ".png"))
+    figs = sorted(p for p in (R / "paper/printed_output/figures").iterdir() if p.suffix in (".pdf", ".eps", ".png"))
     keep = {p: shutil.copy(p, Path(td) / f"{i}{p.suffix}") for i, p in enumerate([*OUT, *SUM, R / "results/summary.json", *figs])}
     try:
         for p in figs:
@@ -45,7 +45,7 @@ with tempfile.TemporaryDirectory() as td:
         run(E / "figures.py")
         bad = [str(p.relative_to(R)) for p, v in old.items() if norm(p) != v]
         fig = [p.name for p in figs if not p.exists() or p.read_bytes() != Path(keep[p]).read_bytes()]
-        n = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", (R / "paper/numbers.tex").read_text().replace("{,}", ",")))
+        n = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", (R / "paper/printed_output/numbers.tex").read_text().replace("{,}", ",")))
     finally:
         for p, k in keep.items():
             shutil.copy(k, p)

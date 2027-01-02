@@ -1,110 +1,108 @@
-# outassure: output assurance for research software in incomplete execution environments
+# outassure: does a result depend on packages that are not installed?
 
-Research software is often taken over without some of the packages, files or data of its original environment. It may still run, end normally and print different results. `outassure` answers one question about such a run: **which of its outputs can be certified to equal those of the complete environment?**
+R packages declare some dependencies as optional. Code asks whether such a package is installed and does something else if it is not. `outassure` answers two questions about this:
 
-This package accompanies the manuscript *Silent output changes from missing dependencies: Prevalence in R software and limits of certification* (S. Gontara). It contains the implementation, machine-checked proofs, protocols, run records and scripts for regenerating the quantitative results. The Lean proofs concern the model. The R step analysis issued false certificates in every held-out test.
+1. **What do functions return when an optional package is missing, and do they say so?** A census of 20,404 CRAN packages by *counterfactual execution*: an expression that asks for an optional package runs in copies of one process, and one copy behaves as if the package had never been installed.
+2. **Does the output of my script depend on a package that I do not have?** A run that looks up no absent package has the output of every larger installation. Otherwise the tool names the package to install next; repeating this leads to the least extension of the libraries in which the script looks up no absent package. Both statements are proved in Lean 4 for a model of installations. The command is a tested prototype that reads the trace of a run; no theorem covers this step.
 
-## Which result is being checked?
+This package accompanies the manuscript *Optional packages as silent inputs: A counterfactual census of R functions and stable installations for scripts* (S. Gontara). It contains the implementation, proofs, protocols, the records of all runs, and scripts that regenerate the quantitative results.
 
-- **Reference** runs include optional dependencies where available.
-- **Default** runs omit optional packages. Comparing them with the reference measures the prevalence of changed output.
-- **Monitored** runs retain metadata for missing files. A package can appear present and a later read can fail. A certificate concerns this execution only. It cannot establish what the default installation prints or whether a scientific conclusion is correct.
+## Check your own script
+Linux, Python 3.12 or later, `strace` and your own R are enough.
+```bash
+pip install .
+python -m outassure.stable analysis.R        # analysis.R: your script
+```
+```
+not stable: looked up but not installed: pbkrtest
+```
+Install the first package of the list and run the command again. `stable` means that the trace shows no lookup of a package that is not installed. In the model no additional package can then change the output. In practice the script must be deterministic, its other inputs must stay the same, and a package that no library holds yet must only add its own directory. `--repeat` runs the script twice and compares standard output, exit status, verdict and the packages looked up; if they differ, the verdict is undecided. Agreement does not prove that it is deterministic.
 
-## How it works
-1. Every missing file is represented by a *placeholder* with the original name, size and time that refuses to be read. A system-call trace records each refused read.
-2. **Observational level.** For deterministic executions satisfying the metadata assumptions below, the output before the first refusal matches the start of the reference output. No method that only observes executions can certify more for every program, unless one of its runs receives the true content of the first refused file.
-3. **Dependency-aware level** (R scripts). Later steps that the missing content cannot have influenced are certified as well. This is sound if the reads and writes of the steps are bounded correctly. **For R they often are not, so these certificates can be wrong; see [Limitations](#limitations).**
+`not stable` means that there is no certificate. The output need not change: a script can ask for a package and ignore the answer.
 
-The article and the code use different names:
-
-| Article | Code and records |
+| Exit status | Verdict |
 |---|---|
-| placeholder; monitored environment | shadow; `guarded` |
-| missing package; present package | absent; shipped |
-| certified prefix | observational level, `prefix` |
-| conditional step certificate | dependency-aware level, island, `ok` |
-| affected step | exposed step |
-| false certificate | wrong, incorrect |
+| 0 | stable |
+| 1 | not stable: packages were looked up that are not installed |
+| 2 | undecided: the script lists or changes a library, looks for packages outside the libraries of the session or only where they are not installed, the place of a path is unclear, or two runs differ |
+| 3 | no trace |
+
+The script runs normally, with all its effects. If it stops with an error, the verdict concerns the run up to this point.
 
 ## Main results
-| | |
-|---|---|
-| CRAN packages with usable examples whose output changed although the script ended normally, when optional packages were absent | 67 of 1,478 (4.5 %) |
-| the same without a missing-package message | 36 of 1,478 (2.4 %); in 8 of these packages a function of the package behaves differently, in most others the example skips code |
-| altered examples per package, averaged over packages (second planned estimate; also the expected share of packages with a change if one example is run) | 1.1 %, 0.6 % without any notice; the 4.5 % above are for up to 20 examples per package |
-| replication scripts of 103 published articles, default run | stops with an error in 9 articles (8.7 %), ends normally with altered output in 8 (7.8 %): in 4 of these only the list of loaded packages differs, in 1 the width of a table of running times, in 3 a column of a table is missing |
-| reference traces predicting full coverage under the model | 12,997 of 14,500 examples (90 %), 84 of 124 replication scripts (68 %) |
-| requesting CRAN examples harmed in the planned comparison (417 fail, 175 altered with normal exit) and for which the monitor records a refused read | 592 of 592; 911 further scripts have a refused read and unaltered output |
-| false certificates for output before the first refusal | 0 in 880 runs with such output; only 156 of these contain program output other than echoed source code |
-| certified share of printed lines in the final test, observational / dependency-aware, **mean over packages** | 11 % / 27 % |
-| the same, **pooled over all lines** (a few scripts with very long output dominate) | 2 % / 8 % |
-| the same, crediting only steps in which every line could be compared and is equal, mean over packages | 10.5 % / 24.6 % |
-| the same, without the packages whose complete environment could not be installed completely, mean over packages | 10.5 % / 25.0 % |
-| origin of the gain of 15.3 points in the final test, by the run in a default installation | 12.1 in scripts with unaltered output, 3.0 in scripts that fail, 0.2 in scripts that end normally with altered output (1 of these 34 gained, and its certificate is the false one) |
-| recovery of correct output next to changed output | in the final test the monitored output of 84 scripts differs from the complete run; 20 of them have unchanged output after the first refusal, and part of it was certified in 5; in all three tests 12 of 35 |
-| printed lines of the monitored runs in the final test | 4,756 of 13,179 lie in certified steps, 3,363 of these in the one step with a false certificate; mean over packages 48 % certified, 0.2 % falsely |
-| scripts of the three tests that end normally by default | 24 % (106 of 443) have altered output; 5.6 % (11 of 197) if every line that the monitored run prints is certified, 10 of them because further lines are missing |
-| scripts with an incorrect dependency-aware certificate in the final test | 1 of 240; 1 of the 70 that gained certificates |
-| the same analysis, unchanged, on the 38 replication scripts that request missing content and print something | certified share of lines 21 % / 38 %; incorrect certificates in 4 scripts, each for a final call of `sessionInfo()`; without articles that lack a suggested package 19 % / 36 % and 1 script |
+Census: a unit is a called function together with an optional package. *Own*: the package under test asks for it. *Inherited*: one of its dependencies does.
 
-The refusal count for default failures and changes is restricted to scripts that requested missing content. The planned control `bmstdr::Bspatial` printed a different elapsed time by default. Its monitored run matched the compared reference output and recorded no refusal. The estimate of full coverage comes from reference traces. Only sampled controls among non-requesting CRAN examples ran under the monitor.
+| | Own | Inherited |
+|---|---|---|
+| units tested (package, function, optional package) | 3,405 | 3,431 |
+| stops with an error | 1,988 (58 %) | 569 (17 %) |
+| no difference | 823 (24 %) | 2,266 (66 %) |
+| other content, announced | 228 (6.7 %) | 102 (3.0 %) |
+| other content, silent, confirmed | 192 (5.6 %) | 158 (4.6 %) |
+| packages in which a *result* silently changes | 52 (0.29 %) | 64 (0.35 %) |
+| the same by the strict rules | 45 (0.25 %) | 52 (0.29 %) |
 
-## Quick start
+- Examples reach only 17 % of the 1,640 functions in which a syntactic scan finds a silent guard, so most such functions remain untested.
+- Validation: 10,388 of 10,409 planted changes of content were found (99.8 %), 42 of 9,743 unchanged or cosmetically changed values were reported as changed. A finding counts only if a second program confirms it in a library from which the package is really absent. That program refuted 14 of 224 decidable findings.
+- By strict rules 95 packages are affected in either way. For a user who already has the 500 most required packages of CRAN, 27 of them remain.
+- These checks are automatic. Two programs agree on each confirmed difference under the stated rules. This does not show that the difference matters to somebody.
+
+Stable installations:
+
+| | Examples of 1,478 CRAN packages | Replication scripts of 103 articles |
+|---|---|---|
+| scripts | 14,500 | 124 |
+| stable in the default installation | 11,015 (76 %) | 68 (55 %) |
+| looked up only names outside the library of the study | 196 | 2 |
+| list the library (outside the model) | 34 | 10 |
+| scripts to which the algorithm added packages (without those that list the library) | 3,255 | 44 |
+| median of packages added there (all suggested packages) | 3 (35) | 3 (93) |
+| scripts that had failed or changed and now print what the complete installation prints | 457 of 459 | 12 of 12 |
+| same output after adding all suggested packages (articles: one script differed, one could not be compared) | 3,254 of 3,255 | 42 of 44 |
+| reproducible contradictions to the certificate in the compared runs | 0 | 0 |
+
+Printed output of whole scripts, from versions 1.0 to 1.5 of this package: in 67 of 1,478 packages that suggest others (4.5 %) an example ends normally by default and prints something else than with all suggested packages, in 37 (2.5 %) without a message, mostly because the example skips code. In 8 of 103 articles the output of a replication script changes; three tables lose a column, and no other change of a result was seen in the printed lines that could be compared.
+
+## Verify the results
 ```bash
 python3.12 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-make verify
+make checksums && make verify
 ```
-Run `make checksums` on a fresh copy. `make verify` runs the unit tests, regenerates the reported values, tables and empirical plots and independently cross-checks selected estimates from individual records. It does not download software, rerun study subjects or rebuild the Lean proofs. Work in a disposable copy because verification temporarily regenerates files.
+`make verify` runs the unit tests, regenerates the evaluations, numbers, tables and plots from the records, and counts the main results again with separate code. It downloads nothing and does not repeat runs. Work in a disposable copy, since files are temporarily replaced.
 
-For byte-identical plots use the pinned dependencies. With other versions, `python experiments/verify.py --data-only` skips the plot comparison. The TikZ overview has a separate [build procedure](docs/REPRODUCING.md). See the [record guide](docs/DATA.md) for the comparison rules and limitations.
-
-## Reproduction
 | Command | What it does | Needs | Time |
 |---|---|---|---|
-| `make verify` | numbers, tables, figures from the records | Python 3.12 | 1 min |
-| `make proofs` | checks the Lean development and its axioms | [elan](https://github.com/leanprover/elan), 5 GB for Mathlib | 10 min or more |
+| `make verify` | everything that can be computed from the records | Python 3.12 | 5 min |
+| `make proofs` | checks the Lean development and its axioms | [elan](https://github.com/leanprover/elan), 10 GB for Mathlib | 10 min or more |
 | `make images` | builds the container images | Docker, Linux | 10 min or more |
-| `make sample-check` | runs 40 generated programs end to end and compares with an independent evaluator | images | 1 min |
-| `make limits-check` | runs the scripts that show known limits, and checks that they behave as recorded | images | 1 min |
-| `make cran-check` | downloads six sampled CRAN packages, repeats all their runs and certificates, compares with the records | images, network, 1 GB | 3 min |
+| `make census-check` | tests the programs of the census and the command `stable`, then repeats all steps of the census for five packages, from the download to the final verdicts | images, network, 1.5 GB | 30 min |
+| `make stable-fuzz` | tests the command with random libraries and lookups against the truth | images | 5 min |
+| `make stable-check` | repeats the experiment on stable installations for six packages, from the download | images, network, 1 GB | 10 min |
+| `make attack-check` | 43 programs that try to evade the monitor | images | 2 min |
+| `make sample-check`, `make limits-check`, `make cran-check` | checks of the earlier parts | images; the last one network | 1 to 3 min |
 
-[docs/REPRODUCING.md](docs/REPRODUCING.md) explains how to repeat the complete CRAN samples and the study of R projects, and which part cannot be repeated from this package alone.
+[docs/REPRODUCING.md](docs/REPRODUCING.md) explains how to repeat the complete census and all other experiments, and what cannot be repeated from this package alone.
 
 ## Structure
 | Path | Content |
 |---|---|
-| `src/outassure/` | the method: monitor (`record.py`), placeholders (`package.py`), containers (`sandbox.py`), dependency-aware level (`islands.py`, `runner.R`), inheritance and planning; `tracing/` runs the Python projects |
-| `proofs/` | Lean 4 development; `Theorems.lean` lists what the article reports |
-| `experiments/` | experiments and analyses: `cran/` (samples), `islands/` (dependency-aware level), `articles/` (replication scripts of published articles), `jss/` (R projects), top level (Python projects, generated programs, `verify.py`, `macros.py`, `figures.py`) |
-| `experiments/projects/` | sources, versions, licences and adapters of the Python projects; package versions of their environments |
+| `src/outassure/` | `stable.py` (the command above), the monitor (`record.py`, `package.py`, `sandbox.py`), and the older step analysis (`islands.py`, `runner.R`) |
+| `experiments/census/` | census (`ablate.R`, `compare.R`), planted faults (`inject.R`), second program (`absent.R`, `judge.R`), stable installations (`stable.py`, `superset.py`), evaluation |
+| `experiments/` | earlier experiments: `cran/`, `articles/`, `islands/`, `jss/`, `projects/` |
+| `proofs/` | Lean 4 development; `OutputAssurance/Stable.lean` holds the theorems of the article |
 | `results/` | records of all runs, including superseded and failed ones ([docs/DATA.md](docs/DATA.md)) |
 | `paper/` | generated numbers, tables and figures |
-| `docs/` | reproduction, data dictionary, protocols, changes after protocols were fixed |
-| `history/` | versions of the dependency-aware analysis evaluated in tests 1 and 2 |
-| `docker/`, `tests/` | container images; unit tests |
+| `docs/` | reproduction, records, protocols, changes after protocols were fixed |
 
 ## Limitations
-- The dependency-aware level can be wrong: its premises failed for some scripts in each of four tests, mostly because a read was missed. Use the observational level where a guarantee is needed.
-- Certificates presuppose a deterministic program that does not inspect attributes of missing files other than name, kind, size and time. Permission bits, resolved paths and sizes of directories are not reproduced; times of directories are since version 1.5.0.
-- **The dependency-aware level is unsound for R, and ordinary code can defeat it without any sign.** 20 of 22 scripts written against its rules receive a false certificate (`experiments/islands/adversarial153.py`, `make limits-check`). After a package was refused, do not trust a certificate for a step that
-  - lists loaded or attached packages, for example `sessionInfo()` as last line, or asks for registered methods;
-  - uses a formula, expression, connection or function that was stored earlier, or calls a function of the script by its name in a string;
-  - calls a function that a missing package would have masked, if the package was attached by a variable, as in `for (p in pkgs) library(p, character.only = TRUE)`;
-  - depends on options, on a state inside a package, on a present package that is attached only in the complete environment, or on S4 methods of the missing package;
-  - prints an object of a class that the script never shows, reads a mutable object under another name, or follows a step that ends the interpreter in the complete environment only (`results/audit149/boundary.json`).
-
-  The list is not complete. The CRAN samples contain no certified step that lists loaded packages, so their error rates do not cover such code; in the replication scripts all four incorrect certificates are of this kind.
-- The dependency-aware level was tested on documentation examples and replication scripts and for missing packages only, not for missing data files. Whether its certificates help people who take over software was not studied.
-- For 51 of the 1,478 CRAN packages the complete environment lacks a suggested or required package that could not be installed; "complete" means as complete as the installation.
-- A step on which the analysis abstains can have printed output in the complete environment even if it prints nothing here.
-- A program that prints the resolved path of a missing package prints another path without a refusal, because placeholders are mounted in another directory. Do not mount a project below the system directories listed as `BASE_IMAGE` in `src/outassure/record.py`: refusals there are ignored.
-- The step runner inspects variables and thereby forces delayed values, which can change later output. No effect was found on 925 scripts, but a constructed script does change (`results/audit152/delayed.json`). Certificates concern executions under this runner.
-- `experiments/islands/island_study.py` records file calls only if the trace shows an absolute path or the working directory. Calls such as `unlink` and `rename` with a relative path are missed, so a step that depends on them can be certified wrongly. With calls that have a relative path recorded, 1 step in 926 scripts changes its status; its output was equal. The recorder is left as it was in the three tests, so that they can be repeated.
-- Output that child processes or compiled code write directly is not captured by the step runner.
-- This is the software of a study. There is no command for arbitrary scripts; `experiments/islands/island_study.py` shows how a script is run, classified and judged.
-- The proofs cover the definitions, not this code.
-- Linux only. Run as an ordinary user: `root` ignores permission bits, which disables placeholders.
+- The census covers what examples call. Questions that a package asks while it is loaded, and effects that show only in files or pictures, are not tested. One optional package is removed at a time.
+- Hiding a package from a running process is imperfect: traces of it can remain if it was loaded before. Unconfirmed findings are marked in `results/census/final.json` and do not count.
+- `outassure.stable` is a prototype. Three reviews found false certificates of earlier versions, which compared the text of paths. The present one reconstructs after the run where every path led, and abstains in doubt; `make stable-fuzz` tests it with random libraries and lookups. It does not notice a script that reads the size, link count or time of the library directory, since R does this itself when it starts, nor what other running programs tell the script, nor packages that are damaged in other ways than lacking a readable `DESCRIPTION` or `Meta/package.rds`. Use it as a diagnostic, not as a guarantee. It says nothing about other versions of installed packages, data, time, random numbers or the network.
+- The proofs cover the model, not R, the operating system or this code.
+- **The older dependency-aware level is unsound for R.** It issued false certificates in each of four tests, and ordinary code can defeat it. It is kept as a record; use `outassure.stable`.
+- The older observational level needs a list of the files of the complete installation, and placeholders do not reproduce permission bits, allocated blocks and resolved paths.
+- Linux only. Run as an ordinary user.
 
 ## Citation and licence
-See [CITATION.cff](CITATION.cff). Archive: https://doi.org/10.5281/zenodo.25579604. The code, proofs and records are released under the [MIT licence](LICENSE). Third-party software is not included; see [THIRD_PARTY.md](THIRD_PARTY.md) for its licences and for excerpts of its output in the records.
+See [CITATION.cff](CITATION.cff). Archive: https://doi.org/10.5281/zenodo.25579604. Code, proofs and records are released under the [MIT licence](LICENSE). Third-party software is not included; see [THIRD_PARTY.md](THIRD_PARTY.md) for its licences and for excerpts of its output in the records.

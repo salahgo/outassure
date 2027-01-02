@@ -26,3 +26,11 @@ import OutputAssurance
 #print axioms OutputAssurance.Model.adaptive
 #print axioms OutputAssurance.Model.absorbing
 #print axioms OutputAssurance.Model.recovery
+#print axioms OutputAssurance.Model.open_prefix
+#print axioms OutputAssurance.Model.stable_output
+#print axioms OutputAssurance.Model.asked_mem
+#print axioms OutputAssurance.Model.grow_least
+#print axioms OutputAssurance.Model.grow_stops
+#print axioms OutputAssurance.Model.least_output
+#print axioms OutputAssurance.Model.open_tight
+#print axioms OutputAssurance.Model.open_tight_all

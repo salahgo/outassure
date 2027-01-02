@@ -1,0 +1,943 @@
+[
+ {
+  "package": "disprofas",
+  "topic": "dip3",
+  "status": "ok",
+  "fewer_lines": 5,
+  "lost": 5,
+  "lost_sample": [
+   "'data.frame':\t24 obs. of  4 variables:",
+   " $ Group      : Factor w/ 2 levels \"REF\",\"TEST\": 1 1 1 1 1 1 1 1 1 1 ...",
+   " $ Diss_15_min: num  49 15 56 57 6 62 23 11 9 42 ..."
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018T2EQ\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "disprofas",
+  "topic": "dip4",
+  "status": "ok",
+  "fewer_lines": 5,
+  "lost": 4,
+  "lost_sample": [
+   " $ Diss_10_min: num  30 10 32 50 16 17 47 37 41 42 ...",
+   " $ Diss_20_min: num  76 59 77 90 64 77 87 83 82 78 ...",
+   " $ Diss_30_min: num  97 96 97 98 95 96 98 98 98 98 ..."
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018T2EQ\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "confintROB",
+  "topic": "confintROB",
+  "status": "ok",
+  "fewer_lines": 6,
+  "lost": 6,
+  "lost_sample": [
+   "                 2.5 %    97.5 %",
+   "(Intercept) 236.885557 265.73145",
+   "Days          7.863845  12.12299"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018robustlmm\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "slim",
+  "topic": "slim",
+  "status": "ok",
+  "fewer_lines": 23,
+  "lost": 11,
+  "lost_sample": [
+   "slim(formula = renalfn ~ 1 + group + month, data = dialysis, ",
+   "    covariance = lmer_fit)",
+   "(Intercept)  39.2078     5.5124   7.113 1.14e-12 ***"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018lme4\u2019"
+   ],
+   [
+    "stderr",
+    "  there is no package called \u2018jmcm\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "cvar",
+  "topic": "VaR",
+  "status": "ok",
+  "fewer_lines": 34,
+  "lost": 34,
+  "lost_sample": [
+   ">     data(edhec, package = \"PerformanceAnalytics\")",
+   ">     mu <- apply(edhec, 2, mean)",
+   ">     sigma2 <- apply(edhec, 2, var)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "FastKM",
+  "topic": "KITkernel",
+  "status": "ok",
+  "fewer_lines": 21,
+  "lost": 14,
+  "lost_sample": [
+   "Continuous trait analysis.",
+   "Running SKAT.",
+   "$propA"
+  ],
+  "notice": []
+ },
+ {
+  "package": "FastKM",
+  "topic": "KITdesign",
+  "status": "ok",
+  "fewer_lines": 21,
+  "lost": 14,
+  "lost_sample": [
+   "Continuous trait analysis.",
+   "Running SKAT.",
+   "$propA"
+  ],
+  "notice": []
+ },
+ {
+  "package": "queuecomputer",
+  "topic": "queue_step",
+  "status": "ok",
+  "fewer_lines": 4,
+  "lost": 2,
+  "lost_sample": [
+   "[[1]]",
+   "[[1]]"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  ggplot2 package required for this function"
+   ]
+  ]
+ },
+ {
+  "package": "rockchalk",
+  "topic": "waldt",
+  "status": "ok",
+  "fewer_lines": 10,
+  "lost": 7,
+  "lost_sample": [
+   "Linear hypothesis test:",
+   "x1 - x2 = 0",
+   "Model 1: restricted model"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018car\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "sfdep",
+  "topic": "as_spacetime",
+  "status": "ok",
+  "fewer_lines": 1688,
+  "lost": 1688,
+  "lost_sample": [
+   "Reading layer `bos-ecometric' from data source ",
+   "  `/tk/all/sfdep/extdata/bos-ecometric.geojson' using driver `GeoJSON'",
+   "Simple feature collection with 168 features and 1 field"
+  ],
+  "notice": []
+ },
+ {
+  "package": "sfdep",
+  "topic": "is_spacetime_cube",
+  "status": "ok",
+  "fewer_lines": 8,
+  "lost": 8,
+  "lost_sample": [
+   "Reading layer `bos-ecometric' from data source ",
+   "  `/tk/all/sfdep/extdata/bos-ecometric.geojson' using driver `GeoJSON'",
+   "Simple feature collection with 168 features and 1 field"
+  ],
+  "notice": []
+ },
+ {
+  "package": "sfdep",
+  "topic": "local_jc_uni",
+  "status": "ok",
+  "fewer_lines": 19,
+  "lost": 19,
+  "lost_sample": [
+   "Simple feature collection with 85 features and 5 fields",
+   "Geometry type: MULTIPOLYGON",
+   "Dimension:     XY"
+  ],
+  "notice": []
+ },
+ {
+  "package": "edina",
+  "topic": "edina",
+  "status": "ok",
+  "fewer_lines": 31,
+  "lost": 28,
+  "lost_sample": [
+   "The EDINA model for items_dina with K = 2 ",
+   "The model fit is as follows:",
+   " k      bic      dic heuristic"
+  ],
+  "notice": []
+ },
+ {
+  "package": "etm",
+  "topic": "closPseudo",
+  "status": "ok",
+  "fewer_lines": -1,
+  "lost": 0,
+  "lost_sample": [],
+  "notice": [
+   [
+    "stdout",
+    "[1] \"This example requires the kmi package\""
+   ]
+  ]
+ },
+ {
+  "package": "checkglobals",
+  "topic": "check_source",
+  "status": "ok",
+  "fewer_lines": -14,
+  "lost": 28,
+  "lost_sample": [
+   "  \u2514\u2500 is.unit    functions1.R#35",
+   "  \u251c\u2500 getMethod  functions1.R#66",
+   "  \u251c\u2500 setGeneric functions1.R#48"
+  ],
+  "notice": []
+ },
+ {
+  "package": "checkglobals",
+  "topic": "print.checkglobalsi",
+  "status": "ok",
+  "fewer_lines": -8,
+  "lost": 16,
+  "lost_sample": [
+   "  \u2514\u2500 is.unit         functions1.R#35",
+   "  \u251c\u2500 getMethod       functions1.R#67",
+   "  \u251c\u2500 setGeneric      functions1.R#48"
+  ],
+  "notice": [
+   [
+    "stdout",
+    "! Packages required but not installed: pkgA"
+   ],
+   [
+    "stdout",
+    " ! Packages required but not installed: R6"
+   ]
+  ]
+ },
+ {
+  "package": "checkglobals",
+  "topic": "print.checkglobals",
+  "status": "ok",
+  "fewer_lines": -18,
+  "lost": 16,
+  "lost_sample": [
+   "  \u2514\u2500 is.unit         functions1.R#35",
+   "  \u251c\u2500 getMethod       functions1.R#67",
+   "  \u251c\u2500 setGeneric      functions1.R#48"
+  ],
+  "notice": []
+ },
+ {
+  "package": "checkglobals",
+  "topic": "print.checkglobalsg",
+  "status": "ok",
+  "fewer_lines": -6,
+  "lost": 0,
+  "lost_sample": [],
+  "notice": []
+ },
+ {
+  "package": "checkglobals",
+  "topic": "check_pkg",
+  "status": "ok",
+  "fewer_lines": -6,
+  "lost": 14,
+  "lost_sample": [
+   "  \u2514\u2500 is.unit         functions1.R#35",
+   "  \u251c\u2500 getMethod       functions1.R#67",
+   "  \u251c\u2500 setGeneric      functions1.R#48"
+  ],
+  "notice": [
+   [
+    "stdout",
+    "! Packages required but not installed: pkgA"
+   ],
+   [
+    "stdout",
+    " ! Packages required but not installed: R6"
+   ]
+  ]
+ },
+ {
+  "package": "checkglobals",
+  "topic": "checkglobals",
+  "status": "ok",
+  "fewer_lines": -20,
+  "lost": 42,
+  "lost_sample": [
+   "  \u2514\u2500 is.unit    functions1.R#35",
+   "  \u251c\u2500 getMethod  functions1.R#66",
+   "  \u251c\u2500 setGeneric functions1.R#48"
+  ],
+  "notice": [
+   [
+    "stdout",
+    "! Packages required but not installed: pkgA"
+   ],
+   [
+    "stdout",
+    " ! Packages required but not installed: R6"
+   ]
+  ]
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_continuous_ci.survey.design",
+  "status": "ok",
+  "fewer_lines": 16,
+  "lost": 16,
+  "lost_sample": [
+   "> data(api, package = \"survey\")",
+   "> dclus1 <- survey::svydesign(id = ~dnum, weights = ~pw, data = apiclus1, fpc = ~fpc)",
+   "> ard_continuous_ci(dclus1, variables = api00)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_categorical_ci",
+  "status": "ok",
+  "fewer_lines": 43,
+  "lost": 43,
+  "lost_sample": [
+   "> ard_categorical_ci(mtcars, variables = c(vs, am), method = \"wilson\")",
+   "   variable variable_level   context   stat_name stat_label      stat",
+   "1        vs              1 proporti\u2026           N          N        32"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_stats_aov",
+  "status": "ok",
+  "fewer_lines": 7,
+  "lost": 7,
+  "lost_sample": [
+   "> ard_stats_aov(AGE ~ ARM, data = cards::ADSL)",
+   "  variable   context stat_name stat_label   stat fmt_fn",
+   "1      ARM stats_aov     sumsq  Sum of S\u2026 71.386      1"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_stats_prop_test",
+  "status": "ok",
+  "fewer_lines": 16,
+  "lost": 16,
+  "lost_sample": [
+   "> mtcars |>",
+   "+   ard_stats_prop_test(by = vs, variables = am)",
+   "   group1 variable   context   stat_name stat_label      stat"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "construction_helpers",
+  "status": "ok",
+  "fewer_lines": 28,
+  "lost": 28,
+  "lost_sample": [
+   "> construct_model(",
+   "+   data = mtcars,",
+   "+   formula = am ~ mpg + (1 | vs),"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_survival_survdiff",
+  "status": "ok",
+  "fewer_lines": 8,
+  "lost": 8,
+  "lost_sample": [
+   "> library(survival)",
+   "> library(ggsurvfit)",
+   "> ard_survival_survdiff(Surv_CNSR(AVAL, CNSR) ~ TRTA, data = cards::ADTTE)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_regression_basic",
+  "status": "ok",
+  "fewer_lines": 15,
+  "lost": 15,
+  "lost_sample": [
+   "> lm(AGE ~ ARM, data = cards::ADSL) |>",
+   "+   ard_regression_basic()",
+   "   variable variable_level   context stat_name stat_label   stat"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_stats_anova",
+  "status": "ok",
+  "fewer_lines": 58,
+  "lost": 58,
+  "lost_sample": [
+   "> anova(",
+   "+   lm(mpg ~ am, mtcars),",
+   "+   lm(mpg ~ am + hp, mtcars)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_stats_fisher_test",
+  "status": "ok",
+  "fewer_lines": 15,
+  "lost": 15,
+  "lost_sample": [
+   "> cards::ADSL[1:30, ] |>",
+   "+   ard_stats_fisher_test(by = \"ARM\", variables = \"AGEGR1\")",
+   "   group1 variable   context        stat_name stat_label        stat"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_stats_wilcox_test_onesample",
+  "status": "ok",
+  "fewer_lines": 13,
+  "lost": 13,
+  "lost_sample": [
+   "> cards::ADSL |>",
+   "+   ard_stats_wilcox_test_onesample(by = ARM, variables = AGE)",
+   "   group1 group1_level variable   stat_name stat_label      stat"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_emmeans_mean_difference",
+  "status": "ok",
+  "fewer_lines": 30,
+  "lost": 30,
+  "lost_sample": [
+   "> ard_emmeans_mean_difference(",
+   "+   data = mtcars,",
+   "+   formula = mpg ~ am + cyl,"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_regression",
+  "status": "ok",
+  "fewer_lines": 13,
+  "lost": 13,
+  "lost_sample": [
+   "> lm(AGE ~ ARM, data = cards::ADSL) |>",
+   "+   ard_regression(add_estimate_to_reference_rows = TRUE)",
+   "   variable variable_level   context      stat_name stat_label      stat"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_dichotomous.survey.design",
+  "status": "ok",
+  "fewer_lines": 13,
+  "lost": 13,
+  "lost_sample": [
+   "> survey::svydesign(ids = ~1, data = mtcars, weights = ~1) |>",
+   "+   ard_dichotomous(by = vs, variables = c(cyl, am), value = list(cyl = 4))",
+   "   group1 group1_level variable variable_level    stat_name stat_label  stat"
+  ],
+  "notice": []
+ },
+ {
+  "package": "cardx",
+  "topic": "ard_stats_mood_test",
+  "status": "ok",
+  "fewer_lines": 7,
+  "lost": 7,
+  "lost_sample": [
+   "> cards::ADSL |>",
+   "+   ard_stats_mood_test(by = \"SEX\", variables = \"AGE\")",
+   "  group1 variable   context   stat_name stat_label      stat"
+  ],
+  "notice": []
+ },
+ {
+  "package": "UBL",
+  "topic": "TomekClassif",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 1,
+  "lost_sample": [
+   "[1]   7  35  75  95 165 180"
+  ],
+  "notice": []
+ },
+ {
+  "package": "bbotk",
+  "topic": "mlr_optimizers_gensa",
+  "status": "ok",
+  "fewer_lines": 58,
+  "lost": 58,
+  "lost_sample": [
+   "INFO  [20:26:25.384] [bbotk] Starting to optimize 1 parameter(s) with '<OptimizerBatchGenSA>' and '<TerminatorEvals> [n_evals=10, k=0]'",
+   "INFO  [20:26:25.412] [bbotk] Evaluating 1 configuration(s)",
+   "INFO  [20:26:25.424] [bbotk] Result of batch 1:"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018GenSA\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "bbotk",
+  "topic": "mlr_optimizers_cmaes",
+  "status": "ok",
+  "fewer_lines": 58,
+  "lost": 58,
+  "lost_sample": [
+   "INFO  [20:26:25.446] [bbotk] Starting to optimize 2 parameter(s) with '<OptimizerBatchCmaes>' and '<TerminatorEvals> [n_evals=10, k=0]'",
+   "INFO  [20:26:25.491] [bbotk] Evaluating 1 configuration(s)",
+   "INFO  [20:26:25.502] [bbotk] Result of batch 1:"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018adagio\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_ci",
+  "status": "ok",
+  "fewer_lines": 978,
+  "lost": 870,
+  "lost_sample": [
+   "> trial |>",
+   "+   tbl_summary(",
+   "+     missing = \"no\","
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_vif",
+  "status": "ok",
+  "fewer_lines": 1013,
+  "lost": 905,
+  "lost_sample": [
+   "> lm(age ~ grade + marker, trial) |>",
+   "+   tbl_regression() |>",
+   "+   add_vif()"
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_q",
+  "status": "ok",
+  "fewer_lines": 537,
+  "lost": 483,
+  "lost_sample": [
+   "> add_q_ex1 <-",
+   "+   trial |>",
+   "+   tbl_summary(by = trt, include = c(trt, age, grade, response)) |>"
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_significance_stars",
+  "status": "ok",
+  "fewer_lines": 1975,
+  "lost": 1759,
+  "lost_sample": [
+   "> tbl <-",
+   "+   lm(time ~ ph.ecog + sex, survival::lung) |>",
+   "+   tbl_regression(label = list(ph.ecog = \"ECOG Score\", sex = \"Sex\"))"
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_nevent_regression",
+  "status": "ok",
+  "fewer_lines": 1019,
+  "lost": 911,
+  "lost_sample": [
+   "> trial |>",
+   "+   select(response, trt, grade) |>",
+   "+   tbl_uvregression("
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_n_summary",
+  "status": "ok",
+  "fewer_lines": 1011,
+  "lost": 903,
+  "lost_sample": [
+   "> trial |>",
+   "+   tbl_summary(by = trt, include = c(trt, age, grade, response)) |>",
+   "+   add_n()"
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_p.tbl_continuous",
+  "status": "ok",
+  "fewer_lines": 492,
+  "lost": 438,
+  "lost_sample": [
+   "> trial |>",
+   "+   tbl_continuous(variable = age, by = trt, include = grade) |>",
+   "+   add_p()"
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_p.tbl_cross",
+  "status": "ok",
+  "fewer_lines": 8,
+  "lost": 65,
+  "lost_sample": [
+   "      <th class=\"gt_col_heading gt_columns_bottom_border gt_center\" rowspan=\"2\" colspan=\"1\" scope=\"col\" id=\"p.value\"><span class='gt_from_md'>p-value</span><span class=\"gt_footnote_marks\" style=\"white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;\"><sup>1</sup></span></th>",
+   "<td headers=\"p.value\" class=\"gt_row gt_center\">0.9</td></tr>",
+   "  <tfoot class=\"gt_footnotes\">"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "\u2716 For variable `stage` (`trt`) and \"p.value\" statistic: The package \"cardx\" (>="
+   ],
+   [
+    "stderr",
+    "\u2716 For variable `stage` (`trt`) and \"p.value\" statistic: The package \"cardx\" (>="
+   ]
+  ]
+ },
+ {
+  "package": "gtsummary",
+  "topic": "as_hux_table",
+  "status": "ok",
+  "fewer_lines": 18,
+  "lost": 17,
+  "lost_sample": [
+   "> trial |>",
+   "+   tbl_summary(by = trt, include = c(age, grade)) |>",
+   "+   add_p() |>"
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_global_p",
+  "status": "ok",
+  "fewer_lines": 1009,
+  "lost": 901,
+  "lost_sample": [
+   "> lm(marker ~ age + grade, trial) |>",
+   "+   tbl_regression() |>",
+   "+   add_global_p()"
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "as_flex_table",
+  "status": "ok",
+  "fewer_lines": 16,
+  "lost": 16,
+  "lost_sample": [
+   "> trial |>",
+   "+   select(trt, age, grade) |>",
+   "+   tbl_summary(by = trt) |>"
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_nevent.tbl_survfit",
+  "status": "ok",
+  "fewer_lines": 493,
+  "lost": 438,
+  "lost_sample": [
+   "> library(survival)",
+   "> fit1 <- survfit(Surv(ttdeath, death) ~ 1, trial)",
+   "> fit2 <- survfit(Surv(ttdeath, death) ~ trt, trial)"
+  ],
+  "notice": []
+ },
+ {
+  "package": "gtsummary",
+  "topic": "add_p.tbl_survfit",
+  "status": "ok",
+  "fewer_lines": 1006,
+  "lost": 898,
+  "lost_sample": [
+   "> library(survival)",
+   "> gts_survfit <-",
+   "+   list("
+  ],
+  "notice": []
+ },
+ {
+  "package": "raster",
+  "topic": "projection",
+  "status": "ok",
+  "fewer_lines": 59,
+  "lost": 20,
+  "lost_sample": [
+   "Deprecated Proj.4 representation: +proj=longlat +datum=WGS84 +no_defs ",
+   "WKT2 2019 representation:",
+   "GEOGCRS[\"unknown\","
+  ],
+  "notice": []
+ },
+ {
+  "package": "SpaDES.core",
+  "topic": "moduleVersion",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 0,
+  "lost_sample": [],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "as_draws_matrix.projection",
+  "status": "ok",
+  "fewer_lines": 58,
+  "lost": 56,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "summary.vsel",
+  "status": "ok",
+  "fewer_lines": 43,
+  "lost": 39,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "as.matrix.projection",
+  "status": "ok",
+  "fewer_lines": 82,
+  "lost": 81,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "plot.cv_proportions",
+  "status": "ok",
+  "fewer_lines": 40,
+  "lost": 39,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "project",
+  "status": "ok",
+  "fewer_lines": 74,
+  "lost": 72,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "plot.vsel",
+  "status": "ok",
+  "fewer_lines": 20,
+  "lost": 20,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "performances",
+  "status": "ok",
+  "fewer_lines": 33,
+  "lost": 31,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "pred-projection",
+  "status": "ok",
+  "fewer_lines": 62,
+  "lost": 61,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "suggest_size",
+  "status": "ok",
+  "fewer_lines": 21,
+  "lost": 21,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "refmodel-init-get",
+  "status": "ok",
+  "fewer_lines": 40,
+  "lost": 40,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "force_search_terms",
+  "status": "ok",
+  "fewer_lines": 28,
+  "lost": 28,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "predictor_terms",
+  "status": "ok",
+  "fewer_lines": 38,
+  "lost": 37,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "run_cvfun",
+  "status": "ok",
+  "fewer_lines": 83,
+  "lost": 81,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "varsel",
+  "status": "ok",
+  "fewer_lines": 19,
+  "lost": 19,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ },
+ {
+  "package": "projpred",
+  "topic": "cv_varsel",
+  "status": "ok",
+  "fewer_lines": 29,
+  "lost": 28,
+  "lost_sample": [
+   "> dat_gauss <- data.frame(y = df_gaussian$y, df_gaussian$x)",
+   "> # The `stanreg` fit which will be used as the reference model (with small",
+   "> # values for `chains` and `iter`, but only for technical reasons in this"
+  ],
+  "notice": []
+ }
+]

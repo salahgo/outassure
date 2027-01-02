@@ -8,7 +8,7 @@ import time
 import uuid
 from pathlib import Path
 
-from .record import STRACE, Trace, concerns_package, parse
+from .record import BASE_IMAGE, STRACE, Trace, concerns_package, parse_file
 
 SRC = str(Path(__file__).resolve().parents[1])
 STATE = "/tk/state"
@@ -19,6 +19,9 @@ IMAGE = "outassure/base:1"
 def container(mounts: list[tuple[str, str, str]], name: str, env: dict, image: str = IMAGE, gpu: str = "",
               cwd: str = STATE) -> list[str]:
     """``docker run`` prefix: no network, no capabilities, unprivileged user; mounts are (host, inside, "ro"|"rw")."""
+    for _, inside, _ in mounts:
+        if (inside.rstrip("/") + "/").startswith(BASE_IMAGE):
+            raise ValueError(f"{inside}: refusals below {BASE_IMAGE} are ignored, nothing may be mounted there")
     a = ["docker", "run", "--rm", "--name", name, "--network", "none", "--cap-drop", "ALL", "--shm-size", "4g",
          "--security-opt", "no-new-privileges", "-u", f"{os.getuid()}:{os.getgid()}", "--tmpfs", "/tmp:exec", "-w", cwd]
     if gpu:
@@ -57,11 +60,7 @@ def run(job: dict, mounts, python: str, out_dir: str | Path, env: dict, timeout:
         d = json.loads((out / "result.json").read_text())
         r = {"status": d["status"], "outputs": d["outputs"], "error": d["error"]}
     r["wall_s"] = wall
-    tr = Trace()
-    if trace and (out / "strace.txt").exists():
-        with open(out / "strace.txt", errors="surrogateescape") as f:
-            tr = parse(f, STATE)
-        (out / "strace.txt").unlink()
+    tr = parse_file(out / "strace.txt", STATE) if trace else Trace()
     r["trace"] = tr
     return r
 
@@ -73,4 +72,4 @@ def flagged(tr: Trace) -> list[str]:
     counts wherever it occurs, except in the read-only base image, which cannot refer to the package (D140 A5).
     """
     f = sorted(p for p in tr.denied if concerns_package(p))
-    return f + (["<unresolved relative path>"] if tr.unresolved else [])
+    return f + (["<unresolved relative path>"] if tr.unresolved else []) + (["<empty trace>"] if tr.calls == 0 else [])

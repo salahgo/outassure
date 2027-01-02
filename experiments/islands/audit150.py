@@ -24,7 +24,8 @@ def kind(r):
     if len(out) == len(ref):
         _, st = cran.stable(P, r["topic"], cran.REPS + cran.MORE)
         d = [i for i in (st if st is not None else range(len(ref))) if ref[i] != out[i]]
-        k = "numbers" if all(NUM.sub("#", ref[i]) == NUM.sub("#", out[i]) for i in d) else "text"
+        bare = lambda l: " ".join(NUM.sub("#", l).split())  # the width of a column follows its numbers (D164)  # noqa: E731
+        k = "numbers" if all(bare(ref[i]) == bare(out[i]) for i in d) else "text"
         t = k == "numbers" and all(re.search(r"(?i)time taken|elapsed", ref[i]) for i in d)  # rule corrected after the first run, see D150
         return "elapsed time" if t else k
     it = iter(ref)

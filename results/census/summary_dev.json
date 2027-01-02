@@ -1,0 +1,160 @@
+{
+ "packages": 400,
+ "status": {
+  "ok": 392,
+  "not loadable": 8
+ },
+ "with_example": 357,
+ "examples": {
+  "ok": 2986,
+  "error": 91,
+  "time limit": 19
+ },
+ "expressions_tested": 221,
+ "lost": 0,
+ "script_asks": 100,
+ "first_party": {
+  "units": 64,
+  "tested": 62,
+  "functions": 43,
+  "packages_tested": 22,
+  "outcomes": {
+   "silent content": 13,
+   "same": 14,
+   "error": 31,
+   "printed only": 1,
+   "announced content": 3
+  },
+  "silent_purpose": {
+   "result": 6,
+   "graphic": 7
+  },
+  "silent_result_kind": {
+   "lost": 5,
+   "number": 1
+  },
+  "silent_result_units": 6,
+  "silent_result_packages": 4,
+  "silent_result_share": [
+   1.12,
+   0.31,
+   2.84
+  ],
+  "silent_result_functions": 5,
+  "silent_any_packages": 5,
+  "silent_any_share": [
+   1.4,
+   0.46,
+   3.24
+  ],
+  "silent_of_tested_units": [
+   9.68,
+   3.63,
+   19.88
+  ],
+  "large_number": 1,
+  "median_rel": 1e+300,
+  "without_known": [
+   0.84,
+   0.17,
+   2.44
+  ],
+  "optional_top": [
+   [
+    "ggplot2",
+    2
+   ],
+   [
+    "WeightedROC",
+    1
+   ],
+   [
+    "numDeriv",
+    1
+   ],
+   [
+    "optimx",
+    1
+   ],
+   [
+    "fivethirtyeight",
+    1
+   ]
+  ],
+  "asker_top": [
+   [
+    "power.transform",
+    2
+   ],
+   [
+    "statespacer",
+    2
+   ],
+   [
+    "tmle",
+    1
+   ],
+   [
+    "coursekata",
+    1
+   ]
+  ]
+ },
+ "inherited": {
+  "units": 41,
+  "tested": 40,
+  "functions": 33,
+  "packages_tested": 20,
+  "outcomes": {
+   "same": 20,
+   "error": 8,
+   "announced content": 4,
+   "silent content": 8
+  },
+  "silent_purpose": {
+   "result": 7,
+   "graphic": 1
+  },
+  "silent_result_kind": {
+   "words": 7
+  },
+  "silent_result_units": 7,
+  "silent_result_packages": 1,
+  "silent_result_share": [
+   0.28,
+   0.01,
+   1.55
+  ],
+  "silent_result_functions": 7,
+  "silent_any_packages": 2,
+  "silent_any_share": [
+   0.56,
+   0.07,
+   2.01
+  ],
+  "silent_of_tested_units": [
+   17.5,
+   7.34,
+   32.78
+  ],
+  "large_number": 0,
+  "median_rel": 0,
+  "without_known": [
+   0.28,
+   0.01,
+   1.56
+  ],
+  "optional_top": [
+   [
+    "sf",
+    7
+   ]
+  ],
+  "asker_top": [
+   [
+    "sp",
+    7
+   ]
+  ]
+ }
+}

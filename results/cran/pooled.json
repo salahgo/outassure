@@ -82,7 +82,7 @@
    "flagged": 387,
    "prefix_judged": 387,
    "prefix_wrong": 0,
-   "no_notice": 6
+   "no_notice": 7
   }
  ],
  "total": {
@@ -104,15 +104,15 @@
   "flagged": 1503,
   "prefix_judged": 1503,
   "prefix_wrong": 0,
-  "no_notice": 36
+  "no_notice": 37
  },
  "incomplete_ci": [
   0.03530114755607284,
   0.05721470409693761
  ],
  "no_notice_ci": [
-  0.017116475730231475,
-  0.033562386353303435
+  0.017685973298999517,
+  0.03434195098497942
  ],
  "islands": {
   "dev": {

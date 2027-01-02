@@ -1,0 +1,378 @@
+{
+ "packages": 20404,
+ "status": {
+  "ok": 19864,
+  "not loadable": 539,
+  "killed": 1
+ },
+ "with_example": 18213,
+ "examples": {
+  "ok": 150925,
+  "error": 3271,
+  "time limit": 1189,
+  "broken": 168
+ },
+ "expressions_tested": 13773,
+ "lost": 168,
+ "script_asks": 5889,
+ "first_party": {
+  "units": 3832,
+  "tested": 3405,
+  "functions": 2442,
+  "packages_tested": 1040,
+  "outcomes": {
+   "error": 1988,
+   "same": 823,
+   "silent content": 241,
+   "announced content": 219,
+   "printed only": 42,
+   "cosmetic (message)": 3,
+   "cosmetic": 51,
+   "opaque": 25,
+   "printed only (message)": 12,
+   "negligible": 1
+  },
+  "silent_purpose": {
+   "graphic": 25,
+   "availability": 107,
+   "result": 98,
+   "random stream": 11
+  },
+  "silent_result_kind": {
+   "lost": 53,
+   "number": 19,
+   "words": 19,
+   "kind": 6,
+   "sign": 1
+  },
+  "silent_result_units": 98,
+  "silent_result_packages": 62,
+  "silent_result_share": [
+   0.34,
+   0.26,
+   0.44
+  ],
+  "silent_result_functions": 82,
+  "silent_any_packages": 103,
+  "silent_any_share": [
+   0.57,
+   0.46,
+   0.69
+  ],
+  "silent_of_tested_units": [
+   2.88,
+   2.34,
+   3.5
+  ],
+  "large_number": 13,
+  "median_rel": 0.0454545,
+  "without_known": [
+   0.3,
+   0.23,
+   0.39
+  ],
+  "optional_top": [
+   [
+    "sf",
+    5
+   ],
+   [
+    "sjlabelled",
+    4
+   ],
+   [
+    "gsl",
+    4
+   ],
+   [
+    "pillar",
+    3
+   ],
+   [
+    "survey",
+    3
+   ],
+   [
+    "lme4",
+    2
+   ],
+   [
+    "ggplot2",
+    2
+   ],
+   [
+    "lmerTest",
+    2
+   ],
+   [
+    "DescTools",
+    2
+   ],
+   [
+    "runjags",
+    2
+   ],
+   [
+    "whoami",
+    2
+   ],
+   [
+    "data.table",
+    2
+   ],
+   [
+    "MBESS",
+    2
+   ],
+   [
+    "Rsymphony",
+    2
+   ],
+   [
+    "parallelDist",
+    2
+   ]
+  ],
+  "asker_top": [
+   [
+    "cardx",
+    12
+   ],
+   [
+    "ggeffects",
+    7
+   ],
+   [
+    "optimx",
+    3
+   ],
+   [
+    "sp",
+    3
+   ],
+   [
+    "bsnsing",
+    3
+   ],
+   [
+    "dplR",
+    2
+   ],
+   [
+    "stacks",
+    2
+   ],
+   [
+    "MUS",
+    2
+   ],
+   [
+    "blavaan",
+    2
+   ],
+   [
+    "osdatahub",
+    2
+   ],
+   [
+    "dataverifyr",
+    2
+   ],
+   [
+    "papaja",
+    2
+   ],
+   [
+    "oppr",
+    2
+   ],
+   [
+    "datetimeoffset",
+    2
+   ],
+   [
+    "DataVisualizations",
+    2
+   ]
+  ]
+ },
+ "inherited": {
+  "units": 3642,
+  "tested": 3431,
+  "functions": 2627,
+  "packages_tested": 1219,
+  "outcomes": {
+   "error": 569,
+   "same": 2266,
+   "silent content": 329,
+   "opaque": 49,
+   "announced content": 101,
+   "printed only (message)": 7,
+   "cosmetic": 76,
+   "printed only": 30,
+   "cosmetic (message)": 4
+  },
+  "silent_purpose": {
+   "graphic": 78,
+   "random stream": 1,
+   "result": 227,
+   "availability": 23
+  },
+  "silent_result_kind": {
+   "lost": 81,
+   "words": 119,
+   "number": 22,
+   "kind": 5
+  },
+  "silent_result_units": 227,
+  "silent_result_packages": 89,
+  "silent_result_share": [
+   0.49,
+   0.39,
+   0.6
+  ],
+  "silent_result_functions": 168,
+  "silent_any_packages": 130,
+  "silent_any_share": [
+   0.71,
+   0.6,
+   0.85
+  ],
+  "silent_of_tested_units": [
+   6.62,
+   5.81,
+   7.5
+  ],
+  "large_number": 20,
+  "median_rel": 0.3541665,
+  "without_known": [
+   0.45,
+   0.35,
+   0.55
+  ],
+  "optional_top": [
+   [
+    "sf",
+    98
+   ],
+   [
+    "units",
+    18
+   ],
+   [
+    "dplyr",
+    17
+   ],
+   [
+    "generics",
+    17
+   ],
+   [
+    "tidyselect",
+    16
+   ],
+   [
+    "fftwtools",
+    7
+   ],
+   [
+    "bit64",
+    6
+   ],
+   [
+    "poorman",
+    5
+   ],
+   [
+    "progressr",
+    4
+   ],
+   [
+    "lmtest",
+    3
+   ],
+   [
+    "parallelDist",
+    3
+   ],
+   [
+    "dbscan",
+    2
+   ],
+   [
+    "numDeriv",
+    2
+   ],
+   [
+    "haven",
+    2
+   ],
+   [
+    "igraph",
+    2
+   ]
+  ],
+  "asker_top": [
+   [
+    "sp",
+    97
+   ],
+   [
+    "rxode2",
+    69
+   ],
+   [
+    "spatstat.geom",
+    7
+   ],
+   [
+    "data.table",
+    6
+   ],
+   [
+    "spdep",
+    5
+   ],
+   [
+    "datawizard",
+    5
+   ],
+   [
+    "foreach",
+    5
+   ],
+   [
+    "lme4",
+    4
+   ],
+   [
+    "sjlabelled",
+    4
+   ],
+   [
+    "bbotk",
+    3
+   ],
+   [
+    "modelsummary",
+    3
+   ],
+   [
+    "DataVisualizations",
+    3
+   ],
+   [
+    "mlr3misc",
+    2
+   ],
+   [
+    "prismatic",
+    1
+   ],
+   [
+    "digest",
+    1
+   ]
+  ]
+ }
+}

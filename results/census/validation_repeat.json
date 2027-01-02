@@ -1,0 +1,37 @@
+{
+ "packages": 1000,
+ "units": 254,
+ "same outcome": 247,
+ "share": [
+  97.24,
+  94.4,
+  98.88
+ ],
+ "different": [
+  [
+   "error",
+   "no unit",
+   1
+  ],
+  [
+   "no unit",
+   "not tested",
+   2
+  ],
+  [
+   "not tested",
+   "error",
+   2
+  ],
+  [
+   "silent content",
+   "no unit",
+   1
+  ],
+  [
+   "silent content",
+   "same",
+   1
+  ]
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "present": {
+  "seed": 2028,
+  "python": {
+   "cases": 30000,
+   "changed": 11498,
+   "changed and certified": 0,
+   "certified": 219,
+   "undecided": 17079
+  },
+  "R": {
+   "cases": 2000,
+   "changed": 1372,
+   "changed and certified": 0,
+   "certified": 45,
+   "undecided": 797
+  }
+ },
+ "before D170": {
+  "seed": 2028,
+  "python": {
+   "cases": 30000,
+   "changed": 11498,
+   "changed and certified": 6588,
+   "certified": 18592,
+   "undecided": 10665
+  },
+  "R": {
+   "cases": 2000,
+   "changed": 1372,
+   "changed and certified": 734,
+   "certified": 1152,
+   "undecided": 778
+  }
+ }
+}

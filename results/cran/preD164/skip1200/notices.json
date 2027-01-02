@@ -1,0 +1,614 @@
+[
+ {
+  "package": "multcompView",
+  "topic": "extract_p",
+  "status": "ok",
+  "fewer_lines": 22,
+  "lost": 22,
+  "lost_sample": [
+   "       dtl-ctrl      dtl-treat1      dtl-treat2     dtl-treatA2      dtl-treatB ",
+   "          FALSE           FALSE           FALSE            TRUE            TRUE ",
+   "    dtl-treatB2      dtl-treatC      dtl-treatD     dtl-treatA1      dtl-treatX "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018pgirmess\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "pkgcache",
+  "topic": "ppm_snapshots",
+  "status": "ok",
+  "fewer_lines": -3348,
+  "lost": 14,
+  "lost_sample": [
+   "# A data frame: 3,361 \u00d7 2",
+   "   date       id        ",
+   "   <date>     <chr>     "
+  ],
+  "notice": []
+ },
+ {
+  "package": "pkgcache",
+  "topic": "ppm_platforms",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 2,
+  "lost_sample": [
+   "# A data frame: 0 \u00d7 1",
+   "# \u2139 1 variable: binary_url <chr>"
+  ],
+  "notice": []
+ },
+ {
+  "package": "maps",
+  "topic": "area.map",
+  "status": "ok",
+  "fewer_lines": 2,
+  "lost": 2,
+  "lost_sample": [
+   "North Dakota ",
+   "    70962.81 "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018mapproj\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "maps",
+  "topic": "identify.map",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 0,
+  "lost_sample": [],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018mapproj\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "psych",
+  "topic": "count.pairwise",
+  "status": "ok",
+  "fewer_lines": 35,
+  "lost": 30,
+  "lost_sample": [
+   "Call: pairwiseImpute(keys = keys, R = psychTools::ability)",
+   "Mean correlations within/between scales",
+   "          ICAR1 rsnng lttrs matrx rotat"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018psychTools\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "psych",
+  "topic": "headtail",
+  "status": "ok",
+  "fewer_lines": 9,
+  "lost": 9,
+  "lost_sample": [
+   "     reason.16 reason.17 reason.19 letter.7 letter.33",
+   "5            0         0         0        0         1",
+   "6            0         1         0        1         0"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018psychTools\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "stats19",
+  "topic": "format_ppp",
+  "status": "ok",
+  "fewer_lines": 13,
+  "lost": 13,
+  "lost_sample": [
+   "Marked planar point pattern: 3 points",
+   "Mark variables: ",
+   "   accident_index accident_year accident_reference longitude latitude "
+  ],
+  "notice": []
+ },
+ {
+  "package": "contrastable",
+  "topic": "use_contrasts.hypr",
+  "status": "ok",
+  "fewer_lines": 6,
+  "lost": 6,
+  "lost_sample": [
+   "> hypr_obj <- hypr::hypr(a ~ b, c ~ b) # centered pairwise comparisons to b",
+   "> use_contrasts(factor(c('a', 'b', 'c')), hypr_obj)",
+   "  [,1] [,2]"
+  ],
+  "notice": []
+ },
+ {
+  "package": "squeezy",
+  "topic": "normalityCheckQQ",
+  "status": "ok",
+  "fewer_lines": -1,
+  "lost": 0,
+  "lost_sample": [],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018ggplot2\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "pcutils",
+  "topic": "multitest",
+  "status": "ok",
+  "fewer_lines": 4,
+  "lost": 4,
+  "lost_sample": [
+   "      means groups variable",
+   "A 0.5515139      a        A",
+   "B 0.5588204      a        B"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018multcompView\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "IRon",
+  "topic": "eval.stats",
+  "status": "ok",
+  "fewer_lines": 6,
+  "lost": 5,
+  "lost_sample": [
+   "$overall",
+   "         mae          mse         rmse         corr         bias     variance ",
+   "9.479746e-01 1.776955e+00 1.333025e+00 9.301691e-01 1.115569e-03 1.078590e+01 "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "Failed with error:  \u2018there is no package called \u2018earth\u2019\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "tidybayes",
+  "topic": "emmeans_comparison",
+  "status": "ok",
+  "fewer_lines": 39,
+  "lost": 35,
+  "lost_sample": [
+   "> library(dplyr)",
+   "> library(ggplot2)",
+   "> data(RankCorr, package = \"ggdist\")"
+  ],
+  "notice": []
+ },
+ {
+  "package": "stabs",
+  "topic": "fitfuns",
+  "status": "ok",
+  "fewer_lines": 4,
+  "lost": 4,
+  "lost_sample": [
+   "         age    waistcirc      hipcirc elbowbreadth  kneebreadth     anthro3a ",
+   "       FALSE        FALSE         TRUE        FALSE         TRUE        FALSE ",
+   "    anthro3b     anthro3c      anthro4 "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018TH.data\u2019"
+   ],
+   [
+    "stderr",
+    "  there is no package called \u2018lars\u2019"
+   ],
+   [
+    "stderr",
+    "  there is no package called \u2018glmnet\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "stabs",
+  "topic": "stabsel",
+  "status": "ok",
+  "fewer_lines": 5,
+  "lost": 4,
+  "lost_sample": [
+   "Stability selection without further assumptions",
+   "Cutoff: 0.95; q: 3; PFER:  1 ",
+   "PFER (specified upper bound):  1 "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018TH.data\u2019"
+   ],
+   [
+    "stderr",
+    "  there is no package called \u2018lars\u2019"
+   ],
+   [
+    "stderr",
+    "  there is no package called \u2018glmnet\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "tmle",
+  "topic": "tmle",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 1,
+  "lost_sample": [
+   "\t Procedure: user-supplied regression formula, ensemble\t Empirical AUC = 0.7381 "
+  ],
+  "notice": []
+ },
+ {
+  "package": "tmle",
+  "topic": "summary.tmle",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 1,
+  "lost_sample": [
+   "\t Procedure: user-supplied values, ensemble\t Empirical AUC = 0.5 "
+  ],
+  "notice": []
+ },
+ {
+  "package": "sfnetworks",
+  "topic": "as_sfnetwork",
+  "status": "ok",
+  "fewer_lines": 48,
+  "lost": 38,
+  "lost_sample": [
+   "# A sfnetwork with 10 nodes and 10 edges",
+   "# A directed acyclic simple graph with 1 component with spatially explicit edges",
+   "# A tibble: 10 \u00d7 1"
+  ],
+  "notice": []
+ },
+ {
+  "package": "scaleAlign",
+  "topic": "align",
+  "status": "ok",
+  "fewer_lines": 481,
+  "lost": 469,
+  "lost_sample": [
+   "....................................................",
+   "Processing Data      2026-12-23 00:04:46.699555 ",
+   "    * Response Data: 500 Persons and  20 Items "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018TAM\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "scaleAlign",
+  "topic": "get_thresh",
+  "status": "ok",
+  "fewer_lines": 102,
+  "lost": 97,
+  "lost_sample": [
+   "....................................................",
+   "Processing Data      2026-12-23 00:04:46.696812 ",
+   "    * Response Data: 500 Persons and  10 Items "
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018TAM\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "curl",
+  "topic": "curl_echo",
+  "status": "ok",
+  "fewer_lines": 80,
+  "lost": 62,
+  "lost_sample": [
+   "--------------------------46af32a7fd3184a9",
+   "Content-Disposition: form-data; name=\"foo\"",
+   "blabla"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018httpuv\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "tags",
+  "status": "ok",
+  "fewer_lines": 39,
+  "lost": 26,
+  "lost_sample": [
+   "$id",
+   "NULL",
+   "$date_onset"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "make_linelist",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 1,
+  "lost_sample": [
+   "[1] TRUE"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "validate_types",
+  "status": "ok",
+  "fewer_lines": 20,
+  "lost": 18,
+  "lost_sample": [
+   "// linelist object",
+   "# A tibble: 188 \u00d7 12",
+   "   case_ID infector date_of_prodrome date_of_rash date_of_death   age gender"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "tags_df",
+  "status": "ok",
+  "fewer_lines": 14,
+  "lost": 14,
+  "lost_sample": [
+   "# A tibble: 188 \u00d7 4",
+   "      id date_onset gender   age",
+   "   <int> <date>     <fct>  <dbl>"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "validate_linelist",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 1,
+  "lost_sample": [
+   "[1] \"Error: Some tags have the wrong class:\\n  - date_onset: Must inherit from class 'integer'/'numeric'/'Date'/'POSIXct'/'POSIXlt', but has class 'factor'\\n\\n\""
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "select_tags",
+  "status": "ok",
+  "fewer_lines": 189,
+  "lost": 189,
+  "lost_sample": [
+   "    gender age",
+   "1        f   7",
+   "2        f   6"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "linelist-package",
+  "status": "ok",
+  "fewer_lines": 18,
+  "lost": 16,
+  "lost_sample": [
+   "// linelist object",
+   "# A tibble: 188 \u00d7 3",
+   "   date_of_prodrome date_of_rash date_of_death"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "print.linelist",
+  "status": "ok",
+  "fewer_lines": 20,
+  "lost": 18,
+  "lost_sample": [
+   "// linelist object",
+   "# A tibble: 188 \u00d7 12",
+   "   case_ID infector date_of_prodrome date_of_rash date_of_death   age gender"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "set_tags",
+  "status": "ok",
+  "fewer_lines": 12,
+  "lost": 8,
+  "lost_sample": [
+   "$date_onset",
+   "[1] \"date_of_prodrome\"",
+   "$gender"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "validate_tags",
+  "status": "ok",
+  "fewer_lines": 1,
+  "lost": 1,
+  "lost_sample": [
+   "[1] \"Error in validate_tags(x): The following default tags are missing:\\ndate_onset, date_reporting, date_admission, date_discharge, date_outcome, date_death, gender, age, location, occupation, hcw, outcome\\n\""
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "has_tag",
+  "status": "ok",
+  "fewer_lines": 11,
+  "lost": 9,
+  "lost_sample": [
+   "// linelist object",
+   "  case_ID age",
+   "1       1   7"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "linelist",
+  "topic": "sub_linelist",
+  "status": "ok",
+  "fewer_lines": 19,
+  "lost": 17,
+  "lost_sample": [
+   "// linelist object",
+   "# A tibble: 188 \u00d7 10",
+   "   infector date_of_rash date_of_death gender family_ID class complications"
+  ],
+  "notice": [
+   [
+    "stderr",
+    "  there is no package called \u2018outbreaks\u2019"
+   ]
+  ]
+ },
+ {
+  "package": "optimx",
+  "topic": "optimx",
+  "status": "ok",
+  "fewer_lines": 0,
+  "lost": 131,
+  "lost_sample": [
+   "spg          1.0000000 1.0000000 1.0000000 1.0000000  1.0000000 1.0000001",
+   "ucminf       1.0000000 1.0000000 1.0000000 1.0000000  1.0000000 1.0000000",
+   "newuoa       1.0000005 1.0000001 0.9999999 0.9999999  1.0000003 0.9999996"
+  ],
+  "notice": [
+   [
+    "stdout",
+    "ucminf              NA        NA        NA        NA         NA        NA"
+   ],
+   [
+    "stdout",
+    "ucminf             NA        NA        NA         NA 8.988466e+307     NA"
+   ],
+   [
+    "stdout",
+    "ucminf          NA    NA     9999    NA    NA 0.000"
+   ]
+  ]
+ },
+ {
+  "package": "cv",
+  "topic": "cv",
+  "status": "ok",
+  "fewer_lines": 106,
+  "lost": 86,
+  "lost_sample": [
+   "> data(\"Auto\", package=\"ISLR2\")",
+   "> m.auto <- lm(mpg ~ horsepower, data=Auto)",
+   "> cv(m.auto,  k=\"loo\")"
+  ],
+  "notice": [
+   [
+    "stdout",
+    " install 'ISLR2' package to run these examples"
+   ]
+  ]
+ },
+ {
+  "package": "cv",
+  "topic": "cv.function",
+  "status": "ok",
+  "fewer_lines": 74,
+  "lost": 73,
+  "lost_sample": [
+   "> data(\"Auto\", package=\"ISLR2\")",
+   "> m.auto <- lm(mpg ~ . - name - origin, data=Auto)",
+   "> cv(selectStepAIC, Auto, seed=123, working.model=m.auto)"
+  ],
+  "notice": [
+   [
+    "stdout",
+    " install the 'ISLR2' package to run these examples"
+   ]
+  ]
+ }
+]

@@ -1,14 +1,6 @@
-% Figure 1 as a file of its own (drawn/fig_overview.pdf)
-\documentclass[border=1mm]{standalone}
-\usepackage[T1]{fontenc}
-\usepackage{amsmath}
-\usepackage{newtxtext,newtxmath}
-\usepackage{xcolor,tikz}
-\usetikzlibrary{positioning,arrows.meta,fit,calc}
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{amsmath}\usepackage{newtxtext,newtxmath}\usepackage{xcolor}
+\usetikzlibrary{arrows.meta,positioning,calc}
 \definecolor{cons}{HTML}{24557A}\definecolor{depa}{HTML}{16847A}\definecolor{viol}{HTML}{C8501A}\definecolor{unce}{HTML}{8A929C}\definecolor{ink}{HTML}{263238}
 \newcommand{\code}[1]{\texttt{#1}}
-\input{numbers.tex}
-\begin{document}
-\fontsize{8}{9.5}\selectfont
-\input{fig_overview.tex}
-\end{document}
+\begin{document}\input{fig_method.tex}\end{document}
