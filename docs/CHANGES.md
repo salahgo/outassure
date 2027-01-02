@@ -1,6 +1,6 @@
 # Changes after protocols had been fixed
 
-The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Entries are numbered from D140 to D171; missing numbers concern only the text of the article or the documentation of this package; the article refers to D143 A3. *A1, A2, ...* are amendments.
+The protocols in `docs/protocols/` were written before the data they govern were collected. This file lists every later change, in order, with its reason and effect. Entries are numbered from D140 to D175; missing numbers concern only the text of the article or the documentation of this package; the article refers to D143 A3. *A1, A2, ...* are amendments.
 Terms of these notes: *shadow* = placeholder; *flag* = missing-dependency event; *guarded* = monitored incomplete environment; *island* = step certified by the dependency-aware level only; *round* = stage of the study.
 The dates come from the development repository, whose history is not part of this package.
 
@@ -270,3 +270,30 @@ An independent review of the archive and the article found the following; all po
 - **Command.** Three more false certificates: a package with the name `translations`, which R itself looks for when it starts and which was exempt everywhere; a link that a script uses and then replaces; a damaged package in another library. Corrected, with permanent tests. Random tests now draw these cases, too; they found a fourth, a replaced link in the middle of a path. Reported run: seed 2028, `results/stable/fuzz.json`; the former command is in `history/command_before_D170/`.
 - **Default runs judged again:** 11,080 of the 11,083 scripts that are stable by default have a certificate, 3 no verdict.
 - **`make stable-check`** no longer excuses a difference of the default installation by a repetition of the final one.
+
+## D173 (2027-01-02) Review of the article after version 2.0.0, for version 2.1.0
+The records of the runs of version 2.0.0 are unchanged. New analyses of them, and new runs, led to a correction of the main number.
+- **Error in the description of version 2.0.0.** The article and the README said that objects of 35 packages lose their coordinate reference system or carry another description of it if `sf` is missing for `sp`. The descriptions came from the first program, which hides a package from a running process after `sp` has been loaded with `sf` present. In a library without `sf` the reference system is there in most cases, in another notation. `match.R` and `match.py` now compare the values stored by the second program with the comparator of the first, place by place (`results/census/match.json`); `crs.R` and `crs.py` let GDAL decide whether two notations are the same system. 68 of the 159 strict units (32 packages) are another notation of the same system, 5 units (4 packages) lose it. (D174 settled the rule.)
+- **Main number.** 91 units in 64 packages (own 56 in 44, inherited 35 in 22, two packages in both). The former number, 95 packages, stays in the records (`strict` in `match.json`). `variants.py` gives the number under other rules (`variants.json`).
+- **Ordinary checks** (`ordinary.py`, `ordinary_summary.py`): the help page of every strict unit, of the unconfirmed ones and of the 300 units without a difference, in the complete and the reduced library; the tests of the packages with a strict unit.
+- **All missing packages at once** (`batch.py`): the same final set as by the algorithm in 3,248 of 3,255 examples and all 44 replication scripts, with fewer runs.
+- **Tracer** (`neutral.py`): 300 examples without the tracer, the same lines and exit status.
+- **Records only** (`review.py`): stages by origin, keys, limits of pages and expressions, samples of the second program, scripts by what they look up.
+- **Comparator.** `test_compare.R` states its rules at the edges. `all.equal` scales by the elements that differ and not by the whole vector, as the article had said.
+- **Proof.** `grow_stops_outside`: names that cannot be installed are passed over, and the number of runs is at most one more than the number of packages that can be added.
+- **Confidence intervals** of the census are no longer reported, since nothing was sampled.
+
+## D174 (2027-01-02) Second round of the review, for version 2.1.0
+- **Same saved state for every changed result** (see D175 for its limits)**.** In the run without the package the earlier expressions of an example also run without it, so the input of a call can differ. `crossed.R` and `crossed.py` store the state before the call in the complete library and restore it in new processes of both libraries. The rules were written down before the runs. 86 of 91 units show exactly the change of the first program; for 5 the state cannot be restored from a file (`results/census/crossed.json`), and these show the identical change in the run from the beginning.
+- **The two units whose changes differed in place.** `colorist::map_single` receives a raster that has already lost its reference system. `PearsonDS::pearsonMSC` receives data that the example simulates with `gsl`; without it they differ by a relative 1e-10, which moves the parameters of a distribution with a nearly flat likelihood. From the same state both show the change of the first program. Without them 89 units in the same 64 packages would remain.
+- **One rule for coordinate reference systems.** Two notations are the same system if and only if GDAL calls them equal. Where `sp` stores the full description beside the short text, this is compared. A second rule (equal parameters after removing some) was dropped before recomputing. `quadmesh::quadmesh` counts as changed for this reason: GDAL does not equate a null shift to WGS84 with the datum WGS84.
+- **`make census-check`** now covers these steps for seven packages, from the download.
+
+## D175 (2027-01-02) Review of version 2.1.0 before its release
+No outcome of a unit changed.
+- **Restored state, not fixed input.** `crossed.R` restores variables, random state and attached packages before the expression. Arguments that the expression computes, private state of packages and clocks are not fixed. A unit has one record per tested expression (140 for 91 units), and the best outcome counts. Of the five inconclusive units, four give another value in the complete library as well, and in one the call fails.
+- **Help pages.** The detector counts new signs only. `ordinary_removed.jsonl` records lines that disappear: two of the 39 units without a new sign lose a notice.
+- **Scripts by lookups.** The table of default runs used "lists the library in any round". It now uses the default run; one failing example moves to the row of absent names.
+- **Paths.** `ordinary_summary.py` and `review.py` read results of stable installations from `STABLE_RESULTS`; the batch policy has its own summary, `batch_summary.py`.
+- **Tracer.** `neutral.jsonl` holds the comparison per script: 300 of 300 without a difference in exit status or stable lines, 294 with six identical outputs.
+- **Least extension** means the least one with no open query. It need not be the least one with constant output.

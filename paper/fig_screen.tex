@@ -1,0 +1,21 @@
+\begin{tikzpicture}[font=\sffamily\footnotesize,>={Stealth[length=1.6mm]},x=1mm,y=1mm,line width=.8pt,text=ink,
+ b/.style={draw=#1,rounded corners=.6mm,inner sep=1.3mm,align=center,minimum height=7mm,text=ink},ttl/.style={font=\sffamily\small\bfseries,anchor=west}]
+\node[ttl] at (0,40) {a\enspace Screen: one process state};
+\node[b=ink,minimum width=27mm] (s) at (14,20) {State before the\\expression};
+\foreach \n/\y/\c/\d/\t in {f/32/cons/solid/{$F$\enspace Baseline},c/20/unce/solid/{$C$\enspace Control},h/8/viol/dashed/{$H$\enspace Hidden}}
+  \node[b=\c,\d,minimum width=25mm] (\n) at (58,\y) {\t};
+\node at (82,39.3) {Interval}; \node at (82,32) {present}; \node at (82,20) {present}; \node[text=viol] at (82,8) {omitted};
+\draw (s.east) -- (35,20); \node[above] at (31.3,20) {fork};
+\foreach \n in {f,c,h} \draw[->] (35,20) |- (\n.west);
+\node[b=ink,minimum width=32mm] (m) at (116,20) {Compare $F$ with $H$\\where $F$ and $C$ agree};
+\draw[->] (91,32) -| ([xshift=-5mm]m.north); \draw[->] (91,20) -- (m.west); \draw[->,dashed,viol] (91,8) -| ([xshift=-5mm]m.south);
+\node[b=ink,minimum width=25mm] (k) at (158,20) {Candidate};
+\draw[->] (m) -- (k);
+\draw[unce,line width=.5pt] (0,0) -- (171,0);
+\node[ttl] at (0,-5.5) {b\enspace Check: new runs};
+\node[b=unce,minimum width=34mm] (x) at (17.5,-16) {Screen again with\\six controls};
+\node[b=viol,dashed,minimum width=40mm] (r) at (63,-16) {Restart the example\\without the package};
+\node[b=ink,minimum width=32mm] (v) at (108,-16) {Compare place and\\kind of the change};
+\node[b=viol,dashed,minimum width=32mm] (q) at (153,-16) {Repeat from the\\restored state};
+\draw[->] (x) -- (r); \draw[->] (r) -- (v); \draw[->] (v) -- (q);
+\end{tikzpicture}

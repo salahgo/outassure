@@ -23,6 +23,11 @@ FROZEN = Path(os.environ.get("CENSUS_CODE", HERE))  # a frozen copy of the R fil
 L = threading.Lock()
 
 
+def arms():
+    """Directories of the second program: the study repeated all cells once (main2, main7), a replay has them in main."""
+    return [d for d in ("main2", "main7") if (W / "absent" / d).exists()] or ["main"]
+
+
 def order():
     if os.environ.get("CENSUS_ONLY"):  # a replay of a few packages
         return os.environ["CENSUS_ONLY"].split(",") + ["-"] * DEV

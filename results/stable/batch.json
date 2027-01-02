@@ -1,0 +1,72 @@
+{
+"cran": {
+"scripts": 3255,
+"packages": [
+3,
+3
+],
+"more": 7,
+"equal": 3248,
+"fewer": 0,
+"contains": 3255,
+"runs": [
+2,
+2
+],
+"runs total": [
+8024,
+6994
+],
+"most runs": [
+11,
+10
+],
+"extra, median of those with more": 6,
+"extra, most": 6,
+"fail": [
+0,
+0
+],
+"fail only first": 0,
+"fail only batch": 0,
+"both end": 3255,
+"same output": 3255,
+"other output": 0,
+"not comparable": 0
+},
+"articles": {
+"scripts": 44,
+"packages": [
+3.0,
+3.0
+],
+"more": 0,
+"equal": 44,
+"fewer": 0,
+"contains": 44,
+"runs": [
+2.0,
+2.0
+],
+"runs total": [
+113,
+98
+],
+"most runs": [
+7,
+5
+],
+"extra, median of those with more": 0,
+"extra, most": 0,
+"fail": [
+0,
+0
+],
+"fail only first": 0,
+"fail only batch": 0,
+"both end": 44,
+"same output": 44,
+"other output": 0,
+"not comparable": 0
+}
+}

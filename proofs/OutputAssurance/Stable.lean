@@ -217,6 +217,46 @@ theorem grow_stops [Fintype N] {cl : Set N → Set N} (hc : Requirements cl) (p 
     rw [Set.ncard_univ, Nat.card_eq_fintype_card] at this
     omega
 
+/-- **Number of rounds.** As many rounds as there are packages outside the start reach a stable installation; with the run that finds no open query these are `|N \ S₀| + 1` runs.
+`N` holds the packages that can be installed. A name that cannot be installed is a query about no package (`about q = none`): its answer is the same in every installation considered. -/
+theorem grow_stops_outside [Fintype N] {cl : Set N → Set N} (hc : Requirements cl) (p : EProg F T V O) (S₀ : Set N) :
+    Stable about full bare p ((grow about full bare cl p)^[(S₀ᶜ).ncard] S₀) := by
+  classical
+  set g := grow about full bare cl p with hg
+  have key : ∀ k, (∃ j ≤ k, g (g^[j] S₀) = g^[j] S₀) ∨ S₀.ncard + k + 1 ≤ (g^[k + 1] S₀).ncard := by
+    intro k
+    induction k with
+    | zero =>
+      by_cases h : g S₀ = S₀
+      · exact Or.inl ⟨0, le_rfl, by simpa using h⟩
+      · right
+        have hs : S₀ ⊂ g S₀ := lt_of_le_of_ne (sub_grow hc p) (Ne.symm h)
+        have := Set.ncard_lt_ncard hs (Set.toFinite _)
+        simpa using by omega
+    | succ k ih =>
+      rcases ih with ⟨j, hj, h⟩ | h
+      · exact Or.inl ⟨j, by omega, h⟩
+      · by_cases he : g (g^[k + 1] S₀) = g^[k + 1] S₀
+        · exact Or.inl ⟨k + 1, le_rfl, he⟩
+        · right
+          have hs : g^[k + 1] S₀ ⊂ g (g^[k + 1] S₀) := lt_of_le_of_ne (sub_grow hc p) (Ne.symm he)
+          have := Set.ncard_lt_ncard hs (Set.toFinite _)
+          rw [Function.iterate_succ_apply']
+          omega
+  have fix : ∀ j k, j ≤ k → g (g^[j] S₀) = g^[j] S₀ → g^[k] S₀ = g^[j] S₀ := by
+    intro j k hjk h
+    induction k, hjk using Nat.le_induction with
+    | base => rfl
+    | succ k _ ih => rw [Function.iterate_succ_apply', ih, h]
+  have total : S₀.ncard + (S₀ᶜ).ncard = Nat.card N := Set.ncard_add_ncard_compl S₀ (Set.toFinite _) (Set.toFinite _)
+  rcases key (S₀ᶜ).ncard with ⟨j, hj, h⟩ | h
+  · rw [fix j _ hj h]
+    exact (grow_eq_iff hc p).1 h
+  · exfalso
+    have := Set.ncard_le_ncard (Set.subset_univ (g^[(S₀ᶜ).ncard + 1] S₀)) (Set.toFinite _)
+    rw [Set.ncard_univ] at this
+    omega
+
 /-- **The result does not depend on what else is installed.** The least stable installation and every installation that contains it give the same output. -/
 theorem least_output {cl : Set N → Set N} (p : EProg F T V O) (k : ℕ) (S₀ : Set N)
     (hst : Stable about full bare p ((grow about full bare cl p)^[k] S₀)) (hU : (grow about full bare cl p)^[k] S₀ ⊆ U) :

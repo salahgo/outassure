@@ -1,0 +1,1033 @@
+{
+"examples": {
+"main": {
+"units": 91,
+"exit status": 1,
+"message naming the package": 0,
+"other new message": 3,
+"printed lines": 48,
+"nothing": 39,
+"not comparable": 0
+},
+"main, own": {
+"units": 56,
+"exit status": 1,
+"message naming the package": 0,
+"other new message": 2,
+"printed lines": 31,
+"nothing": 22,
+"not comparable": 0
+},
+"main, inherited": {
+"units": 35,
+"exit status": 0,
+"message naming the package": 0,
+"other new message": 1,
+"printed lines": 17,
+"nothing": 17,
+"not comparable": 0
+},
+"strict, other notation": {
+"units": 68,
+"exit status": 1,
+"message naming the package": 0,
+"other new message": 6,
+"printed lines": 9,
+"nothing": 52,
+"not comparable": 0
+},
+"refuted": {
+"units": 14,
+"exit status": 0,
+"message naming the package": 0,
+"other new message": 0,
+"printed lines": 1,
+"nothing": 13,
+"not comparable": 0
+},
+"no difference": {
+"units": 300,
+"exit status": 4,
+"message naming the package": 6,
+"other new message": 33,
+"printed lines": 12,
+"nothing": 242,
+"not comparable": 3
+}
+},
+"tests": {
+"pairs": 80,
+"packages": 64,
+"cran": {
+"nothing": 37,
+"no tests": 25,
+"skips more tests": 3,
+"failure": 13,
+"fails in both": 2
+},
+"developer": {
+"nothing": 34,
+"no tests": 25,
+"skips more tests": 2,
+"failure": 10,
+"fails in both": 9
+}
+},
+"nothing in examples": {
+"units": 39,
+"packages": 31
+},
+"no failure and no message naming it": {
+"units": 75,
+"packages": 54
+},
+"nothing anywhere": {
+"units": 32,
+"packages": 27
+},
+"tests where the help page shows nothing": {
+"own": {
+"nothing": 9,
+"skips more tests": 3,
+"failure": 6,
+"no tests": 3,
+"fails in both": 1
+},
+"inherited": {
+"no tests": 8,
+"nothing": 8,
+"failure": 1
+}
+},
+"a line on standard error disappears": [
+[
+"MarZIC",
+"MarZIC::MarZIC",
+"statmod",
+"Loading required namespace: numDeriv"
+],
+[
+"buildmer",
+"buildmer::buildmer",
+"lmerTest",
+"Finalizing by converting the model to lmerTest"
+]
+],
+"like a complete run": 34,
+"by unit": [
+[
+"AIPW",
+"tmle::tmle",
+"WeightedROC",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"DataVisualizations",
+"DataVisualizations::ClassPDEplot",
+"parallelDist",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"DataVisualizations",
+"DataVisualizations::ClassPDEplotMaxLikeli",
+"parallelDist",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"FCPS",
+"FCPS::ClusterChallenge",
+"parallelDist",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"GInSARCorW",
+"GInSARCorW::d.ztd",
+"sf",
+"other new message",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"LambertW",
+"LambertW::test_normality",
+"nortest",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"MUS",
+"MUS::MUS.binomial.bound",
+"DescTools",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"MUS",
+"MUS::MUS.multinomial.bound",
+"DescTools",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"MarZIC",
+"MarZIC::MarZIC",
+"statmod",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"PearsonDS",
+"PearsonDS::pearsonFitML",
+"gsl",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"PearsonDS",
+"PearsonDS::pearsonMSC",
+"gsl",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"SpaDES.tools",
+"SpaDES.tools::rings",
+"dqrng",
+"nothing",
+{
+"cran": "skips more tests",
+"developer": "skips more tests"
+}
+],
+[
+"TaxicabCA",
+"TaxicabCA::SearchGeneticAlgoritm",
+"GA",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"adespatial",
+"spdep::nb2listw",
+"spatialreg",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"bSims",
+"bSims::estimate",
+"detect",
+"other new message",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"bittermelon",
+"bittermelon::as_bm_bitmap",
+"ragg",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "failure"
+}
+],
+[
+"bsnsing",
+"bsnsing::bsnsing",
+"C50",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"bsnsing",
+"bsnsing::bsnsing",
+"party",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"bsnsing",
+"bsnsing::bsnsing",
+"tree",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"buildmer",
+"buildmer::buildmer",
+"lmerTest",
+"nothing",
+{
+"cran": "nothing",
+"developer": "fails in both"
+}
+],
+[
+"checkglobals",
+"checkglobals::checkglobals",
+"R6",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"colorist",
+"colorist::map_single",
+"sf",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"colorist",
+"colorist::metrics_distill",
+"sf",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"condvis",
+"condvis::plotxc",
+"gplots",
+"other new message",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"cornet",
+"cornet::.simulate",
+"mvtnorm",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"datamods",
+"datamods::list_pkg_data",
+"ggplot2",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"dplR",
+"dplR::detrend",
+"foreach",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"dplR",
+"dplR::detrend",
+"iterators",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"fritools",
+"fritools::call_safe",
+"whoami",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"fritools2",
+"fritools2::call_safe",
+"whoami",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"geomod",
+"geomod::predGeo",
+"sf",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"ggeffects",
+"ggeffects::predict_response",
+"datawizard",
+"printed lines",
+{
+"cran": "failure",
+"developer": "fails in both"
+}
+],
+[
+"ggeffects",
+"ggeffects::predict_response",
+"haven",
+"nothing",
+{
+"cran": "failure",
+"developer": "fails in both"
+}
+],
+[
+"ggeffects",
+"ggeffects::predict_response",
+"sjlabelled",
+"nothing",
+{
+"cran": "skips more tests",
+"developer": "fails in both"
+}
+],
+[
+"ggeffects",
+"ggeffects::test_predictions",
+"marginaleffects",
+"printed lines",
+{
+"cran": "failure",
+"developer": "fails in both"
+}
+],
+[
+"ghypernet",
+"ghypernet::link_significance",
+"BiasedUrn",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"highriskzone",
+"highriskzone::det_hrz",
+"fftwtools",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"inldata",
+"inldata::get_cache_dir",
+"rappdirs",
+"nothing",
+{
+"cran": "fails in both",
+"developer": "fails in both"
+}
+],
+[
+"jtools",
+"jtools::summ",
+"lmerTest",
+"printed lines",
+{
+"cran": "failure",
+"developer": "failure"
+}
+],
+[
+"kissmig",
+"kissmig::kissmigAccess",
+"sf",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"lacunaritycovariance",
+"lacunaritycovariance::cencovariance",
+"fftwtools",
+"nothing",
+{
+"cran": "nothing",
+"developer": "fails in both"
+}
+],
+[
+"lacunaritycovariance",
+"lacunaritycovariance::cppicka",
+"fftwtools",
+"nothing",
+{
+"cran": "nothing",
+"developer": "fails in both"
+}
+],
+[
+"lacunaritycovariance",
+"lacunaritycovariance::racscovariance",
+"fftwtools",
+"nothing",
+{
+"cran": "nothing",
+"developer": "fails in both"
+}
+],
+[
+"leafgl",
+"leafgl::makeColorMatrix",
+"colourvalues",
+"printed lines",
+{
+"cran": "failure",
+"developer": "failure"
+}
+],
+[
+"makePalette",
+"prismatic::print.colors",
+"cli",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"markovchain",
+"markovchain::fitHighOrderMultivarMC",
+"Rsolnp",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"mco",
+"mco::plot.nsga2",
+"scatterplot3d",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"metR",
+"metR::EOF",
+"irlba",
+"nothing",
+{
+"cran": "failure",
+"developer": "failure"
+}
+],
+[
+"mets",
+"mets::bptwin",
+"ucminf",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"mev",
+"mev::gpd.tem",
+"cobs",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"mldr",
+"mldr::example_auc",
+"pROC",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"modelsummary",
+"modelsummary::modelsummary",
+"lmtest",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"modnets",
+"modnets::lmerVAR",
+"arm",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"multiUS",
+"multiUS::Omega",
+"psych",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"oro.nifti",
+"oro.nifti::enableAuditTrail",
+"XML",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"osdatahub",
+"osdatahub::extent_from_bng",
+"sf",
+"nothing",
+{
+"cran": "failure",
+"developer": "failure"
+}
+],
+[
+"osdatahub",
+"osdatahub::extent_from_radius",
+"sf",
+"nothing",
+{
+"cran": "failure",
+"developer": "failure"
+}
+],
+[
+"palinsol",
+"palinsol::Insol_d1d2",
+"gsl",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"palinsol",
+"palinsol::Insol_l1l2",
+"gsl",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"panelsummary",
+"panelsummary::clean_raw",
+"lmtest",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"panelsummary",
+"panelsummary::panelsummary",
+"lmtest",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"panelsummary",
+"panelsummary::panelsummary_raw",
+"lmtest",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"papaja",
+"papaja::apa_print",
+"MBESS",
+"printed lines",
+{
+"cran": "failure",
+"developer": "nothing"
+}
+],
+[
+"papaja",
+"papaja::transmute_df_into_label",
+"MBESS",
+"printed lines",
+{
+"cran": "failure",
+"developer": "nothing"
+}
+],
+[
+"preregr",
+"preregr::prereg_initialize",
+"justifier",
+"exit status",
+{
+"cran": "fails in both",
+"developer": "fails in both"
+}
+],
+[
+"prismatic",
+"prismatic::print.colors",
+"cli",
+"printed lines",
+{
+"cran": "failure",
+"developer": "failure"
+}
+],
+[
+"psyverse",
+"psyverse::load_dct_specs",
+"DiagrammeR",
+"nothing",
+{
+"cran": "failure",
+"developer": "failure"
+}
+],
+[
+"psyverse",
+"psyverse::load_dct_specs",
+"dplyr",
+"nothing",
+{
+"cran": "failure",
+"developer": "failure"
+}
+],
+[
+"quadmesh",
+"quadmesh::quadmesh",
+"sf",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"registr",
+"registr::registr",
+"fastglm",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"risks",
+"risks::riskratio",
+"SparseM",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"risks",
+"risks::riskratio",
+"doParallel",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"risks",
+"risks::riskratio",
+"logbin",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"risks",
+"risks::riskratio",
+"numDeriv",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"risks",
+"risks::riskratio",
+"quantreg",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"risks",
+"risks::riskratio",
+"turboEM",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"rmarkdown",
+"rmarkdown::available_templates",
+"rticles",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"rsprite2",
+"rsprite2::find_possible_distributions",
+"tibble",
+"printed lines",
+{
+"cran": "failure",
+"developer": "failure"
+}
+],
+[
+"rtpcr",
+"rtpcr::qpcrMeans",
+"pbkrtest",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"sjtable2df",
+"sjPlot::tab_model",
+"snakecase",
+"nothing",
+{
+"cran": "nothing",
+"developer": "fails in both"
+}
+],
+[
+"smpic",
+"smpic::smpic_view",
+"ragg",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"spatialreg",
+"spdep::nb2listw",
+"dbscan",
+"printed lines",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"spatialreg",
+"spdep::nb2listw",
+"igraph",
+"nothing",
+{
+"cran": "nothing",
+"developer": "nothing"
+}
+],
+[
+"spemd",
+"spemd::spEMD",
+"dbscan",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"spsur",
+"spdep::nb2listw",
+"igraph",
+"nothing",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"stan4bart",
+"stan4bart::stan4bart",
+"lme4",
+"nothing",
+{
+"cran": "skips more tests",
+"developer": "skips more tests"
+}
+],
+[
+"swdft",
+"swdft::swdft",
+"fftwtools",
+"nothing",
+{
+"cran": "failure",
+"developer": "failure"
+}
+],
+[
+"trouBBlme4SolveR",
+"lme4::allFit",
+"dfoptim",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"trouBBlme4SolveR",
+"lme4::allFit",
+"numDeriv",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"trouBBlme4SolveR",
+"lme4::allFit",
+"optimx",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+],
+[
+"trouBBlme4SolveR",
+"lme4::allFit",
+"pracma",
+"printed lines",
+{
+"cran": "no tests",
+"developer": "no tests"
+}
+]
+],
+"seconds": [
+2232,
+1818
+]
+}

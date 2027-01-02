@@ -16,7 +16,7 @@ test: ## unit tests
 images: ## build the container images
 	docker build -t outassure/base:1 -f docker/base.Dockerfile docker
 	docker build -t outassure/r:1 -f docker/r.Dockerfile docker
-census-check: ## tests of the census programs and of the command `stable`, then five packages from the download to the final verdicts
+census-check: ## tests of the census programs and of the command `stable`, then seven packages from the download to the final verdicts
 	mkdir -p $(OUTASSURE_WORK)/census
 	$(PY) experiments/census/test_hide.py
 	$(PY) experiments/census/test_absent.py

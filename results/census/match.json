@@ -1,0 +1,7643 @@
+{
+"summary": {
+"strict": {
+"units": 159,
+"identical": 120,
+"same component": 0,
+"other component": 39,
+"expression only": 0,
+"no difference": 0,
+"not assessable": 0,
+"own": {
+"units": 58,
+"matched units": 57,
+"matched packages": 45
+},
+"inherited": {
+"units": 101,
+"matched units": 63,
+"matched packages": 44
+},
+"matched packages": 87
+},
+"confirmed": {
+"units": 210,
+"identical": 123,
+"same component": 0,
+"other component": 42,
+"expression only": 45,
+"no difference": 0,
+"not assessable": 0,
+"own": {
+"units": 81,
+"matched units": 60,
+"matched packages": 46
+},
+"inherited": {
+"units": 129,
+"matched units": 63,
+"matched packages": 44
+},
+"matched packages": 88
+},
+"refuted": {
+"units": 14,
+"identical": 1,
+"same component": 0,
+"other component": 0,
+"expression only": 0,
+"no difference": 13,
+"not assessable": 0,
+"own": {
+"units": 4,
+"matched units": 0,
+"matched packages": 0
+},
+"inherited": {
+"units": 10,
+"matched units": 1,
+"matched packages": 1
+},
+"matched packages": 1
+},
+"undecided": {
+"units": 32,
+"identical": 5,
+"same component": 0,
+"other component": 2,
+"expression only": 2,
+"no difference": 20,
+"not assessable": 3,
+"own": {
+"units": 9,
+"matched units": 3,
+"matched packages": 3
+},
+"inherited": {
+"units": 23,
+"matched units": 2,
+"matched packages": 2
+},
+"matched packages": 5
+},
+"main": {
+"units": 91,
+"packages": 64,
+"own": [
+56,
+44
+],
+"inherited": [
+35,
+22
+],
+"of": 18213,
+"percent": 0.351,
+"match": {
+"identical": 89,
+"same component": 0,
+"other component": 2,
+"expression only": 0,
+"no difference": 0,
+"not assessable": 0
+},
+"packages in both": 2
+},
+"coordinates": {
+"lost": [
+5,
+4
+],
+"other system": [
+1,
+1
+],
+"same system, other notation": [
+68,
+32
+]
+},
+"inherited pairs": [
+[
+"sp",
+"sf",
+5
+],
+[
+"spatstat.geom",
+"fftwtools",
+2
+],
+[
+"spdep",
+"dbscan",
+2
+],
+[
+"spdep",
+"igraph",
+2
+],
+[
+"DataVisualizations",
+"parallelDist",
+1
+],
+[
+"betareg",
+"statmod",
+1
+],
+[
+"emmeans",
+"pbkrtest",
+1
+],
+[
+"foreach",
+"SparseM",
+1
+],
+[
+"foreach",
+"doParallel",
+1
+],
+[
+"foreach",
+"numDeriv",
+1
+],
+[
+"foreach",
+"quantreg",
+1
+],
+[
+"foreach",
+"turboEM",
+1
+],
+[
+"ggplot2",
+"ragg",
+1
+],
+[
+"lme4",
+"dfoptim",
+1
+],
+[
+"lme4",
+"numDeriv",
+1
+],
+[
+"lme4",
+"optimx",
+1
+],
+[
+"lme4",
+"pracma",
+1
+],
+[
+"magrittr",
+"dplyr",
+1
+],
+[
+"modelsummary",
+"lmtest",
+1
+],
+[
+"prismatic",
+"cli",
+1
+],
+[
+"sjlabelled",
+"snakecase",
+1
+],
+[
+"spdep",
+"spatialreg",
+1
+],
+[
+"tmle",
+"WeightedROC",
+1
+]
+]
+},
+"units": [
+{
+"system": "lost",
+"package": "geomod",
+"function": "geomod::predGeo",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+}
+},
+{
+"system": null,
+"package": "mco",
+"function": "mco::plot.nsga2",
+"optional": "scatterplot3d",
+"asker": "mco",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": "same system, other notation",
+"package": "sdcSpatial",
+"function": "sdcSpatial::sdc_raster",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$value@layers[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        PROJCRS[\"unknown\",\n            BASEGEOGCRS[\"unknown\",\n                DATUM[\"Unknown based on Bessel 1841 ellipsoid\",\n                    ELLIPSOID[\""
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$value@layers[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        PROJCRS[\"unknown\",\n            BASEGEOGCRS[\"unknown\",\n                DATUM[\"Unknown based on Bessel 1841 ellipsoid\",\n                    ELLIPSOID[\""
+}
+},
+{
+"system": "other system",
+"package": "sdcSpatial",
+"function": "sdcSpatial::plot.sdc_raster",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        PROJCRS[\"unknown\",\n            BASEGEOGCRS[\"unknown\",\n                DATUM[\"Unknown based on Bessel 1841 ellipsoid\",\n                    ELLIPSOID[\""
+}
+},
+{
+"system": "same system, other notation",
+"package": "sdcSpatial",
+"function": "sdcSpatial::is_sensitive",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: PROJCRS[\"Amersfoort / RD New\",\n    BASEGEOGCRS[\"Amersfoort\",\n        DATUM[\"Amersfoort\",\n            ELLIPSOID[\"Bessel 1841\",6377397.155,299.1528128,\n                LENGTHUNIT[\"metr"
+}
+},
+{
+"system": "same system, other notation",
+"package": "sdcSpatial",
+"function": "sdcSpatial::mean.sdc_raster",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        PROJCRS[\"unknown\",\n            BASEGEOGCRS[\"unknown\",\n                DATUM[\"Unknown based on Bessel 1841 ellipsoid\",\n                    ELLIPSOID[\""
+}
+},
+{
+"system": "same system, other notation",
+"package": "sdcSpatial",
+"function": "sdcSpatial::sum.sdc_raster",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        PROJCRS[\"unknown\",\n            BASEGEOGCRS[\"unknown\",\n                DATUM[\"Unknown based on Bessel 1841 ellipsoid\",\n                    ELLIPSOID[\""
+}
+},
+{
+"system": "same system, other notation",
+"package": "lue",
+"function": "lue::LUE_BIOMASS_VPD",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "lue",
+"function": "lue::LUE_BIOMASS",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "lue",
+"function": "lue::LUE_YIELD_VPD",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "lue",
+"function": "lue::LUE_YIELD",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "getDTeval",
+"function": "data.table::print.data.table",
+"optional": "bit64",
+"asker": "data.table",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]$category",
+"detail": "2 strings differ: getDTeval statement -> optimized coding statement"
+},
+"replay": {
+"class": "cosmetic",
+"path": "[[1]]$category",
+"detail": "character -> character"
+}
+},
+{
+"system": null,
+"package": "mlr3fselect",
+"function": "mlr3::?",
+"optional": "progressr",
+"asker": "bbotk",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "not assessable",
+"screening": null,
+"replay": null
+},
+{
+"system": null,
+"package": "mlr3fselect",
+"function": "mlr3fselect::?",
+"optional": "progressr",
+"asker": "bbotk",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "not assessable",
+"screening": null,
+"replay": null
+},
+{
+"system": null,
+"package": "TaxicabCA",
+"function": "TaxicabCA::SearchGeneticAlgoritm",
+"optional": "GA",
+"asker": "TaxicabCA",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "stan4bart",
+"function": "stan4bart::stan4bart",
+"optional": "lme4",
+"asker": "stan4bart",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$warmup$bart_train",
+"detail": "500 of 500 numbers differ, most 5.3912 -> 5.64007"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$warmup$bart_train",
+"detail": "500 of 500 numbers differ, most 5.3912 -> 5.64007"
+}
+},
+{
+"system": null,
+"package": "registr",
+"function": "registr::registr",
+"optional": "fastglm",
+"asker": "registr",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$hinv_beta",
+"detail": "98 of 200 numbers differ, most -2.33394e-07 -> -2.34734e-07"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$hinv_beta",
+"detail": "98 of 200 numbers differ, most -2.33394e-07 -> -2.34734e-07"
+}
+},
+{
+"system": "other system",
+"package": "phyloclim",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "mlr3spatiotempcv",
+"function": "mlr3spatiotempcv::?",
+"optional": "sf",
+"asker": "mlr3misc",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "<plot>",
+"detail": "NULL instead of patchwork"
+},
+"replay": {
+"class": "missing",
+"path": "<plot>",
+"detail": "NULL instead of patchwork"
+}
+},
+{
+"system": null,
+"package": "mlr3spatiotempcv",
+"function": "mlr3spatiotempcv::?",
+"optional": "blockCV",
+"asker": "mlr3misc",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "<plot>",
+"detail": "NULL instead of patchwork"
+},
+"replay": {
+"class": "missing",
+"path": "<plot>",
+"detail": "NULL instead of patchwork"
+}
+},
+{
+"system": null,
+"package": "datamods",
+"function": "datamods::list_pkg_data",
+"optional": "ggplot2",
+"asker": "datamods",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of character"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of character"
+}
+},
+{
+"system": null,
+"package": "dplR",
+"function": "dplR::detrend",
+"optional": "iterators",
+"asker": "dplR",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$data.info$641114$zero.years",
+"detail": "23 strings differ: 1455 -> 280"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$data.info$641114$zero.years",
+"detail": "23 strings differ: 1455 -> 280"
+}
+},
+{
+"system": null,
+"package": "dplR",
+"function": "dplR::detrend",
+"optional": "foreach",
+"asker": "dplR",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$data.info$641114$zero.years",
+"detail": "23 strings differ: 1455 -> 280"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$data.info$641114$zero.years",
+"detail": "23 strings differ: 1455 -> 280"
+}
+},
+{
+"system": null,
+"package": "stacks",
+"function": "magrittr::%>%",
+"optional": "ranger",
+"asker": "stacks",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "stacks",
+"function": "magrittr::%>%",
+"optional": "kernlab",
+"asker": "stacks",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": "other system",
+"package": "dismo",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@layers[[1]]@srs",
+"detail": "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"World Geodetic System 1984\",\n            ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                LENGTHUNIT[\"metre\",1]]"
+},
+"replay": {
+"class": "value",
+"path": "@layers[[1]]@srs",
+"detail": "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"World Geodetic System 1984\",\n            ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                LENGTHUNIT[\"metre\",1]]"
+}
+},
+{
+"system": "other system",
+"package": "dismo",
+"function": "dismo::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"World Geodetic System 1984\",\n            ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                LENGTHUNIT[\"metre\",1]]"
+}
+},
+{
+"system": "same system, other notation",
+"package": "dismo",
+"function": "dismo::mess",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "text becomes empty: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIME"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "geohashTools",
+"function": "geohashTools::gh_to_sp",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +datum=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +datum=WGS84"
+}
+},
+{
+"system": null,
+"package": "spemd",
+"function": "spemd::spEMD",
+"optional": "dbscan",
+"asker": "spdep",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]@data$imf6",
+"detail": "numeric component  2.814570792  2.826650242  2.851512292  2.882232152"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]@data$imf6",
+"detail": "numeric component  2.814570792  2.826650242  2.851512292  2.882232152"
+}
+},
+{
+"system": null,
+"package": "jtools",
+"function": "jtools::summ",
+"optional": "lmerTest",
+"asker": "jtools",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "small numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$coeftable",
+"detail": "8 of 10 numbers differ, most 16.9997 -> 17"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$coeftable",
+"detail": "8 of 10 numbers differ, most 16.9997 -> 17"
+}
+},
+{
+"system": null,
+"package": "mets",
+"function": "mets::bptwin",
+"optional": "ucminf",
+"asker": "mets",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]][[7]]$value",
+"detail": "numeric component 4410.88"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]][[7]]$value",
+"detail": "numeric component 4410.88"
+}
+},
+{
+"system": null,
+"package": "multiUS",
+"function": "multiUS::Omega",
+"optional": "psych",
+"asker": "multiUS",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 of 1 numbers differ, most 0.742661 -> 0.742665"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 of 1 numbers differ, most 0.742661 -> 0.742665"
+}
+},
+{
+"system": null,
+"package": "mldr",
+"function": "mldr::example_auc",
+"optional": "pROC",
+"asker": "mldr",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of numeric"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of numeric"
+}
+},
+{
+"system": "lost",
+"package": "GInSARCorW",
+"function": "GInSARCorW::d.ztd",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+}
+},
+{
+"system": "same system, other notation",
+"package": "GInSARCorW",
+"function": "GInSARCorW::d.ztd.resample",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "GInSARCorW",
+"function": "GInSARCorW::GACOS.PhCor",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "GInSARCorW",
+"function": "GInSARCorW::Phase.to.disp",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "GInSARCorW",
+"function": "GInSARCorW::coh.mask",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "GInSARCorW",
+"function": "GInSARCorW::Phase.to.height",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "rbgm",
+"function": "rbgm::node_sp",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=laea +lat_0=-63 +lon_0=82 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs -> +proj=laea +lat_0=-63 +lon_0=82 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +ellps=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=laea +lat_0=-63 +lon_0=82 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs -> +proj=laea +lat_0=-63 +lon_0=82 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +ellps=WGS84"
+}
+},
+{
+"system": "same system, other notation",
+"package": "rbgm",
+"function": "rbgm::box_sp",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=laea +lat_0=-63 +lon_0=82 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs -> +proj=laea +lat_0=-63 +lon_0=82 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +ellps=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=laea +lat_0=-63 +lon_0=82 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs -> +proj=laea +lat_0=-63 +lon_0=82 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +ellps=WGS84"
+}
+},
+{
+"system": "other system",
+"package": "kissmig",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "missing",
+"path": "@srs",
+"detail": "1 of 1 strings become NA"
+}
+},
+{
+"system": "lost",
+"package": "kissmig",
+"function": "kissmig::kissmigAccess",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+}
+},
+{
+"system": null,
+"package": "mev",
+"function": "mev::gpd.tem",
+"optional": "cobs",
+"asker": "mev",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$spline$tau",
+"detail": "numeric component 0.5"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$spline$tau",
+"detail": "numeric component 0.5"
+}
+},
+{
+"system": null,
+"package": "leafgl",
+"function": "leafgl::makeColorMatrix",
+"optional": "colourvalues",
+"asker": "leafgl",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "3 of 3 numbers differ, most 0.00392157 -> 0.490196"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "3 of 3 numbers differ, most 0.00392157 -> 0.490196"
+}
+},
+{
+"system": null,
+"package": "idar",
+"function": "spatstat.explore::density.ppp",
+"optional": "fftwtools",
+"asker": "spatstat.geom",
+"first_party": false,
+"final": "refuted",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "MUS",
+"function": "MUS::MUS.binomial.bound",
+"optional": "DescTools",
+"asker": "MUS",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of numeric"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of numeric"
+}
+},
+{
+"system": null,
+"package": "MUS",
+"function": "MUS::MUS.multinomial.bound",
+"optional": "DescTools",
+"asker": "MUS",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of numeric"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of numeric"
+}
+},
+{
+"system": "same system, other notation",
+"package": "rasterVis",
+"function": "terra::init",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "nlmixr2est",
+"function": "nlmixr2est::nlmixr2",
+"optional": "units",
+"asker": "nlmixr2est",
+"first_party": true,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "value",
+"path": "[[1]]<env>$time$covariance",
+"detail": "1 of 1 numbers differ, most 0.005005 -> 0.006005"
+}
+},
+{
+"system": "same system, other notation",
+"package": "actel",
+"function": "actel::transitionLayer",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"World Geodetic System 1984\",\n            ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                LENGTHUNIT[\"metre\",1]]"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"World Geodetic System 1984\",\n            ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                LENGTHUNIT[\"metre\",1]]"
+}
+},
+{
+"system": null,
+"package": "makePalette",
+"function": "prismatic::print.colors",
+"optional": "cli",
+"asker": "prismatic",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "extra",
+"path": "[[1]]",
+"detail": "character instead of NULL"
+},
+"replay": {
+"class": "extra",
+"path": "[[1]]",
+"detail": "character instead of NULL"
+}
+},
+{
+"system": null,
+"package": "report",
+"function": "report::report_effectsize",
+"optional": "poorman",
+"asker": "datawizard",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "report",
+"function": "report::report_info",
+"optional": "poorman",
+"asker": "datawizard",
+"first_party": false,
+"final": "refuted",
+"persists": true,
+"content": "clock",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "report",
+"function": "report::report_performance",
+"optional": "poorman",
+"asker": "datawizard",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": "same system, other notation",
+"package": "spbabel",
+"function": "spbabel::sp",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +no_defs -> +proj=longlat +ellps=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +no_defs -> +proj=longlat +ellps=WGS84"
+}
+},
+{
+"system": "same system, other notation",
+"package": "angstroms",
+"function": "angstroms::coords_points",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +init=epsg:4326"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +init=epsg:4326"
+}
+},
+{
+"system": null,
+"package": "mlr3pipelines",
+"function": "mlr3::?",
+"optional": "bit64",
+"asker": "data.table",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "not assessable",
+"screening": null,
+"replay": null
+},
+{
+"system": null,
+"package": "trouBBlme4SolveR",
+"function": "lme4::allFit",
+"optional": "dfoptim",
+"asker": "lme4",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "model",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$nmkbw",
+"detail": "glmerMod component "
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$nmkbw",
+"detail": "glmerMod component "
+}
+},
+{
+"system": null,
+"package": "trouBBlme4SolveR",
+"function": "lme4::allFit",
+"optional": "optimx",
+"asker": "lme4",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "model",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$optimx.L-BFGS-B",
+"detail": "glmerMod component "
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$optimx.L-BFGS-B",
+"detail": "glmerMod component "
+}
+},
+{
+"system": null,
+"package": "trouBBlme4SolveR",
+"function": "lme4::allFit",
+"optional": "numDeriv",
+"asker": "lme4",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "model",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$optimx.L-BFGS-B",
+"detail": "glmerMod component "
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$optimx.L-BFGS-B",
+"detail": "glmerMod component "
+}
+},
+{
+"system": null,
+"package": "trouBBlme4SolveR",
+"function": "lme4::allFit",
+"optional": "pracma",
+"asker": "lme4",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "model",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$optimx.L-BFGS-B",
+"detail": "glmerMod component "
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$optimx.L-BFGS-B",
+"detail": "glmerMod component "
+}
+},
+{
+"system": "same system, other notation",
+"package": "iccTraj",
+"function": "sp::SpatialPoints",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat"
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::BT",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]][[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]][[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::E_Skokovic",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::E_Sobrino",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::E_VandeGriend",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::E_Yu",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::MWA",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::NDVI",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::Pv",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "text becomes empty: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIME"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::RTE",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::SCA",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "LST",
+"function": "LST::SWA",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "condvis",
+"function": "condvis::plotxc",
+"optional": "gplots",
+"asker": "condvis",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$fullbin",
+"detail": "NULL instead of numeric"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$fullbin",
+"detail": "NULL instead of numeric"
+}
+},
+{
+"system": null,
+"package": "lacunaritycovariance",
+"function": "lacunaritycovariance::cencovariance",
+"optional": "fftwtools",
+"asker": "spatstat.geom",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "extra",
+"path": "[[1]]$mattfeldt$v",
+"detail": "2 NA replaced, first by 0.00575868"
+},
+"replay": {
+"class": "extra",
+"path": "[[1]]$mattfeldt$v",
+"detail": "2 NA replaced, first by 0.00575868"
+}
+},
+{
+"system": null,
+"package": "lacunaritycovariance",
+"function": "lacunaritycovariance::cppicka",
+"optional": "fftwtools",
+"asker": "spatstat.geom",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$v",
+"detail": "1 of 80601 values become NA, first: 0.45"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$v",
+"detail": "1 of 80601 values become NA, first: 0.45"
+}
+},
+{
+"system": null,
+"package": "lacunaritycovariance",
+"function": "lacunaritycovariance::racscovariance",
+"optional": "fftwtools",
+"asker": "spatstat.geom",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "extra",
+"path": "[[1]]$pickaH$v",
+"detail": "2 NA replaced, first by 0.256318"
+},
+"replay": {
+"class": "extra",
+"path": "[[1]]$pickaH$v",
+"detail": "2 NA replaced, first by 0.256318"
+}
+},
+{
+"system": "same system, other notation",
+"package": "marmap",
+"function": "marmap::as.raster",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "marmap",
+"function": "marmap::as.SpatialGridDataFrame",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +datum=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +datum=WGS84"
+}
+},
+{
+"system": null,
+"package": "bayestestR",
+"function": "bayestestR::describe_posterior",
+"optional": "poorman",
+"asker": "datawizard",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "oro.nifti",
+"function": "oro.nifti::enableAuditTrail",
+"optional": "XML",
+"asker": "oro.nifti",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "panelsummary",
+"function": "panelsummary::clean_raw",
+"optional": "lmtest",
+"asker": "modelsummary",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: <table>\n <thead>\n  <tr>\n   <th style=\"text-align:left;\">   </th>\n   <th style=\"text-align:center;\"> (1) </th>\n  </tr>\n </thead>\n<tbody>\n  <tr>\n   <td style=\"text-align:left;\"> (Inter"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: <table>\n <thead>\n  <tr>\n   <th style=\"text-align:left;\">   </th>\n   <th style=\"text-align:center;\"> (1) </th>\n  </tr>\n </thead>\n<tbody>\n  <tr>\n   <td style=\"text-align:left;\"> (Inter"
+}
+},
+{
+"system": null,
+"package": "panelsummary",
+"function": "panelsummary::panelsummary_raw",
+"optional": "lmtest",
+"asker": "modelsummary",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$term",
+"detail": "2 of 28 strings are absent, first: F"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$term",
+"detail": "2 of 28 strings are absent, first: F"
+}
+},
+{
+"system": null,
+"package": "panelsummary",
+"function": "panelsummary::panelsummary",
+"optional": "lmtest",
+"asker": "modelsummary",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: <table>\n <thead>\n  <tr>\n   <th style=\"text-align:left;\">   </th>\n   <th style=\"text-align:center;\"> (1) </th>\n  </tr>\n </thead>\n<tbody>\n  <tr grouplength=\"14\"><td colspan=\"2\" style=\""
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: <table>\n <thead>\n  <tr>\n   <th style=\"text-align:left;\">   </th>\n   <th style=\"text-align:center;\"> (1) </th>\n  </tr>\n </thead>\n<tbody>\n  <tr grouplength=\"14\"><td colspan=\"2\" style=\""
+}
+},
+{
+"system": "same system, other notation",
+"package": "trajectories",
+"function": "sp::CRS",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +datum=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +datum=WGS84"
+}
+},
+{
+"system": null,
+"package": "logger",
+"function": "logger::log_with_separator",
+"optional": "rlang",
+"asker": "logger",
+"first_party": true,
+"final": "refuted",
+"persists": false,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "rmarkdown",
+"function": "rmarkdown::available_templates",
+"optional": "rticles",
+"asker": "rmarkdown",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "empty instead of 44 values: acm            acs            aea            agu           "
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "empty instead of 44 values: acm            acs            aea            agu           "
+}
+},
+{
+"system": null,
+"package": "One4All",
+"function": "One4All::certificate_df",
+"optional": "aws.ec2metadata",
+"asker": "digest",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": "other system",
+"package": "geoTS",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@layers[[1]]@srs",
+"detail": "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"unknown\",\n            ELLIPSOID[\"unknown\",6371007.181,0,\n                LENGTHUNIT[\"metre\",1,\n                    ID[\"EP"
+},
+"replay": {
+"class": "value",
+"path": "@layers[[1]]@srs",
+"detail": "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"unknown\",\n            ELLIPSOID[\"unknown\",6371007.181,0,\n                LENGTHUNIT[\"metre\",1,\n                    ID[\"EP"
+}
+},
+{
+"system": null,
+"package": "LambertW",
+"function": "LambertW::test_normality",
+"optional": "nortest",
+"asker": "LambertW",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "model",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "type",
+"path": "[[1]]$shapiro.francia",
+"detail": "htest -> logical"
+},
+"replay": {
+"class": "type",
+"path": "[[1]]$shapiro.francia",
+"detail": "htest -> logical"
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineConst",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineConst",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineConst",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineConst",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineExp",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineExp",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineExp",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineExp",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineLin",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineLin",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineLin",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addBaselineLin",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addLag",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addLag",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addLag",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addLag",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDur",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDur",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDur",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDur",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addRate",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addRate",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addRate",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addRate",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDepot",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDepot",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDepot",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDepot",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDirectLin",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDirectLin",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDirectLin",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addDirectLin",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertEmax",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertEmax",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertEmax",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertEmax",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addIndirect",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addIndirect",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addIndirect",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addIndirect",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addIndirectLin",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addIndirectLin",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addIndirectLin",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addIndirectLin",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addLogEstimates",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addLogEstimates",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addLogEstimates",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addResErr",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addWeibullAbs",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addWeibullAbs",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addWeibullAbs",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::addWeibullAbs",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertEmaxHill",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertEmaxHill",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertEmaxHill",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertEmaxHill",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertKinR0",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertKinR0",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertKinR0",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertKinR0",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertLogLin",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertLogLin",
+"optional": "tidyselect",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertLogLin",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nlmixr2lib",
+"function": "nlmixr2lib::convertLogLin",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "rxode2",
+"function": "rxode2::as.rxUi",
+"optional": "symengine",
+"asker": "rxode2",
+"first_party": true,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "bytes differ"
+}
+},
+{
+"system": null,
+"package": "AlignLV",
+"function": "AlignLV::Alignment",
+"optional": "doParallel",
+"asker": "AlignLV",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "clock",
+"strict": false,
+"match": "other component",
+"screening": {
+"class": "value",
+"path": "[[1]]$fit[[2]]@timing$Data",
+"detail": "1 of 1 numbers differ, most 0.001 -> 0"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$fit[[2]]@timing$init",
+"detail": "1 of 1 numbers differ, most 0 -> 0.001"
+}
+},
+{
+"system": "same system, other notation",
+"package": "spgwr",
+"function": "sp::CRS",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@projargs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +no_defs -> +proj=longlat +ellps=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@projargs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +no_defs -> +proj=longlat +ellps=WGS84"
+}
+},
+{
+"system": null,
+"package": "mlr3mbo",
+"function": "data.table::print.data.table",
+"optional": "bit64",
+"asker": "data.table",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "mlr3mbo",
+"function": "bbotk::?",
+"optional": "progressr",
+"asker": "bbotk",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "not assessable",
+"screening": null,
+"replay": null
+},
+{
+"system": "same system, other notation",
+"package": "leaflet",
+"function": "sp::CRS",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +init=epsg:4326"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +init=epsg:4326"
+}
+},
+{
+"system": null,
+"package": "kDGLM",
+"function": "generics::forecast",
+"optional": "ggplot2",
+"asker": "kDGLM",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "$plot",
+"detail": "plotly component "
+},
+"replay": {
+"class": "missing",
+"path": "$plot",
+"detail": "plotly component "
+}
+},
+{
+"system": "same system, other notation",
+"package": "topoDistance",
+"function": "topoDistance::topoSurface",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+}
+},
+{
+"system": null,
+"package": "mlr3tuning",
+"function": "mlr3::?",
+"optional": "bit64",
+"asker": "data.table",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "not assessable",
+"screening": null,
+"replay": null
+},
+{
+"system": null,
+"package": "blavaan",
+"function": "blavaan::bcfa",
+"optional": "runjags",
+"asker": "blavaan",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "clock",
+"strict": false,
+"match": "other component",
+"screening": {
+"class": "value",
+"path": "[[1]]@timing$start",
+"detail": "1 of 1 numbers differ, most 0.001 -> 0"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@timing$optim",
+"detail": "1 of 1 numbers differ, most 0.009 -> 0.006"
+}
+},
+{
+"system": null,
+"package": "blavaan",
+"function": "blavaan::bsem",
+"optional": "runjags",
+"asker": "blavaan",
+"first_party": true,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "opaque",
+"path": "[[1]]@external$mcmcout@.MISC<env>$stan_fit_instance",
+"detail": "environment"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@timing$vcov",
+"detail": "1 of 1 numbers differ, most 0.012 -> 0.011"
+}
+},
+{
+"system": null,
+"package": "modelsummary",
+"function": "modelsummary::modelsummary",
+"optional": "lmtest",
+"asker": "modelsummary",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]@table_dataframe$ ",
+"detail": "1 of 14 strings are absent, first: F          "
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]@table_dataframe$ ",
+"detail": "1 of 14 strings are absent, first: F          "
+}
+},
+{
+"system": null,
+"package": "psyverse",
+"function": "psyverse::load_dct_specs",
+"optional": "DiagrammeR",
+"asker": "psyverse",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$output$completeness_graph",
+"detail": "1 strings differ: No nodes specified to include in the DiagrammeR completeness graph. -> The DiagrammeR package is not installed, so no DiagrammeR completeness graph is created."
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$output$completeness_graph",
+"detail": "1 strings differ: No nodes specified to include in the DiagrammeR completeness graph. -> The DiagrammeR package is not installed, so no DiagrammeR completeness graph is created."
+}
+},
+{
+"system": null,
+"package": "psyverse",
+"function": "psyverse::load_dct_specs",
+"optional": "dplyr",
+"asker": "magrittr",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$output$completeness_graph",
+"detail": "1 strings differ: No nodes specified to include in the DiagrammeR completeness graph. -> The DiagrammeR package is not installed, so no DiagrammeR completeness graph is created."
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$output$completeness_graph",
+"detail": "1 strings differ: No nodes specified to include in the DiagrammeR completeness graph. -> The DiagrammeR package is not installed, so no DiagrammeR completeness graph is created."
+}
+},
+{
+"system": null,
+"package": "lobstr",
+"function": "lobstr::ref",
+"optional": "pillar",
+"asker": "lobstr",
+"first_party": true,
+"final": "undecided",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: [1:0x5fa98ed21a08] <int> -> [1:0x5fa98ed21a08] <integer>"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "osdatahub",
+"function": "osdatahub::extent_from_radius",
+"optional": "sf",
+"asker": "osdatahub",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$polygon",
+"detail": "NULL instead of sf"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$polygon",
+"detail": "NULL instead of sf"
+}
+},
+{
+"system": null,
+"package": "osdatahub",
+"function": "osdatahub::extent_from_bng",
+"optional": "sf",
+"asker": "osdatahub",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$polygon",
+"detail": "NULL instead of sf"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$polygon",
+"detail": "NULL instead of sf"
+}
+},
+{
+"system": "same system, other notation",
+"package": "SoilSaltIndex",
+"function": "SoilSaltIndex::Soil_Salinity_Indices",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "text becomes empty: +proj=utm +zone=44 +datum=WGS84 +units=m +no_defs"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"World Geodetic System 1984\",\n            ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                LENGTHUNIT[\"metre\",1]]"
+}
+},
+{
+"system": null,
+"package": "comparer",
+"function": "comparer::hype",
+"optional": "lhs",
+"asker": "comparer",
+"first_party": true,
+"final": "undecided",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]<env>$ffexp<env>$hashvalue",
+"detail": "1 strings differ: e7bc092627eb6a66e08d86d96de282f6 -> ed8853180aaa24a35a078222a33a3c06"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]<env>$ffexp<env>$hashvalue",
+"detail": "1 strings differ: e7bc092627eb6a66e08d86d96de282f6 -> ed8853180aaa24a35a078222a33a3c06"
+}
+},
+{
+"system": "other system",
+"package": "gdistance",
+"function": "raster::raster",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "other system",
+"package": "gdistance",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "MarZIC",
+"function": "MarZIC::MarZIC",
+"optional": "statmod",
+"asker": "betareg",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "extra",
+"path": "[[1]]$NIE1_save$est",
+"detail": "2 NA replaced, first by 8.95352"
+},
+"replay": {
+"class": "extra",
+"path": "[[1]]$NIE1_save$est",
+"detail": "2 NA replaced, first by 8.95352"
+}
+},
+{
+"system": "other system",
+"package": "raster",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"World Geodetic System 1984\",\n            ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                LENGTHUNIT[\"metre\",1]]"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: PROJCRS[\"unknown\",\n    BASEGEOGCRS[\"unknown\",\n        DATUM[\"World Geodetic System 1984\",\n            ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                LENGTHUNIT[\"metre\",1]]"
+}
+},
+{
+"system": "same system, other notation",
+"package": "raster",
+"function": "raster::MoranLocal",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "metR",
+"function": "metR::EOF",
+"optional": "irlba",
+"asker": "metR",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$left$gh.t.w",
+"detail": "20160 of 20160 numbers differ, most 0.00285869 -> -0.00285869"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$left$gh.t.w",
+"detail": "20160 of 20160 numbers differ, most 0.00285869 -> -0.00285869"
+}
+},
+{
+"system": null,
+"package": "preregr",
+"function": "preregr::prereg_initialize",
+"optional": "justifier",
+"asker": "preregr",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$jstf",
+"detail": "list of 5 -> 0"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$jstf",
+"detail": "list of 5 -> 0"
+}
+},
+{
+"system": null,
+"package": "tsbox",
+"function": "zoo::head.zoo",
+"optional": "xts",
+"asker": "zoo",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "not assessable",
+"screening": null,
+"replay": null
+},
+{
+"system": null,
+"package": "optimx",
+"function": "optimx::optimx",
+"optional": "BB",
+"asker": "optimx",
+"first_party": true,
+"final": "announced elsewhere",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$p1",
+"detail": "1 of 14 values become NA, first: -5.24025e-08"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$p1",
+"detail": "1 of 14 values become NA, first: -5.24025e-08"
+}
+},
+{
+"system": null,
+"package": "optimx",
+"function": "optimx::optimx",
+"optional": "minqa",
+"asker": "optimx",
+"first_party": true,
+"final": "announced elsewhere",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$p1",
+"detail": "2 of 14 values become NA, first: -6.04632e-10"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$p1",
+"detail": "2 of 14 values become NA, first: -6.04632e-10"
+}
+},
+{
+"system": null,
+"package": "optimx",
+"function": "optimx::optimx",
+"optional": "dfoptim",
+"asker": "optimx",
+"first_party": true,
+"final": "announced elsewhere",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$p1",
+"detail": "2 of 14 values become NA, first: 0.000628956"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$p1",
+"detail": "2 of 14 values become NA, first: 0.000628956"
+}
+},
+{
+"system": null,
+"package": "nonmem2rx",
+"function": "nonmem2rx::as.nonmem2rx",
+"optional": "knitr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nonmem2rx",
+"function": "nonmem2rx::as.nonmem2rx",
+"optional": "dplyr",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nonmem2rx",
+"function": "nonmem2rx::as.nonmem2rx",
+"optional": "generics",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "nonmem2rx",
+"function": "nonmem2rx::as.nonmem2rx",
+"optional": "units",
+"asker": "rxode2",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "AdaptGauss",
+"function": "AdaptGauss::PlotMixtures",
+"optional": "parallelDist",
+"asker": "DataVisualizations",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "$ylim",
+"detail": "1 of 2 numbers differ, most 0.265568 -> 0.273546"
+},
+"replay": {
+"class": "value",
+"path": "$ylim",
+"detail": "1 of 2 numbers differ, most 0.265568 -> 0.273546"
+}
+},
+{
+"system": "other system",
+"package": "remote",
+"function": "remote::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "@layers[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "lost",
+"package": "colorist",
+"function": "colorist::metrics_distill",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+}
+},
+{
+"system": "lost",
+"package": "colorist",
+"function": "colorist::map_single",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+}
+},
+{
+"system": null,
+"package": "quadmesh",
+"function": "quadmesh::bary_index",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "refuted",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "missing",
+"path": "[[1]]$idx",
+"detail": "159046 of 160000 values become NA, first: 2999"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": "other system",
+"package": "quadmesh",
+"function": "quadmesh::quadmesh",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$raster_metadata$crs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +towgs84=0,0,0,0,0,0,0 +no_defs -> +proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs +towgs84=0,0,0"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$raster_metadata$crs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +towgs84=0,0,0,0,0,0,0 +no_defs -> +proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs +towgs84=0,0,0"
+}
+},
+{
+"system": null,
+"package": "brxx",
+"function": "blavaan::bsem",
+"optional": "runjags",
+"asker": "blavaan",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "opaque",
+"path": "[[1]]@external$mcmcout@.MISC<env>$stan_fit_instance",
+"detail": "environment"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@timing$loglik",
+"detail": "1 of 1 numbers differ, most 0 -> 0.001"
+}
+},
+{
+"system": "other system",
+"package": "ENMeval",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+}
+},
+{
+"system": "same system, other notation",
+"package": "ENMeval",
+"function": "ENMeval::similarity",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]$similarity@srs",
+"detail": "text becomes empty: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LE"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$similarity@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+}
+},
+{
+"system": null,
+"package": "AIPW",
+"function": "tmle::tmle",
+"optional": "WeightedROC",
+"asker": "tmle",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$g$AUC",
+"detail": "numeric component 0.587635"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$g$AUC",
+"detail": "numeric component 0.587635"
+}
+},
+{
+"system": "other system",
+"package": "sp",
+"function": "sp::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": true,
+"final": "undecided",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "not assessable",
+"screening": null,
+"replay": null
+},
+{
+"system": "same system, other notation",
+"package": "sp",
+"function": "sp::SpatialPoints",
+"optional": "sf",
+"asker": "sp",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +no_defs -> +proj=longlat +ellps=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +no_defs -> +proj=longlat +ellps=WGS84"
+}
+},
+{
+"system": "same system, other notation",
+"package": "sp",
+"function": "sp::CRS",
+"optional": "sf",
+"asker": "sp",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@projargs",
+"detail": "1 strings differ: +proj=sterea +lat_0=52.1561605555556 +lon_0=5.38763888888889 +k=0.9999079 +x_0=155000 +y_0=463000 +ellps=bessel +units=m +no_defs -> +init=epsg:28992"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@projargs",
+"detail": "1 strings differ: +proj=sterea +lat_0=52.1561605555556 +lon_0=5.38763888888889 +k=0.9999079 +x_0=155000 +y_0=463000 +ellps=bessel +units=m +no_defs -> +init=epsg:28992"
+}
+},
+{
+"system": null,
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "logbin",
+"asker": "risks",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+}
+},
+{
+"system": null,
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "turboEM",
+"asker": "foreach",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+}
+},
+{
+"system": null,
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "doParallel",
+"asker": "foreach",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+}
+},
+{
+"system": null,
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "numDeriv",
+"asker": "foreach",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+}
+},
+{
+"system": null,
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "quantreg",
+"asker": "foreach",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+}
+},
+{
+"system": null,
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "SparseM",
+"asker": "foreach",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+}
+},
+{
+"system": null,
+"package": "T4transport",
+"function": "T4transport::wasserstein",
+"optional": "cccp",
+"asker": "CVXR",
+"first_party": false,
+"final": "refuted",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "Publish",
+"function": "Publish::subgroupAnalysis",
+"optional": "mets",
+"asker": "lava",
+"first_party": false,
+"final": "refuted",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "missing",
+"path": "[[1]]$HazardRatio",
+"detail": "9 of 9 values become NA, first: 0.893382"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "ghypernet",
+"function": "ghypernet::link_significance",
+"optional": "BiasedUrn",
+"asker": "ghypernet",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "156 of 1156 numbers differ, most 0.369398 -> 0.378176"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "156 of 1156 numbers differ, most 0.369398 -> 0.378176"
+}
+},
+{
+"system": null,
+"package": "buildmer",
+"function": "buildmer::buildmer",
+"optional": "lmerTest",
+"asker": "buildmer",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]@model@vcov_varpar",
+"detail": "slot"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]@model@vcov_varpar",
+"detail": "slot"
+}
+},
+{
+"system": null,
+"package": "mlr3learners",
+"function": "data.table::print.data.table",
+"optional": "bit64",
+"asker": "data.table",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "mlr3filters",
+"function": "mlr3pipelines::?",
+"optional": "progressr",
+"asker": "mlr3",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "not assessable",
+"screening": null,
+"replay": null
+},
+{
+"system": "other system",
+"package": "glcm",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"WGS 84\",\n    ENSEMBLE[\"World Geodetic System 1984 ensemble\",\n        MEMBER[\"World Geodetic System 1984 (Transit)\",\n            ID[\"EPSG\",1166]],\n        MEMBER[\"World Geode"
+}
+},
+{
+"system": null,
+"package": "modelbased",
+"function": "modelbased::estimate_contrasts",
+"optional": "logspline",
+"asker": "bayestestR",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "$value$log_BF",
+"detail": "numeric component 0 0 0 0"
+},
+"replay": {
+"class": "missing",
+"path": "$value$log_BF",
+"detail": "numeric component 0 0 0 0"
+}
+},
+{
+"system": null,
+"package": "see",
+"function": "bayestestR::hdi",
+"optional": "poorman",
+"asker": "datawizard",
+"first_party": false,
+"final": "refuted",
+"persists": false,
+"content": "clock",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": "same system, other notation",
+"package": "SongEvo",
+"function": "SongEvo::SongEvo",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$inds@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +ellps=WGS84 +datum=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$inds@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +ellps=WGS84 +datum=WGS84"
+}
+},
+{
+"system": null,
+"package": "spatstat.local",
+"function": "spatstat.local::locmincon",
+"optional": "fftwtools",
+"asker": "spatstat.geom",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "other component",
+"screening": {
+"class": "value",
+"path": "[[1]]$homfit$po$callframe<env>$out$callframe<env>$result$smoo$sigma2$v",
+"detail": "15869 of 16384 numbers differ, most 0.0304478 -> 0.0304862"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$homfit$po$callframe<env>$out$callframe<env>$k<env>$res$2$value$smoo$sigma2$v",
+"detail": "15869 of 16384 numbers differ, most 0.0304478 -> 0.0304862"
+}
+},
+{
+"system": null,
+"package": "fritools",
+"function": "fritools::call_safe",
+"optional": "whoami",
+"asker": "fritools",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: foobar@nowhere.com -> nobar@nowhere.com"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: foobar@nowhere.com -> nobar@nowhere.com"
+}
+},
+{
+"system": null,
+"package": "dataverifyr",
+"function": "dataverifyr::check_data",
+"optional": "data.table",
+"asker": "dataverifyr",
+"first_party": true,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "cosmetic",
+"path": "[[1]]",
+"detail": "class data.table/data.frame -> tbl_df/tbl/data.frame"
+},
+"replay": {
+"class": "cosmetic",
+"path": "[[1]]",
+"detail": "class data.table/data.frame -> tbl_df/tbl/data.frame"
+}
+},
+{
+"system": null,
+"package": "dataverifyr",
+"function": "dataverifyr::filter_fails",
+"optional": "data.table",
+"asker": "dataverifyr",
+"first_party": true,
+"final": "refuted",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "cosmetic",
+"path": "[[1]]",
+"detail": "class data.table/data.frame -> tbl_df/tbl/data.frame"
+},
+"replay": {
+"class": "cosmetic",
+"path": "[[1]]",
+"detail": "class data.table/data.frame -> tbl_df/tbl/data.frame"
+}
+},
+{
+"system": null,
+"package": "checkglobals",
+"function": "checkglobals::checkglobals",
+"optional": "R6",
+"asker": "checkglobals",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "extra",
+"path": "[[1]]$missing_pkgs",
+"detail": "list of 1 -> 2"
+},
+"replay": {
+"class": "extra",
+"path": "[[1]]$missing_pkgs",
+"detail": "list of 1 -> 2"
+}
+},
+{
+"system": null,
+"package": "FCPS",
+"function": "FCPS::ClusterChallenge",
+"optional": "parallelDist",
+"asker": "DataVisualizations",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$Chainlink@dimnames[[1]]",
+"detail": "356 strings differ: 940 -> 801"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$Chainlink@dimnames[[1]]",
+"detail": "356 strings differ: 940 -> 801"
+}
+},
+{
+"system": null,
+"package": "monolix2rx",
+"function": "monolix2rx::monolix2rx",
+"optional": "symengine",
+"asker": "rxode2",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "",
+"detail": "bytes differ"
+},
+"replay": {
+"class": "value",
+"path": "",
+"detail": "bytes differ"
+}
+},
+{
+"system": null,
+"package": "ggeffects",
+"function": "ggeffects::predict_response",
+"optional": "haven",
+"asker": "ggeffects",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$group",
+"detail": "210 strings differ: Male -> 1"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$group",
+"detail": "210 strings differ: Male -> 1"
+}
+},
+{
+"system": null,
+"package": "ggeffects",
+"function": "ggeffects::predict_response",
+"optional": "sjlabelled",
+"asker": "ggeffects",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]@rawdata$group@levels",
+"detail": "NULL instead of character"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]@rawdata$group@levels",
+"detail": "NULL instead of character"
+}
+},
+{
+"system": null,
+"package": "ggeffects",
+"function": "ggeffects::predict_response",
+"optional": "datawizard",
+"asker": "ggeffects",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@rawdata$rowname",
+"detail": "864 strings differ: 28 -> 27"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@rawdata$rowname",
+"detail": "864 strings differ: 28 -> 27"
+}
+},
+{
+"system": null,
+"package": "ggeffects",
+"function": "ggeffects::ggeffect",
+"optional": "haven",
+"asker": "sjlabelled",
+"first_party": false,
+"final": "refuted",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "ggeffects",
+"function": "ggeffects::ggeffect",
+"optional": "sjlabelled",
+"asker": "ggeffects",
+"first_party": true,
+"final": "refuted",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "cosmetic",
+"path": "[[1]]$c161sex@x.axis.labels",
+"detail": "attribute; missing NULL instead of character"
+},
+"replay": {
+"class": "cosmetic",
+"path": "[[1]]$c161sex@x.axis.labels",
+"detail": "attribute; missing NULL instead of character"
+}
+},
+{
+"system": null,
+"package": "ggeffects",
+"function": "ggplot2::labs",
+"optional": "sjlabelled",
+"asker": "ggeffects",
+"first_party": true,
+"final": "refuted",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "ggeffects",
+"function": "ggplot2::scale_x_discrete",
+"optional": "sjlabelled",
+"asker": "ggeffects",
+"first_party": true,
+"final": "refuted",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "ggeffects",
+"function": "sjlabelled::as_label",
+"optional": "haven",
+"asker": "sjlabelled",
+"first_party": false,
+"final": "refuted",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "ggeffects",
+"function": "ggeffects::test_predictions",
+"optional": "marginaleffects",
+"asker": "ggeffects",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$age",
+"detail": "3 strings differ: 20-39-40-59 -> (20-39)-(40-59)"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$age",
+"detail": "3 strings differ: 20-39-40-59 -> (20-39)-(40-59)"
+}
+},
+{
+"system": null,
+"package": "prismatic",
+"function": "prismatic::print.colors",
+"optional": "cli",
+"asker": "prismatic",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "extra",
+"path": "[[1]]",
+"detail": "character instead of NULL"
+},
+"replay": {
+"class": "extra",
+"path": "[[1]]",
+"detail": "character instead of NULL"
+}
+},
+{
+"system": null,
+"package": "bittermelon",
+"function": "bittermelon::as_bm_bitmap",
+"optional": "ragg",
+"asker": "bittermelon",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "8 of 128 numbers differ, most 1 -> 0"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "8 of 128 numbers differ, most 1 -> 0"
+}
+},
+{
+"system": null,
+"package": "markovchain",
+"function": "markovchain::fitHighOrderMultivarMC",
+"optional": "Rsolnp",
+"asker": "markovchain",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "model",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of hommc"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of hommc"
+}
+},
+{
+"system": "same system, other notation",
+"package": "graticule",
+"function": "graticule::graticule",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> OGC:CRS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> OGC:CRS84"
+}
+},
+{
+"system": "other system",
+"package": "graticule",
+"function": "sp::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "not assessable",
+"screening": null,
+"replay": null
+},
+{
+"system": "same system, other notation",
+"package": "graticule",
+"function": "graticule::lonlat",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "bsnsing",
+"function": "bsnsing::bsnsing",
+"optional": "party",
+"asker": "bsnsing",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$tree.nodes[[6]]$node.obs",
+"detail": "length 167 -> 146"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$tree.nodes[[6]]$node.obs",
+"detail": "length 167 -> 146"
+}
+},
+{
+"system": null,
+"package": "bsnsing",
+"function": "bsnsing::bsnsing",
+"optional": "C50",
+"asker": "bsnsing",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$tree.nodes",
+"detail": "list of 11 -> 9"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$tree.nodes",
+"detail": "list of 11 -> 9"
+}
+},
+{
+"system": null,
+"package": "bsnsing",
+"function": "bsnsing::bsnsing",
+"optional": "tree",
+"asker": "bsnsing",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]][[3]]$tree.nodes[[4]]$node.obs",
+"detail": "length 34 -> 27"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]][[3]]$tree.nodes[[4]]$node.obs",
+"detail": "length 34 -> 27"
+}
+},
+{
+"system": null,
+"package": "rust",
+"function": "rust::?",
+"optional": "revdbayes",
+"asker": "rust",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "small numbers",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "$init",
+"detail": "2 of 2 numbers differ, most -0.0948814 -> -0.0949373"
+},
+"replay": {
+"class": "value",
+"path": "$init",
+"detail": "2 of 2 numbers differ, most -0.0948814 -> -0.0949373"
+}
+},
+{
+"system": null,
+"package": "swdft",
+"function": "swdft::swdft",
+"optional": "fftwtools",
+"asker": "swdft",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$type",
+"detail": "1 strings differ: fftw -> fft"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$type",
+"detail": "1 strings differ: fftw -> fft"
+}
+},
+{
+"system": null,
+"package": "rsprite2",
+"function": "rsprite2::find_possible_distributions",
+"optional": "tibble",
+"asker": "rsprite2",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$id",
+"detail": "integer component 1 2 3 4"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$id",
+"detail": "integer component 1 2 3 4"
+}
+},
+{
+"system": null,
+"package": "highriskzone",
+"function": "highriskzone::det_hrz",
+"optional": "fftwtools",
+"asker": "spatstat.geom",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "small numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$threshold",
+"detail": "1 of 1 numbers differ, most 3.91938e-06 -> 3.91945e-06"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$threshold",
+"detail": "1 of 1 numbers differ, most 3.91938e-06 -> 3.91945e-06"
+}
+},
+{
+"system": null,
+"package": "papaja",
+"function": "papaja::apa_print",
+"optional": "MBESS",
+"asker": "papaja",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$estimate$modelfit$r2",
+"detail": "1 strings differ: $R^2 = .07$, 90\\% CI $[0.00, 0.33]$ -> $R^2 = .07$"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$estimate$modelfit$r2",
+"detail": "1 strings differ: $R^2 = .07$, 90\\% CI $[0.00, 0.33]$ -> $R^2 = .07$"
+}
+},
+{
+"system": null,
+"package": "papaja",
+"function": "papaja::transmute_df_into_label",
+"optional": "MBESS",
+"asker": "papaja",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[2]]$estimate$modelfit$r2",
+"detail": "1 strings differ: $R^2 = .21$, 90\\% CI $[0.00, 0.49]$ -> $R^2 = .21$"
+},
+"replay": {
+"class": "value",
+"path": "[[2]]$estimate$modelfit$r2",
+"detail": "1 strings differ: $R^2 = .21$, 90\\% CI $[0.00, 0.49]$ -> $R^2 = .21$"
+}
+},
+{
+"system": "same system, other notation",
+"package": "gaiah",
+"function": "gaiah::comboize",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+}
+},
+{
+"system": "other system",
+"package": "gaiah",
+"function": "magrittr::%>%",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@layers[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+},
+"replay": {
+"class": "value",
+"path": "@layers[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+}
+},
+{
+"system": "other system",
+"package": "gaiah",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+}
+},
+{
+"system": "same system, other notation",
+"package": "gaiah",
+"function": "gaiah::genetic_posteriors2rasters",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$97N5091@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$97N5091@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+}
+},
+{
+"system": null,
+"package": "modnets",
+"function": "modnets::lmerVAR",
+"optional": "arm",
+"asker": "modnets",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]$temporal",
+"detail": "list component "
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$temporal",
+"detail": "list component "
+}
+},
+{
+"system": null,
+"package": "cornet",
+"function": "cornet::.simulate",
+"optional": "mvtnorm",
+"asker": "cornet",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$X",
+"detail": "198 of 200 numbers differ, most -0.688756 -> 0.696963"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$X",
+"detail": "198 of 200 numbers differ, most -0.688756 -> 0.696963"
+}
+},
+{
+"system": "same system, other notation",
+"package": "nosoi",
+"function": "terra::focal",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "bSims",
+"function": "bSims::estimate",
+"optional": "detect",
+"asker": "bSims",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "3 of 3 values become NA, first: 0.475489"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "3 of 3 values become NA, first: 0.475489"
+}
+},
+{
+"system": null,
+"package": "oppr",
+"function": "magrittr::%>%",
+"optional": "Rsymphony",
+"asker": "oppr",
+"first_party": true,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "extra",
+"path": "<env>$objective<env>$parameters<env>$465c6ca3-a05d-42b4-bbc8-ee773baabc7e",
+"detail": "component"
+},
+"replay": {
+"class": "extra",
+"path": "<env>$objective<env>$parameters<env>$42d7c207-aa6d-4cdc-a11c-a4f79fa4c260",
+"detail": "component"
+}
+},
+{
+"system": null,
+"package": "oppr",
+"function": "oppr::compile",
+"optional": "Rsymphony",
+"asker": "oppr",
+"first_party": true,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "other component",
+"screening": {
+"class": "extra",
+"path": "[[1]]<env>$data<env>$solver<env>$parameters<env>$02ef5017-4f23-4524-bd52-c588baca42c6",
+"detail": "component"
+},
+"replay": {
+"class": "extra",
+"path": "[[1]]<env>$data<env>$objective<env>$parameters<env>$293445dd-336b-4596-9750-36663e15b688",
+"detail": "component"
+}
+},
+{
+"system": null,
+"package": "datetimeoffset",
+"function": "datetimeoffset::as_datetimeoffset",
+"optional": "pillar",
+"asker": "datetimeoffset",
+"first_party": true,
+"final": "refuted",
+"persists": false,
+"content": "numbers",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "datetimeoffset",
+"function": "datetimeoffset::datetimeoffset_now",
+"optional": "pillar",
+"asker": "datetimeoffset",
+"first_party": true,
+"final": "undecided",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "value",
+"path": "[[1]][[6]]",
+"detail": "2 of 2 numbers differ, most 12 -> 13"
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "DataVisualizations",
+"function": "DataVisualizations::ClassPDEplot",
+"optional": "parallelDist",
+"asker": "DataVisualizations",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$ClassParetoDensities[[2]]",
+"detail": "106 of 118 numbers differ, most 6.64172e-05 -> 8.75826e-05"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$ClassParetoDensities[[2]]",
+"detail": "106 of 118 numbers differ, most 6.64172e-05 -> 8.75826e-05"
+}
+},
+{
+"system": null,
+"package": "DataVisualizations",
+"function": "DataVisualizations::ClassPDEplotMaxLikeli",
+"optional": "parallelDist",
+"asker": "DataVisualizations",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$ClassParetoDensities[[2]]",
+"detail": "52 of 82 numbers differ, most 5.63447e-06 -> 0"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$ClassParetoDensities[[2]]",
+"detail": "52 of 82 numbers differ, most 5.63447e-06 -> 0"
+}
+},
+{
+"system": "same system, other notation",
+"package": "wkb",
+"function": "wkb::readWKB",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs"
+}
+},
+{
+"system": null,
+"package": "PearsonDS",
+"function": "PearsonDS::pearsonFitML",
+"optional": "gsl",
+"asker": "PearsonDS",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "small numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$nu",
+"detail": "1 of 1 numbers differ, most -11.3054 -> -11.3065"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$nu",
+"detail": "1 of 1 numbers differ, most -11.3054 -> -11.3065"
+}
+},
+{
+"system": null,
+"package": "PearsonDS",
+"function": "PearsonDS::pearsonMSC",
+"optional": "gsl",
+"asker": "PearsonDS",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "small numbers",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "value",
+"path": "[[1]]$FittedDistributions$IV",
+"detail": "4 of 5 numbers differ, most -12.7784 -> -12.7793"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$FittedDistributions$I",
+"detail": "4 of 5 numbers differ, most 937448 -> 342555"
+}
+},
+{
+"system": null,
+"package": "hutilscpp",
+"function": "hutilscpp::bench_system_time",
+"optional": "bench",
+"asker": "hutilscpp",
+"first_party": true,
+"final": "undecided",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of bench_time"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of bench_time"
+}
+},
+{
+"system": null,
+"package": "spsur",
+"function": "spdep::nb2listw",
+"optional": "igraph",
+"asker": "spdep",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "list of 2 -> 1"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "list of 2 -> 1"
+}
+},
+{
+"system": null,
+"package": "codebook",
+"function": "codebook::codebook_missingness",
+"optional": "rmarkdown",
+"asker": "evaluate",
+"first_party": false,
+"final": "undecided",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: \n\n\n\n### Missingness report\n\n<div data-pagedtable=\"false\">\n  <script data-pagedtable-source type=\"application/json\">\n{\"columns\":[{\"label\":[\"description\"],\"name\":[1],\"type\":[\"chr\"],\"al"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: \n\n\n\n### Missingness report\n\n<div data-pagedtable=\"false\">\n  <script data-pagedtable-source type=\"application/json\">\n{\"columns\":[{\"label\":[\"description\"],\"name\":[1],\"type\":[\"chr\"],\"al"
+}
+},
+{
+"system": "same system, other notation",
+"package": "spex",
+"function": "spex::latitudecircle",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs -> +proj=stere +lon_0=0 +lat_0=-90 +lat_ts=-71 +ellps=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs -> +proj=stere +lon_0=0 +lat_0=-90 +lat_ts=-71 +ellps=WGS84"
+}
+},
+{
+"system": "same system, other notation",
+"package": "spex",
+"function": "spex::spex",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +towgs84=0,0,0,0,0,0,0 +no_defs -> +proj=longlat +datum=WGS84 +no_defs +ellps=WGS84 +towgs84=0,0,0"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +towgs84=0,0,0,0,0,0,0 +no_defs -> +proj=longlat +datum=WGS84 +no_defs +ellps=WGS84 +towgs84=0,0,0"
+}
+},
+{
+"system": "other system",
+"package": "sdmvspecies",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "sdmvspecies",
+"function": "sdmvspecies::pickMean",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "sdmvspecies",
+"function": "sdmvspecies::pickMedian",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "fritools2",
+"function": "fritools2::call_safe",
+"optional": "whoami",
+"asker": "fritools2",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: foobar@nowhere.com -> nobar@nowhere.com"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: foobar@nowhere.com -> nobar@nowhere.com"
+}
+},
+{
+"system": null,
+"package": "SpaDES.tools",
+"function": "SpaDES.tools::rings",
+"optional": "dqrng",
+"asker": "SpaDES.tools",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$indices",
+"detail": "129 of 134 numbers differ, most 3353 -> 1652"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$indices",
+"detail": "129 of 134 numbers differ, most 3353 -> 1652"
+}
+},
+{
+"system": null,
+"package": "SpaDES.tools",
+"function": "SpaDES.tools::spread",
+"optional": "dqrng",
+"asker": "SpaDES.tools",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "other component",
+"screening": {
+"class": "extra",
+"path": "[[1]]$id",
+"detail": "length 126 -> 128"
+},
+"replay": {
+"class": "missing",
+"path": "[[1]]$id",
+"detail": "length 126 -> 101"
+}
+},
+{
+"system": null,
+"package": "R.devices",
+"function": "R.devices::devOptions",
+"optional": "Cairo",
+"asker": "R.devices",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "[[56]]",
+"detail": "1 strings differ: transparent -> white"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "list of 120 -> 95"
+}
+},
+{
+"system": "same system, other notation",
+"package": "epiflows",
+"function": "epiflows::as.SpatialLinesDataFrame",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +no_defs -> +proj=longlat +ellps=WGS84"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +no_defs -> +proj=longlat +ellps=WGS84"
+}
+},
+{
+"system": null,
+"package": "DistributionOptimization",
+"function": "AdaptGauss::PlotMixtures",
+"optional": "parallelDist",
+"asker": "DataVisualizations",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "$ylim",
+"detail": "1 of 2 numbers differ, most 0.190618 -> 0.18351"
+},
+"replay": {
+"class": "value",
+"path": "$ylim",
+"detail": "1 of 2 numbers differ, most 0.190618 -> 0.18351"
+}
+},
+{
+"system": null,
+"package": "inldata",
+"function": "inldata::get_cache_dir",
+"optional": "rappdirs",
+"asker": "inldata",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: /tmp/.cache/test -> /tmp/RtmpoiVr4G/cache/test"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: /tmp/.cache/test -> /tmp/RtmpK0j68m/cache/test"
+}
+},
+{
+"system": null,
+"package": "smpic",
+"function": "smpic::smpic_view",
+"optional": "ragg",
+"asker": "ggplot2",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "272090 of 3024000 numbers differ, most 0.917647 -> 0"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "272090 of 3024000 numbers differ, most 0.917647 -> 0"
+}
+},
+{
+"system": "same system, other notation",
+"package": "esmisc",
+"function": "esmisc::read_regnie",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "ptable",
+"function": "data.table::print.data.table",
+"optional": "bit64",
+"asker": "data.table",
+"first_party": false,
+"final": "refuted",
+"persists": true,
+"content": "text",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "GET",
+"function": "GET::GET.distrindep",
+"optional": "fftwtools",
+"asker": "spatstat.geom",
+"first_party": false,
+"final": "refuted",
+"persists": true,
+"content": "numbers",
+"strict": false,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@M",
+"detail": "17 of 1000 numbers differ, most 0.316 -> 0.304"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@M",
+"detail": "17 of 1000 numbers differ, most 0.316 -> 0.304"
+}
+},
+{
+"system": null,
+"package": "palinsol",
+"function": "palinsol::Insol_l1l2",
+"optional": "gsl",
+"asker": "palinsol",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "small numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[3]]",
+"detail": "1 of 1 numbers differ, most 1889364 -> 1889354"
+},
+"replay": {
+"class": "value",
+"path": "[[3]]",
+"detail": "1 of 1 numbers differ, most 1889364 -> 1889354"
+}
+},
+{
+"system": null,
+"package": "palinsol",
+"function": "palinsol::Insol_d1d2",
+"optional": "gsl",
+"asker": "palinsol",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "small numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 of 1 numbers differ, most 1709143 -> 1709136"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 of 1 numbers differ, most 1709143 -> 1709136"
+}
+},
+{
+"system": null,
+"package": "sjtable2df",
+"function": "sjPlot::tab_model",
+"optional": "snakecase",
+"asker": "sjlabelled",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$page.content",
+"detail": "1 strings differ: <table>\n<tr>\n<th class=\"thead firsttablerow firsttablecol col1\">&nbsp;</th>\n<th colspan=\"3\" class=\"thead firsttablerow\">var 1</th>\n<th colspan=\"3\" class=\"thead firsttablerow\">var 1</"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$page.content",
+"detail": "1 strings differ: <table>\n<tr>\n<th class=\"thead firsttablerow firsttablecol col1\">&nbsp;</th>\n<th colspan=\"3\" class=\"thead firsttablerow\">var 1</th>\n<th colspan=\"3\" class=\"thead firsttablerow\">var 1</"
+}
+},
+{
+"system": "same system, other notation",
+"package": "eRTG3D",
+"function": "eRTG3D::logRasterStack",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        PROJCRS[\"unknown\",\n            BASEGEOGCRS[\"unknown\",\n                DATUM[\"Unknown based on Bessel 1841 ellipsoid\",\n                    ELLIPSOID[\""
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        PROJCRS[\"unknown\",\n            BASEGEOGCRS[\"unknown\",\n                DATUM[\"Unknown based on Bessel 1841 ellipsoid\",\n                    ELLIPSOID[\""
+}
+},
+{
+"system": "other system",
+"package": "rasterList",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+}
+},
+{
+"system": "other system",
+"package": "rasterList",
+"function": "rasterList::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+}
+},
+{
+"system": "other system",
+"package": "rasterList",
+"function": "terra::crop",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: BOUNDCRS[\n    SOURCECRS[\n        GEOGCRS[\"unknown\",\n            DATUM[\"World Geodetic System 1984\",\n                ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n                    LENG"
+}
+},
+{
+"system": null,
+"package": "adespatial",
+"function": "spdep::nb2listw",
+"optional": "spatialreg",
+"asker": "spdep",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "list of 4 -> 2"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "list of 4 -> 2"
+}
+},
+{
+"system": null,
+"package": "rtpcr",
+"function": "rtpcr::qpcrMeans",
+"optional": "pbkrtest",
+"asker": "emmeans",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$p.value",
+"detail": "1 of 1 numbers differ, most 5.28116e-09 -> 2.39222e-09"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$p.value",
+"detail": "1 of 1 numbers differ, most 5.28116e-09 -> 2.39222e-09"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cardx::?",
+"optional": "aod",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cardx::?",
+"optional": "broom.helpers",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cardx::?",
+"optional": "car",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cardx::?",
+"optional": "parameters",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cardx::?",
+"optional": "broom",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cards::ard_categorical",
+"optional": "survey",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cards::ard_dichotomous",
+"optional": "survey",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cardx::?",
+"optional": "effectsize",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cardx::?",
+"optional": "emmeans",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cards::ard_missing",
+"optional": "survey",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cardx::?",
+"optional": "smd",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": null,
+"package": "cardx",
+"function": "cardx::?",
+"optional": "lme4",
+"asker": "cardx",
+"first_party": true,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "NULL instead of list"
+}
+},
+{
+"system": "same system, other notation",
+"package": "bamm",
+"function": "bamm::shape2Grid",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "bamm",
+"function": "bamm::model2sparse",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@niche_model@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@niche_model@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "other system",
+"package": "bamm",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "bamm",
+"function": "bamm::sim2Raster",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "bamm",
+"function": "bamm::pam2richness",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "bamm",
+"function": "bamm::diversity_range_analysis",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@alpha_raster@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@alpha_raster@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "other system",
+"package": "maskRangeR",
+"function": "raster::?",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "@layers[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "maskRangeR",
+"function": "raster::projection",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "text",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +datum=WGS84"
+}
+},
+{
+"system": "same system, other notation",
+"package": "maskRangeR",
+"function": "raster::projection<-",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@proj4string@projargs",
+"detail": "1 strings differ: +proj=longlat +datum=WGS84 +no_defs -> +proj=longlat +datum=WGS84"
+}
+},
+{
+"system": "same system, other notation",
+"package": "maskRangeR",
+"function": "maskRangeR::focalCompare",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "maskRangeR",
+"function": "maskRangeR::lotsOfMasks",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "other component",
+"screening": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "maskRangeR",
+"function": "terra::rasterize",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": false,
+"match": "expression only",
+"screening": {
+"class": "missing",
+"path": "@srs",
+"detail": "1 of 1 strings become NA"
+},
+"replay": {
+"class": "value",
+"path": "@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": null,
+"package": "lavaanExtra",
+"function": "lavaanExtra::nice_modindices",
+"optional": "snakecase",
+"asker": "sjlabelled",
+"first_party": false,
+"final": "refuted",
+"persists": true,
+"content": "clock",
+"strict": false,
+"match": "no difference",
+"screening": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"replay": {
+"class": "same",
+"path": "",
+"detail": ""
+}
+},
+{
+"system": null,
+"package": "spatialreg",
+"function": "spdep::nb2listw",
+"optional": "dbscan",
+"asker": "spdep",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "numbers",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$neighbours[[11]]",
+"detail": "5 of 7 numbers differ, most 5 -> 2"
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$neighbours[[11]]",
+"detail": "5 of 7 numbers differ, most 5 -> 2"
+}
+},
+{
+"system": null,
+"package": "spatialreg",
+"function": "spdep::nb2listw",
+"optional": "igraph",
+"asker": "spdep",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "other object",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "missing",
+"path": "",
+"detail": "list of 2 -> 1"
+},
+"replay": {
+"class": "missing",
+"path": "",
+"detail": "list of 2 -> 1"
+}
+},
+{
+"system": "same system, other notation",
+"package": "CLimd",
+"function": "CLimd::MonthRF_raster",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "CLimd",
+"function": "CLimd::SeasonalRF_raster",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]$Winter@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "[[1]]$Winter@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+},
+{
+"system": "same system, other notation",
+"package": "CLimd",
+"function": "CLimd::WeeklyRF_raster",
+"optional": "sf",
+"asker": "sp",
+"first_party": false,
+"final": "confirmed",
+"persists": true,
+"content": "coordinates",
+"strict": true,
+"match": "identical",
+"screening": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+},
+"replay": {
+"class": "value",
+"path": "[[1]]@srs",
+"detail": "1 strings differ: GEOGCRS[\"unknown\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ID[\"EPSG\",6326]],\n    PRIMEM["
+}
+}
+]
+}

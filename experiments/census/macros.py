@@ -1,4 +1,4 @@
-"""Numbers and tables of the article from the records.  -> paper/{census_numbers,tab_outcomes,tab_content,tab_valid,tab_stable}.tex      (numbers.tex, also used, comes from experiments/macros.py)"""
+"""Numbers and tables of the article from the records.  -> paper/{census_numbers,tab_outcomes,tab_content,tab_sensitivity,tab_ordinary,tab_scripts,tab_planted}.tex      (numbers.tex, also used, comes from experiments/macros.py)"""
 import collections
 import json
 import re
@@ -32,6 +32,7 @@ def share(k, a, n, d=1):
 
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import analyse  # noqa: E402
 from final import strict  # noqa: E402
 from stable_summary import scripts  # noqa: E402
 
@@ -40,6 +41,7 @@ S, F, U = load("summary_main.json"), load("final.json"), load("units_main.json")
 put("plPackages", 3000); put("cnPk", S["packages"]); put("cnRan", S["with_example"]); put("cnEx", sum(S["examples"].values())); put("cnExpr", S["expressions_tested"]); put("cnFail", S["status"].get("not loadable", 0)); put("cnNoEx", S["packages"] - S["with_example"] - S["status"].get("not loadable", 0))  # the package that exceeded its time limit had examples that ran
 put("cnLost", S["lost"]); put("cnTimeout", S["examples"].get("time limit", 0) + S["examples"].get("broken", 0)); put("cnExErr", S["examples"].get("error", 0)); put("cnKilled", S["status"].get("killed", 0)); put("cnDev", 400); put("cnAll", S["packages"] + 400)
 ran = S["with_example"]
+fine = {p["package"] for p in analyse.packages("main") if p["examples"].get("ok", 0) > 0}; put("cnRanOk", len(fine)); assert {u["package"] for u in load("match.json")["units"] if u["strict"]} <= fine
 key = lambda u: (u["package"], u["function"], u["optional"])  # noqa: E731
 fin = {key(x): x for x in F}
 OUT = [("error", "Stops with an error"), ("announced", "Other content, announced"), ("silent", "Other content, silent"), ("printed", "Only the printed text differs"), ("mild", "Cosmetic, negligible or opaque"), ("same", "No difference")]
@@ -87,8 +89,6 @@ old = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", (ROOT / "paper/printed
 put("gkAllSkip", int(old["gkIf"]) + int(old["gkSkip"]))
 pop = load("popular.json"); assert str(pop["0"]["both"][1]) == str(N["cnBothPk"]); put("poHun", pop["100"]["both"][1]); put("poFiv", pop["500"]["both"][1])
 SE = load("secondary.json")["variants"]
-L = [f"{lab} & " + " & ".join(f"{SE[k][g][i]}" for g in ("own", "inherited") for i in (0, 1)) + r" \\" for k, lab in (("as reported", "As reported"), ("tolerance 1e-3", "Numbers equal up to $10^{-3}$"), ("tolerance 1e-9", "Numbers equal up to $10^{-9}$"), ("returned value only", "Only the value that the function returned"), ("no unstable control", "Without units that vary by themselves"))]
-(M / "tab_sensitivity.tex").write_text("\n".join(L) + "\n")
 fall = [100 * (1 - SE[k][g][1] / SE["as reported"][g][1]) for k in ("returned value only", "no unstable control") for g in ("own", "inherited")]; put("seLo", f"{min(fall):.0f}"); put("seHi", f"{max(fall):.0f}")
 sg = load("secondary.json")["suggestions"]; put("sgNone", f"{sg[0]['inherited'][0]:.2f}"); put("sgLow", f"{sg[1]['own'][0]:.1f}"); put("sgHigh", f"{sg[-1]['own'][0]:.1f}")
 ER = [u for u in U if u["result"] not in ("not tested", "not reached")]; put("cnAllUnits", len(ER)); put("cnAllErrPct", f"{100 * sum(u['result'] == 'error' for u in ER) / len(ER):.0f}"); put("cnAllPairs", len({(u["function"], u["optional"]) for u in ER}))
@@ -103,14 +103,10 @@ put("cnHalfA", f"{half['first'][0] / half['first'][1] * 100:.2f}"); put("cnHalfB
 L = []
 for k, lab in OUT:
     L.append(f"{lab} & " + " & ".join(f"{num(T[fp][1][k])} & {100 * T[fp][1][k] / T[fp][0]:.1f}" for fp in (True, False)) + r" \\")
-L.append(r"\addlinespace Silent in the census, refuted & " + " & ".join(f"{T[fp][1]['refuted']} & {100 * T[fp][1]['refuted'] / T[fp][0]:.1f}" for fp in (True, False)) + r" \\")
-L.append(r"Silent in the census, undecided & " + " & ".join(f"{T[fp][1]['undecided']} & {100 * T[fp][1]['undecided'] / T[fp][0]:.1f}" for fp in (True, False)) + r" \\")
+L.append(r"\addlinespace Silent in the screen, not confirmed & " + " & ".join(f"{T[fp][1]['refuted']} & {100 * T[fp][1]['refuted'] / T[fp][0]:.1f}" for fp in (True, False)) + r" \\")
+L.append(r"Silent in the screen, undecided & " + " & ".join(f"{T[fp][1]['undecided']} & {100 * T[fp][1]['undecided'] / T[fp][0]:.1f}" for fp in (True, False)) + r" \\")
 L.append(r"\midrule Tested & " + " & ".join(f"{num(T[fp][0])} & " for fp in (True, False)) + r" \\")
 (M / "tab_outcomes.tex").write_text("\n".join(L) + "\n")
-CON = [("numbers", "Numbers: other values, lost or \\code{NA}"), ("small numbers", "Numbers: differences up to $10^{-3}$"), ("coordinates", "Coordinate reference system"), ("text", "Text"), ("model", "Fitted model or test"), ("other object", "Other object")]
-L = [f"{lab} & " + " & ".join(f"{sum(x['content'] == k for x in T[fp][2])} & {len({x['package'] for x in T[fp][2] if x['content'] == k})}" for fp in (True, False)) + r" \\" for k, lab in CON]
-L.append(r"\midrule All & " + " & ".join(f"{len(T[fp][2])} & {len({x['package'] for x in T[fp][2]})}" for fp in (True, False)) + r" \\")
-(M / "tab_content.tex").write_text("\n".join(L) + "\n")
 # validation
 P = load("validation_planted.json")
 put("plExpr", P["expressions"]); put("plPk", P["packages"]); put("plHit", P["content_detected"][0]); put("plPos", P["content_detected"][1]); put("plHitPct", f"{100 * P['content_detected'][0] / P['content_detected'][1]:.1f}"); put("plFalse", P["false_content"][0]); put("plNeg", P["false_content"][1])
@@ -168,5 +164,81 @@ assert len(DF) == len(ST)
 put("dfStable", len(quiet)); put("dfBoth", sum(d["verdict"] == "stable" for d in quiet)); put("dfUnd", sum(d["verdict"] == "undecided" for d in quiet)); put("dfOther", sum(d["verdict"] not in ("stable", "undecided") for d in quiet))
 put("dfWrong", sum(d["verdict"] == "stable" for d in DF if ST[d["unit"], d["script"]]["open"])); put("dfList", sum(d["verdict"] == "stable" for d in DF if ST[d["unit"], d["script"]]["listed"]))
 put("sbTotal", sum(B[c]["scripts"] for c in B))
+put("sbCQuietHarm", word(B["cran"]["default harmed"] - B["cran"]["harmed, asked for an absent name"])); assert B["articles"]["default harmed"] == B["articles"]["harmed, asked for an absent name"]
+
+# D173: the same change in the reduced library, ordinary checks, scripts by what they look up, all missing packages at once
+import gzip  # noqa: E402
+
+MU = load("match.json"); VR, RW = load("variants.json"), load("review.json"); mn = MU["summary"]["main"]; VA = VR["variants"]
+put("mnUnits", mn["units"]); put("mnPk", mn["packages"]); put("mnPct", f"{mn['percent']:.2f}"); put("mnOwnUnits", mn["own"][0]); put("mnOwnPk", mn["own"][1]); put("mnInUnits", mn["inherited"][0]); put("mnInPk", mn["inherited"][1]); put("mnOwnShare", f"{100 * mn['own'][1] / len({u['package'] for u in U if u['first_party'] and u['result'] not in ('not tested', 'not reached')}):.1f}"); put("mnInShare", f"{100 * mn['inherited'][1] / len({u['package'] for u in U if not u['first_party'] and u['result'] not in ('not tested', 'not reached')}):.1f}"); put("mnBoth", word(mn["packages in both"])); put("mnIdent", mn["match"]["identical"]); put("mnOther", word(mn["units"] - mn["match"]["identical"]))
+co = MU["summary"]["coordinates"]; put("mnNot", co["same system, other notation"][0]); put("mnNotPk", co["same system, other notation"][1]); put("mnLost", word(co["lost"][0])); put("mnLostPk", word(co["lost"][1])); assert co["other system"] == [1, 1] and {(u["asker"], u["optional"]) for u in MU["units"] if u["strict"] and u["system"] == "same system, other notation"} == {("sp", "sf")}
+put("mnUndecl", mn["inherited"][0] - VA["named in the description"]["inherited"][0]); put("mnPairs", VR["pairs"]["asker and optional"]); put("mnAskers", VR["pairs"]["askers"]); put("mnPairMost", word(VR["pairs"]["most packages"])); put("mnNamed", VR["documented"]["own"]["named"])
+put("mnNumPk", VR["content"]["numbers"]["own"][1] + 0); put("mnHalfA", VR["halves"]["read before the rules were amended"][0]); put("mnHalfB", VR["halves"]["read after"][0])
+g = RW["stages"]; order = ["candidates", "persist", "decidable", "replay differs", "no earlier message", "strict"]
+for k, n in zip(order, ("Cand", "Persist", "Dec", "Diff", "Quiet", "Strict")):
+    put("fl" + n, g[k]["all"][0]); put("fl" + n + "Own", g[k]["own"][0]); put("fl" + n + "In", g[k]["inherited"][0])
+for (x, y), n in zip(zip(order, order[1:]), ("Noise", "Und", "No", "Els", "Outside")):
+    put("fl" + n, g[x]["all"][0] - g[y]["all"][0])
+assert g["strict"]["all"][0] - co["same system, other notation"][0] == mn["units"]
+put("flStrictPk", g["strict"]["all"][1]); put("flCandPk", g["candidates"]["all"][1]); put("abNegPop", RW["replay of 'same'"]["drawn from"]); put("abNegUnd", RW["replay of 'same'"]["verdicts"]["undecided"])
+an = RW["replay of 'announced content'"]; put("abAnn", an["drawn"]); put("abAnnPop", an["drawn from"]); put("abAnnUnd", an["verdicts"]["undecided"]); put("abAnnDiff", an["verdicts"]["content (announced)"] + an["verdicts"]["content"]); put("abAnnQuiet", an["verdicts"]["content"])
+put("cnBoth", RW["units"]["asked by both origins"]); put("cnCapPages", RW["caps"]["packages with 20 help pages run"]); put("cnCapExpr", RW["caps"]["combinations with five tested expressions"]); put("cnCombos", RW["caps"]["combinations tested"])
+CX = load("crossed.json")["summary"]["all"]; assert set(CX) <= {"same", "not assessable"} and sum(CX.values()) == mn["units"]; put("cxSame", CX["same"]); put("cxNa", word(CX["not assessable"])); cw = load("crossed.json")["summary"]["why not assessable"]; put("cxFail", word(cw["the call fails"])); put("cxOther", word(cw["the complete library gives another value from the restored state"]))
+ck = lambda u: (u["package"], u["function"], u["optional"])  # noqa: E731
+ident = {ck(u): u["match"] == "identical" for u in MU["units"] if u["strict"] and u["system"] != "same system, other notation"}; assert len(ident) == mn["units"]
+assert all(ident[ck(u)] for u in load("crossed.json")["units"] if u["outcome"] != "same") and {k[0] for k, v in ident.items() if not v} == {"colorist", "PearsonDS"}
+put("mnIdentPk", len({k[0] for k, v in ident.items() if v})); put("abAnnDec", an["drawn"] - an["verdicts"]["undecided"])
+OR = load("ordinary.json"); oe, ot = OR["examples"], OR["tests"]
+put("orExit", word(oe["main"]["exit status"])); put("orMsg", word(oe["main"]["other new message"])); put("orPrint", oe["main"]["printed lines"]); put("orNone", oe["main"]["nothing"]); put("orNonePk", OR["nothing in examples"]["packages"]); put("orGone", word(len(OR["a line on standard error disappears"]))); assert {x[0] for x in OR["a line on standard error disappears"]} == {"buildmer", "MarZIC"}; put("orAny", OR["nothing anywhere"]["units"]); put("orAnyPk", OR["nothing anywhere"]["packages"]); assert oe["main"]["message naming the package"] == oe["main"]["not comparable"] == 0
+put("onUnits", oe["no difference"]["units"]); put("onSome", sum(oe["no difference"][k] for k in ("exit status", "message naming the package", "other new message", "printed lines")))
+put("otPairs", ot["pairs"]); put("otPk", ot["packages"]); put("otNone", ot["cran"]["no tests"]); put("otFail", ot["cran"].get("failure", 0)); put("otBroken", word(ot["cran"].get("fails in both", 0))); put("otSkip", word(ot["cran"].get("skips more tests", 0))); put("otQuiet", ot["cran"].get("nothing", 0)); put("otFailDev", ot["developer"].get("failure", 0)); assert "missing" not in ot["cran"]
+NE = json.loads((R / "stable/neutral.json").read_text()); BA = json.loads((R / "stable/batch.json").read_text())
+assert NE["same status and lines"] == NE["scripts"]; put("ntN", NE["scripts"])
+put("baN", BA["cran"]["scripts"]); put("baSame", BA["cran"]["equal"]); put("baMore", word(BA["cran"]["more"])); put("baMost", word(BA["cran"]["extra, most"])); put("baRuns", BA["cran"]["runs total"][0]); put("baRunsAll", BA["cran"]["runs total"][1]); put("baAN", BA["articles"]["scripts"]); put("baASame", BA["articles"]["equal"]); put("baARuns", BA["articles"]["runs total"][0]); put("baARunsAll", BA["articles"]["runs total"][1])
+assert all(BA[c]["same output"] == BA[c]["scripts"] and BA[c]["fewer"] == 0 for c in BA)
+SC = RW["scripts"]
+for c, n in (("cran", "C"), ("articles", "A")):
+    put("lk" + n + "In", SC[c]["lookups"]["inside only"]); put("lk" + n + "Mixed", SC[c]["lookups"]["both"]); put("lk" + n + "First", SC[c]["an outside name came first"])
+L = []
+for k, lab in (("no lookup", "Looks up no absent name"), ("lookup", "Looks up an absent name"), ("no lookup, listed", "Lists the library"), ("lookup, listed", "Does both")):
+    L.append(f"{lab} & " + " & ".join(" & ".join(num(SC[c]["partition"][k][q]) for q in ("scripts", "same", "changed", "failed", "not comparable")) for c in ("cran", "articles")) + r" \\")
+tot = lambda c, q: sum(SC[c]["partition"][k][q] for k in SC[c]["partition"])  # noqa: E731
+L.append(r"\midrule All & " + " & ".join(" & ".join(num(tot(c, q)) for q in ("scripts", "same", "changed", "failed", "not comparable")) for c in ("cran", "articles")) + r" \\")
+(M / "tab_scripts.tex").write_text("\n".join(L) + "\n")
+L = []
+for k, lab in (("main", "As reported"), ("equal up to 1e-3", "Numbers equal up to $10^{-3}$"), ("no varying control", "Without units that vary by themselves"), ("first tested expression", "First tested expression of a unit only"), ("rules of the protocol", "Also a candidate by the original rules"), ("with other notations of the same system", "Other notations of a coordinate system count"), ("expression or variable, and times", "Value of the expression, variables and times count"), ("both", "Both count")):
+    v = VA[k]
+    L.append(f"{lab} & {v['own'][1]} & {v['inherited'][1]} & {v['packages']}" + r" \\")
+(M / "tab_sensitivity.tex").write_text("\n".join(L) + "\n")
+CON = [("numbers", "Numbers: other values, lost or \\code{NA}"), ("small numbers", "Numbers: differences up to $10^{-3}$"), ("model", "Fitted model or test"), ("text", "Text"), ("coordinates", "Coordinate system lost or not equal"), ("other object", "Other object")]
+assert {k for k, _ in CON} == set(VR["content"])
+L = [f"{lab} & " + " & ".join(f"{VR['content'][k][o][0]} & {VR['content'][k][o][1]}" for o in ("own", "inherited")) + r" \\" for k, lab in CON]
+L.append(rf"\midrule All & {mn['own'][0]} & {mn['own'][1]} & {mn['inherited'][0]} & {mn['inherited'][1]} \\")
+(M / "tab_content.tex").write_text("\n".join(L) + "\n")
+L = []
+for k, lab in (("exit status", "Exit status"), ("message naming the package", "New message that names the package"), ("other new message", "Another new line on standard error"), ("printed lines", "Printed lines differ"), ("nothing", "None of these")):
+    L.append(f"{lab} & {oe['main, own'][k]} & {oe['main, inherited'][k]} & {oe['main'][k]}" + r" \\")
+L.append(rf"\midrule All & {oe['main, own']['units']} & {oe['main, inherited']['units']} & {oe['main']['units']} \\")
+L[-1] = L[-1].replace("All", "All", 1)
+TN = OR["tests where the help page shows nothing"]
+L.append(r"\addlinespace\multicolumn{4}{@{}l}{Own tests, if the help page shows none of these}\\")
+for k, lab, n in (("failure", "A test fails", "Fail"), ("nothing", "Tests pass as before", "Quiet"), ("skips more tests", "More tests are skipped", "Skip"), ("no tests", "No tests", "No"), ("fails in both", "Tests fail in both libraries", "Broken")):
+    x, y = TN["own"].get(k, 0), TN["inherited"].get(k, 0)
+    L.append(f"\\quad {lab} & {x} & {y} & {x + y}" + r" \\"); put("orNone" + n, word(x + y))
+assert sum(TN["own"].values()) + sum(TN["inherited"].values()) == oe["main"]["nothing"] and OR["nothing anywhere"]["units"] == oe["main"]["nothing"] - TN["own"].get("failure", 0) - TN["inherited"].get("failure", 0)
+(M / "tab_ordinary.tex").write_text("\n".join(L) + "\n")
+L, d_ = [], 0
+for lab, f in (("Stable default run, complete installation", lambda b: (b["stable by default"], b["stable by default, equal"], b["stable by default, not comparable"])), ("Result of the algorithm, complete installation", lambda b: (b["comparable with complete"], b["equal to complete"], 0)), ("Result of the algorithm, all suggestions added", lambda b: (b["union"], b["union equal"], b["union not comparable"]))):
+    row = []
+    for c in ("cran", "articles"):
+        n, same, nc = f(B[c]); d_ += n - same - nc
+        row += [num(n), num(same), n - same - nc, nc]
+    L.append(f"{lab} & " + " & ".join(map(str, row)) + r" \\")
+assert d_ == 7, d_
+(M / "tab_predictions.tex").write_text("\n".join(L) + "\n")
+KL = ["same", "negligible", "cosmetic", "opaque", "extra", "value", "missing"]
+mx = {(x, y): n for x, y, n in P["matrix"]}; assert {k for q in mx for k in q} <= set(KL)
+L = [f"{x} & " + " & ".join(num(mx[x, y]) if (x, y) in mx else "--" for y in KL) + r" \\" for x in KL if any((x, y) in mx for y in KL)]
+(M / "tab_planted.tex").write_text("\n".join(L) + "\n")
 (M / "census_numbers.tex").write_text("% generated by experiments/census/macros.py; do not edit\n" + "".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in sorted(N.items())))
 print(len(N), "macros")

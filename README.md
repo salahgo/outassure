@@ -2,10 +2,10 @@
 
 R packages declare some dependencies as optional. Code asks whether such a package is installed and does something else if it is not. `outassure` answers two questions about this:
 
-1. **What do functions return when an optional package is missing, and do they say so?** A census of 20,404 CRAN packages by *counterfactual execution*: an expression that asks for an optional package runs in copies of one process, and one copy behaves as if the package had never been installed.
+1. **What do functions return when an optional package is missing, and do they say so?** A census of 20,404 CRAN packages by *counterfactual execution*: an expression that asks for an optional package runs in copies of one process, and the package is hidden from one copy. Every finding is then checked in a library from which the package is absent.
 2. **Does the output of my script depend on a package that I do not have?** A run that looks up no absent package has the output of every larger installation. Otherwise the tool names the package to install next; repeating this leads to the least extension of the libraries in which the script looks up no absent package. Both statements are proved in Lean 4 for a model of installations. The command is a tested prototype that reads the trace of a run; no theorem covers this step.
 
-This package accompanies the manuscript *Optional packages as silent inputs: A counterfactual census of R functions and stable installations for scripts* (S. Gontara). It contains the implementation, proofs, protocols, the records of all runs, and scripts that regenerate the quantitative results.
+This package accompanies the manuscript *Optional dependencies and output stability in R* (S. Gontara). It contains the implementation, proofs, protocols, the records of all runs, and scripts that regenerate the quantitative results.
 
 ## Check your own script
 Linux, Python 3.12 or later, `strace` and your own R are enough.
@@ -39,12 +39,15 @@ Census: a unit is a called function together with an optional package. *Own*: th
 | no difference | 823 (24 %) | 2,266 (66 %) |
 | other content, announced | 228 (6.7 %) | 102 (3.0 %) |
 | other content, silent, confirmed | 192 (5.6 %) | 158 (4.6 %) |
-| packages in which a *result* silently changes | 52 (0.29 %) | 64 (0.35 %) |
-| the same by the strict rules | 45 (0.25 %) | 52 (0.29 %) |
+| packages with a silent difference of a *result*, confirmed | 52 | 64 |
+| of these in the returned value, no times | 45 | 52 |
+| **of these more than another notation of the same coordinate system** | **44** | **22** |
 
 - Examples reach only 17 % of the 1,640 functions in which a syntactic scan finds a silent guard, so most such functions remain untested.
 - Validation: 10,388 of 10,409 planted changes of content were found (99.8 %), 42 of 9,743 unchanged or cosmetically changed values were reported as changed. A finding counts only if a second program confirms it in a library from which the package is really absent. That program refuted 14 of 224 decidable findings.
-- By strict rules 95 packages are affected in either way. For a user who already has the 500 most required packages of CRAN, 27 of them remain.
+- **91 combinations of a function and a missing package, in 64 of 18,213 packages (0.35 %), silently return a changed result in an example.** Version 2.0.0 gave 95 packages; in 32 of them some value only holds another notation of the same coordinate reference system (CHANGES, D173 and D174).
+- For 39 of the 91 combinations, the whole help page shows no error, no new line on standard error and no change in stable printed lines when the package is missing. Lines that disappear do not count; in two of these cases a notice is lost.
+- Adding all missing packages of a run at once, instead of the first only, gives the same installation in 3,248 of 3,255 examples.
 - These checks are automatic. Two programs agree on each confirmed difference under the stated rules. This does not show that the difference matters to somebody.
 
 Stable installations:
@@ -76,7 +79,7 @@ make checksums && make verify
 | `make verify` | everything that can be computed from the records | Python 3.12 | 5 min |
 | `make proofs` | checks the Lean development and its axioms | [elan](https://github.com/leanprover/elan), 10 GB for Mathlib | 10 min or more |
 | `make images` | builds the container images | Docker, Linux | 10 min or more |
-| `make census-check` | tests the programs of the census and the command `stable`, then repeats all steps of the census for five packages, from the download to the final verdicts | images, network, 1.5 GB | 30 min |
+| `make census-check` | tests the programs of the census and the command `stable`, then repeats all steps of the census for seven packages, from the download to the final verdicts | images, network, 1.5 GB | 30 min |
 | `make stable-fuzz` | tests the command with random libraries and lookups against the truth | images | 5 min |
 | `make stable-check` | repeats the experiment on stable installations for six packages, from the download | images, network, 1 GB | 10 min |
 | `make attack-check` | 43 programs that try to evade the monitor | images | 2 min |

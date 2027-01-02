@@ -1,0 +1,252 @@
+{
+"content": {
+"coordinates": {
+"inherited": [
+6,
+5
+],
+"own": [
+0,
+0
+]
+},
+"model": {
+"inherited": [
+4,
+1
+],
+"own": [
+2,
+2
+]
+},
+"numbers": {
+"inherited": [
+15,
+9
+],
+"own": [
+20,
+18
+]
+},
+"other object": {
+"inherited": [
+3,
+3
+],
+"own": [
+13,
+10
+]
+},
+"small numbers": {
+"inherited": [
+1,
+1
+],
+"own": [
+5,
+3
+]
+},
+"text": {
+"inherited": [
+6,
+4
+],
+"own": [
+16,
+11
+]
+}
+},
+"documented": {
+"inherited": {
+"named": 3,
+"no page": 1,
+"not named": 31
+},
+"own": {
+"named": 22,
+"no page": 2,
+"not named": 32
+}
+},
+"guard names": {
+"find.package": 7,
+"isNamespaceLoaded": 2,
+"library": 1,
+"requireNamespace": 71,
+"system.file": 10
+},
+"halves": {
+"read after": [
+33,
+9125
+],
+"read before the rules were amended": [
+31,
+9088
+]
+},
+"pairs": {
+"asker and optional": 23,
+"askers": 14,
+"most packages": 5
+},
+"suggestions": [
+{
+"from": 0,
+"own": 0,
+"packages": 7100,
+"to": 0
+},
+{
+"from": 1,
+"own": 10,
+"packages": 4594,
+"to": 2
+},
+{
+"from": 3,
+"own": 6,
+"packages": 3772,
+"to": 5
+},
+{
+"from": 6,
+"own": 12,
+"packages": 1812,
+"to": 10
+},
+{
+"from": 11,
+"own": 16,
+"packages": 867,
+"to": null
+}
+],
+"variants": {
+"both": {
+"inherited": [
+129,
+64
+],
+"own": [
+78,
+52
+],
+"packages": 114,
+"units": 207
+},
+"equal up to 1e-3": {
+"inherited": [
+34,
+21
+],
+"own": [
+53,
+42
+],
+"packages": 61,
+"units": 87
+},
+"equal up to 1e-9": {
+"inherited": [
+35,
+22
+],
+"own": [
+56,
+44
+],
+"packages": 64,
+"units": 91
+},
+"expression or variable, and times": {
+"inherited": [
+60,
+40
+],
+"own": [
+76,
+51
+],
+"packages": 89,
+"units": 136
+},
+"first tested expression": {
+"inherited": [
+35,
+22
+],
+"own": [
+46,
+40
+],
+"packages": 60,
+"units": 81
+},
+"main": {
+"inherited": [
+35,
+22
+],
+"own": [
+56,
+44
+],
+"packages": 64,
+"units": 91
+},
+"named in the description": {
+"inherited": [
+4,
+3
+],
+"own": [
+54,
+42
+],
+"packages": 45,
+"units": 58
+},
+"no varying control": {
+"inherited": [
+34,
+21
+],
+"own": [
+53,
+41
+],
+"packages": 61,
+"units": 87
+},
+"rules of the protocol": {
+"inherited": [
+35,
+22
+],
+"own": [
+56,
+44
+],
+"packages": 64,
+"units": 91
+},
+"with other notations of the same system": {
+"inherited": [
+101,
+52
+],
+"own": [
+58,
+45
+],
+"packages": 95,
+"units": 159
+}
+}
+}

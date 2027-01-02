@@ -1,0 +1,658 @@
+{
+ "stages": {
+  "candidates": {
+   "all": [
+    325,
+    148
+   ],
+   "own": [
+    98,
+    62
+   ],
+   "inherited": [
+    227,
+    89
+   ]
+  },
+  "persist": {
+   "all": [
+    256,
+    135
+   ],
+   "own": [
+    94,
+    60
+   ],
+   "inherited": [
+    162,
+    78
+   ]
+  },
+  "decidable": {
+   "all": [
+    224,
+    123
+   ],
+   "own": [
+    85,
+    54
+   ],
+   "inherited": [
+    139,
+    72
+   ]
+  },
+  "replay differs": {
+   "all": [
+    210,
+    115
+   ],
+   "own": [
+    81,
+    53
+   ],
+   "inherited": [
+    129,
+    64
+   ]
+  },
+  "no earlier message": {
+   "all": [
+    207,
+    114
+   ],
+   "own": [
+    78,
+    52
+   ],
+   "inherited": [
+    129,
+    64
+   ]
+  },
+  "strict": {
+   "all": [
+    159,
+    95
+   ],
+   "own": [
+    58,
+    45
+   ],
+   "inherited": [
+    101,
+    52
+   ]
+  }
+ },
+ "why not strict": {
+  "own": {
+   "place is not the returned value": 18,
+   "time": 2
+  },
+  "inherited": {
+   "replay saw only the expression": 3,
+   "place is not the returned value": 25
+  }
+ },
+ "strict packages in both groups": [
+  "psyverse",
+  "risks"
+ ],
+ "silent content": {
+  "own": {
+   "confirmed": 192,
+   "undecided": 21,
+   "announced elsewhere": 9,
+   "not persistent": 13,
+   "refuted": 6
+  },
+  "inherited": {
+   "confirmed": 158,
+   "undecided": 89,
+   "not persistent": 68,
+   "refuted": 13,
+   "announced elsewhere": 1
+  }
+ },
+ "units": {
+  "tested": 6836,
+  "without a name": 391,
+  "asked by both origins": 159,
+  "broad packages, all": [
+   52,
+   64
+  ],
+  "broad packages, named functions only": [
+   51,
+   59
+  ],
+  "strict units without a name": 0
+ },
+ "caps": {
+  "packages with 20 help pages run": 3050,
+  "packages run": 18223,
+  "combinations tested": 8795,
+  "combinations with five tested expressions": 930
+ },
+ "first expression only": {
+  "own": {
+   "silent result candidates": [
+    84,
+    56
+   ],
+   "of these in confirmed units": [
+    66,
+    47
+   ]
+  },
+  "inherited": {
+   "silent result candidates": [
+    204,
+    81
+   ],
+   "of these in confirmed units": [
+    122,
+    61
+   ]
+  }
+ },
+ "inherited pairs": [
+  [
+   "sp",
+   "sf",
+   72,
+   35,
+   57
+  ],
+  [
+   "spatstat.geom",
+   "fftwtools",
+   4,
+   2,
+   4
+  ],
+  [
+   "spdep",
+   "dbscan",
+   2,
+   2,
+   2
+  ],
+  [
+   "spdep",
+   "igraph",
+   2,
+   2,
+   1
+  ],
+  [
+   "DataVisualizations",
+   "parallelDist",
+   1,
+   1,
+   0
+  ],
+  [
+   "betareg",
+   "statmod",
+   1,
+   1,
+   1
+  ],
+  [
+   "emmeans",
+   "pbkrtest",
+   1,
+   1,
+   1
+  ],
+  [
+   "foreach",
+   "SparseM",
+   1,
+   1,
+   1
+  ],
+  [
+   "foreach",
+   "doParallel",
+   1,
+   1,
+   1
+  ],
+  [
+   "foreach",
+   "numDeriv",
+   1,
+   1,
+   1
+  ],
+  [
+   "foreach",
+   "quantreg",
+   1,
+   1,
+   1
+  ],
+  [
+   "foreach",
+   "turboEM",
+   1,
+   1,
+   1
+  ],
+  [
+   "ggplot2",
+   "ragg",
+   1,
+   1,
+   1
+  ],
+  [
+   "lme4",
+   "dfoptim",
+   1,
+   1,
+   1
+  ],
+  [
+   "lme4",
+   "numDeriv",
+   1,
+   1,
+   1
+  ],
+  [
+   "lme4",
+   "optimx",
+   1,
+   1,
+   1
+  ],
+  [
+   "lme4",
+   "pracma",
+   1,
+   1,
+   1
+  ],
+  [
+   "magrittr",
+   "dplyr",
+   1,
+   1,
+   1
+  ],
+  [
+   "modelsummary",
+   "lmtest",
+   3,
+   1,
+   3
+  ],
+  [
+   "prismatic",
+   "cli",
+   1,
+   1,
+   1
+  ],
+  [
+   "sjlabelled",
+   "snakecase",
+   1,
+   1,
+   1
+  ],
+  [
+   "spdep",
+   "spatialreg",
+   1,
+   1,
+   1
+  ],
+  [
+   "tmle",
+   "WeightedROC",
+   1,
+   1,
+   1
+  ]
+ ],
+ "declaration": {
+  "sp-sf": [
+   72,
+   57
+  ],
+  "other": [
+   29,
+   27
+  ],
+  "coordinates": [
+   71,
+   56
+  ],
+  "not coordinates": [
+   30,
+   28
+  ]
+ },
+ "coordinates": {
+  "units": {
+   "lost": 43,
+   "written differently": 30
+  },
+  "packages": {
+   "lost": 15,
+   "written differently": 23
+  },
+  "packages with either": 36
+ },
+ "direct edge": {
+  "not declared": 84,
+  "declared by the package under test": 17
+ },
+ "replay of 'same'": {
+  "drawn from": 3089,
+  "drawn": 300,
+  "verdicts": {
+   "same": 210,
+   "undecided": 86,
+   "content": 4
+  },
+  "undecided": {
+   "undecided: stopped": 3,
+   "undecided: unstable": 33,
+   "undecided: value not captured": 41,
+   "undecided: no complete run": 9
+  },
+  "now": {
+   "same": 291,
+   "no unit": 7,
+   "error": 2
+  }
+ },
+ "replay of 'announced content'": {
+  "drawn from": 320,
+  "drawn": 149,
+  "verdicts": {
+   "undecided": 48,
+   "content (announced)": 81,
+   "content": 18,
+   "same": 1,
+   "dress": 1
+  },
+  "undecided": {
+   "undecided: unstable": 45,
+   "undecided: stopped": 2,
+   "undecided: value not captured": 1
+  },
+  "now": {
+   "announced content": 145,
+   "printed only": 1,
+   "silent content": 3
+  }
+ },
+ "negatives with a difference": [
+  {
+   "package": "rocker",
+   "function": "rocker::newDB",
+   "optional": "RPostgres",
+   "verdict": "content"
+  },
+  {
+   "package": "runjags",
+   "function": "runjags::testjags",
+   "optional": "rjags",
+   "verdict": "content"
+  },
+  {
+   "package": "sdcSpatial",
+   "function": "sdcSpatial::protect_neighborhood",
+   "optional": "sf",
+   "verdict": "content"
+  },
+  {
+   "package": "walrus",
+   "function": "walrus::rdesc",
+   "optional": "fastmap",
+   "verdict": "content"
+  }
+ ],
+ "repetition": {
+  "silent in both": 28,
+  "silent in the first only": [
+   [
+    "PheCAP",
+    "PheCAP::phecap_plot_roc_curves",
+    "ggplot2",
+    "graphic",
+    "no unit"
+   ],
+   [
+    "mlr3fselect",
+    "mlr3::?",
+    "progressr",
+    "result",
+    "same"
+   ]
+  ],
+  "silent in the second only": []
+ },
+ "versions": {
+  "preA5": {
+   "confirmed then": 204,
+   "confirmed now": 207,
+   "both": 202,
+   "lost": [
+    [
+     "blavaan",
+     "blavaan::bsem",
+     "runjags"
+    ],
+    [
+     "brxx",
+     "blavaan::bsem",
+     "runjags"
+    ]
+   ],
+   "gained": [
+    [
+     "actel",
+     "actel::transitionLayer",
+     "sf"
+    ],
+    [
+     "blavaan",
+     "blavaan::bcfa",
+     "runjags"
+    ],
+    [
+     "condvis",
+     "condvis::plotxc",
+     "gplots"
+    ],
+    [
+     "sp",
+     "sp::SpatialPoints",
+     "sf"
+    ],
+    [
+     "spatialreg",
+     "spdep::nb2listw",
+     "igraph"
+    ]
+   ]
+  },
+  "preA6": {
+   "confirmed then": 207,
+   "confirmed now": 207,
+   "both": 205,
+   "lost": [
+    [
+     "blavaan",
+     "blavaan::bsem",
+     "runjags"
+    ],
+    [
+     "brxx",
+     "blavaan::bsem",
+     "runjags"
+    ]
+   ],
+   "gained": [
+    [
+     "blavaan",
+     "blavaan::bcfa",
+     "runjags"
+    ],
+    [
+     "spatialreg",
+     "spdep::nb2listw",
+     "igraph"
+    ]
+   ]
+  },
+  "preD168": {
+   "confirmed then": 208,
+   "confirmed now": 207,
+   "both": 206,
+   "lost": [
+    [
+     "blavaan",
+     "blavaan::bsem",
+     "runjags"
+    ],
+    [
+     "brxx",
+     "blavaan::bsem",
+     "runjags"
+    ]
+   ],
+   "gained": [
+    [
+     "actel",
+     "actel::transitionLayer",
+     "sf"
+    ]
+   ]
+  }
+ },
+ "scripts": {
+  "cran": {
+   "scripts": 14500,
+   "partition": {
+    "no lookup": {
+     "scripts": 11015,
+     "same": 11011,
+     "changed": 2,
+     "failed": 1,
+     "not comparable": 1,
+     "added": 0,
+     "verdicts of the command": {
+      "stable": 11012,
+      "undecided": 3
+     }
+    },
+    "lookup": {
+     "scripts": 3452,
+     "same": 2863,
+     "changed": 178,
+     "failed": 411,
+     "not comparable": 0,
+     "added": 3256,
+     "verdicts of the command": {
+      "not stable": 3450,
+      "undecided": 2
+     }
+    },
+    "no lookup, listed": {
+     "scripts": 23,
+     "same": 22,
+     "changed": 0,
+     "failed": 1,
+     "not comparable": 0,
+     "added": 0,
+     "verdicts of the command": {
+      "undecided": 23
+     }
+    },
+    "lookup, listed": {
+     "scripts": 10,
+     "same": 5,
+     "changed": 0,
+     "failed": 5,
+     "not comparable": 0,
+     "added": 10,
+     "verdicts of the command": {
+      "undecided": 10
+     }
+    }
+   },
+   "lookups": {
+    "inside only": 3141,
+    "outside only": 196,
+    "both": 125
+   },
+   "listed in the first round": 33,
+   "an outside name came first": 64
+  },
+  "articles": {
+   "scripts": 124,
+   "partition": {
+    "no lookup": {
+     "scripts": 68,
+     "same": 68,
+     "changed": 0,
+     "failed": 0,
+     "not comparable": 0,
+     "added": 0,
+     "verdicts of the command": {
+      "stable": 68
+     }
+    },
+    "lookup": {
+     "scripts": 46,
+     "same": 29,
+     "changed": 8,
+     "failed": 7,
+     "not comparable": 2,
+     "added": 44,
+     "verdicts of the command": {
+      "not stable": 46
+     }
+    },
+    "no lookup, listed": {
+     "scripts": 5,
+     "same": 5,
+     "changed": 0,
+     "failed": 0,
+     "not comparable": 0,
+     "added": 0,
+     "verdicts of the command": {
+      "undecided": 5
+     }
+    },
+    "lookup, listed": {
+     "scripts": 5,
+     "same": 3,
+     "changed": 0,
+     "failed": 2,
+     "not comparable": 0,
+     "added": 5,
+     "verdicts of the command": {
+      "undecided": 5
+     }
+    }
+   },
+   "lookups": {
+    "inside only": 45,
+    "outside only": 2,
+    "both": 4
+   },
+   "listed in the first round": 10,
+   "an outside name came first": 4
+  }
+ }
+}

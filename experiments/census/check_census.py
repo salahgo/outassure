@@ -77,6 +77,44 @@ for name, fp in (("cnFp", True), ("cnIn", False)):
     s = [x for x in r if x["place"] == x["function"] and (x["package"], x["function"], x["optional"]) in back and not (x["kind"] == "number" and re.search("time|timing|elapsed|date", x["path"], re.I))]
     check(name + "StUnits", len(s)); check(name + "StPk", len({x["package"] for x in s}))
 assert all(V[x["package"], x["function"], x["optional"]] & {"content", "component"} for x in ok)
+# changed results (D173): the strict units without those whose only difference in the replay is the text of a reference system that GDAL takes for the same
+sys_, rest = defaultdict(set), set()
+part = {c["cell"]: (c["package"], c["optional"]) for c in map(json.loads, open(R / "raw/cells.jsonl"))}
+for x in gzip.open(R / "raw/crs.tsv.gz", "rt"):
+    c, i, f, m, path, a_, b_ = x.rstrip("\n").split("\t")[:7]
+    k = (part[c][0], f, part[c][1])
+    if m.startswith("rest: "):
+        if m[6:] not in ("same", "opaque", "negligible", "cosmetic", "varies"):
+            rest.add(k)
+    elif m != "none":
+        sys_[k].add(m)
+texts = defaultdict(set)  # classes and places of the differences of the returned value in the replay
+for x in map(json.loads, gzip.open(R / "raw/match.jsonl.gz", "rt")):
+    if x["class"] in ("extra", "type", "value", "missing"):
+        texts[part[x["cell"]][0], x["level"], part[x["cell"]][1]].add((x["path"], x["detail"]))
+crs = lambda q: bool(re.search(r"@srs|projargs|[$]crs", q[0]) or "proj=" in q[1] or "CRS[" in q[1])  # noqa: E731
+strict = {}
+for x in ok:
+    k = (x["package"], x["function"], x["optional"])
+    if x["purpose"] == "result" and x["place"] == x["function"] and k in back and not (x["kind"] == "number" and re.search("time|timing|elapsed|date", x["path"], re.I)):
+        strict[k] = x["first_party"]
+notation = {k for k in strict if sys_[k] and sys_[k] <= {"same system", "equal text"} and k not in rest and any(map(crs, texts[k]))}
+main = {k: v for k, v in strict.items() if k not in notation}
+check("mnNot", len(notation)); check("mnNotPk", len({k[0] for k in notation})); check("mnUnits", len(main)); check("mnPk", len({k[0] for k in main})); check("mnOwnUnits", sum(main.values())); check("mnOwnPk", len({k[0] for k, v in main.items() if v})); check("mnInUnits", len(main) - sum(main.values())); check("mnInPk", len({k[0] for k, v in main.items() if not v}))
+assert all(texts[k] for k in main), "every changed result differs in the returned value of the replay"
+cell2 = {c: p for c, p in part.items()}
+fixed = defaultdict(list)  # from the restored state, the package really absent: does the returned value change, if the state could be restored?
+for x in map(json.loads, open(R / "raw/crossed.jsonl")):
+    k = (cell2[x["cell"]][0], x["level"], cell2[x["cell"]][1])
+    usable = x["ran"] and not any(x["errors"]) and x["restored"]["class"] in ("same", "opaque", "negligible", "cosmetic")
+    fixed[k].append(usable and x["change"]["class"] in ("extra", "type", "value", "missing"))
+assert set(fixed) == set(main)
+check("cxSame", sum(any(v) for v in fixed.values()))
+page = {(e["package"], f, e["optional"]): e for e in map(json.loads, open(R / "ordinary_examples.jsonl")) for f, _ in e["units"]}
+P = [page[k] for k in main]
+check("orPrint", sum(e["status"][3] == 0 and not e["new_messages"] and bool(e["printed"]) for e in P)); check("orNone", sum(e["status"][3] == 0 and not e["new_messages"] and e["printed"] == 0 for e in P))
+B = [json.loads(x) for x in open(ROOT / "results/stable/batch_cran.jsonl")]
+check("baN", len(B)); check("baSame", sum(b["first"] == b["batch"] for b in B)); check("baRuns", sum(b["runs_first"] for b in B)); check("baRunsAll", sum(b["runs_batch"] for b in B)); assert all(b["same_output"] for b in B)
 # six completed controls behind every confirmed unit
 six = defaultdict(set)
 for p in map(json.loads, gzip.open(R / "confirm.jsonl.gz", "rt")):
@@ -93,6 +131,10 @@ for corpus, k in (("cran", "C"), ("articles", "A")):
             t["open"], t["added"] = [], []
         t["open"] = [n for n in t["open"] if not n.startswith(".")]  # no name of a package
     check(f"sb{k}N", len(T)); check(f"sb{k}Listed", sum(any(y["listed"] for y in t["rounds"]) for t in T))
+    d = [(bool(t["open"]), t["rounds"][0]["listed"]) for t in T]  # the default run only
+    row = {x: y for x, y in zip(((False, False), (True, False), (False, True), (True, True)), (ROOT / "paper/tab_scripts.tex").read_text().split("\n"))}
+    for x, y in row.items():
+        assert int(y.replace("{,}", "").split("&")[1 if k == "C" else 6]) == d.count(x), (corpus, x, y, d.count(x))
     check(f"sb{k}Stable", sum(not t["open"] and not any(y["listed"] for y in t["rounds"]) for t in T))
     check(f"sb{k}Outside", sum(bool(t["open"]) and not t["added"] and not any(y["listed"] for y in t["rounds"]) for t in T)); check(f"sb{k}Unknown", sum(any(not n.startswith(".") for n in t["rounds"][-1]["asked"] if n not in t["added"]) for t in T if t["added"] and not any(y["listed"] for y in t["rounds"]))); check(f"sb{k}Added", sum(bool(t["added"]) and not any(y["listed"] for y in t["rounds"]) for t in T))
 print("census:", n, "packages,", len(real), "units; confirmed units rest on the second program and six controls:", len(ok), "; matched numbers:", seen)

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[font=\sffamily\footnotesize,x=1mm,y=1mm,line width=.8pt,text=ink,o/.style={circle,draw=cons,fill=white,inner sep=.9mm}]
+\def\st#1#2#3{\node[o] (n#1) at (0,-#1*6.6) {}; \node[anchor=west] at (4,-#1*6.6) {#2}; \node[anchor=east,font=\sffamily\small\bfseries] at (78,-#1*6.6) {#3};}
+\def\aside#1#2#3{\draw[unce,line width=.5pt,dashed] (79.5,-#1*6.6) -- (88,-#1*6.6); \node[anchor=west,text=ink] at (89,-#1*6.6) {#2}; \node[anchor=east] at (168,-#1*6.6) {#3};}
+\node[anchor=east] at (78,6) {Units}; \node[anchor=west] at (89,6) {Set aside}; \node[anchor=east] at (168,6) {Units};
+\draw[cons,line width=1pt] (0,0) -- (0,-46.2);
+\st{0}{Silent result differences in the screen}{\flCand}
+\st{1}{Persist against six controls}{\flPersist}\aside{1}{Not persistent}{\flNoise}
+\st{2}{Replay can be judged}{\flDec}\aside{2}{Undecided}{\flUnd}
+\st{3}{Replay shows a content difference}{\flDiff}\aside{3}{Not confirmed}{\flNo}
+\st{4}{No earlier notice}{\flQuiet}\aside{4}{Notice at an earlier step}{\flEls}
+\draw[unce,line width=.5pt] (3,-29.8) -- (168,-29.8);
+\st{5}{Returned value, both programs}{\flStrict}\aside{5}{Value of the expression, variable or time}{\flOutside}
+\st{6}{More than another notation}{\mnUnits}\aside{6}{Same coordinate system, written differently}{\mnNot}
+\node[draw=depa,double,circle,fill=white,inner sep=.9mm] at (0,-39.6) {};
+\node[anchor=west] at (4,-46.2) {First-party \textbf{\mnOwnUnits}\quad Inherited \textbf{\mnInUnits}};
+\fill[cons] (0,-46.2) circle (.5);
+\end{tikzpicture}

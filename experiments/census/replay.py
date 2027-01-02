@@ -1,6 +1,6 @@
 """Repeat the census from the download to the final verdicts, with the commands of the study in their order.
 
-usage: replay.py [PACKAGE...]     a few packages (default: papaja, MUS, ghypernet, rtpcr, mldr) in the work directory census-replay/; compares units and final verdicts (with purpose, content, place and evidence for the returned value) with the records.
+usage: replay.py [PACKAGE...]     a few packages (default: papaja, MUS, ghypernet, rtpcr, mldr, PearsonDS, kissmig) in the work directory census-replay/; compares units and final verdicts (with purpose, content, place and evidence for the returned value) with the records.
                                   Needs Docker, the R image and network for the downloads (about 1.5 GB); 20 minutes.  Exit status 0 iff every recorded unit has the recorded outcome and verdict.
        replay.py --all            the complete census in the work directory census-full/ (90 GB for the library, 20 GB for the rest; about 12 hours on 24 threads).  Resumable: finished steps are not repeated.
        replay.py --list [--all]   only print the commands
@@ -18,14 +18,14 @@ sys.path.insert(0, str(H.parent / "cran"))
 import study as cran  # noqa: E402
 
 full, show = "--all" in sys.argv, "--list" in sys.argv
-names = [x for x in sys.argv[1:] if not x.startswith("-")] or ["papaja", "MUS", "ghypernet", "rtpcr", "mldr"]
+names = [x for x in sys.argv[1:] if not x.startswith("-")] or ["papaja", "MUS", "ghypernet", "rtpcr", "mldr", "PearsonDS", "kissmig"]
 JOBS = str(os.cpu_count() - 4 if full and (os.cpu_count() or 0) > 8 else 4)
 silent = 'import json, analyse as a; print(",".join(sorted({u["package"] for m in (True, False) for u in a.units("main", amended=m) if u["result"] == "silent content"})))'
 # a step: arguments of Python, file for the output or None
 STEPS = [*([("fetch.py",)] if full else []), ("prepare.py",), ("census.py", "--arm", "main", "--jobs", JOBS), ("analyse.py", "collect", "main"), ("analyse.py", "units", "main"), ("analyse.py", "summary", "main"),
          ("census.py", "--arm", "confirm", "--jobs", JOBS, "--only", "@silent"), ("analyse.py", "collect", "confirm"), ("cells.py", "main", ">cells_main.jsonl"), ("absent.py", "@cells_main.jsonl", "--arm", "main", "--jobs", JOBS), ("elsewhere.py",),
          *([("census.py", "--arm", "planted", "--n", "3000", "--jobs", JOBS), ("census.py", "--arm", "repeat", "--n", "1000", "--jobs", JOBS), ("analyse.py", "collect", "planted"), ("analyse.py", "collect", "repeat"), ("scan.py",)] if full else []),
-         ("store.py",), *(("validate.py", x) for x in (("planted", "confirm", "absent", "repeat", "static") if full else ("confirm", "absent"))), ("final.py",),
+         ("store.py",), *(("validate.py", x) for x in (("planted", "confirm", "absent", "repeat", "static") if full else ("confirm", "absent"))), ("final.py",), ("match.py", "run"), ("crs.py",), ("match.py", "store"), ("crossed.py", "run"),
          *([("halves.py",), ("documented.py",), ("refuted.py",), ("popular.py", "rank"), ("secondary.py",)] if full else [])]
 if show:
     print("\n".join("python " + " ".join(s).replace("@silent", "PACKAGES_WITH_A_SILENT_DIFFERENCE").replace("@", "WORK/").replace(">", "> WORK/") for s in STEPS))
@@ -86,6 +86,14 @@ badf = [(*k, view(FIN[k]), "->", view(fin.get(k))) for k in sorted(FIN) if view(
 for k in sorted(FIN):
     print("  ", *k, "|", fin.get(k, {}).get("final"), "| returned value:", fin.get(k, {}).get("returned"), "|", (fin.get(k, {}).get("detail") or "")[:70].replace("\n", " "))
 print(len(REC), "units recorded,", len(REC) - len(bad), "with the same outcome;", len(FIN), "final verdicts recorded,", len(FIN) - len(badf), "the same")
+one = lambda d, f: {(u["package"], u["function"], u["optional"]): u for u in json.loads((d / f).read_text())["units"] if u["package"] in names}  # noqa: E731
+OLD = H.parents[1] / "results/census"
+changed = lambda u: u["strict"] and u["system"] != "same system, other notation"  # noqa: E731  as in match.py
+m0, m1, c0, c1 = (one(d, f) for f in ("match.json", "crossed.json") for d in (OLD, W / "results"))
+badm = [(*k, "changed result:", changed(m0[k]), m0[k]["match"], m0[k]["system"], "->", k in m1 and (changed(m1[k]), m1[k]["match"], m1[k]["system"])) for k in sorted(m0) if k not in m1 or any(f(m0[k]) != f(m1[k]) for f in (changed, lambda u: u["match"], lambda u: u["system"]))]
+badc = [(*k, "restored state:", c0[k]["outcome"], "->", c1.get(k, {}).get("outcome")) for k in sorted(c0) if c1.get(k, {}).get("outcome") != c0[k]["outcome"]]
+print(sum(map(changed, m0.values())), "changed results recorded; place, meaning and count the same for", len(m0) - len(badm), "of", len(m0), "units; from the restored state", len(c0) - len(badc), "of", len(c0))
+badf += badm + badc
 for x in sorted(set(new) - set(REC)):
     print("   additional unit, not in the records (an example that ran out of time in the study can end here):", *x, new[x]["result"])
 for x in bad + badf:

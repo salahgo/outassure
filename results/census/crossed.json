@@ -1,0 +1,2291 @@
+{
+"summary": {
+"all": {
+"not assessable": 5,
+"same": 86
+},
+"records": 140,
+"units with several records": 33,
+"why not assessable": {
+"the call fails": 1,
+"the complete library gives another value from the restored state": 4
+}
+},
+"units": [
+{
+"package": "AIPW",
+"function": "tmle::tmle",
+"optional": "WeightedROC",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$g$AUC",
+"detail": "numeric component 0.587635"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "DataVisualizations",
+"function": "DataVisualizations::ClassPDEplot",
+"optional": "parallelDist",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$ClassParetoDensities[[2]]",
+"detail": "106 of 118 numbers differ, most 6.64172e-05 -> 8.75826e-05"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "DataVisualizations",
+"function": "DataVisualizations::ClassPDEplotMaxLikeli",
+"optional": "parallelDist",
+"first_party": true,
+"outcome": "not assessable",
+"change": {
+"class": "value",
+"path": "[[1]]$ggobject<plot>$plot_env<env>$PDEP$paretoDensity",
+"detail": "110 of 110 numbers differ, most 7.94478e-05 -> 8.72293e-05"
+},
+"restored": {
+"class": "missing",
+"path": "[[1]]$ggobject<plot>$plot_env<env>$k<env>$res",
+"detail": "list component "
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": "the complete library gives another value from the restored state"
+},
+{
+"package": "FCPS",
+"function": "FCPS::ClusterChallenge",
+"optional": "parallelDist",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$Chainlink@dimnames[[1]]",
+"detail": "356 strings differ: 940 -> 801"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "GInSARCorW",
+"function": "GInSARCorW::d.ztd",
+"optional": "sf",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "LambertW",
+"function": "LambertW::test_normality",
+"optional": "nortest",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "type",
+"path": "[[1]]$shapiro.francia",
+"detail": "htest -> logical"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "MUS",
+"function": "MUS::MUS.binomial.bound",
+"optional": "DescTools",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of numeric"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "MUS",
+"function": "MUS::MUS.multinomial.bound",
+"optional": "DescTools",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of numeric"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "MarZIC",
+"function": "MarZIC::MarZIC",
+"optional": "statmod",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "extra",
+"path": "[[1]]$NIE1_save$est",
+"detail": "2 NA replaced, first by 8.95352"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "PearsonDS",
+"function": "PearsonDS::pearsonFitML",
+"optional": "gsl",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$nu",
+"detail": "1 of 1 numbers differ, most -11.3054 -> -11.3065"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "PearsonDS",
+"function": "PearsonDS::pearsonMSC",
+"optional": "gsl",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$FittedDistributions$IV",
+"detail": "4 of 5 numbers differ, most -12.7784 -> -12.7793"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "SpaDES.tools",
+"function": "SpaDES.tools::rings",
+"optional": "dqrng",
+"first_party": true,
+"outcome": "not assessable",
+"change": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"restored": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of data.table"
+},
+"errors": [
+"NULL value passed as symbol address",
+"NULL value passed as symbol address",
+"NULL value passed as symbol address"
+],
+"new_messages": [],
+"records": 3,
+"why": "the call fails"
+},
+{
+"package": "TaxicabCA",
+"function": "TaxicabCA::SearchGeneticAlgoritm",
+"optional": "GA",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of list"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "adespatial",
+"function": "spdep::nb2listw",
+"optional": "spatialreg",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "",
+"detail": "list of 4 -> 2"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "bSims",
+"function": "bSims::estimate",
+"optional": "detect",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "3 of 3 values become NA, first: 0.475489"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "bittermelon",
+"function": "bittermelon::as_bm_bitmap",
+"optional": "ragg",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "8 of 128 numbers differ, most 1 -> 0"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "bsnsing",
+"function": "bsnsing::bsnsing",
+"optional": "C50",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$tree.nodes",
+"detail": "list of 11 -> 9"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "bsnsing",
+"function": "bsnsing::bsnsing",
+"optional": "party",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$tree.nodes[[6]]$node.obs",
+"detail": "length 167 -> 146"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "bsnsing",
+"function": "bsnsing::bsnsing",
+"optional": "tree",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]][[3]]$tree.nodes[[4]]$node.obs",
+"detail": "length 34 -> 27"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "buildmer",
+"function": "buildmer::buildmer",
+"optional": "lmerTest",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]@model@vcov_varpar",
+"detail": "slot"
+},
+"restored": {
+"class": "opaque",
+"path": "[[1]]@model@resp",
+"detail": "environment"
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "checkglobals",
+"function": "checkglobals::checkglobals",
+"optional": "R6",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "extra",
+"path": "[[1]]$missing_pkgs",
+"detail": "list of 1 -> 2"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "colorist",
+"function": "colorist::map_single",
+"optional": "sf",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "colorist",
+"function": "colorist::metrics_distill",
+"optional": "sf",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "condvis",
+"function": "condvis::plotxc",
+"optional": "gplots",
+"first_party": true,
+"outcome": "not assessable",
+"change": {
+"class": "missing",
+"path": "[[1]]$fullbin",
+"detail": "NULL instead of numeric"
+},
+"restored": {
+"class": "value",
+"path": "[[2]]$screen.coords",
+"detail": "2 of 4 numbers differ, most 0.333333 -> 0"
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": "the complete library gives another value from the restored state"
+},
+{
+"package": "cornet",
+"function": "cornet::.simulate",
+"optional": "mvtnorm",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$X",
+"detail": "198 of 200 numbers differ, most -0.688756 -> 0.696963"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "datamods",
+"function": "datamods::list_pkg_data",
+"optional": "ggplot2",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of character"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "dplR",
+"function": "dplR::detrend",
+"optional": "foreach",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$data.info$641114$zero.years",
+"detail": "23 strings differ: 1455 -> 280"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "dplR",
+"function": "dplR::detrend",
+"optional": "iterators",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$data.info$641114$zero.years",
+"detail": "23 strings differ: 1455 -> 280"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "fritools",
+"function": "fritools::call_safe",
+"optional": "whoami",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: foobar@nowhere.com -> nobar@nowhere.com"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "fritools2",
+"function": "fritools2::call_safe",
+"optional": "whoami",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: foobar@nowhere.com -> nobar@nowhere.com"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "geomod",
+"function": "geomod::predGeo",
+"optional": "sf",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]@layers[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "ggeffects",
+"function": "ggeffects::predict_response",
+"optional": "datawizard",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]@rawdata$rowname",
+"detail": "864 strings differ: 28 -> 27"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "ggeffects",
+"function": "ggeffects::predict_response",
+"optional": "haven",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$group",
+"detail": "210 strings differ: Male -> 1"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "ggeffects",
+"function": "ggeffects::predict_response",
+"optional": "sjlabelled",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]@rawdata$group@levels",
+"detail": "NULL instead of character"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "ggeffects",
+"function": "ggeffects::test_predictions",
+"optional": "marginaleffects",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$age",
+"detail": "3 strings differ: 20-39-40-59 -> (20-39)-(40-59)"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "ghypernet",
+"function": "ghypernet::link_significance",
+"optional": "BiasedUrn",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "156 of 1156 numbers differ, most 0.369398 -> 0.378176"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "highriskzone",
+"function": "highriskzone::det_hrz",
+"optional": "fftwtools",
+"first_party": false,
+"outcome": "not assessable",
+"change": {
+"class": "value",
+"path": "[[1]]$threshold",
+"detail": "1 of 1 numbers differ, most 1.55158e-10 -> 1.55167e-10"
+},
+"restored": {
+"class": "value",
+"path": "[[1]]$calccutoff",
+"detail": "1 of 1 numbers differ, most 1.58013e-06 -> 6.63138e-07"
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": "the complete library gives another value from the restored state"
+},
+{
+"package": "inldata",
+"function": "inldata::get_cache_dir",
+"optional": "rappdirs",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: /tmp/.cache/test -> /tmp/RtmpXoEbdF/cache/test"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "jtools",
+"function": "jtools::summ",
+"optional": "lmerTest",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$coeftable",
+"detail": "8 of 10 numbers differ, most 16.9997 -> 17"
+},
+"restored": {
+"class": "opaque",
+"path": "[[1]]$model@resp",
+"detail": "environment"
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "kissmig",
+"function": "kissmig::kissmigAccess",
+"optional": "sf",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]@srs",
+"detail": "1 of 1 strings become NA"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "lacunaritycovariance",
+"function": "lacunaritycovariance::cencovariance",
+"optional": "fftwtools",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "extra",
+"path": "[[1]]$mattfeldt$v",
+"detail": "2 NA replaced, first by 0.00575868"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "lacunaritycovariance",
+"function": "lacunaritycovariance::cppicka",
+"optional": "fftwtools",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$v",
+"detail": "1 of 80601 values become NA, first: 0.45"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "lacunaritycovariance",
+"function": "lacunaritycovariance::racscovariance",
+"optional": "fftwtools",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "extra",
+"path": "[[1]]$pickaH$v",
+"detail": "2 NA replaced, first by 0.256318"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "leafgl",
+"function": "leafgl::makeColorMatrix",
+"optional": "colourvalues",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "3 of 3 numbers differ, most 0.00392157 -> 0.490196"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "makePalette",
+"function": "prismatic::print.colors",
+"optional": "cli",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "extra",
+"path": "[[1]]",
+"detail": "character instead of NULL"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "markovchain",
+"function": "markovchain::fitHighOrderMultivarMC",
+"optional": "Rsolnp",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of hommc"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "mco",
+"function": "mco::plot.nsga2",
+"optional": "scatterplot3d",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of list"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "metR",
+"function": "metR::EOF",
+"optional": "irlba",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$left$gh.t.w",
+"detail": "20160 of 20160 numbers differ, most 0.00285869 -> -0.00285869"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "mets",
+"function": "mets::bptwin",
+"optional": "ucminf",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]][[7]]$value",
+"detail": "numeric component 4410.88"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "mev",
+"function": "mev::gpd.tem",
+"optional": "cobs",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$spline$tau",
+"detail": "numeric component 0.5"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "mldr",
+"function": "mldr::example_auc",
+"optional": "pROC",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of numeric"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "modelsummary",
+"function": "modelsummary::modelsummary",
+"optional": "lmtest",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]@table_dataframe$ ",
+"detail": "1 of 14 strings are absent, first: F          "
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "modnets",
+"function": "modnets::lmerVAR",
+"optional": "arm",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$temporal",
+"detail": "list component "
+},
+"restored": {
+"class": "opaque",
+"path": "[[1]]$mods$tempMods$V1.y@resp",
+"detail": "environment"
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "multiUS",
+"function": "multiUS::Omega",
+"optional": "psych",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 of 1 numbers differ, most 0.742661 -> 0.742665"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "oro.nifti",
+"function": "oro.nifti::enableAuditTrail",
+"optional": "XML",
+"first_party": true,
+"outcome": "not assessable",
+"change": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "NULL instead of list"
+},
+"restored": {
+"class": "value",
+"path": "[[1]]$niftiAuditTrail",
+"detail": "1 of 1 logical values flip, first TRUE -> FALSE"
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": "the complete library gives another value from the restored state"
+},
+{
+"package": "osdatahub",
+"function": "osdatahub::extent_from_bng",
+"optional": "sf",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$polygon",
+"detail": "NULL instead of sf"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "osdatahub",
+"function": "osdatahub::extent_from_radius",
+"optional": "sf",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$polygon",
+"detail": "NULL instead of sf"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "palinsol",
+"function": "palinsol::Insol_d1d2",
+"optional": "gsl",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 of 1 numbers differ, most 1709143 -> 1709136"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "palinsol",
+"function": "palinsol::Insol_l1l2",
+"optional": "gsl",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[3]]",
+"detail": "1 of 1 numbers differ, most 1889364 -> 1889354"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "panelsummary",
+"function": "panelsummary::clean_raw",
+"optional": "lmtest",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: <table>\n <thead>\n  <tr>\n   <th style=\"text-align:left;\">   </th>\n   <th style=\"text-align:center;\"> (1) </th>\n  </tr>\n </thead>\n<tbody>\n  <tr>\n   <td style=\"text-align:left;\"> (Inter"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "panelsummary",
+"function": "panelsummary::panelsummary",
+"optional": "lmtest",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "1 strings differ: <table>\n <thead>\n  <tr>\n   <th style=\"text-align:left;\">   </th>\n   <th style=\"text-align:center;\"> (1) </th>\n  </tr>\n </thead>\n<tbody>\n  <tr grouplength=\"14\"><td colspan=\"2\" style=\""
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "panelsummary",
+"function": "panelsummary::panelsummary_raw",
+"optional": "lmtest",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$term",
+"detail": "2 of 28 strings are absent, first: F"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "papaja",
+"function": "papaja::apa_print",
+"optional": "MBESS",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$estimate$modelfit$r2",
+"detail": "1 strings differ: $R^2 = .07$, 90\\% CI $[0.00, 0.33]$ -> $R^2 = .07$"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "papaja",
+"function": "papaja::transmute_df_into_label",
+"optional": "MBESS",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[2]]$estimate$modelfit$r2",
+"detail": "1 strings differ: $R^2 = .21$, 90\\% CI $[0.00, 0.49]$ -> $R^2 = .21$"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "preregr",
+"function": "preregr::prereg_initialize",
+"optional": "justifier",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$jstf",
+"detail": "list of 5 -> 0"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "prismatic",
+"function": "prismatic::print.colors",
+"optional": "cli",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "extra",
+"path": "[[1]]",
+"detail": "character instead of NULL"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "psyverse",
+"function": "psyverse::load_dct_specs",
+"optional": "DiagrammeR",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$output$completeness_graph",
+"detail": "1 strings differ: No nodes specified to include in the DiagrammeR completeness graph. -> The DiagrammeR package is not installed, so no DiagrammeR completeness graph is created."
+},
+"restored": {
+"class": "cosmetic",
+"path": "[[1]]$output$defs",
+"detail": "character -> character"
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "psyverse",
+"function": "psyverse::load_dct_specs",
+"optional": "dplyr",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$output$completeness_graph",
+"detail": "1 strings differ: No nodes specified to include in the DiagrammeR completeness graph. -> The DiagrammeR package is not installed, so no DiagrammeR completeness graph is created."
+},
+"restored": {
+"class": "cosmetic",
+"path": "[[1]]$output$defs",
+"detail": "character -> character"
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "quadmesh",
+"function": "quadmesh::quadmesh",
+"optional": "sf",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$raster_metadata$crs",
+"detail": "1 strings differ: +proj=longlat +ellps=WGS84 +towgs84=0,0,0,0,0,0,0 +no_defs -> +proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs +towgs84=0,0,0"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "registr",
+"function": "registr::registr",
+"optional": "fastglm",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$hinv_beta",
+"detail": "98 of 200 numbers differ, most -2.33394e-07 -> -2.34734e-07"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "SparseM",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "doParallel",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "logbin",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "numDeriv",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "quantreg",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "risks",
+"function": "risks::riskratio",
+"optional": "turboEM",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$all_models$glm_cem$coefficients",
+"detail": "numeric component -2.352128  0.931439  1.769521  0.443609"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "rmarkdown",
+"function": "rmarkdown::available_templates",
+"optional": "rticles",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]",
+"detail": "empty instead of 44 values: acm            acs            aea            agu           "
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "rsprite2",
+"function": "rsprite2::find_possible_distributions",
+"optional": "tibble",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$id",
+"detail": "integer component 1 2 3 4"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "rtpcr",
+"function": "rtpcr::qpcrMeans",
+"optional": "pbkrtest",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$p.value",
+"detail": "1 of 1 numbers differ, most 5.28116e-09 -> 2.39222e-09"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 3,
+"why": null
+},
+{
+"package": "sjtable2df",
+"function": "sjPlot::tab_model",
+"optional": "snakecase",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$page.content",
+"detail": "1 strings differ: <table>\n<tr>\n<th class=\"thead firsttablerow firsttablecol col1\">&nbsp;</th>\n<th colspan=\"3\" class=\"thead firsttablerow\">var 1</th>\n<th colspan=\"3\" class=\"thead firsttablerow\">var 1</"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "smpic",
+"function": "smpic::smpic_view",
+"optional": "ragg",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]",
+"detail": "272090 of 3024000 numbers differ, most 0.917647 -> 0"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "spatialreg",
+"function": "spdep::nb2listw",
+"optional": "dbscan",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$neighbours[[11]]",
+"detail": "5 of 7 numbers differ, most 5 -> 2"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "spatialreg",
+"function": "spdep::nb2listw",
+"optional": "igraph",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "",
+"detail": "list of 2 -> 1"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "spemd",
+"function": "spemd::spEMD",
+"optional": "dbscan",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]@data$imf6",
+"detail": "numeric component  2.814570792  2.826650242  2.851512292  2.882232152"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "spsur",
+"function": "spdep::nb2listw",
+"optional": "igraph",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "",
+"detail": "list of 2 -> 1"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 2,
+"why": null
+},
+{
+"package": "stan4bart",
+"function": "stan4bart::stan4bart",
+"optional": "lme4",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$warmup$bart_train",
+"detail": "500 of 500 numbers differ, most 5.3912 -> 5.64007"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "swdft",
+"function": "swdft::swdft",
+"optional": "fftwtools",
+"first_party": true,
+"outcome": "same",
+"change": {
+"class": "value",
+"path": "[[1]]$type",
+"detail": "1 strings differ: fftw -> fft"
+},
+"restored": {
+"class": "same",
+"path": "",
+"detail": ""
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "trouBBlme4SolveR",
+"function": "lme4::allFit",
+"optional": "dfoptim",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$nmkbw",
+"detail": "glmerMod component "
+},
+"restored": {
+"class": "cosmetic",
+"path": "[[1]]@sessionInfo",
+"detail": "attribute; missing packageDescription component "
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "trouBBlme4SolveR",
+"function": "lme4::allFit",
+"optional": "numDeriv",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$optimx.L-BFGS-B",
+"detail": "glmerMod component "
+},
+"restored": {
+"class": "cosmetic",
+"path": "[[1]]@sessionInfo",
+"detail": "attribute; missing packageDescription component "
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "trouBBlme4SolveR",
+"function": "lme4::allFit",
+"optional": "optimx",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$optimx.L-BFGS-B",
+"detail": "glmerMod component "
+},
+"restored": {
+"class": "cosmetic",
+"path": "[[1]]@sessionInfo",
+"detail": "attribute; missing packageDescription component "
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+},
+{
+"package": "trouBBlme4SolveR",
+"function": "lme4::allFit",
+"optional": "pracma",
+"first_party": false,
+"outcome": "same",
+"change": {
+"class": "missing",
+"path": "[[1]]$optimx.L-BFGS-B",
+"detail": "glmerMod component "
+},
+"restored": {
+"class": "cosmetic",
+"path": "[[1]]@sessionInfo",
+"detail": "attribute; missing packageDescription component "
+},
+"errors": [
+"",
+"",
+""
+],
+"new_messages": [],
+"records": 1,
+"why": null
+}
+]
+}

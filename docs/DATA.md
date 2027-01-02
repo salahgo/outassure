@@ -11,6 +11,13 @@ An empty file means that a Python project has no run of this kind: `continue/` n
 | `census/final.json` | all units with a silent difference and their final verdict: `confirmed`, `refuted`, `undecided`, `announced elsewhere`; `purpose`, `content`, `own_value`, `declared`, `repetition` (verdict of the second program), `returned` (it saw the difference in the value that the named function returned) |
 | `census/validation_*.json`, `census/documented.json`, `census/halves.json` | evaluations of the validation, help pages, halves of the census |
 | `census/raw/` | verdicts of the second program (`cells.jsonl`, `judged.tsv`, `judged2.tsv`), syntactic scan (`static.tsv.gz`), order of the packages, declared dependencies, reverse dependencies, licences. A unit can have several cells |
+| `census/match.json` | both programs compared place by place, for every unit with a silent difference of a result: what the first program saw (`screening`), what the library without the package shows (`replay`), meaning of reference systems (`system`) |
+| `census/crossed.json`, `census/raw/crossed.jsonl` | every changed result from the same saved state before the expression, with the package really absent; one record per tested expression |
+| `census/raw/match.jsonl.gz`, `census/raw/crs.tsv.gz` | output of `match.R` and `crs.R`, from which `match.json` is computed |
+| `census/variants.json`, `census/review.json` | the main number under other rules; stages, samples, limits and scripts, from the records |
+| `census/ordinary_examples.jsonl`, `census/ordinary_removed.jsonl`, `census/ordinary_tests.jsonl`, `census/ordinary.json` | help pages and tests of packages in both libraries |
+| `stable/batch_*.jsonl`, `stable/batch.json` | all missing packages added at once |
+| `stable/neutral.jsonl`, `stable/neutral.json`, `stable/ecdf.csv` | examples without the tracer; points of the plot |
 | `census/popular.json` | strict units that remain if the N most required packages are installed |
 | `census/secondary.json` | sensitivity of the rules; packages by number of suggestions and reverse dependencies |
 | `census/refuted.json` | findings that the second program refuted, with the reason |
